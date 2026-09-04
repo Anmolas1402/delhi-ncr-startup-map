@@ -2,7 +2,7 @@
 
 import dynamic from "next/dynamic";
 import Link from "next/link";
-import { useEffect, useMemo, useState } from "react";
+import { Fragment, useEffect, useMemo, useState } from "react";
 
 import { CardGrid } from "./CardGrid";
 import { JobCard } from "./JobCard";
@@ -461,7 +461,7 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
           <main className="relative min-h-0 flex-1 overflow-hidden">
             <MapView companies={filtered} />
             <NewsPanel items={news} />
-            <SponsorStrip config={sponsors} />
+            <SponsorStrip config={sponsors} variant="floating" />
             <div className="pointer-events-none absolute bottom-3 left-3 z-[600] flex flex-col items-start gap-2">
               <Byline />
               <div className="flex items-center gap-2">{counts}</div>
@@ -508,9 +508,15 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
                 ) : (
                   <>
                     <div className="grid gap-3.5 sm:grid-cols-2 xl:grid-cols-3">
-                      {jobsFiltered.slice(0, shown).map((j) => (
-                        <JobCard key={j.url} job={j} domain={domains[j.companySlug ?? ""]} now={now} />
+                      {jobsFiltered.slice(0, shown).map((j, i) => (
+                        <Fragment key={j.url}>
+                          {i === 6 ? <SponsorStrip config={sponsors} variant="inline" /> : null}
+                          <JobCard job={j} domain={domains[j.companySlug ?? ""]} now={now} />
+                        </Fragment>
                       ))}
+                      {jobsFiltered.length <= 6 ? (
+                        <SponsorStrip config={sponsors} variant="inline" />
+                      ) : null}
                     </div>
                     {/* Four thousand cards at once is a second of jank and a
                         hundred megabytes of DOM; nobody scrolls that far. */}
@@ -526,7 +532,11 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
                 )
               ) : (
                 <>
-                  <CardGrid companies={filtered.slice(0, shown)} funding={funding} />
+                  <CardGrid
+                    companies={filtered.slice(0, shown)}
+                    funding={funding}
+                    interleave={<SponsorStrip config={sponsors} variant="inline" />}
+                  />
                   {shown < filtered.length ? (
                     <button
                       onClick={() => setShown((n) => n + 60)}

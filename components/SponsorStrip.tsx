@@ -26,18 +26,52 @@ export type SponsorConfig = {
  * Paid placement strip. Unsold slots deliberately render as visible
  * "Promote your startup" cards — an empty slot is the advertisement for the
  * slot itself, which is how this format sells before it has any customers.
+ *
+ * Two shapes. Over the map it floats, because a map has no reading order to
+ * interrupt. In a grid of cards it sits *in* the flow instead: a bar hovering
+ * over a scrolling list covers whatever you were reading, and an ad that
+ * blocks the content is the fastest way to teach people to dismiss it.
  */
-export function SponsorStrip({ config }: { config: SponsorConfig }) {
+export function SponsorStrip({
+  config,
+  variant = "floating",
+}: {
+  config: SponsorConfig;
+  variant?: "floating" | "inline";
+}) {
   const [hidden, setHidden] = useState(false);
   if (hidden) return null;
 
   const { sponsors, slots, priceLabel, contactUrl, banner } = config;
   const empty = Math.max(0, slots - sponsors.length);
+  const inline = variant === "inline";
 
   return (
-    <div className="pointer-events-none absolute inset-x-0 bottom-3 z-[500] flex justify-center px-3">
-      <div className="pointer-events-auto max-w-full rounded-xl bg-white p-2 shadow-lg ring-1 ring-black/5">
-        <div className="flex items-stretch gap-2">
+    <div
+      className={
+        inline
+          ? "col-span-full"
+          : "pointer-events-none absolute inset-x-0 bottom-3 z-[500] flex justify-center px-3"
+      }
+    >
+      <div
+        className={
+          inline
+            ? "rounded-2xl border border-neutral-200 bg-white p-3"
+            : "pointer-events-auto max-w-full rounded-xl bg-white p-2 shadow-lg ring-1 ring-black/5"
+        }
+      >
+        {inline ? (
+          <div className="mb-2 flex items-baseline justify-between gap-2">
+            <span className="text-[11px] font-semibold uppercase tracking-wide text-neutral-400">
+              Sponsored
+            </span>
+            <a href={contactUrl} className="text-[11px] text-neutral-400 underline hover:text-neutral-700">
+              Advertise here
+            </a>
+          </div>
+        ) : null}
+        <div className={`flex items-stretch gap-2${inline ? " overflow-x-auto" : ""}`}>
           <a
             href={contactUrl}
             className="flex w-[86px] shrink-0 flex-col items-center justify-center rounded-lg border border-dashed border-orange-300 bg-orange-50/60 px-2 py-2 text-center transition hover:bg-orange-100/60"
@@ -90,13 +124,15 @@ export function SponsorStrip({ config }: { config: SponsorConfig }) {
             </a>
           ))}
 
-          <button
-            onClick={() => setHidden(true)}
-            aria-label="Hide sponsors"
-            className="shrink-0 self-start px-1 text-neutral-400 transition hover:text-neutral-900"
-          >
-            ✕
-          </button>
+          {inline ? null : (
+            <button
+              onClick={() => setHidden(true)}
+              aria-label="Hide sponsors"
+              className="shrink-0 self-start px-1 text-neutral-400 transition hover:text-neutral-900"
+            >
+              ✕
+            </button>
+          )}
         </div>
 
         {banner ? (
