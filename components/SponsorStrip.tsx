@@ -140,9 +140,9 @@ export function SponsorStrip({
               className={`flex flex-col items-center justify-center rounded-lg border border-dashed border-neutral-300 px-2 py-3 text-center transition hover:border-neutral-400 hover:bg-neutral-50 ${sidebar ? "" : "w-[86px] shrink-0 py-2"}`}
             >
               <span className="text-[10px] font-medium leading-tight text-neutral-500">
-                Promote
+                Your logo
                 <br />
-                your startup
+                here
               </span>
               <span className="mt-0.5 text-[10px] leading-tight">
                 <span className="text-neutral-400 line-through">

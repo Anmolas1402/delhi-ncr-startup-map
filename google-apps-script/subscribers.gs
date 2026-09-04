@@ -39,6 +39,11 @@
 
 const SHARED_TOKEN = "PUT_A_LONG_RANDOM_STRING_HERE";
 const SHEET_NAME = "subscribers";
+const ADS_SHEET = "ads";
+const ADS_HEADERS = [
+  "receivedAt", "company", "website", "cta", "poc", "email", "phone",
+  "slot", "amount", "notes", "bannerUrl", "proofUrl", "status",
+];
 const HEADERS = ["id", "name", "email", "interests", "status", "createdAt", "lastSentAt"];
 
 function sheet_() {
@@ -49,6 +54,37 @@ function sheet_() {
     sh.setFrozenRows(1);
   }
   return sh;
+}
+
+/**
+ * Run this once from the editor after adding Drive access.
+ *
+ * Adding DriveApp to the script adds a scope, and a scope is not granted by
+ * deploying — the owner has to approve it. Until then the web app answers ad
+ * submissions that carry an image with Google's HTML error page, while ones
+ * without an image succeed, which reads like a bug in the upload rather than a
+ * missing permission.
+ */
+function authorizeDrive() {
+  const folder = adsFolder_();
+  Logger.log("ok: " + folder.getName() + " " + folder.getUrl());
+}
+
+/** Where ad creatives and payment screenshots land. Created on first use. */
+function adsFolder_() {
+  const name = "NCR Startup Map - ad uploads";
+  const found = DriveApp.getFoldersByName(name);
+  return found.hasNext() ? found.next() : DriveApp.createFolder(name);
+}
+
+function saveUpload_(file, prefix) {
+  if (!file || !file.data) return "";
+  const blob = Utilities.newBlob(
+    Utilities.base64Decode(file.data),
+    file.type || "application/octet-stream",
+    prefix + "-" + new Date().toISOString().slice(0, 19) + "-" + (file.name || "upload"),
+  );
+  return adsFolder_().createFile(blob).getUrl();
 }
 
 function rows_(sh) {
@@ -103,6 +139,35 @@ function doPost(e) {
       const row = rows_(sh).find((r) => r.id === body.id);
       if (!row) return json_({ error: "not found" });
       sh.getRange(row._row, 5).setValue("unsubscribed");
+      return json_({ ok: true });
+    }
+
+    /**
+     * Ad submissions. They used to be console.logged on the server and lost,
+     * while the form told the advertiser it had worked -- which is the worst
+     * possible failure for a page that has just taken someone's money.
+     *
+     * The creative and the payment screenshot go to Drive rather than into a
+     * cell: a sheet cannot hold an image, and a link that opens the actual
+     * file is what you need when you are checking a payment.
+     */
+    if (body.action === "ad") {
+      const ss = SpreadsheetApp.getActiveSpreadsheet();
+      let ash = ss.getSheetByName(ADS_SHEET);
+      if (!ash) {
+        ash = ss.insertSheet(ADS_SHEET);
+        ash.appendRow(ADS_HEADERS);
+        ash.setFrozenRows(1);
+      }
+      const f = body.fields || {};
+      ash.appendRow([
+        new Date().toISOString(),
+        f.company || "", f.website || "", f.cta || "", f.poc || "",
+        f.email || "", f.phone || "", f.slot || "", f.amount || "", f.notes || "",
+        saveUpload_(body.banner, "banner"),
+        saveUpload_(body.proof, "proof"),
+        "new",
+      ]);
       return json_({ ok: true });
     }
 

@@ -44,9 +44,11 @@ export default async function AdvertisePage({
         ← Back to the map
       </Link>
 
-      <h1 className="mt-6 text-2xl font-bold tracking-tight">Promote your startup</h1>
-      <p className="mt-2 text-neutral-600">
-        A square banner in the sponsor bar, seen by everyone browsing the map.
+      <h1 className="mt-6 text-2xl font-bold tracking-tight">Put your startup on the map</h1>
+      <p className="mt-2 leading-relaxed text-neutral-600">
+        Your logo in the sponsor panel — beside the jobs board, the company list and the map, on
+        every screen of the site. The people looking at it are the ones already reading about
+        startups hiring in NCR.
       </p>
 
       {/* Both offers are links, so the choice lives in the URL and the QR below
