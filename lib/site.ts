@@ -15,10 +15,20 @@ export const SITE = {
     payeeName: "Anmol Sethi",
   },
 
+  /**
+   * Launch pricing. `listPrice` is what the slot is meant to cost and what the
+   * strikethrough shows; `price` is what is actually charged today and what
+   * every UPI link and QR is built from. Keeping both here rather than in
+   * sponsors.json means the strip, the /advertise page and the payment can
+   * never quote three different numbers.
+   */
   ads: {
-    tilePrice: 5000,
+    tilePrice: 1999,
+    tileListPrice: 5000,
     tileDays: 7,
-    flashPrice: 2500,
+    flashPrice: 999,
+    flashListPrice: 2500,
+    flashHours: 24,
     reviewHours: 12,
   },
 

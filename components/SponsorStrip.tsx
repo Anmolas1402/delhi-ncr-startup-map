@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { SITE } from "@/lib/site";
 
 export type Sponsor = {
   /** Company or product name, shown when there is no logo. */
@@ -89,15 +90,22 @@ export function SponsorStrip({
           }
         >
           <a
-            href={contactUrl}
+            href={`${contactUrl}?slot=flash`}
             className={`flex flex-col items-center justify-center rounded-lg border border-dashed border-orange-300 bg-orange-50/60 px-2 py-3 text-center transition hover:bg-orange-100/60 ${sidebar ? "col-span-2" : "w-[86px] shrink-0 py-2"}`}
           >
             <span className="text-[10px] font-semibold leading-tight text-orange-600">
-              ⚡ 24-hr
+              ⚡ {SITE.ads.flashHours}-hr
               <br />
               flash slot
             </span>
-            <span className="mt-0.5 text-[10px] text-orange-500">₹2,500</span>
+            <span className="mt-0.5 text-[10px] leading-tight">
+              <span className="text-neutral-400 line-through">
+                ₹{SITE.ads.flashListPrice.toLocaleString("en-IN")}
+              </span>{" "}
+              <span className="font-bold text-orange-600">
+                ₹{SITE.ads.flashPrice.toLocaleString("en-IN")}
+              </span>
+            </span>
           </a>
 
           {sponsors.map((s) => (
@@ -136,7 +144,12 @@ export function SponsorStrip({
                 <br />
                 your startup
               </span>
-              <span className="mt-0.5 text-[10px] text-neutral-400">{priceLabel}</span>
+              <span className="mt-0.5 text-[10px] leading-tight">
+                <span className="text-neutral-400 line-through">
+                  ₹{SITE.ads.tileListPrice.toLocaleString("en-IN")}
+                </span>{" "}
+                <span className="font-semibold text-neutral-700">{priceLabel}</span>
+              </span>
             </a>
           ))}
 
