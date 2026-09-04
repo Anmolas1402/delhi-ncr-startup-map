@@ -52,29 +52,38 @@ type Props = {
   sponsors: SponsorConfig;
 };
 
-function Pill({
+/**
+ * Like Select, but each option carries its own label — so the job filters can
+ * show how many roles are behind each choice, and "Posted" can map a label to
+ * a number of days.
+ */
+function CountSelect({
   label,
-  count,
-  active,
-  onClick,
+  value,
+  options,
+  onChange,
 }: {
   label: string;
-  count?: number;
-  active: boolean;
-  onClick: () => void;
+  value: string;
+  options: { value: string; label: string }[];
+  onChange: (v: string) => void;
 }) {
   return (
-    <button
-      onClick={onClick}
-      className={`h-8 rounded-full px-3 text-[13px] font-medium transition ${
-        active ? "bg-neutral-900 text-white" : "bg-white text-neutral-600 ring-1 ring-neutral-200 hover:bg-neutral-50"
+    <select
+      value={value}
+      onChange={(e) => onChange(e.target.value)}
+      aria-label={label}
+      className={`h-9 rounded-lg border px-3 text-sm outline-none transition focus:ring-2 focus:ring-neutral-900/10 ${
+        value ? "border-neutral-900 bg-neutral-900 text-white" : "border-neutral-200 bg-white text-neutral-700"
       }`}
     >
-      {label}
-      {count !== undefined ? (
-        <span className={active ? "ml-1.5 text-white/50" : "ml-1.5 text-neutral-400"}>{count}</span>
-      ) : null}
-    </button>
+      <option value="">{label}</option>
+      {options.map((o) => (
+        <option key={o.value} value={o.value} className="bg-white text-neutral-900">
+          {o.label}
+        </option>
+      ))}
+    </select>
   );
 }
 
@@ -355,52 +364,45 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
   );
 
   const jobFilters = (
-    <>
-      <div className="flex flex-wrap gap-1.5">
-        <Pill label="All fields" active={fn === ""} onClick={() => setFn("")} />
-        {JOB_FUNCTIONS.map((f) => (
-          <Pill
-            key={f}
-            label={f}
-            count={jobs.filter((j) => j.fn === f).length}
-            active={fn === f}
-            onClick={() => setFn(fn === f ? "" : f)}
-          />
-        ))}
-      </div>
-      <div className="mt-2 flex flex-wrap items-center gap-1.5">
-        {JOB_LEVELS.map((l) => (
-          <Pill
-            key={l}
-            label={l}
-            count={jobs.filter((j) => j.level === l).length}
-            active={level === l}
-            onClick={() => setLevel(level === l ? "" : l)}
-          />
-        ))}
-        <span className="mx-1 h-5 w-px bg-neutral-200" />
-        {JOB_AGES.map(([label, days]) => (
-          <Pill
-            key={label}
-            label={label}
-            active={maxAge === days}
-            onClick={() => setMaxAge(maxAge === days ? 0 : days)}
-          />
-        ))}
-        <span className="mx-1 h-5 w-px bg-neutral-200" />
-        <button
-          onClick={() => setSalaryOnly((v) => !v)}
-          className={`h-8 rounded-full px-3 text-[13px] font-medium transition ${
-            salaryOnly ? "bg-emerald-600 text-white" : "bg-white text-neutral-600 ring-1 ring-neutral-200 hover:bg-neutral-50"
-          }`}
-        >
-          💰 With salary
-          <span className={salaryOnly ? "ml-1.5 text-white/50" : "ml-1.5 text-neutral-400"}>
-            {jobs.filter((j) => j.salary).length}
-          </span>
-        </button>
-      </div>
-    </>
+    <div className="flex flex-wrap items-center gap-2">
+      <CountSelect
+        label="All fields"
+        value={fn}
+        onChange={setFn}
+        options={JOB_FUNCTIONS.map((f) => ({
+          value: f,
+          label: `${f} (${jobs.filter((j) => j.fn === f).length})`,
+        }))}
+      />
+      <CountSelect
+        label="All levels"
+        value={level}
+        onChange={setLevel}
+        options={JOB_LEVELS.map((l) => ({
+          value: l,
+          label: `${l} (${jobs.filter((j) => j.level === l).length})`,
+        }))}
+      />
+      <CountSelect
+        label="Any time"
+        value={maxAge ? String(maxAge) : ""}
+        onChange={(v) => setMaxAge(Number(v))}
+        options={JOB_AGES.map(([lbl, days]) => ({ value: String(days), label: lbl }))}
+      />
+      <button
+        onClick={() => setSalaryOnly((v) => !v)}
+        className={`h-9 rounded-lg border px-3.5 text-sm font-medium transition ${
+          salaryOnly
+            ? "border-emerald-600 bg-emerald-600 text-white"
+            : "border-neutral-200 bg-white text-neutral-700 hover:bg-neutral-50"
+        }`}
+      >
+        💰 With salary
+        <span className={salaryOnly ? "ml-1.5 text-white/60" : "ml-1.5 text-neutral-400"}>
+          {jobs.filter((j) => j.salary).length}
+        </span>
+      </button>
+    </div>
   );
 
   const viewToggle = (
