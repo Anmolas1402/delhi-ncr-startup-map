@@ -1,20 +1,23 @@
 # Project context
 
-Working notes for the Delhi NCR Startup Map. Written so a new session (or a
-future you) can pick this up without re-deriving anything. `README.md` covers how
-to run things; this file covers *why things are the way they are*.
+Working notes for the Delhi NCR Startup Map. Written so a new session — or a
+future you — can pick this up without re-deriving anything. `README.md` covers
+how to run things; this covers *why things are the way they are*.
 
-Last updated: 3 Sep 2026
+Last updated: 4 Sep 2026
 
 ---
 
 ## What this is
 
-An interactive map + directory of startups hiring across Delhi NCR, modelled on
-[bangalorestartupmap.com](https://bangalorestartupmap.com) but with an automated
-data pipeline instead of hand entry.
+An interactive map + jobs board for startups hiring across Delhi NCR, modelled
+on [bangalorestartupmap.com](https://bangalorestartupmap.com) but with an
+automated pipeline instead of hand entry.
 
-**Core bet:** the differentiator is *place* + *live hiring data*. Nobody else can
+**Live:** https://delhi-ncr-startup-map.vercel.app
+**Repo:** https://github.com/Anmolas1402/delhi-ncr-startup-map (private)
+
+**The bet:** the differentiator is *place* + *live hiring data*. Nobody else can
 tell you what's being built in Sector 62 Noida, or which of those companies is
 hiring today.
 
@@ -24,228 +27,237 @@ hiring today.
 
 | | |
 |---|---|
-| Companies | **1,279** (678 startup tier, 601 other-company tier, 13 VCs) |
-| Roles listed, with Apply links | **1,781** across 1,060 companies |
-| — from company careers pages | 101 |
-| — from LinkedIn | 1,680 |
-| Companies with a real careers-page link | 889 |
-| Funding rounds | **344** across 155 companies |
-| News headlines (live RSS) | 60 |
-| Verified map pins (real street address) | 268 |
-| Approximate pins (city-level, flagged) | 1,011 |
-| Static pages generated | 1,288 |
+| Companies | **1,279** (678 startup tier, 601 other, 13 VCs) |
+| Roles on company pages | **1,963** |
+| Standalone roles (employer not on the map) | 1,392 |
+| **Jobs board total** | **3,355** |
+| Roles with salary/stipend | 210 |
+| Companies with a careers-page link | 889 |
+| Funding rounds | 344 across 155 companies |
+| Verified map pins | 268 · approximate 1,011 |
 
-Build is clean. Not yet deployed. No domain purchased.
+Roles by source: LinkedIn 1,681 · Adzuna 1,221 · Internshala 355 · career pages 98.
+
+---
+
+## Pages
+
+| Route | What |
+|---|---|
+| `/` | Map + grid, filters, news panel, sponsor strip, byline |
+| `/jobs` | Jobs board — field/level/age/salary chips, 3,355 roles |
+| `/company/[slug]` | 1,279 static pages: roles, funding history, news, address |
+| `/advertise` | UPI payment + ad submission form |
+| `/submit` | Company submission |
 
 ---
 
 ## Architecture
 
-Next.js 16 App Router + TypeScript + Tailwind v4, Leaflet for the map. **No
-database** — `data/*.json` is committed and read at build time, so every page is
-statically generated.
+Next.js 16 App Router + Tailwind v4 + Leaflet. **No database** — `data/*.json`
+is committed and read at build time, so every page is static.
 
 ```
 data/companies.json   the map + directory
-data/jobs.json        slug -> open roles
+data/jobs.json        slug -> roles for companies on the map
+data/open-jobs.json   roles whose employer is NOT on the map
 data/funding.json     slug -> funding history
 data/news.json        homepage news feed
+data/sponsors.json    paid slots (hand-edited)
 ```
 
-All four are **generated**. Never hand-edit them; edit the inputs and re-run the
-build scripts.
+All generated except `sponsors.json`. Never hand-edit the rest — change the
+inputs and re-run the build scripts.
 
-### The two-tier company model
+### Two-tier companies
 
-`tier: "startup"` vs `tier: "company"`. Hiring is a good liveness signal but a
-poor startup signal — hair clinics and audit firms post jobs too. The UI shows
-the startup tier by default, with a "+ Non-startups" toggle.
+`tier: "startup" | "company"`. Hiring is a good liveness signal but a poor
+startup signal — hair clinics and audit firms post jobs too. The UI shows the
+startup tier by default with a "+ Non-startups" toggle.
 
-Tiering is rule-based (org type, employee count, founding year, industry, name
-patterns) plus **`scripts/overrides.json`**, a hand-edited demote/promote list.
-Rules cannot catch everything; the override file is the escape hatch.
+Rules (org type, headcount, founding year, industry, name patterns) plus
+**`scripts/overrides.json`** for hand corrections. Rules can't catch every
+consultancy; the override file is the escape hatch.
 
-### The two-tier pin model
+### Two-tier pins
 
-`approx: true` means the pin is a city-level guess, not a verified address.
-LinkedIn returns a company's *global HQ* (Bacardi → Bermuda, Accenture India →
-Bengaluru), which is useless, so those companies are anchored to a city centroid
-computed from the 268 Maps-verified points, with a deterministic scatter.
+`approx: true` means a city-level guess. LinkedIn returns a company's *global*
+HQ (Bacardi → Bermuda, Accenture India → Bengaluru), so those are anchored to a
+city centroid computed from the 268 Maps-verified points, with deterministic
+scatter. Approximate pins render **hollow**, show `Gurugram~`, and say so on the
+detail page. Never present a guess as verified.
 
-Approximate pins render **hollow** on the map, show `Gurugram~` on cards, and the
-detail page says so explicitly. Never present a guessed pin as verified.
+### Standalone jobs
+
+Only 37 of 269 Internshala employers and 161 of 649 Adzuna employers matched a
+mapped company. The rest are micro-agencies ("ALL MAN", "Positive Mantra
+Consulting") — adding them as map companies would undo the tiering, so their
+listings go to `open-jobs.json` and surface on `/jobs` only.
 
 ---
 
-## Data pipeline
-
-Run order matters. Everything except the LinkedIn pull is free.
+## Pipeline
 
 ```bash
-node scripts/build-from-linkedin.mjs   # raw pulls -> companies.json
+node scripts/build-from-linkedin.mjs   # raw -> companies.json
 npx tsx scripts/build-jobs.mjs         # jobs.json (needs tsx: imports lib/classify.ts)
 node scripts/fetch-news.mjs            # news.json + funding.json
 ```
 
 | Script | Does | Cost |
 |---|---|---|
-| `build-data.mjs` | Original 268 curated companies from Maps-verified TSVs | — |
-| `build-from-linkedin.mjs` | LinkedIn raw → company records, filtering + tiering | free |
-| `build-jobs.mjs` | Merges LinkedIn + career-page roles, classifies, dedupes | free |
-| `discover-careers.mjs` | Crawls 1,262 company sites for careers pages + ATS slugs | free |
-| `fetch-ats-jobs.mjs` | Pulls roles from REST job boards (Greenhouse, Lever, Ashby…) | free |
+| `fetch-linkedin.mjs` | 24h delta via Apify REST, hard spend cap | **paid** |
+| `fetch-adzuna.mjs` | Adzuna API, 5 NCR cities | free |
+| `fetch-internshala.mjs` | Internshala scrape — the only source with stipends | free |
+| `discover-careers.mjs` | Crawls company sites for careers pages + ATS slugs | free |
+| `fetch-ats-jobs.mjs` | Greenhouse/Lever/Ashby/Workable/Recruitee/SmartRecruiters | free |
 | `fetch-spa-jobs.mjs` | Headless Chromium for JS-only boards (Keka, Darwinbox) | free |
-| `fetch-archive.mjs` | Crawls Entrackr + Inc42 archives (13,115 articles) | free |
+| `fetch-archive.mjs` | Entrackr sitemaps + Inc42 API → 13,115 articles | free |
 | `fetch-news.mjs` | RSS + archive → news feed and funding history | free |
-| `validate-jobs.mjs` | Checks every role is still open, expires stale ones | free |
-| `fetch-startupindia.mjs` | DPIIT registry puller — **unused, see below** | free |
+| `validate-jobs.mjs` | Verifies roles are still open; rolling batch of 400 | free |
+| `build-from-linkedin.mjs` · `build-jobs.mjs` · `build-data.mjs` | Merge, filter, tier, classify | free |
 
 ---
 
-## Sources: what works and what doesn't
+## Daily refresh
 
-### Works
+`.github/workflows/refresh.yml` — 08:00 IST daily, on GitHub's servers, laptop
+irrelevant. Validate → Internshala → Adzuna → career pages → LinkedIn → rebuild
+→ sanity check → commit → Vercel redeploys.
 
-- **LinkedIn jobs** via Apify `cheap_scraper/linkedin-job-scraper` — $0.0007/job.
-  Returns company website, employee count, founding year, industry and
-  description, which is most of the company metadata we'd otherwise hand-write.
-- **Entrackr** — publishes one sitemap per day (3,000+). Headlines reconstruct
-  from article slugs. Their `/wp-json` is Cloudflare-redirected, so use sitemaps.
-- **Inc42** — WordPress REST API left fully open and paginated.
-- **Greenhouse / Ashby / Lever / Workable / Recruitee / SmartRecruiters** — public
-  JSON APIs, no keys.
+**Secrets required:** `APIFY_TOKEN`, `ADZUNA_APP_ID`, `ADZUNA_APP_KEY`.
+
+The sanity check fails the run if companies or roles drop below 500, so a broken
+scrape can't overwrite good data with an empty file.
+
+### ⚠️ Open issue: Apify 401
+
+The LinkedIn step has failed with `HTTP 401 user-or-token-not-found` on every
+run so far, including after the token was rotated on 4 Sep. Everything else
+succeeds; the site is running on the free sources alone. **Next step: verify the
+token at console.apify.com → Settings → API tokens and re-set it with
+`gh secret set APIFY_TOKEN` (check for stray whitespace on paste).**
+
+---
+
+## Costs
+
+Apify free tier is $5/month. Only the LinkedIn step spends anything.
+
+Measured 4 Sep: a 24-hour NCR sweep returned **693 jobs for $0.49**, with 1,338
+of 2,158 requests failing to LinkedIn throttling — so 693 is a floor.
+
+| Setting | $/month | After $5 credit |
+|---|---|---|
+| `--budget=0.90` daily (**current**) | up to $27 | ~₹1,950 worst case, ~₹860 typical |
+| `--budget=0.30` every 2 days | $4.50 | **₹0** |
+| Daily *full* re-sweep | $54 | rejected — re-downloads everything |
+
+**918+ roles already arrive free** from Adzuna, Internshala and career pages, so
+a ₹0 configuration is a real option, not a compromise.
+
+Decided against going national: ~$14–21/sweep, and the map is meaningless at
+national zoom. City-by-city instead — each city is its own ~$2 sweep.
+
+---
+
+## Sources: what works, what doesn't
+
+**Works**
+
+- **LinkedIn jobs** via Apify `cheap_scraper/linkedin-job-scraper`, $0.0007/job.
+  Returns website, headcount, founding year, industry and description.
+- **Adzuna** — free API. 649 listings/sweep, 161 matched to mapped companies.
+  Salary coverage in India is poor (3%), despite being good elsewhere.
+- **Internshala** — free scrape, no key. **The salary source: 46% have stipends.**
+- **Entrackr** — one sitemap per day (3,000+); headlines recover from slugs.
+  Their `/wp-json` is Cloudflare-redirected, so use sitemaps.
+- **Inc42** — WordPress REST API fully open.
+- **Greenhouse / Ashby / Lever / Workable / Recruitee / SmartRecruiters** — public JSON.
 - **Keka** — JS-only, needs headless Chromium. Works.
 
-### Doesn't work
+**Doesn't**
 
-- **Startup India / DPIIT registry** — the API host `api.startupindiahub.org.in`
-  is unreachable from outside India *and* from the user's own machine. Even if it
-  worked: 20,745 Delhi entries with **district-level location only**, and the top
-  results are unknown one-person LLPs. Not the shortcut it looks like.
-- **Crunchbase** — 403.
-- **Tracxn** — JS SPA, no public data.
-- **Wikipedia** — only ~4% of these companies have a page (measured: 3 of 70).
-- **Darwinbox** — renders but returned no NCR roles from 11 boards.
-- **schema.org JobPosting JSON-LD** on careers pages — only 1 of 40 pages had it.
+- **Startup India / DPIIT** — `api.startupindiahub.org.in` unreachable from
+  outside India *and* from this Mac. Even working: 20,745 Delhi entries at
+  district-level location only, mostly one-person LLPs.
+- **Crunchbase** 403 · **Tracxn** JS SPA · **Wikipedia** covers ~4% (3 of 70).
+- **Darwinbox** — renders, but returned no NCR roles from 11 boards.
+- **schema.org JobPosting** on careers pages — 1 of 40.
+- **Arbeitnow / Remotive** — free, but 1 India job out of 175.
+- **LinkedIn HR text posts** — works ($0.002/post) but ~1 in 8 is a real startup
+  role; the rest are agencies, domestic staffing and engagement farming.
+  `lib/hrpost.ts` filters 120 → 44. Parked: 7× the cost per usable item.
 
 ---
 
 ## Competitors
 
-### bangalorestartupmap.com
+**bangalorestartupmap.com** — Supabase, hand-curated, 1,064 companies. Uses
+**ISR, not a cron**: pages regenerate every ≤20 min and re-fetch the company's
+ATS board live. Her limit: only ~32% of her companies list roles (sampled 19,
+6 had jobs) because companies without an ATS board show nothing. Her `?hiring=1`
+view shows 1,747 roles across 112 companies. She has funding, investors and
+founders — all hand-entered. Ads: ₹5,000/7d via a UPI QR and manual screenshot
+verification, no gateway.
 
-Supabase-backed, hand-curated by one person, grown via a `/submit` form. **1,064
-companies.**
-
-Uses **ISR, not a cron** — `x-vercel-cache: STALE` then `age: 22` on the next
-request. Pages regenerate roughly every ≤20 min and re-fetch the company's
-Greenhouse/Lever board live during render. Her "refreshed daily" copy is
-conservative.
-
-Her limitation: roles come **only** from ATS boards, so companies without one
-show nothing — which is most Indian startups.
-
-She has that we don't: **funding totals, investor lists, founder profiles** (all
-hand-entered), and 100% verified pins.
-
-### applynest.in
-
-Vite SPA, job-first, student-focused. **API is completely open** at
-`api.applynest.in/api/public/opportunities` — no auth.
-
-Fields worth copying (not their data — the *schema*): `stipend_or_salary`,
-`batch` (2026/2027 — very India-specific), `application_deadline`, `eligibility`,
-`work_mode`, plus category tabs including hackathons and a posted-date filter.
-
-Only ~20% of their listings are NCR; they're nationwide and shallow.
+**applynest.in** — job-first, student-focused, open API at
+`api.applynest.in/api/public/opportunities`. Claims "90+ sources nightly" but
+the database holds **467 total, ~17/day**, and `source_url` is blank on 92%.
+Their real advantage is the **daily email digest** — the product is the email,
+not the site. Fields worth copying: `stipend_or_salary`, `batch`,
+`application_deadline`, `eligibility`, `work_mode`.
 
 ---
 
-## Costs and the refresh decision
+## Bugs found (patterns worth remembering)
 
-Apify free tier is **$5/month**. One full NCR sweep is **$1.82**.
+**This codebase fails silently.** Every serious bug here looked like success:
 
-**Measured on 3 Sep 2026:** a 24-hour NCR sweep returned **693 jobs for $0.49**,
-with 1,338 of 2,158 requests failing to LinkedIn throttling — so 693 is a floor,
-real volume is probably 900–1,200/day.
+1. **`continue-on-error: true` reports a failed step as green.** Hid an Apify
+   401 for a whole run — the job passed, spent nothing, fetched nothing. Now
+   each source soft-fails into a flag and a final step fails the run by name.
+2. **React hydration #418 killed every filter on `/jobs`** while the page looked
+   perfect. Relative ages called `Date.now()` during static render, so the
+   build-time value differed from the viewer's. Time-relative UI must render
+   after mount.
+3. **`fetch-news.mjs` read 50 headlines instead of 13,115** and reported "2
+   companies got funding" as if that were the answer. An edit hadn't applied.
+4. **Node exit code 13** killed `discover-careers.mjs` twice — one hung socket
+   left a top-level await pending and the process exited *before* the write.
+   Long crawls must checkpoint, never write only at the end.
+5. **The archive crawler returned less on 1,500 days than on 60** — a shared
+   stop-flag aborted all workers on one transient failure.
+6. **Trailing `\b` breaks prefix matches** — "Data Scien**tist**",
+   "Engineer**ing**", "TELE-CALLER**S**" all escaped their patterns.
+7. **Shell cwd resets between commands.** Several edits silently didn't apply.
+   Use absolute paths and verify the edit landed before trusting output.
 
-| Approach | $/month | After $5 credit | ₹/month |
-|---|---|---|---|
-| Daily **full** re-sweep | $54 | $49 | ~₹4,300 — rejected, re-downloads everything |
-| **Daily delta** (last 24h only) | $14.55 | $9.55 | **~₹840** |
-| If real volume ~1,000/day | $21 | $16 | **~₹1,400** |
-| Monthly sweep only | $1.82 | $0 | ₹0 — but jobs go stale, rejected |
-
-**Decision: daily delta, budget ₹1,400/month.** Monthly was rejected because a
-two-week-old listing when the company has posted three since is worse than
-showing nothing — that kills repeat visits, which is the whole point.
-
-Set `maxTotalChargeUsd` on every run as a hard spend cap.
-
-### Going national
-
-~20,000–30,000 jobs/sweep ≈ $14–21 per sweep, plus ~₹1,400 one-time geocoding.
-
-**Decided against.** Two reasons beyond cost: the map is meaningless at national
-zoom (seven dots), and it puts us head-to-head with ApplyNest where they're
-stronger. Better path is **city-by-city** — same codebase, one city switcher,
-each city its own ~$2 sweep that stays inside the free tier.
-
----
-
-## Known bugs and gotchas
-
-1. **`validate-jobs.mjs` gets 76% "unknown".** Measured: 393 open, 4 closed, 0
-   gone, **1,283 unknown** — LinkedIn rate-limits it. Needs slower pacing over
-   hours, or proxies. Of the 397 that *did* resolve, only 4 were closed, so job
-   rot is ~1%/day.
-2. **Scripts fail silently.** Three separate times an edit didn't apply (shell cwd
-   resets to the parent directory) and the pipeline ran happily with stale code,
-   reporting success with wrong numbers. The worst: `fetch-news.mjs` read 50
-   headlines instead of 13,115 and reported "2 companies" as if that were real.
-   **Always verify an edit landed before trusting the output.**
-3. **Node exit code 13** killed `discover-careers.mjs` twice — unsettled top-level
-   await from one hung socket, exiting *before* the write. Fixed with a per-task
-   deadline plus checkpointing. Long crawls must checkpoint, never write only at
-   the end.
-4. **Duplicate funding rounds** — Entrackr says "₹727 Cr", Inc42 says "₹727.4 Cr";
-   the dedupe key uses exact digits so both survive.
-5. **Tier noise remains** — BCG X, BairesDev, BIG Language Solutions still read as
-   startups. Use `scripts/overrides.json`.
-6. **`monthly-linkedin.yml` references `scripts/fetch-linkedin.mjs`, which does not
-   exist.** LinkedIn pulls have been done interactively through the Apify MCP; CI
-   needs a standalone script using the Apify REST API + `APIFY_TOKEN` secret.
+**Still open:** duplicate funding rounds (₹727 Cr vs ₹727.4 Cr dedupe by exact
+digits); tier noise (BCG X, BairesDev); `/submit` logs to console.
 
 ---
 
 ## What's left
 
-### Blocked on you
-- **Domain** (~₹1,000/yr) — the only unavoidable cost
-- **Deploy to Vercel** — free tier, ~10 min, gives a live `.vercel.app` URL with
-  no domain needed
+**Blocked on you**
+- Fix the **Apify 401** — the daily LinkedIn pull has never succeeded in CI
+- `RESEND_API_KEY` in Vercel — without it `/advertise` submissions vanish silently
+- Domain (~₹1,000/yr)
 
-### Next up
-1. **`/jobs` page** — job-first browsing with salary, work mode and posted-date
-   filters. ApplyNest's whole experience, on data we already have, for ₹0.
-2. **`scripts/fetch-linkedin.mjs`** — standalone daily-delta puller with a spend
-   cap, so the cron can run it
-3. **Hybrid ISR** — career-page roles refetched on render (like hers), LinkedIn
-   roles from committed data. Removes the staleness problem for the 101 live ones.
-4. Fix the validator's rate-limiting
-5. `/submit` currently logs to console — needs a webhook or Supabase table
-
-### Nice to have
-- Investor / founder data (no free source found)
+**Next up**
+- Email or Telegram digest — the retention loop, and the thing ApplyNest gets
+  right. The old `opportunity-radar` repo already has a working Telegram bot.
+- Free MapTiler key → clean grey basemap (CARTO watermarks keyless tiles)
 - ₹300 of Maps geocoding to convert approximate pins to verified
-- Paid promo slots — the Bangalore map charges ₹5,000/week
 
 ---
 
 ## Decisions already made
 
-- **Approximate pins are acceptable**, as long as they're visibly marked
-- **Only companies actually hiring** — that's the quality filter, not curation taste
-- **Don't go national** — city-by-city instead
-- **Don't scrape ApplyNest's data** — copy the field schema, build from our sources
-- **No multi-accounting on Apify** to dodge the free tier
+- Approximate pins are fine, **as long as they're visibly marked**
+- Only companies actually hiring — that's the quality filter, not curation taste
+- Don't go national — city-by-city instead
+- Don't scrape ApplyNest's data; copy the field schema, build from our sources
+- No multi-accounting on Apify to dodge the free tier
+- Ads stay manual (UPI + screenshot) until volume justifies a gateway
