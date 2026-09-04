@@ -293,7 +293,7 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
       <input
         value={q}
         onChange={(e) => setQ(e.target.value)}
-        placeholder="Search startups, sectors, areas…"
+        placeholder={view === "jobs" ? "Search roles, companies, areas…" : "Search startups, sectors, areas…"}
         className="h-11 w-full rounded-xl border border-neutral-200 bg-white pl-9 pr-3 text-sm outline-none transition focus:border-neutral-400 focus:ring-4 focus:ring-neutral-900/5"
       />
     </div>
@@ -327,9 +327,9 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
 
   const dropdowns = (
     <>
-      <Select label="All areas" value={area} options={areas} onChange={setArea} />
-      <Select label="All stages" value={stage} options={stages} onChange={setStage} />
-      <Select label="All types" value={type} options={["startup", "vc"]} onChange={setType} />
+      <Select label="Which area?" value={area} options={areas} onChange={setArea} />
+      <Select label="Which stage?" value={stage} options={stages} onChange={setStage} />
+      <Select label="Startup or VC?" value={type} options={["startup", "vc"]} onChange={setType} />
     </>
   );
 
@@ -347,7 +347,7 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
           sector === "" ? "bg-neutral-900 text-white" : "bg-white text-neutral-600 ring-1 ring-neutral-200 hover:bg-neutral-50"
         }`}
       >
-        All
+        Every sector
       </button>
       {sectors.map((sc) => (
         <button
@@ -366,7 +366,7 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
   const jobFilters = (
     <div className="flex flex-wrap items-center gap-2">
       <CountSelect
-        label="All fields"
+        label="What kind of work?"
         value={fn}
         onChange={setFn}
         options={JOB_FUNCTIONS.map((f) => ({
@@ -375,7 +375,7 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
         }))}
       />
       <CountSelect
-        label="All levels"
+        label="How senior?"
         value={level}
         onChange={setLevel}
         options={JOB_LEVELS.map((l) => ({
@@ -384,7 +384,7 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
         }))}
       />
       <CountSelect
-        label="Any time"
+        label="Posted when?"
         value={maxAge ? String(maxAge) : ""}
         onChange={(v) => setMaxAge(Number(v))}
         options={JOB_AGES.map(([lbl, days]) => ({ value: String(days), label: lbl }))}
@@ -456,7 +456,7 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
         <>
           <div className="flex flex-wrap items-center gap-2 border-b border-neutral-200 bg-white px-4 py-2.5">
             <div className="flex min-w-[200px] flex-1">{searchBox}</div>
-            <Select label="All sectors" value={sector} options={sectors} onChange={setSector} />
+            <Select label="Which sector?" value={sector} options={sectors} onChange={setSector} />
             {dropdowns}
             {toggles}
           </div>
