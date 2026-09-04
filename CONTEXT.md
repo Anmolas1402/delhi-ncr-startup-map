@@ -31,11 +31,15 @@ hiring today.
 | Roles on company pages | **2,206** |
 | Standalone roles (employer not on the map) | 1,919 |
 | **Jobs board total** | **4,125** |
+| Roles with salary/stipend | 226 (5.5%) — 166 Internshala, 60 Adzuna |
+| Companies hiring right now | 1,212 of 1,414 |
 | Companies with a careers-page link | 889 |
 | Funding rounds | 346 across 157 companies |
 | Verified map pins | 268 · approximate 1,146 |
 
-Roles by source, company pages: LinkedIn 1,896 · Adzuna 164 · career pages 98 · Internshala 48.
+Roles by source across the whole board: LinkedIn 1,896 · Adzuna 1,776 ·
+Internshala 355 · career pages 98. Nothing on the board is older than 30 days —
+`validate-jobs.mjs` is doing its job.
 
 ---
 
