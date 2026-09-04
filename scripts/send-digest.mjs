@@ -137,10 +137,21 @@ if (ONLY) {
   console.error("Missing SUBSCRIBERS_URL / SUBSCRIBERS_TOKEN — cannot read the subscriber sheet.");
   process.exit(1);
 } else {
-  const res = await fetch(`${SUB_URL}?token=${encodeURIComponent(SUB_TOKEN)}`, { redirect: "follow" });
-  const out = await res.json().catch(() => ({}));
-  if (!res.ok || !out.subscribers) {
-    console.error(`subscriber sheet returned HTTP ${res.status}:`, JSON.stringify(out).slice(0, 300));
+  // Apps Script answers an occasional request with a 404 for no reason and
+  // serves the next one fine. This runs once a day, so one unlucky response
+  // would otherwise cost everybody that day's digest.
+  let out, status;
+  for (let attempt = 1; attempt <= 4; attempt++) {
+    const res = await fetch(`${SUB_URL}?token=${encodeURIComponent(SUB_TOKEN)}`, { redirect: "follow" });
+    status = res.status;
+    out = await res.json().catch(() => ({}));
+    if (res.ok && out.subscribers) break;
+    console.warn(`  subscriber sheet returned HTTP ${status} (attempt ${attempt}/4)`);
+    out = null;
+    if (attempt < 4) await new Promise((r) => setTimeout(r, attempt * 3000));
+  }
+  if (!out?.subscribers) {
+    console.error(`subscriber sheet unreadable after 4 attempts; last status ${status}`);
     process.exit(1);
   }
   subscribers = out.subscribers;
