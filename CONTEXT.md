@@ -4,7 +4,7 @@ Working notes for the Delhi NCR Startup Map. Written so a new session — or a
 future you — can pick this up without re-deriving anything. `README.md` covers
 how to run things; this covers *why things are the way they are*.
 
-Last updated: 4 Sep 2026
+Last updated: 5 Sep 2026
 
 ---
 
@@ -41,17 +41,37 @@ Roles by source across the whole board: LinkedIn 1,896 · Adzuna 1,776 ·
 Internshala 355 · career pages 98. Nothing on the board is older than 30 days —
 `validate-jobs.mjs` is doing its job.
 
+By function: Sales & Marketing 1,095 · Engineering 872 · **Other 698** ·
+Operations 319 · Design 290 · Content 164 · Data 152 · People 145 · Support 141
+· Finance 109 · Product 83 · Strategy 57. Every role now carries a function and
+a seniority — until 5 Sep the 1,919 standalone ones carried neither, so half the
+board was invisible to both filters.
+
 ---
 
 ## Pages
 
 | Route | What |
 |---|---|
-| `/` | Map + grid, filters, news panel, sponsor strip, byline |
-| `/jobs` | Jobs board — field/level/age/salary chips, 4,125 roles |
+| `/` | Three tabs — **Jobs** (default), **Companies**, **Map**. Search, multi-select filters, sponsor sidebar. |
+| `/jobs` | The older dense board. Still live because the digest links to it, but now a weaker duplicate of the Jobs tab. |
 | `/company/[slug]` | 1,414 static pages: roles, funding history, news, address |
-| `/advertise` | UPI payment + ad submission form |
-| `/submit` | Company submission |
+| `/advertise` | Sponsor slots — ₹999 flash / ₹1,999 tile, UPI + creative upload |
+| `/coffee` | Tip jar. UPI, three tiers plus a custom amount. |
+| `/submit` | List a startup **or** a job. Goes to a sheet as `pending`. |
+| `/unsubscribe` | One-click, reached from the digest footer |
+
+### Why jobs, not the map
+
+The map was the front door and it asks a question most visitors do not have
+yet. Nobody's first question is "which startups exist in Noida"; it is "what
+can I apply to". So the board opens on 4,125 roles as cards, the company list
+is the second tab, and the map is the third. `?view=map` still lands there.
+
+Every filter is a multi-select and every one of them lives in the query string,
+so a filtered view is a link you can send, and pressing back from a company
+page returns you to exactly where you were. That last part was a real bug: the
+page remounts on that navigation, so anything held only in `useState` is gone.
 
 ---
 
@@ -405,18 +425,32 @@ digits); tier noise (BCG X, BairesDev); `/submit` logs to console.
 ## What's left
 
 **Blocked on you**
-- Nothing. The digest is live: it sends from `delhincrstartups@gmail.com` over
-  SMTP, and the first real one went out 4 Sep.
+- Nothing. The digest sends from `delhincrstartups@gmail.com` over Gmail SMTP,
+  ad submissions and listings land in the Sheet, and every push deploys.
 
-**Next up**
-- Get the first subscribers who are not you. The machine works and has an
-  audience of one.
-- Free MapTiler key → clean grey basemap (CARTO watermarks keyless tiles)
-- ₹300 of Maps geocoding to convert approximate pins to verified
-- Stale copy: the GitHub repo description still says "1,279 companies, 1,900+
-  live roles" and the site's meta description says "260+ startups". Both are
-  hand-written and neither is generated from the data, so both go stale on
-  every refresh.
+**Next up, roughly in order**
+
+1. **Get subscribers who are not you.** The machine works end to end and has an
+   audience of one. Everything below is worth less than this.
+2. **Re-run the hiring-post pass** with the city now in the query and compare
+   against the measured block above. If the kept count stays at six, that pass
+   does not pay for itself and should be switched off rather than tuned.
+3. **Publish approved submissions.** Rows land in the `submissions` tab as
+   `pending` and there is no script that moves an approved one into
+   `data/*.json`. Until there is, the verify step ends in a spreadsheet.
+4. `/jobs` is now a worse copy of the home page's Jobs tab. Either redirect it
+   to `/?view=jobs` or bring the cards over — but the digest links to it, so it
+   cannot simply be deleted.
+5. Stale hand-written copy: the GitHub repo description still says "1,279
+   companies, 1,900+ live roles" and the site's meta description says "260+
+   startups". Neither is generated from the data, so both rot on every refresh.
+6. Free MapTiler key → clean grey basemap (CARTO watermarks keyless tiles)
+7. ₹300 of Maps geocoding to convert approximate pins to verified
+8. A domain, if Resend ever replaces Gmail SMTP. Not urgent — SMTP does 500
+   recipients a day and the list is nowhere near that.
+
+**Known hole:** the map tab has no way to submit anything. The "Add yours" card
+lives in the sidebar, and the map is full-bleed with no sidebar.
 
 ---
 
@@ -428,6 +462,13 @@ digits); tier noise (BCG X, BairesDev); `/submit` logs to console.
 - Don't scrape ApplyNest's data; copy the field schema, build from our sources
 - No multi-accounting on Apify to dodge the free tier
 - Ads stay manual (UPI + screenshot) until volume justifies a gateway
+- **Jobs first, map third.** The map is the differentiator, not the entry point.
+- **Nothing an open form writes reaches the site unreviewed.** The board's whole
+  claim is that its data is real; a form that publishes straight through ends
+  that in a day.
+- **One accent colour for "this filter is on" (light indigo), near-black for
+  actions.** An active filter was a solid black pill and made the filter row
+  the heaviest thing on the page.
 - **Email only, no Telegram.** Telegram would have shipped sooner — it needs no
   domain — but the digest is the retention loop, and a second channel to
   maintain before the first one has a single subscriber is work, not progress.
