@@ -40,6 +40,9 @@ const internshala = existsSync(internshalaPath)
   ? JSON.parse(readFileSync(internshalaPath, "utf8"))
   : [];
 
+const adzunaPath = join(root, "scripts/raw/adzuna.json");
+const adzuna = existsSync(adzunaPath) ? JSON.parse(readFileSync(adzunaPath, "utf8")) : [];
+
 const careersPath = join(root, "scripts/raw/careers.json");
 const careers = existsSync(careersPath)
   ? new Map(JSON.parse(readFileSync(careersPath, "utf8")).map((r) => [r.slug, r]))
@@ -114,6 +117,28 @@ const stripSuffix = (n = "") =>
 const employerIndex = new Map(companies.map((c) => [slugify(stripSuffix(c.name)), c.slug]));
 
 const standalone = [];
+
+let adzunaMatched = 0;
+for (const r of adzuna) {
+  const role = {
+    title: r.title,
+    url: r.url,
+    location: (r.location ?? "").replace(/, (Haryana|Uttar Pradesh|Delhi|India)$/, "") || "Delhi NCR",
+    posted: "",
+    postedAt: r.postedAt,
+    salary: r.salary,
+    type: r.contract === "full_time" ? "Full-time" : r.contract === "part_time" ? "Part-time" : undefined,
+    source: "adzuna",
+  };
+  const slug = employerIndex.get(slugify(stripSuffix(r.company ?? "")));
+  if (slug) {
+    adzunaMatched++;
+    (index[slug] ??= []).push(role);
+  } else {
+    standalone.push({ ...role, company: r.company });
+  }
+}
+
 let internshalaMatched = 0;
 for (const r of internshala) {
   const role = {
@@ -174,7 +199,9 @@ console.log(`after dedupe: ${roles.length} roles across ${Object.keys(index).len
 console.log(`  from company careers pages: ${roles.filter((r) => r.source === "careers").length}`);
 console.log(`  from LinkedIn: ${roles.filter((r) => r.source === "linkedin").length}`);
 console.log(`companies with a real careers link: ${companies.filter((c) => c.careersUrl).length}`);
-console.log(`internshala: ${internshalaMatched} matched to a company, ${standalone.length} standalone`);
+console.log(`adzuna: ${adzunaMatched} matched to a company`);
+console.log(`internshala: ${internshalaMatched} matched to a company`);
+console.log(`standalone (no company page): ${standalone.length}`);
 console.log(`  with a stipend/salary: ${[...roles, ...standalone].filter((r) => r.salary).length}`);
 const fnCounts = roles.reduce((a, r) => ((a[r.fn] = (a[r.fn] ?? 0) + 1), a), {});
 console.log(`roles by function: ${JSON.stringify(fnCounts)}`);

@@ -15,7 +15,7 @@ export type Job = {
   /** Derived function: Engineering, Product, Design, Data, ... */
   fn?: string;
   /** Where the listing came from. */
-  source?: "careers" | "linkedin" | "internshala";
+  source?: "careers" | "linkedin" | "internshala" | "adzuna";
   /** Stipend or salary as written by the source, e.g. "₹ 12,000 /month". */
   salary?: string;
 };

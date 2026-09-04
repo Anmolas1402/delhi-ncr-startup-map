@@ -124,6 +124,56 @@
       "level": "Lead",
       "source": "linkedin",
       "fn": "Sales & Marketing"
+    },
+    {
+      "title": "Business Process",
+      "url": "https://www.adzuna.in/details/5861796356?utm_medium=api&utm_source=116859ef",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-08-30",
+      "source": "adzuna",
+      "fn": "Operations",
+      "level": "Mid"
+    },
+    {
+      "title": "Lead Localization Engineer",
+      "url": "https://www.adzuna.in/details/5861796315?utm_medium=api&utm_source=116859ef",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-08-30",
+      "source": "adzuna",
+      "fn": "Engineering",
+      "level": "Lead"
+    },
+    {
+      "title": "LC/LCMS Application Engineer",
+      "url": "https://www.adzuna.in/details/5861796307?utm_medium=api&utm_source=116859ef",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-08-30",
+      "source": "adzuna",
+      "fn": "Engineering",
+      "level": "Mid"
+    },
+    {
+      "title": "Inside Sales",
+      "url": "https://www.adzuna.in/details/5861796339?utm_medium=api&utm_source=116859ef",
+      "location": "Delhi",
+      "posted": "",
+      "postedAt": "2026-08-30",
+      "source": "adzuna",
+      "fn": "Sales & Marketing",
+      "level": "Mid"
+    },
+    {
+      "title": "Business Development Manager - Government Projects",
+      "url": "https://www.adzuna.in/details/5861796316?utm_medium=api&utm_source=116859ef",
+      "location": "Delhi",
+      "posted": "",
+      "postedAt": "2026-08-30",
+      "source": "adzuna",
+      "fn": "Sales & Marketing",
+      "level": "Senior"
     }
   ],
   "simcorp": [
@@ -1348,6 +1398,16 @@
       "level": "Senior",
       "source": "linkedin",
       "fn": "Sales & Marketing"
+    },
+    {
+      "title": "Business Development Executive",
+      "url": "https://www.adzuna.in/land/ad/5868789159?se=tO_tBTao8RGxWp4A46G3QA&utm_medium=api&utm_source=116859ef&v=9FC865F55B418A3E7687B22607A877765622A32A",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-03",
+      "source": "adzuna",
+      "fn": "Sales & Marketing",
+      "level": "Junior"
     }
   ],
   "leena-ai": [
@@ -2025,6 +2085,16 @@
       "level": "Senior",
       "source": "linkedin",
       "fn": "Engineering"
+    },
+    {
+      "title": "[WB2T3IBQ] Oracle VBCS Consultant",
+      "url": "https://www.adzuna.in/land/ad/5868794852?se=Yk_BBjao8RGAquma5vUeHg&utm_medium=api&utm_source=116859ef&v=6073531CB5AD790D591496768FD85AA630D74D51",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-03",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Mid"
     }
   ],
   "chegg-india": [
@@ -2644,6 +2714,17 @@
       "level": "Mid",
       "source": "linkedin",
       "fn": "Design"
+    },
+    {
+      "title": "Internal Communications Manager",
+      "url": "https://www.adzuna.in/details/5861230563?utm_medium=api&utm_source=116859ef",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-08-29",
+      "type": "Full-time",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Intern"
     }
   ],
   "snapmint": [
@@ -3817,6 +3898,17 @@
       "level": "Senior",
       "source": "linkedin",
       "fn": "Engineering"
+    },
+    {
+      "title": "Principal Architect",
+      "url": "https://www.adzuna.in/land/ad/5864427232?se=Yk_BBjao8RGAquma5vUeHg&utm_medium=api&utm_source=116859ef&v=E3FF67EB96B8FF79DBD5E8205092C3428923381A",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-01",
+      "type": "Full-time",
+      "source": "adzuna",
+      "fn": "Engineering",
+      "level": "Lead"
     }
   ],
   "inizio-evoke": [
@@ -4146,6 +4238,16 @@
       "level": "Senior",
       "source": "linkedin",
       "fn": "Engineering"
+    },
+    {
+      "title": "Principal SDET",
+      "url": "https://www.adzuna.in/land/ad/5864425320?se=Yk_BBjao8RGAquma5vUeHg&utm_medium=api&utm_source=116859ef&v=C3278112B89456E908EDB4C01AF2E0751F4C6426",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-01",
+      "source": "adzuna",
+      "fn": "Engineering",
+      "level": "Lead"
     }
   ],
   "bairesdev": [
@@ -4264,6 +4366,16 @@
       "level": "Mid",
       "source": "linkedin",
       "fn": "Engineering"
+    },
+    {
+      "title": "SDE 2/ SDE 3 Android",
+      "url": "https://www.adzuna.in/details/5869818018?utm_medium=api&utm_source=116859ef",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-09-04",
+      "source": "adzuna",
+      "fn": "Engineering",
+      "level": "Mid"
     }
   ],
   "biz2x": [
@@ -4312,6 +4424,16 @@
       "level": "Junior",
       "source": "linkedin",
       "fn": "Engineering"
+    },
+    {
+      "title": "Technical Support Engineer",
+      "url": "https://www.adzuna.in/land/ad/5864435425?se=0NcXCjao8RGDXZRVG-VeHA&utm_medium=api&utm_source=116859ef&v=F2BEE0AE9EBC9F40D957F3A171D397AAE53DF971",
+      "location": "Faridabad",
+      "posted": "",
+      "postedAt": "2026-09-01",
+      "source": "adzuna",
+      "fn": "Engineering",
+      "level": "Mid"
     }
   ],
   "chumley": [
@@ -5216,6 +5338,16 @@
       "level": "Mid",
       "source": "linkedin",
       "fn": "Other"
+    },
+    {
+      "title": "SAP Basis Consultant",
+      "url": "https://www.adzuna.in/land/ad/5867037365?se=Yk_BBjao8RGAquma5vUeHg&utm_medium=api&utm_source=116859ef&v=288ED919A61A298FABD7A264428D76D6F487FF93",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-02",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Mid"
     }
   ],
   "meritto": [
@@ -6024,6 +6156,16 @@
       "level": "Exec",
       "source": "linkedin",
       "fn": "Other"
+    },
+    {
+      "title": "Back End Developer",
+      "url": "https://www.adzuna.in/land/ad/5864427566?se=ctP8BDao8RG5EMkOnuyoTA&utm_medium=api&utm_source=116859ef&v=DAC5BA8D5EDB2107E3671795D6E34C8EE03EC5E0",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-01",
+      "source": "adzuna",
+      "fn": "Engineering",
+      "level": "Mid"
     }
   ],
   "peak-xv-partners": [
@@ -6233,6 +6375,17 @@
       "level": "Exec",
       "source": "linkedin",
       "fn": "Other"
+    },
+    {
+      "title": "Associate - Publisher Sales",
+      "url": "https://www.adzuna.in/details/5864864034?utm_medium=api&utm_source=116859ef",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-09-01",
+      "type": "Full-time",
+      "source": "adzuna",
+      "fn": "Sales & Marketing",
+      "level": "Junior"
     }
   ],
   "wtf-gyms": [
@@ -6742,6 +6895,96 @@
       "level": "Senior",
       "source": "linkedin",
       "fn": "Design"
+    },
+    {
+      "title": "Robotics Specialist",
+      "url": "https://www.adzuna.in/land/ad/5864431530?se=ctP8BDao8RG5EMkOnuyoTA&utm_medium=api&utm_source=116859ef&v=C62E3C73E66D3CF29975B5D05FC19722954B0C47",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-01",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Senior"
+    },
+    {
+      "title": "Network Architect - SDWAN",
+      "url": "https://www.adzuna.in/land/ad/5864429104?se=ctP8BDao8RG5EMkOnuyoTA&utm_medium=api&utm_source=116859ef&v=680C959C2552D9C9F24131F66F8CBE39FA799334",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-01",
+      "source": "adzuna",
+      "fn": "Engineering",
+      "level": "Mid"
+    },
+    {
+      "title": "SAP Basis Contract Management Analyst",
+      "url": "https://www.adzuna.in/land/ad/5864439930?se=ctP8BDao8RG5EMkOnuyoTA&utm_medium=api&utm_source=116859ef&v=CD38A84B76F85014BCFD38DE004EF426E68D59C2",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-01",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Junior"
+    },
+    {
+      "title": "Service Desk Analyst",
+      "url": "https://www.adzuna.in/land/ad/5864433933?se=ctP8BDao8RG5EMkOnuyoTA&utm_medium=api&utm_source=116859ef&v=102E7BE26AD3CAD95E0B8E814AEE6CA0FBCE88C2",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-01",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Junior"
+    },
+    {
+      "title": "Senior SAP Consultant",
+      "url": "https://www.adzuna.in/land/ad/5864433530?se=tO_tBTao8RGxWp4A46G3QA&utm_medium=api&utm_source=116859ef&v=DA6FF8206C473F40678E19CA3883235C7AE855A9",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-01",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Senior"
+    },
+    {
+      "title": "Artificial Intelligence Consultant",
+      "url": "https://www.adzuna.in/land/ad/5864432717?se=tO_tBTao8RGxWp4A46G3QA&utm_medium=api&utm_source=116859ef&v=616D5B872E024B0E271B6E107D9B24261D8C3B7A",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-01",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Mid"
+    },
+    {
+      "title": "Senior Robotics Engineer",
+      "url": "https://www.adzuna.in/land/ad/5864438928?se=tO_tBTao8RGxWp4A46G3QA&utm_medium=api&utm_source=116859ef&v=DE01E2DA17F7BD174B2034F0B1918D90D0650C1B",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-01",
+      "source": "adzuna",
+      "fn": "Engineering",
+      "level": "Senior"
+    },
+    {
+      "title": "Presales Solutions Architect - Cyber Security",
+      "url": "https://www.adzuna.in/land/ad/5864428765?se=tO_tBTao8RGxWp4A46G3QA&utm_medium=api&utm_source=116859ef&v=DCF1E91A4F4DE0A4C3C686E9219EE9EF564F6994",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-01",
+      "source": "adzuna",
+      "fn": "Engineering",
+      "level": "Mid"
+    },
+    {
+      "title": "OSDU Specialist",
+      "url": "https://www.adzuna.in/land/ad/5864434982?se=Yk_BBjao8RGAquma5vUeHg&utm_medium=api&utm_source=116859ef&v=24D661D43B3026987EE94F6BB9A657B8F490709F",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-01",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Senior"
     }
   ],
   "think-exam-a-ginger-webs-company": [
@@ -6958,6 +7201,16 @@
       "level": "Senior",
       "source": "linkedin",
       "fn": "Other"
+    },
+    {
+      "title": "Senior Interior Designer",
+      "url": "https://www.adzuna.in/land/ad/5860977919?se=jsupBzao8RGxWp4A46G3QA&utm_medium=api&utm_source=116859ef&v=0D8554767D504AC430E605E5005FC308D2E3C36B",
+      "location": "Delhi",
+      "posted": "",
+      "postedAt": "2026-08-29",
+      "source": "adzuna",
+      "fn": "Design",
+      "level": "Senior"
     }
   ],
   "launch-consulting-group": [
@@ -7067,6 +7320,16 @@
       "level": "Senior",
       "source": "linkedin",
       "fn": "Support"
+    },
+    {
+      "title": "Business Development Representative (On Contract)",
+      "url": "https://www.adzuna.in/details/5859120685?utm_medium=api&utm_source=116859ef",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-08-28",
+      "source": "adzuna",
+      "fn": "Sales & Marketing",
+      "level": "Mid"
     }
   ],
   "flick2know": [
@@ -8045,6 +8308,26 @@
       "level": "Senior",
       "source": "linkedin",
       "fn": "Other"
+    },
+    {
+      "title": "Production Manager",
+      "url": "https://www.adzuna.in/details/5862938136?utm_medium=api&utm_source=116859ef",
+      "location": "Faridabad",
+      "posted": "",
+      "postedAt": "2026-08-31",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Senior"
+    },
+    {
+      "title": "HSE Manager",
+      "url": "https://www.adzuna.in/details/5864601973?utm_medium=api&utm_source=116859ef",
+      "location": "Faridabad",
+      "posted": "",
+      "postedAt": "2026-09-01",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Senior"
     }
   ],
   "cint": [
@@ -8989,6 +9272,16 @@
       "level": "Senior",
       "source": "linkedin",
       "fn": "Product"
+    },
+    {
+      "title": "GRC- Cloud security Risk & Compliance Manager(6-12 Years)",
+      "url": "https://www.adzuna.in/land/ad/5864438368?se=tO_tBTao8RGxWp4A46G3QA&utm_medium=api&utm_source=116859ef&v=541C22702D3B416E3AA03D25AA88F7F771B5F7C2",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-01",
+      "source": "adzuna",
+      "fn": "Engineering",
+      "level": "Senior"
     }
   ],
   "gramik": [
@@ -9609,6 +9902,16 @@
       "level": "Junior",
       "source": "linkedin",
       "fn": "Other"
+    },
+    {
+      "title": "System Administrator",
+      "url": "https://www.adzuna.in/land/ad/5864438893?se=ctP8BDao8RG5EMkOnuyoTA&utm_medium=api&utm_source=116859ef&v=A1D45EB3A8A8D031DBC17EA59ABC4CFA77DD7F5E",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-01",
+      "source": "adzuna",
+      "fn": "Operations",
+      "level": "Mid"
     }
   ],
   "grest": [
@@ -9711,6 +10014,16 @@
       "level": "Senior",
       "source": "linkedin",
       "fn": "Other"
+    },
+    {
+      "title": "Senior Manager - Application Security & AI Security",
+      "url": "https://www.adzuna.in/land/ad/5864438426?se=tO_tBTao8RGxWp4A46G3QA&utm_medium=api&utm_source=116859ef&v=24C78FA9DEA90F7F9690D71A53A9E64BEF609405",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-01",
+      "source": "adzuna",
+      "fn": "Engineering",
+      "level": "Senior"
     }
   ],
   "quince": [
@@ -10620,6 +10933,16 @@
       "level": "Junior",
       "source": "linkedin",
       "fn": "Sales & Marketing"
+    },
+    {
+      "title": "Memory Layout Engineer",
+      "url": "https://www.adzuna.in/land/ad/5864440005?se=Yk_BBjao8RGAquma5vUeHg&utm_medium=api&utm_source=116859ef&v=1977F5A59A48B19F1757C0BE8B9186AB35EF3289",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-01",
+      "source": "adzuna",
+      "fn": "Engineering",
+      "level": "Mid"
     }
   ],
   "rakshak-securitas-pvt-ltd": [
@@ -10920,6 +11243,16 @@
       "level": "Junior",
       "source": "linkedin",
       "fn": "Sales & Marketing"
+    },
+    {
+      "title": "Sales Manager",
+      "url": "https://www.adzuna.in/land/ad/5864154444?se=ctP8BDao8RG5EMkOnuyoTA&utm_medium=api&utm_source=116859ef&v=D8B7ED9C2FE90D6F6B7041AEC0B887D44C8133D4",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-01",
+      "source": "adzuna",
+      "fn": "Sales & Marketing",
+      "level": "Senior"
     }
   ],
   "v2-retail-ltd": [
@@ -11175,6 +11508,17 @@
       "level": "Senior",
       "source": "linkedin",
       "fn": "Sales & Marketing"
+    },
+    {
+      "title": "Senior Accountant",
+      "url": "https://www.adzuna.in/details/5859760633?utm_medium=api&utm_source=116859ef",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-08-28",
+      "type": "Full-time",
+      "source": "adzuna",
+      "fn": "Finance",
+      "level": "Senior"
     }
   ],
   "bptp-ltd": [
@@ -11419,6 +11763,16 @@
       "level": "Junior",
       "source": "linkedin",
       "fn": "Sales & Marketing"
+    },
+    {
+      "title": "HR Business Partner",
+      "url": "https://www.adzuna.in/details/5861795895?utm_medium=api&utm_source=116859ef",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-08-30",
+      "source": "adzuna",
+      "fn": "People",
+      "level": "Mid"
     }
   ],
   "trane-technologies": [
@@ -11432,6 +11786,16 @@
       "level": "Mid",
       "source": "linkedin",
       "fn": "Support"
+    },
+    {
+      "title": "Rental - Site/Depot Engineer-1",
+      "url": "https://www.adzuna.in/details/5859436790?utm_medium=api&utm_source=116859ef",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-08-28",
+      "source": "adzuna",
+      "fn": "Engineering",
+      "level": "Mid"
     }
   ],
   "tvl-media": [
@@ -11469,6 +11833,66 @@
       "level": "Junior",
       "source": "linkedin",
       "fn": "Sales & Marketing"
+    },
+    {
+      "title": "Inside Sales Executive (NON BI)",
+      "url": "https://www.adzuna.in/details/5860532810?utm_medium=api&utm_source=116859ef",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-08-29",
+      "source": "adzuna",
+      "fn": "Sales & Marketing",
+      "level": "Junior"
+    },
+    {
+      "title": "Devops Engineer",
+      "url": "https://www.adzuna.in/details/5860533562?utm_medium=api&utm_source=116859ef",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-08-29",
+      "source": "adzuna",
+      "fn": "Engineering",
+      "level": "Mid"
+    },
+    {
+      "title": "Binary Semantics - Business Analyst - Insurance Domain",
+      "url": "https://www.adzuna.in/details/5860533667?utm_medium=api&utm_source=116859ef",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-08-29",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Junior"
+    },
+    {
+      "title": "Python Lead",
+      "url": "https://www.adzuna.in/details/5860533622?utm_medium=api&utm_source=116859ef",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-08-29",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Lead"
+    },
+    {
+      "title": "Binary Semantics - Senior Data Analyst - Tableau/Power BI",
+      "url": "https://www.adzuna.in/details/5860533594?utm_medium=api&utm_source=116859ef",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-08-29",
+      "source": "adzuna",
+      "fn": "Data",
+      "level": "Senior"
+    },
+    {
+      "title": "Business Analyst",
+      "url": "https://www.adzuna.in/details/5860532858?utm_medium=api&utm_source=116859ef",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-08-29",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Junior"
     }
   ],
   "battery-smart": [
@@ -12715,6 +13139,16 @@
       "level": "Mid",
       "source": "linkedin",
       "fn": "Engineering"
+    },
+    {
+      "title": "PMO",
+      "url": "https://www.adzuna.in/details/5866126772?utm_medium=api&utm_source=116859ef",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-09-02",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Mid"
     }
   ],
   "interra-information-technologies-interrait": [
@@ -12893,6 +13327,16 @@
       "level": "Lead",
       "source": "linkedin",
       "fn": "Other"
+    },
+    {
+      "title": "SDET",
+      "url": "https://www.adzuna.in/land/ad/5864438156?se=tO_tBTao8RGxWp4A46G3QA&utm_medium=api&utm_source=116859ef&v=8E9B2D12E98DBCB676A0F1B0852A45073D87EF03",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-01",
+      "source": "adzuna",
+      "fn": "Engineering",
+      "level": "Mid"
     }
   ],
   "socomec-group": [
@@ -14037,6 +14481,16 @@
       "level": "Senior",
       "source": "linkedin",
       "fn": "Engineering"
+    },
+    {
+      "title": "SAP CRM Technical Consultant_102697",
+      "url": "https://www.adzuna.in/land/ad/5867035875?se=ctP8BDao8RG5EMkOnuyoTA&utm_medium=api&utm_source=116859ef&v=E198C033E45821D20FFDC297C9BDCFF8FF8358F9",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-02",
+      "source": "adzuna",
+      "fn": "Sales & Marketing",
+      "level": "Mid"
     }
   ],
   "digitalxnode": [
@@ -14398,6 +14852,17 @@
       "level": "Senior",
       "source": "linkedin",
       "fn": "Engineering"
+    },
+    {
+      "title": "Actuarial Associate",
+      "url": "https://www.adzuna.in/details/5869135690?utm_medium=api&utm_source=116859ef",
+      "location": "Dlf Qe, Gurgaon",
+      "posted": "",
+      "postedAt": "2026-09-03",
+      "type": "Full-time",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Junior"
     }
   ],
   "ckers-finance": [
@@ -15095,6 +15560,17 @@
       "level": "Senior",
       "source": "linkedin",
       "fn": "Other"
+    },
+    {
+      "title": "Audio Transcription - Hindi (India)",
+      "url": "https://www.adzuna.in/land/ad/5860916227?se=jsupBzao8RGxWp4A46G3QA&utm_medium=api&utm_source=116859ef&v=0229EFA7C33E27AEABF7C5F0AB112C8F9A77A5A1",
+      "location": "New Delhi",
+      "posted": "",
+      "postedAt": "2026-08-29",
+      "type": "Full-time",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Mid"
     }
   ],
   "hyatt-regency": [
@@ -15256,6 +15732,16 @@
       "level": "Lead",
       "source": "linkedin",
       "fn": "People"
+    },
+    {
+      "title": "General Manager Sales",
+      "url": "https://www.adzuna.in/land/ad/5867037770?se=Yk_BBjao8RGAquma5vUeHg&utm_medium=api&utm_source=116859ef&v=920C611D20FDA705F25B48AB093327CB407CBB5D",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-02",
+      "source": "adzuna",
+      "fn": "Sales & Marketing",
+      "level": "Lead"
     }
   ],
   "pioneer-consulting-services-llc": [
@@ -16093,6 +16579,17 @@
       "fn": "Sales & Marketing"
     },
     {
+      "title": "Business Development Manager",
+      "url": "https://www.adzuna.in/land/ad/5867035773?se=GKnyATao8RGxWp4A46G3QA&utm_medium=api&utm_source=116859ef&v=6D8FE1AB229C23592294314DFEC88A77FD090EE8",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-09-02",
+      "type": "Full-time",
+      "source": "adzuna",
+      "fn": "Sales & Marketing",
+      "level": "Senior"
+    },
+    {
       "title": "Business Development Executive (BDE)",
       "url": "https://internshala.com/job/detail/fresher-business-development-executive-bde-job-in-multiple-locations-at-planetspark1788420275",
       "location": "Delhi, Ghaziabad, Gurgaon",
@@ -16364,6 +16861,16 @@
       "level": "Junior",
       "source": "linkedin",
       "fn": "Engineering"
+    },
+    {
+      "title": "Software Engineer in Test",
+      "url": "https://www.adzuna.in/land/ad/5864430737?se=ctP8BDao8RG5EMkOnuyoTA&utm_medium=api&utm_source=116859ef&v=7FD791B8991EE7D5F69377937DCC789D407CE7EE",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-01",
+      "source": "adzuna",
+      "fn": "Engineering",
+      "level": "Mid"
     }
   ],
   "tekwissen-india": [
@@ -16377,6 +16884,28 @@
       "level": "Mid",
       "source": "linkedin",
       "fn": "Engineering"
+    },
+    {
+      "title": "Data Engineer",
+      "url": "https://www.adzuna.in/land/ad/5864427228?se=tO_tBTao8RGxWp4A46G3QA&utm_medium=api&utm_source=116859ef&v=E944A31E335C632D2FDE28F519A896F5266B1A12",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-01",
+      "type": "Full-time",
+      "source": "adzuna",
+      "fn": "Data",
+      "level": "Mid"
+    },
+    {
+      "title": "SAP S/4 Hana Consultant",
+      "url": "https://www.adzuna.in/land/ad/5864433802?se=tO_tBTao8RGxWp4A46G3QA&utm_medium=api&utm_source=116859ef&v=F4A2C448FC227832032256D7067D9FE3C66002C5",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-01",
+      "type": "Full-time",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Mid"
     }
   ],
   "alphareach-technologies": [
@@ -17020,6 +17549,46 @@
       "level": "Senior",
       "source": "linkedin",
       "fn": "Other"
+    },
+    {
+      "title": "IT Executive",
+      "url": "https://www.adzuna.in/details/5859123525?utm_medium=api&utm_source=116859ef",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-08-28",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Junior"
+    },
+    {
+      "title": "Game Designer",
+      "url": "https://www.adzuna.in/details/5859123715?utm_medium=api&utm_source=116859ef",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-08-28",
+      "source": "adzuna",
+      "fn": "Design",
+      "level": "Mid"
+    },
+    {
+      "title": "Tax Accountant",
+      "url": "https://www.adzuna.in/details/5859123695?utm_medium=api&utm_source=116859ef",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-08-28",
+      "source": "adzuna",
+      "fn": "Finance",
+      "level": "Mid"
+    },
+    {
+      "title": "Lead Software Developer",
+      "url": "https://www.adzuna.in/details/5859123579?utm_medium=api&utm_source=116859ef",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-08-28",
+      "source": "adzuna",
+      "fn": "Engineering",
+      "level": "Lead"
     }
   ],
   "radisson-hotel-group": [
@@ -17305,6 +17874,16 @@
       "level": "Senior",
       "source": "linkedin",
       "fn": "Sales & Marketing"
+    },
+    {
+      "title": "Business Development Manager",
+      "url": "https://www.adzuna.in/land/ad/5864433360?se=jsupBzao8RGxWp4A46G3QA&utm_medium=api&utm_source=116859ef&v=E2A84E58EE17EC7B964E403023D4DBD91D3BB309",
+      "location": "New Delhi",
+      "posted": "",
+      "postedAt": "2026-09-01",
+      "source": "adzuna",
+      "fn": "Sales & Marketing",
+      "level": "Senior"
     }
   ],
   "teads": [
@@ -17605,6 +18184,16 @@
       "level": "Senior",
       "source": "linkedin",
       "fn": "Other"
+    },
+    {
+      "title": "TBD_Manager Finance",
+      "url": "https://www.adzuna.in/details/5859126384?utm_medium=api&utm_source=116859ef",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-08-28",
+      "source": "adzuna",
+      "fn": "Finance",
+      "level": "Mid"
     }
   ],
   "cityspace-82-architects": [
@@ -17657,6 +18246,16 @@
       "level": "Senior",
       "source": "linkedin",
       "fn": "Sales & Marketing"
+    },
+    {
+      "title": "Programmatic Buyer - International",
+      "url": "https://www.adzuna.in/land/ad/5865291425?se=2G73Azao8RGDXZRVG-VeHA&utm_medium=api&utm_source=116859ef&v=217D29E25F0D0178103B6D10E8F5BA690EC824F5",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-09-02",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Intern"
     }
   ],
   "wytlabs": [
@@ -18254,6 +18853,17 @@
       "level": "Senior",
       "source": "linkedin",
       "fn": "Product"
+    },
+    {
+      "title": "Back End Developer",
+      "url": "https://www.adzuna.in/land/ad/5864442054?se=UgBBCTao8RGAquma5vUeHg&utm_medium=api&utm_source=116859ef&v=BE871E37D7E995FF497AB8BDAC93B496AC68DEE9",
+      "location": "New Delhi",
+      "posted": "",
+      "postedAt": "2026-09-01",
+      "type": "Full-time",
+      "source": "adzuna",
+      "fn": "Engineering",
+      "level": "Mid"
     }
   ],
   "joveo": [
@@ -18560,6 +19170,16 @@
       "level": "Lead",
       "source": "linkedin",
       "fn": "Engineering"
+    },
+    {
+      "title": "Azure Infrastructure Engineer",
+      "url": "https://www.adzuna.in/details/5859120307?utm_medium=api&utm_source=116859ef",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-08-28",
+      "source": "adzuna",
+      "fn": "Engineering",
+      "level": "Mid"
     }
   ],
   "truevisory-realty": [
@@ -18801,6 +19421,17 @@
       "level": "Junior",
       "source": "linkedin",
       "fn": "Sales & Marketing"
+    },
+    {
+      "title": "Sales Executive",
+      "url": "https://www.adzuna.in/land/ad/5864440117?se=tO_tBTao8RGxWp4A46G3QA&utm_medium=api&utm_source=116859ef&v=0147F3EE4ADE3A0808F6421B7AA74993BFEEAB58",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-01",
+      "type": "Full-time",
+      "source": "adzuna",
+      "fn": "Sales & Marketing",
+      "level": "Junior"
     }
   ],
   "walker-digital-table-systems-llc": [
@@ -19096,6 +19727,27 @@
       "level": "Junior",
       "source": "linkedin",
       "fn": "Design"
+    },
+    {
+      "title": "Learning Management System Administrator",
+      "url": "https://www.adzuna.in/land/ad/5868794280?se=tO_tBTao8RGxWp4A46G3QA&utm_medium=api&utm_source=116859ef&v=FD134A6AA8818D0D840E0387A60518BFDF03CD2A",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-03",
+      "source": "adzuna",
+      "fn": "People",
+      "level": "Mid"
+    },
+    {
+      "title": "Senior Instructional Designer",
+      "url": "https://www.adzuna.in/land/ad/5867035950?se=tO_tBTao8RGxWp4A46G3QA&utm_medium=api&utm_source=116859ef&v=840FBF5513B932BF548408D86475A4445EF0ED05",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-02",
+      "type": "Full-time",
+      "source": "adzuna",
+      "fn": "Design",
+      "level": "Senior"
     }
   ],
   "skillairo": [
@@ -19135,6 +19787,17 @@
       "level": "Senior",
       "source": "linkedin",
       "fn": "Other"
+    },
+    {
+      "title": "SAP BTP & S/4HANA Cloud Public Edition Administrator",
+      "url": "https://www.adzuna.in/land/ad/5864430455?se=ctP8BDao8RG5EMkOnuyoTA&utm_medium=api&utm_source=116859ef&v=AE5B9D8C95A647CF3AA005F539E145A9D6C112E9",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-01",
+      "type": "Full-time",
+      "source": "adzuna",
+      "fn": "Operations",
+      "level": "Mid"
     }
   ],
   "the-oberoi-group": [
@@ -19280,6 +19943,16 @@
       "level": "Senior",
       "source": "linkedin",
       "fn": "Other"
+    },
+    {
+      "title": "Business Development Manager",
+      "url": "https://www.adzuna.in/land/ad/5860981255?se=jsupBzao8RGxWp4A46G3QA&utm_medium=api&utm_source=116859ef&v=6DAA9BC92A53B45B0E5392D82504BDA72D2D75AC",
+      "location": "Delhi",
+      "posted": "",
+      "postedAt": "2026-08-29",
+      "source": "adzuna",
+      "fn": "Sales & Marketing",
+      "level": "Senior"
     }
   ],
   "web3task": [
@@ -19332,6 +20005,16 @@
       "level": "Intern",
       "source": "linkedin",
       "fn": "Sales & Marketing"
+    },
+    {
+      "title": "Office Coordinator",
+      "url": "https://www.adzuna.in/land/ad/5867037411?se=tO_tBTao8RGxWp4A46G3QA&utm_medium=api&utm_source=116859ef&v=3D1DBB7DC5E80C97A4F459FF94AFD3C66B0A15F1",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-02",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Mid"
     }
   ],
   "compass-group-india": [
@@ -19563,6 +20246,16 @@
       "level": "Senior",
       "source": "linkedin",
       "fn": "Sales & Marketing"
+    },
+    {
+      "title": "Physician Consultant - Healthcare Technology",
+      "url": "https://www.adzuna.in/land/ad/5864437025?se=ctP8BDao8RG5EMkOnuyoTA&utm_medium=api&utm_source=116859ef&v=B57DE5C3FE5620832DE0B64A9DD112DA24907645",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-01",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Mid"
     }
   ],
   "techmagnate-a-digital-marketing-agency": [
@@ -20163,6 +20856,16 @@
       "level": "Senior",
       "source": "linkedin",
       "fn": "Product"
+    },
+    {
+      "title": "Curator",
+      "url": "https://www.adzuna.in/land/ad/5864153135?se=FOZ2CDao8RGAquma5vUeHg&utm_medium=api&utm_source=116859ef&v=13917699A1AE7B7A95A98BDDBE29DEDD1ACFDD0F",
+      "location": "West Delhi",
+      "posted": "",
+      "postedAt": "2026-09-01",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Mid"
     }
   ],
   "zinnia": [
@@ -20361,6 +21064,16 @@
       "level": "Senior",
       "source": "linkedin",
       "fn": "Product"
+    },
+    {
+      "title": "Senior Data Scientist – Industrial AI & Optimization",
+      "url": "https://www.adzuna.in/land/ad/5867717377?se=tO_tBTao8RGxWp4A46G3QA&utm_medium=api&utm_source=116859ef&v=DB2E5C8FF19D9450188EF4CB9FB24A6AD3A7D096",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-03",
+      "source": "adzuna",
+      "fn": "Data",
+      "level": "Senior"
     }
   ],
   "ati-travels-pvt-ltd": [
@@ -20771,6 +21484,16 @@
       "level": "Senior",
       "source": "linkedin",
       "fn": "Other"
+    },
+    {
+      "title": "Territory Sales Executive",
+      "url": "https://www.adzuna.in/land/ad/5867263578?se=RseBDTao8RG5EMkOnuyoTA&utm_medium=api&utm_source=116859ef&v=3AE2DCEA20BED07871707B30B6CDFAA1C4A3DEA9",
+      "location": "Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-02",
+      "source": "adzuna",
+      "fn": "Sales & Marketing",
+      "level": "Junior"
     }
   ],
   "sw-network-sociowash": [
@@ -21040,6 +21763,16 @@
       "level": "Senior",
       "source": "linkedin",
       "fn": "Sales & Marketing"
+    },
+    {
+      "title": "Global Sales Lead",
+      "url": "https://www.adzuna.in/land/ad/5859573291?se=Yk_BBjao8RGAquma5vUeHg&utm_medium=api&utm_source=116859ef&v=8F7D90040B13C3A5F96A4364D9DA715972E0D911",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-08-28",
+      "source": "adzuna",
+      "fn": "Sales & Marketing",
+      "level": "Lead"
     }
   ],
   "vaynerx": [
@@ -21797,6 +22530,16 @@
       "level": "Mid",
       "source": "linkedin",
       "fn": "Engineering"
+    },
+    {
+      "title": "Technical Consultant_ITSMNode JSJavascript",
+      "url": "https://www.adzuna.in/land/ad/5864427651?se=ctP8BDao8RG5EMkOnuyoTA&utm_medium=api&utm_source=116859ef&v=D5AD9A007F54DFAB58F15413BFC54C4829906C1D",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-01",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Mid"
     }
   ],
   "disha-ai-health-coach": [
@@ -21971,6 +22714,166 @@
       "postedAt": "2026-09-04",
       "fn": "Engineering",
       "level": "Lead"
+    }
+  ],
+  "digit-insurance": [
+    {
+      "title": "Territory Manager",
+      "url": "https://www.adzuna.in/details/5859121141?utm_medium=api&utm_source=116859ef",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-08-28",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Senior"
+    }
+  ],
+  "genpact": [
+    {
+      "title": "Order-To-Cash Management Trainee/ Assistant Manager",
+      "url": "https://www.adzuna.in/land/ad/5868793959?se=ctP8BDao8RG5EMkOnuyoTA&utm_medium=api&utm_source=116859ef&v=709BAC48B8AA4AE1BC6429709D313538D9F7F683",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-03",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Intern"
+    },
+    {
+      "title": "MDM-Management Trainee/ Assistant Manager",
+      "url": "https://www.adzuna.in/land/ad/5867037438?se=tO_tBTao8RGxWp4A46G3QA&utm_medium=api&utm_source=116859ef&v=5BB5E278F681DC2F62492D845EBDD37C60FDBC2A",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-02",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Intern"
+    },
+    {
+      "title": "VP Banking Transformation",
+      "url": "https://www.adzuna.in/land/ad/5867717216?se=UgBBCTao8RGAquma5vUeHg&utm_medium=api&utm_source=116859ef&v=87DC320FAD91D9051A951ED3478F54C1C3073A92",
+      "location": "Delhi",
+      "posted": "",
+      "postedAt": "2026-09-03",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Exec"
+    }
+  ],
+  "aristocrat-technologies": [
+    {
+      "title": "Sr Lead Animator",
+      "url": "https://www.adzuna.in/land/ad/5859162457?se=tO_tBTao8RGxWp4A46G3QA&utm_medium=api&utm_source=116859ef&v=33717981E6C7741D203112DD6FB5F1D516C8CD16",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-08-28",
+      "type": "Full-time",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Lead"
+    },
+    {
+      "title": "Senior Analyst, Enterprise D&D Planning",
+      "url": "https://www.adzuna.in/land/ad/5867726732?se=Yk_BBjao8RGAquma5vUeHg&utm_medium=api&utm_source=116859ef&v=68B10DE2D1E311BB8AE3A131BCD3AAE5D640D217",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-03",
+      "type": "Full-time",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Senior"
+    },
+    {
+      "title": "Engineer II- C++ Developer",
+      "url": "https://www.adzuna.in/land/ad/5867727284?se=Yk_BBjao8RGAquma5vUeHg&utm_medium=api&utm_source=116859ef&v=C74CCEDD1389300F268DC4E32850B80C1F1D2C00",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-03",
+      "type": "Full-time",
+      "source": "adzuna",
+      "fn": "Engineering",
+      "level": "Mid"
+    },
+    {
+      "title": "Art Team Lead",
+      "url": "https://www.adzuna.in/land/ad/5859162453?se=Yk_BBjao8RGAquma5vUeHg&utm_medium=api&utm_source=116859ef&v=98BD7278D588EAD613C181FCC62DF476D369F200",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-08-28",
+      "type": "Full-time",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Lead"
+    },
+    {
+      "title": "Lead Game Mathematician",
+      "url": "https://www.adzuna.in/land/ad/5867726734?se=Yk_BBjao8RGAquma5vUeHg&utm_medium=api&utm_source=116859ef&v=55A7E3168BDD9F4789DB02F4AF56A27516C32E80",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-03",
+      "type": "Full-time",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Lead"
+    }
+  ],
+  "medanta": [
+    {
+      "title": "Head of Security",
+      "url": "https://www.adzuna.in/land/ad/5860974141?se=Yk_BBjao8RGAquma5vUeHg&utm_medium=api&utm_source=116859ef&v=7FCEA1FFC8714D7DFD986963969DF2728B1706E6",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-08-29",
+      "source": "adzuna",
+      "fn": "Engineering",
+      "level": "Lead"
+    },
+    {
+      "title": "Manager - Community Outreach Program",
+      "url": "https://www.adzuna.in/land/ad/5860984369?se=Yk_BBjao8RGAquma5vUeHg&utm_medium=api&utm_source=116859ef&v=F7F27D3C7407F16E6E0375B6AEFEA21EF96D9A5E",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-08-29",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Senior"
+    }
+  ],
+  "google-india": [
+    {
+      "title": "Data Center Technician, Google Data Centers",
+      "url": "https://www.adzuna.in/details/5868418700?utm_medium=api&utm_source=116859ef",
+      "location": "New Delhi",
+      "posted": "",
+      "postedAt": "2026-09-03",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Mid"
+    }
+  ],
+  "fabindia": [
+    {
+      "title": "Key Account Manager",
+      "url": "https://www.adzuna.in/land/ad/5868794408?se=0NcXCjao8RGDXZRVG-VeHA&utm_medium=api&utm_source=116859ef&v=D73BA9A39A495619876D86363A5E80E8E3BCA1E0",
+      "location": "Faridabad",
+      "posted": "",
+      "postedAt": "2026-09-03",
+      "source": "adzuna",
+      "fn": "Sales & Marketing",
+      "level": "Senior"
+    }
+  ],
+  "loom-solar": [
+    {
+      "title": "Contact Center Manager",
+      "url": "https://www.adzuna.in/details/5862736490?utm_medium=api&utm_source=116859ef",
+      "location": "Faridabad",
+      "posted": "",
+      "postedAt": "2026-08-31",
+      "type": "Full-time",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Senior"
     }
   ],
   "microsoft-india": [

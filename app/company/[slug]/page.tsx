@@ -153,14 +153,18 @@ export default async function CompanyPage({ params }: Props) {
                             ? "bg-emerald-50 text-emerald-700"
                             : j.source === "internshala"
                               ? "bg-violet-50 text-violet-700"
-                              : "bg-sky-50 text-sky-700"
+                              : j.source === "adzuna"
+                                ? "bg-orange-50 text-orange-700"
+                                : "bg-sky-50 text-sky-700"
                         }`}
                       >
                         {j.source === "careers"
                           ? "careers page"
                           : j.source === "internshala"
                             ? "Internshala"
-                            : "LinkedIn"}
+                            : j.source === "adzuna"
+                              ? "Adzuna"
+                              : "LinkedIn"}
                       </span>
                     </span>
                   </span>
