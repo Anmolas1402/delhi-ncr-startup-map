@@ -3,7 +3,7 @@ import Link from "next/link";
 import QRCode from "qrcode";
 import { SITE, upiLink } from "@/lib/site";
 import { AdvertiseForm } from "./AdvertiseForm";
-import { UpiCard } from "./UpiCard";
+import { UpiCard } from "@/components/UpiCard";
 
 export const metadata: Metadata = {
   title: "Advertise",

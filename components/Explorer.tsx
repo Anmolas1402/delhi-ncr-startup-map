@@ -169,6 +169,15 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, spo
         </div>
 
         <Link
+          href="/coffee"
+          title="Buy me a coffee"
+          className="h-9 rounded-lg border border-neutral-200 bg-white px-3 text-sm leading-9 transition hover:bg-neutral-50"
+        >
+          <span aria-hidden>☕</span>
+          <span className="sr-only">Buy me a coffee</span>
+        </Link>
+
+        <Link
           href="/jobs"
           className="h-9 rounded-lg border border-neutral-200 bg-white px-3.5 text-sm font-medium leading-9 text-neutral-700 transition hover:bg-neutral-50"
         >

@@ -125,6 +125,14 @@ export function JobsBoard({ jobs }: { jobs: BoardJob[] }) {
               className="h-9 min-w-[200px] flex-1 rounded-lg border border-neutral-200 px-3 text-sm outline-none focus:ring-2 focus:ring-neutral-900/10"
             />
             <Link
+              href="/coffee"
+              title="Buy me a coffee"
+              className="rounded-lg border border-neutral-200 px-3 py-1.5 text-sm hover:bg-neutral-50"
+            >
+              <span aria-hidden>☕</span>
+              <span className="sr-only">Buy me a coffee</span>
+            </Link>
+            <Link
               href="/"
               className="rounded-lg border border-neutral-200 px-3 py-1.5 text-sm text-neutral-700 hover:bg-neutral-50"
             >

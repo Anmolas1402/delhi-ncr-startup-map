@@ -20,7 +20,7 @@
  * anything already covered, so that flag is for filling a gap after a failed
  * run, not for everyday use.
  */
-import { readFileSync } from "node:fs";
+import { readFileSync, writeFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { matchesInterests } from "../lib/subscribe.ts";
@@ -162,63 +162,168 @@ if (ONLY) {
 const esc = (s) =>
   String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 
+/** "Gurugram, Haryana" -> "Gurugram". The state adds nothing inside NCR. */
+const place = (loc) => String(loc || "Delhi NCR").split(",")[0].trim();
+
+/**
+ * Roles grouped for display. Someone who picked Engineering and Design wants
+ * to see them as two lists, not one shuffled column. Internships cut across
+ * every function, so they get their own group when that is what was asked for.
+ */
+function group(roles, interests) {
+  const wantsInterns = interests?.includes("Internships");
+  const buckets = new Map();
+  for (const j of roles) {
+    const key = wantsInterns && j.level === "Intern" ? "Internships" : j.fn || "Other";
+    if (!buckets.has(key)) buckets.set(key, []);
+    buckets.get(key).push(j);
+  }
+  return [...buckets.entries()].sort((a, b) => b[1].length - a[1].length);
+}
+
+const chip = (text, bg, fg) =>
+  `<span style="display:inline-block;padding:2px 7px;margin:0 4px 0 0;border-radius:10px;background:${bg};color:${fg};font-size:11px;line-height:16px;white-space:nowrap">${esc(text)}</span>`;
+
 function renderHtml(sub, roles, extra) {
   const total = roles.length + extra;
-  const rows = roles
-    .map(
-      (j) => `
-    <tr><td style="padding:12px 0;border-bottom:1px solid #f0f0ef">
-      <a href="${esc(j.url)}" style="color:#171717;font-size:15px;font-weight:600;text-decoration:none">${esc(j.title)}</a>
-      <div style="margin-top:3px;font-size:13px;color:#525252">${esc(j.company)}</div>
-      <div style="margin-top:4px;font-size:12px;color:#a3a3a3">
-        ${esc(j.location || "Delhi NCR")}${j.level ? " · " + esc(j.level) : ""}${j.fn ? " · " + esc(j.fn) : ""}${
-          j.salary ? ` · <span style="color:#059669;font-weight:600">${esc(j.salary)}</span>` : ""
-        }
-      </div>
-    </td></tr>`,
-    )
+  const companies = new Set(roles.map((j) => j.company)).size;
+  const paid = roles.filter((j) => j.salary).length;
+
+  const sections = group(roles, sub.interests)
+    .map(([name, list]) => {
+      const rows = list
+        .map(
+          (j) => `
+      <tr><td style="padding:14px 0 13px;border-bottom:1px solid #f1f1ef">
+        <a href="${esc(j.url)}" style="display:block;color:#171717;font-size:15px;line-height:21px;font-weight:600;text-decoration:none">${esc(j.title)}</a>
+        <div style="margin-top:4px;font-size:13px;line-height:18px;color:#525252">
+          <span style="font-weight:500">${esc(j.company)}</span>
+          <span style="color:#c4c4c2">&nbsp;·&nbsp;</span>${esc(place(j.location))}
+        </div>
+        <div style="margin-top:7px">
+          ${j.level ? chip(j.level, "#f4f4f2", "#737373") : ""}${
+            j.salary ? chip(j.salary, "#e9f7f0", "#047857") : ""
+          }
+        </div>
+      </td></tr>`,
+        )
+        .join("");
+
+      return `
+      <tr><td style="padding:22px 0 0">
+        <div style="font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:#a3a3a3">
+          ${esc(name)} <span style="color:#c4c4c2">${list.length}</span>
+        </div>
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">${rows}</table>
+      </td></tr>`;
+    })
     .join("");
 
-  return `<!doctype html><html><body style="margin:0;background:#f8f8f6;font-family:ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif">
-  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f8f8f6;padding:24px 12px">
+  const stats = [
+    `${total} role${total === 1 ? "" : "s"}`,
+    `${companies} compan${companies === 1 ? "y" : "ies"}`,
+    paid ? `${paid} with pay` : null,
+  ]
+    .filter(Boolean)
+    .join("&nbsp;&nbsp;·&nbsp;&nbsp;");
+
+  // Sits at the top of the source so inbox previews show this, not the header.
+  const preheader = `${total} new role${total === 1 ? "" : "s"} at ${roles
+    .slice(0, 3)
+    .map((j) => j.company)
+    .join(", ")} and more`;
+
+  return `<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<meta name="color-scheme" content="light only"><meta name="supported-color-schemes" content="light only"></head>
+<body style="margin:0;padding:0;background:#f2f2ef;-webkit-font-smoothing:antialiased">
+  <div style="display:none;max-height:0;overflow:hidden;opacity:0">${esc(preheader)}</div>
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#f2f2ef;padding:28px 12px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
     <tr><td align="center">
-      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;background:#fff;border-radius:12px;padding:28px">
-        <tr><td>
-          <div style="font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#a3a3a3">Delhi NCR Startup Map</div>
-          <h1 style="margin:6px 0 0;font-size:20px;color:#171717">${total} new role${total === 1 ? "" : "s"}${sub.name ? `, ${esc(sub.name)}` : ""}</h1>
-          <p style="margin:6px 0 0;font-size:13px;color:#737373">
-            Posted across Gurugram, Noida and Delhi on ${esc(label)}.${
-              sub.interests?.length ? ` Filtered to ${esc(sub.interests.join(", "))}.` : ""
-            }${extra > 0 ? ` Showing the first ${roles.length}.` : ""}
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:580px;background:#ffffff;border-radius:14px;overflow:hidden">
+
+        <tr><td style="background:#171717;padding:16px 30px">
+          <span style="color:#ffffff;font-size:14px;font-weight:600;letter-spacing:-.01em">Delhi NCR Startup Map</span>
+          <span style="float:right;color:#8a8a86;font-size:12px;line-height:21px">${esc(label)}</span>
+        </td></tr>
+
+        <tr><td style="padding:26px 30px 0">
+          <h1 style="margin:0;font-size:23px;line-height:29px;font-weight:700;color:#171717;letter-spacing:-.02em">
+            ${total} new role${total === 1 ? "" : "s"}${sub.name ? `, ${esc(String(sub.name).split(" ")[0])}` : ""}
+          </h1>
+          <p style="margin:7px 0 0;font-size:13px;line-height:19px;color:#737373">
+            ${stats}
           </p>
-          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top:18px">${rows}</table>
-          ${
-            extra > 0
-              ? `<p style="margin:18px 0 0;font-size:13px"><a href="${SITE_URL}/jobs" style="color:#171717;font-weight:600">See ${extra} more on the board →</a></p>`
-              : `<p style="margin:18px 0 0;font-size:13px"><a href="${SITE_URL}/jobs" style="color:#171717;font-weight:600">Browse the full board →</a></p>`
-          }
+          <p style="margin:10px 0 0;font-size:13px;line-height:19px;color:#8a8a86">
+            Posted across Gurugram, Noida and Delhi yesterday${
+              sub.interests?.length ? `, filtered to ${esc(sub.interests.join(", "))}` : ""
+            }.${extra > 0 ? ` Showing the top ${roles.length}.` : ""}
+          </p>
+        </td></tr>
+
+        <tr><td style="padding:0 30px">
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">${sections}</table>
+        </td></tr>
+
+        <tr><td style="padding:24px 30px 30px" align="center">
+          <a href="${SITE_URL}/jobs" style="display:inline-block;background:#171717;color:#ffffff;font-size:14px;font-weight:600;text-decoration:none;padding:11px 22px;border-radius:9px">
+            ${extra > 0 ? `See ${extra} more on the board` : "Browse the full board"}
+          </a>
+        </td></tr>
+
+      </table>
+
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:580px">
+        <tr><td align="center" style="padding:18px 20px 0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:11px;line-height:18px;color:#a3a3a3">
+          You signed up for this at <a href="${SITE_URL}" style="color:#8a8a86">delhi-ncr-startup-map</a>.<br>
+          <a href="${SITE_URL}/unsubscribe?id=${encodeURIComponent(sub.id)}" style="color:#8a8a86;text-decoration:underline">Unsubscribe</a>
         </td></tr>
       </table>
-      <p style="max-width:560px;margin:16px auto 0;font-size:11px;line-height:1.6;color:#a3a3a3;text-align:center">
-        You asked for this digest at ${SITE_URL}.<br>
-        <a href="${SITE_URL}/unsubscribe?id=${encodeURIComponent(sub.id)}" style="color:#a3a3a3">Unsubscribe</a>
-      </p>
+
     </td></tr>
   </table>
 </body></html>`;
 }
 
-const renderText = (sub, roles, extra) =>
-  [
-    `${roles.length + extra} new role${roles.length + extra === 1 ? "" : "s"} across Delhi NCR — ${label}`,
-    extra > 0 ? `Showing the first ${roles.length}.` : "",
-    "",
-    ...roles.map((j) => `• ${j.title} — ${j.company}${j.salary ? ` (${j.salary})` : ""}\n  ${j.url}`),
-    "",
+const renderText = (sub, roles, extra) => {
+  const total = roles.length + extra;
+  const lines = [
+    `${total} new role${total === 1 ? "" : "s"} across Delhi NCR - ${label}`,
+    sub.interests?.length ? `Filtered to ${sub.interests.join(", ")}.` : "",
+    extra > 0 ? `Showing the top ${roles.length}.` : "",
+  ].filter(Boolean);
+
+  for (const [name, list] of group(roles, sub.interests)) {
+    lines.push("", `${name.toUpperCase()} (${list.length})`, "");
+    for (const j of list) {
+      lines.push(
+        `  ${j.title}`,
+        `  ${j.company} - ${place(j.location)}${j.level ? ` - ${j.level}` : ""}${j.salary ? ` - ${j.salary}` : ""}`,
+        `  ${j.url}`,
+        "",
+      );
+    }
+  }
+
+  lines.push(
     extra > 0 ? `${extra} more at ${SITE_URL}/jobs` : `Full board: ${SITE_URL}/jobs`,
     "",
     `Unsubscribe: ${SITE_URL}/unsubscribe?id=${sub.id}`,
-  ].join("\n");
+  );
+  return lines.join("\n");
+};
+
+/**
+ * Two company names, because one reads like an ad and three overflow the
+ * preview on a phone. Names the employers rather than counting roles, since
+ * recognising "Zomato" is what makes someone open it.
+ */
+function subjectFor(all, shown) {
+  const names = [...new Set(shown.map((j) => j.company))];
+  const lead = names.slice(0, 2).join(", ");
+  const rest = all.length - (names.length >= 2 ? 2 : 1);
+  return `${lead}${rest > 0 ? ` + ${rest} more` : ""} hiring in NCR`;
+}
 
 /* ---------- build one email per subscriber ---------- */
 const FROM = process.env.DIGEST_FROM || "NCR Startup Map <jobs@resend.dev>";
@@ -238,7 +343,7 @@ for (const sub of subscribers) {
     payload: {
       from: FROM,
       to: [sub.email],
-      subject: `${mine.length} new NCR role${mine.length === 1 ? "" : "s"} — ${shown[0].company} and more`,
+      subject: subjectFor(mine, shown),
       html: renderHtml(sub, shown, mine.length - shown.length),
       text: renderText(sub, shown, mine.length - shown.length),
       headers: {
@@ -258,6 +363,14 @@ if (DRY) {
   if (sample) {
     console.log(`\n--- dry run, first email ---\nto: ${sample.payload.to}\nsubject: ${sample.payload.subject}\n`);
     console.log(sample.payload.text);
+    // --html-out writes the rendered email to a file. Email HTML cannot be
+    // judged from source, and sending yourself twenty drafts to look at it is
+    // a poor way to iterate on the layout.
+    const out = arg("html-out", "");
+    if (out) {
+      writeFileSync(out, sample.payload.html);
+      console.log(`\nHTML written to ${out}`);
+    }
   }
   console.log("\ndry run: nothing sent");
   process.exit(0);

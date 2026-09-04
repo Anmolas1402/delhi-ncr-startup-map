@@ -21,6 +21,18 @@ export const SITE = {
     flashPrice: 2500,
     reviewHours: 12,
   },
+
+  /**
+   * Support tiers, priced against what the site actually costs to run rather
+   * than picked to look nice. Every line here is checkable: the LinkedIn pull
+   * is metered per job at $0.0007, and the geocoding figure is Google's list
+   * price for the pins still marked approximate.
+   */
+  coffee: [
+    { amount: 49, label: "A day of scraping", note: "Covers one daily LinkedIn pull — about 400 fresh roles." },
+    { amount: 99, label: "A week of pins", note: "Turns roughly 100 guessed map pins into verified street addresses." },
+    { amount: 249, label: "A month of running", note: "Four weeks of the paid pull, with room for a re-sweep when one fails." },
+  ],
 } as const;
 
 /** UPI deep link — every Indian UPI app understands this scheme. */
