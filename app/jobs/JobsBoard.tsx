@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useMemo, useState } from "react";
+import { useMemo, useState, useSyncExternalStore } from "react";
 import type { BoardJob } from "@/lib/data";
 
 const FUNCTIONS = [
@@ -24,16 +24,39 @@ const SOURCE_STYLE: Record<string, string> = {
 };
 
 /**
- * "2026-09-02" -> "2d".
+ * The viewer's clock, read through an external store.
  *
- * Depends on the current time, so it must not run during server render: the
- * page is statically generated and the build-time answer would differ from the
+ * Time-relative output must not be computed during server render: the page is
+ * statically generated and the build-time answer would differ from the
  * viewer's, which fails hydration and silently kills every filter on the page.
- * Rendered only after mount.
+ * The server snapshot is 0, so the first client render matches the server HTML;
+ * React reads the real snapshot right after subscribing and re-renders.
  */
-function age(date?: string) {
-  if (!date) return "";
-  const d = Math.floor((Date.now() - Date.parse(date)) / 864e5);
+let clientNow = 0;
+const clockListeners = new Set<() => void>();
+
+function subscribeClock(onStoreChange: () => void) {
+  if (clientNow === 0) {
+    clientNow = Date.now();
+    for (const listener of clockListeners) listener();
+  }
+  clockListeners.add(onStoreChange);
+  return () => {
+    clockListeners.delete(onStoreChange);
+  };
+}
+
+const getClientNow = () => clientNow;
+const getServerNow = () => 0;
+
+function useClientNow() {
+  return useSyncExternalStore(subscribeClock, getClientNow, getServerNow);
+}
+
+/** "2026-09-02" -> "2d", relative to `now` (0 before hydration). */
+function age(date: string | undefined, now: number) {
+  if (!date || !now) return "";
+  const d = Math.floor((now - Date.parse(date)) / 864e5);
   if (d <= 0) return "today";
   if (d === 1) return "1d";
   if (d < 30) return `${d}d`;
@@ -67,16 +90,15 @@ export function JobsBoard({ jobs }: { jobs: BoardJob[] }) {
   const [maxAge, setMaxAge] = useState<number | null>(null);
   const [salaryOnly, setSalaryOnly] = useState(false);
   const [limit, setLimit] = useState(60);
-  // Gate time-relative output until after hydration.
-  const [mounted, setMounted] = useState(false);
-  useEffect(() => setMounted(true), []);
+  // 0 until hydration, so time-relative output is gated on it.
+  const now = useClientNow();
 
   const filtered = useMemo(() => {
     const needle = q.trim().toLowerCase();
     const re = needle
       ? new RegExp(`\\b${needle.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}`, "i")
       : null;
-    const cutoff = maxAge && mounted ? Date.now() - maxAge * 864e5 : null;
+    const cutoff = maxAge && now ? now - maxAge * 864e5 : null;
 
     return jobs.filter((j) => {
       if (fn && j.fn !== fn) return false;
@@ -86,12 +108,7 @@ export function JobsBoard({ jobs }: { jobs: BoardJob[] }) {
       if (!re) return true;
       return re.test(j.title) || re.test(j.company) || re.test(j.location ?? "");
     });
-  }, [jobs, q, fn, level, maxAge, salaryOnly, mounted]);
-
-  // Counts reflect the other active filters, so the chips stay honest.
-  const countBy = (key: "fn" | "level", value: string) =>
-    filtered.filter((j) => j[key] === value).length +
-    (key === "fn" && fn === value ? 0 : 0);
+  }, [jobs, q, fn, level, maxAge, salaryOnly, now]);
 
   return (
     <>
@@ -175,52 +192,58 @@ export function JobsBoard({ jobs }: { jobs: BoardJob[] }) {
 
         <ul className="mt-3 divide-y divide-neutral-100 overflow-hidden rounded-xl border border-neutral-200">
           {filtered.slice(0, limit).map((j) => (
-            <li key={j.url}>
-              <a
-                href={j.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex flex-wrap items-center gap-x-4 gap-y-1 px-4 py-3 transition hover:bg-neutral-50"
-              >
-                <span className="min-w-0 flex-1">
-                  <span className="block font-medium text-neutral-900">{j.title}</span>
-                  <span className="mt-1 flex flex-wrap items-center gap-1.5 text-xs text-neutral-500">
-                    {j.companySlug ? (
-                      <Link
-                        href={`/company/${j.companySlug}`}
-                        onClick={(e) => e.stopPropagation()}
-                        className="font-medium text-neutral-700 hover:underline"
-                      >
-                        {j.company}
-                      </Link>
-                    ) : (
-                      <span className="font-medium text-neutral-700">{j.company}</span>
-                    )}
-                    {j.fn ? (
-                      <span className="rounded bg-neutral-100 px-1.5 py-0.5 text-neutral-600">{j.fn}</span>
-                    ) : null}
-                    {j.level ? <span>{j.level}</span> : null}
-                    <span>·</span>
-                    <span>{j.location}</span>
-                    {j.salary ? (
-                      <span className="rounded bg-amber-50 px-1.5 py-0.5 font-medium text-amber-800">
-                        {j.salary}
-                      </span>
-                    ) : null}
-                    <span
-                      className={`rounded px-1.5 py-0.5 text-[10px] font-medium ${
-                        SOURCE_STYLE[j.source ?? "linkedin"]
-                      }`}
+            // The job link stretches over the whole row (`after:inset-0`) so the
+            // row stays clickable, while the company Link sits above it on its
+            // own stacking level. Nesting the two anchors instead is invalid
+            // HTML and breaks hydration.
+            <li
+              key={j.url}
+              className="relative flex flex-wrap items-center gap-x-4 gap-y-1 px-4 py-3 transition hover:bg-neutral-50"
+            >
+              <span className="min-w-0 flex-1">
+                <a
+                  href={j.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="block font-medium text-neutral-900 after:absolute after:inset-0 after:content-['']"
+                >
+                  {j.title}
+                </a>
+                <span className="mt-1 flex flex-wrap items-center gap-1.5 text-xs text-neutral-500">
+                  {j.companySlug ? (
+                    <Link
+                      href={`/company/${j.companySlug}`}
+                      className="relative z-10 font-medium text-neutral-700 hover:underline"
                     >
-                      {j.source ?? "linkedin"}
+                      {j.company}
+                    </Link>
+                  ) : (
+                    <span className="font-medium text-neutral-700">{j.company}</span>
+                  )}
+                  {j.fn ? (
+                    <span className="rounded bg-neutral-100 px-1.5 py-0.5 text-neutral-600">{j.fn}</span>
+                  ) : null}
+                  {j.level ? <span>{j.level}</span> : null}
+                  <span>·</span>
+                  <span>{j.location}</span>
+                  {j.salary ? (
+                    <span className="rounded bg-amber-50 px-1.5 py-0.5 font-medium text-amber-800">
+                      {j.salary}
                     </span>
+                  ) : null}
+                  <span
+                    className={`rounded px-1.5 py-0.5 text-[10px] font-medium ${
+                      SOURCE_STYLE[j.source ?? "linkedin"]
+                    }`}
+                  >
+                    {j.source ?? "linkedin"}
                   </span>
                 </span>
-                <span className="flex shrink-0 items-center gap-3 text-xs text-neutral-400">
-                  {mounted ? age(j.postedAt) : ""}
-                  <span className="font-medium text-neutral-900">Apply ↗</span>
-                </span>
-              </a>
+              </span>
+              <span className="flex shrink-0 items-center gap-3 text-xs text-neutral-400">
+                {age(j.postedAt, now)}
+                <span className="font-medium text-neutral-900">Apply ↗</span>
+              </span>
             </li>
           ))}
         </ul>

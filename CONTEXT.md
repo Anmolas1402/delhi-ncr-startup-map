@@ -262,12 +262,16 @@ digits); tier noise (BCG X, BairesDev); `/submit` logs to console.
 ## What's left
 
 **Blocked on you**
-- `RESEND_API_KEY` in Vercel — without it `/advertise` submissions vanish silently
-- Domain (~₹1,000/yr)
+- Domain (~₹1,000/yr) — now a hard dependency, not a nicety: Resend's
+  `onboarding@resend.dev` only delivers to the account's own address, so the
+  digest cannot reach a single subscriber until a domain is verified in Resend
+- `RESEND_API_KEY` and `DIGEST_FROM` in Vercel and GitHub Actions
+- `SUBSCRIBERS_URL` and `SUBSCRIBERS_TOKEN` in **Vercel** (both are already set
+  in GitHub Actions) — until then the signup card stays hidden on the live site
 
 **Next up**
-- Email or Telegram digest — the retention loop, and the thing ApplyNest gets
-  right. The old `opportunity-radar` repo already has a working Telegram bot.
+- Telegram digest — the email one is built; Telegram needs no domain, and the
+  old `opportunity-radar` repo already has a working bot.
 - Free MapTiler key → clean grey basemap (CARTO watermarks keyless tiles)
 - ₹300 of Maps geocoding to convert approximate pins to verified
 

@@ -22,6 +22,19 @@
  *
  * Re-deploy after any edit: Deploy -> Manage deployments -> pencil -> Version:
  * New version. Editing the code alone changes nothing that is live.
+ *
+ * Do NOT test doPost with curl. Apps Script answers a POST with a 302 to
+ * script.googleusercontent.com, and curl mishandles that redirect: it returns
+ * Google's "Sorry, unable to open the file at present" HTML page *even though
+ * the write succeeded*. An hour went into chasing a bug that was not there.
+ * Node's fetch follows the same redirect correctly and returns the JSON, which
+ * is what the site and the digest script both use:
+ *
+ *   node -e "fetch(URL,{method:'POST',headers:{'content-type':'application/json'},
+ *     body:JSON.stringify({token:T,action:'subscribe',email:'x@y.com'})})
+ *     .then(r=>r.json()).then(console.log)"
+ *
+ * GET is fine from curl.
  */
 
 const SHARED_TOKEN = "PUT_A_LONG_RANDOM_STRING_HERE";
