@@ -170,6 +170,28 @@ Always set the secret with `printf`, which appends nothing:
 printf %s "apify_api_..." | gh secret set APIFY_TOKEN
 ```
 
+### Where form submissions go
+
+Both forms write to the same Apps Script web app, which owns one Google Sheet:
+
+- `subscribers` tab — the digest list. `/api/subscribe` and `/api/unsubscribe`.
+- `ads` tab — `/advertise` submissions, one row each, plus a Drive folder
+  ("NCR Startup Map - ad uploads") holding the creative and the payment
+  screenshot, linked from the row.
+
+`/api/advertise` used to try Resend, then a webhook, then `console.log` — and
+neither of the first two was ever configured in production, so every ad
+submission went into a Vercel function log and vanished while the form told the
+advertiser it had worked. Harmless when nothing was for sale; not once the
+slots were priced. It now errors in production rather than pretending, and only
+logs in development.
+
+`DriveApp` needs a scope that deploying does not grant. `authorizeDrive()`
+exists to be run once from the Apps Script editor for exactly that. Until it is
+approved, submissions carrying an image fail while ones without succeed, which
+reads like a broken upload rather than a missing permission — the error is only
+visible in the script's own Executions log, not in the response.
+
 ### Sending without a domain
 
 The digest sends over **Gmail SMTP**, not Resend. Resend is the better product —
