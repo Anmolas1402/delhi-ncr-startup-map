@@ -262,6 +262,16 @@ not the site. Fields worth copying: `stipend_or_salary`, `batch`,
    green refresh, a clean commit and a stale production site all coexisted
    happily. Check the live site, not the pipeline, before believing a fix
    shipped.
+7. **Then it still didn't deploy.** With the repo finally connected, the first
+   push came back `Blocked`: *"the commit author email
+   (anmol@Anmols-MacBook-Air-2.local) is not valid"*. Neither `user.email` nor
+   `user.name` was ever set in git, globally or locally, so every commit in this
+   repo's history carries a machine-derived address, and Vercel refuses to build
+   a commit whose author it cannot tie to a GitHub account. `git push` reports
+   success either way. Fixed with `git config --global user.email
+   anmolas999@gmail.com`. The workflow's own commits were never affected — the
+   bot commits as `github-actions[bot]@users.noreply.github.com`, which is
+   valid.
 7. **Trailing `\b` breaks prefix matches** — "Data Scien**tist**",
    "Engineer**ing**", "TELE-CALLER**S**" all escaped their patterns.
 8. **Shell cwd resets between commands.** Several edits silently didn't apply.
