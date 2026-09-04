@@ -275,7 +275,9 @@ function renderHtml(sub, roles, extra) {
 
       <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:580px">
         <tr><td align="center" style="padding:18px 20px 0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:11px;line-height:18px;color:#a3a3a3">
-          You signed up for this at <a href="${SITE_URL}" style="color:#8a8a86">delhi-ncr-startup-map</a>.<br>
+          You signed up for this at <a href="${SITE_URL}" style="color:#8a8a86">delhi-ncr-startup-map</a>.
+          Free to read, and it costs about ₹25 a day to put together —
+          <a href="${SITE_URL}/coffee" style="color:#8a8a86;text-decoration:underline">buy me a coffee</a> if it helped.<br>
           <a href="${SITE_URL}/unsubscribe?id=${encodeURIComponent(sub.id)}" style="color:#8a8a86;text-decoration:underline">Unsubscribe</a>
         </td></tr>
       </table>
@@ -308,6 +310,7 @@ const renderText = (sub, roles, extra) => {
   lines.push(
     extra > 0 ? `${extra} more at ${SITE_URL}/jobs` : `Full board: ${SITE_URL}/jobs`,
     "",
+    `Free to read, ~Rs 25/day to put together: ${SITE_URL}/coffee`,
     `Unsubscribe: ${SITE_URL}/unsubscribe?id=${sub.id}`,
   );
   return lines.join("\n");

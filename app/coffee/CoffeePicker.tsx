@@ -38,8 +38,11 @@ export function CoffeePicker({
   const custom = i === options.length;
 
   const [raw, setRaw] = useState("");
-  const [customQr, setCustomQr] = useState("");
-  const [building, setBuilding] = useState(false);
+  // Keyed by the amount it was built for, so switching amounts never shows a
+  // QR belonging to the previous one — and nothing has to be cleared in an
+  // effect, which is what makes the states below derivable rather than stored.
+  const [qr, setQr] = useState<{ amount: number; svg: string } | null>(null);
+  const [failedFor, setFailedFor] = useState<number | null>(null);
 
   const parsed = Number(raw);
   const validCustom = Number.isFinite(parsed) && Number.isInteger(parsed) && parsed >= MIN && parsed <= MAX;
@@ -53,13 +56,13 @@ export function CoffeePicker({
       tn: "Coffee - NCR Startup Map",
     })}`;
 
+  const customQr = qr && qr.amount === parsed ? qr.svg : "";
+  const failed = failedFor === parsed;
+  const building = custom && validCustom && !customQr && !failed;
+
   useEffect(() => {
-    if (!custom || !validCustom) {
-      setCustomQr("");
-      return;
-    }
+    if (!custom || !validCustom) return;
     let cancelled = false;
-    setBuilding(true);
     // Debounced: typing "1000" would otherwise render four throwaway QRs.
     const t = setTimeout(async () => {
       try {
@@ -70,11 +73,9 @@ export function CoffeePicker({
           width: 220,
           color: { dark: "#171717", light: "#ffffff" },
         });
-        if (!cancelled) setCustomQr(svg);
+        if (!cancelled) setQr({ amount: parsed, svg });
       } catch {
-        if (!cancelled) setCustomQr("");
-      } finally {
-        if (!cancelled) setBuilding(false);
+        if (!cancelled) setFailedFor(parsed);
       }
     }, 350);
     return () => {
