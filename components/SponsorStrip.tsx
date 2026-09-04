@@ -27,17 +27,24 @@ export type SponsorConfig = {
  * "Promote your startup" cards — an empty slot is the advertisement for the
  * slot itself, which is how this format sells before it has any customers.
  *
- * Two shapes. Over the map it floats, because a map has no reading order to
- * interrupt. In a grid of cards it sits *in* the flow instead: a bar hovering
- * over a scrolling list covers whatever you were reading, and an ad that
- * blocks the content is the fastest way to teach people to dismiss it.
+ * Three shapes, because the same bar cannot be right everywhere.
+ *
+ * Over the map it floats: a map has no reading order to interrupt. Beside a
+ * grid of cards it stacks in a sticky column, where it is visible the moment
+ * the page opens without pushing a single card down. On narrow screens, where
+ * there is no column to put it in, it becomes a horizontal strip directly
+ * under the filters — still above the fold, still not covering anything.
+ *
+ * What it is never allowed to be is a bar pinned over a scrolling list. That
+ * covers whatever you were reading, and an ad that blocks the content is the
+ * fastest way to teach people to dismiss it.
  */
 export function SponsorStrip({
   config,
   variant = "floating",
 }: {
   config: SponsorConfig;
-  variant?: "floating" | "inline";
+  variant?: "floating" | "inline" | "sidebar";
 }) {
   const [hidden, setHidden] = useState(false);
   if (hidden) return null;
@@ -45,23 +52,26 @@ export function SponsorStrip({
   const { sponsors, slots, priceLabel, contactUrl, banner } = config;
   const empty = Math.max(0, slots - sponsors.length);
   const inline = variant === "inline";
+  const sidebar = variant === "sidebar";
 
   return (
     <div
       className={
-        inline
-          ? "col-span-full"
-          : "pointer-events-none absolute inset-x-0 bottom-3 z-[500] flex justify-center px-3"
+        sidebar
+          ? "sticky top-4"
+          : inline
+            ? "col-span-full"
+            : "pointer-events-none absolute inset-x-0 bottom-3 z-[500] flex justify-center px-3"
       }
     >
       <div
         className={
-          inline
+          inline || sidebar
             ? "rounded-2xl border border-neutral-200 bg-white p-3"
             : "pointer-events-auto max-w-full rounded-xl bg-white p-2 shadow-lg ring-1 ring-black/5"
         }
       >
-        {inline ? (
+        {inline || sidebar ? (
           <div className="mb-2 flex items-baseline justify-between gap-2">
             <span className="text-[11px] font-semibold uppercase tracking-wide text-neutral-400">
               Sponsored
@@ -71,10 +81,16 @@ export function SponsorStrip({
             </a>
           </div>
         ) : null}
-        <div className={`flex items-stretch gap-2${inline ? " overflow-x-auto" : ""}`}>
+        <div
+          className={
+            sidebar
+              ? "grid grid-cols-2 gap-2"
+              : `flex items-stretch gap-2${inline ? " overflow-x-auto" : ""}`
+          }
+        >
           <a
             href={contactUrl}
-            className="flex w-[86px] shrink-0 flex-col items-center justify-center rounded-lg border border-dashed border-orange-300 bg-orange-50/60 px-2 py-2 text-center transition hover:bg-orange-100/60"
+            className={`flex flex-col items-center justify-center rounded-lg border border-dashed border-orange-300 bg-orange-50/60 px-2 py-3 text-center transition hover:bg-orange-100/60 ${sidebar ? "col-span-2" : "w-[86px] shrink-0 py-2"}`}
           >
             <span className="text-[10px] font-semibold leading-tight text-orange-600">
               ⚡ 24-hr
@@ -90,7 +106,7 @@ export function SponsorStrip({
               href={s.url}
               target="_blank"
               rel="noopener noreferrer sponsored"
-              className="relative flex w-[86px] shrink-0 flex-col items-center justify-center overflow-hidden rounded-lg bg-neutral-900 px-2 py-2 text-center transition hover:opacity-90"
+              className={`relative flex flex-col items-center justify-center overflow-hidden rounded-lg bg-neutral-900 px-2 py-3 text-center transition hover:opacity-90 ${sidebar ? "" : "w-[86px] shrink-0 py-2"}`}
             >
               <span className="absolute left-1 top-1 rounded bg-white/20 px-1 text-[8px] font-bold text-white">
                 AD
@@ -113,7 +129,7 @@ export function SponsorStrip({
             <a
               key={i}
               href={contactUrl}
-              className="flex w-[86px] shrink-0 flex-col items-center justify-center rounded-lg border border-dashed border-neutral-300 px-2 py-2 text-center transition hover:border-neutral-400 hover:bg-neutral-50"
+              className={`flex flex-col items-center justify-center rounded-lg border border-dashed border-neutral-300 px-2 py-3 text-center transition hover:border-neutral-400 hover:bg-neutral-50 ${sidebar ? "" : "w-[86px] shrink-0 py-2"}`}
             >
               <span className="text-[10px] font-medium leading-tight text-neutral-500">
                 Promote
@@ -124,7 +140,7 @@ export function SponsorStrip({
             </a>
           ))}
 
-          {inline ? null : (
+          {inline || sidebar ? null : (
             <button
               onClick={() => setHidden(true)}
               aria-label="Hide sponsors"

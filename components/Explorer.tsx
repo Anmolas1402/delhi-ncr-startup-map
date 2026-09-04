@@ -470,7 +470,7 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
         </>
       ) : (
         <main className="min-h-0 flex-1 overflow-auto">
-          <div className="mx-auto max-w-6xl px-4 pb-14 pt-7">
+          <div className="mx-auto max-w-7xl px-4 pb-14 pt-7">
             <h1 className="text-[26px] font-bold leading-tight tracking-tight text-neutral-900 sm:text-3xl">
               {view === "jobs" ? "Jobs at Delhi NCR startups" : "Startups hiring in Delhi NCR"}
             </h1>
@@ -494,12 +494,21 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
               </>
             )}
 
+            {/* Narrow screens have no column to put the slots in, so they get a
+                strip here — still above the fold, still covering nothing. */}
+            <div className="mt-4 lg:hidden">
+              <SponsorStrip config={sponsors} variant="inline" />
+            </div>
+
             <div className="mt-6 flex flex-wrap items-center justify-between gap-2 border-t border-neutral-200 pt-5">
               <div className="flex flex-wrap items-center gap-2">{counts}</div>
               <Byline />
             </div>
 
-            <div className="mt-4">
+            {/* No items-start: the aside has to stretch to the content's height,
+                or the sticky panel inside it has no travel and scrolls away. */}
+            <div className="mt-4 flex gap-6">
+              <div className="min-w-0 flex-1">
               {view === "jobs" ? (
                 jobsFiltered.length === 0 ? (
                   <p className="px-4 py-24 text-center text-sm text-neutral-500">
@@ -508,15 +517,9 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
                 ) : (
                   <>
                     <div className="grid gap-3.5 sm:grid-cols-2 xl:grid-cols-3">
-                      {jobsFiltered.slice(0, shown).map((j, i) => (
-                        <Fragment key={j.url}>
-                          {i === 6 ? <SponsorStrip config={sponsors} variant="inline" /> : null}
-                          <JobCard job={j} domain={domains[j.companySlug ?? ""]} now={now} />
-                        </Fragment>
+                      {jobsFiltered.slice(0, shown).map((j) => (
+                        <JobCard key={j.url} job={j} domain={domains[j.companySlug ?? ""]} now={now} />
                       ))}
-                      {jobsFiltered.length <= 6 ? (
-                        <SponsorStrip config={sponsors} variant="inline" />
-                      ) : null}
                     </div>
                     {/* Four thousand cards at once is a second of jank and a
                         hundred megabytes of DOM; nobody scrolls that far. */}
@@ -532,11 +535,7 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
                 )
               ) : (
                 <>
-                  <CardGrid
-                    companies={filtered.slice(0, shown)}
-                    funding={funding}
-                    interleave={<SponsorStrip config={sponsors} variant="inline" />}
-                  />
+                  <CardGrid companies={filtered.slice(0, shown)} funding={funding} />
                   {shown < filtered.length ? (
                     <button
                       onClick={() => setShown((n) => n + 60)}
@@ -547,6 +546,11 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
                   ) : null}
                 </>
               )}
+              </div>
+
+              <aside className="hidden w-[260px] shrink-0 lg:block">
+                <SponsorStrip config={sponsors} variant="sidebar" />
+              </aside>
             </div>
           </div>
         </main>
