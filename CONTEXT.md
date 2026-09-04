@@ -262,6 +262,14 @@ not the site. Fields worth copying: `stipend_or_salary`, `batch`,
    green refresh, a clean commit and a stale production site all coexisted
    happily. Check the live site, not the pipeline, before believing a fix
    shipped.
+
+   Why this hid for so long: **a CLI deploy looks like a git deploy in the
+   Vercel dashboard.** Running `vercel` inside a git working tree records the
+   branch and commit, so every row in the deployments list read `main` next to
+   a real SHA — exactly what a connected repo produces. The only visible
+   difference is the trigger icon: `>_` for CLI, a commit glyph for git. The
+   authoritative check is Settings → Git, which either names the repository or
+   still offers the four "Connect" provider buttons.
 7. **Then it still didn't deploy.** With the repo finally connected, the first
    push came back `Blocked`: *"the commit author email
    (anmol@Anmols-MacBook-Air-2.local) is not valid"*. Neither `user.email` nor
@@ -271,10 +279,11 @@ not the site. Fields worth copying: `stipend_or_salary`, `batch`,
    success either way. Fixed with `git config --global user.email
    anmolas999@gmail.com`. The workflow's own commits were never affected — the
    bot commits as `github-actions[bot]@users.noreply.github.com`, which is
-   valid.
-7. **Trailing `\b` breaks prefix matches** — "Data Scien**tist**",
+   valid — so if the repo had been connected, the daily refresh would have
+   deployed fine. Two independent faults, each invisible, producing one silence.
+8. **Trailing `\b` breaks prefix matches** — "Data Scien**tist**",
    "Engineer**ing**", "TELE-CALLER**S**" all escaped their patterns.
-8. **Shell cwd resets between commands.** Several edits silently didn't apply.
+9. **Shell cwd resets between commands.** Several edits silently didn't apply.
    Use absolute paths and verify the edit landed before trusting output.
 
 **Still open:** duplicate funding rounds (₹727 Cr vs ₹727.4 Cr dedupe by exact
