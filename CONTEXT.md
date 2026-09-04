@@ -134,9 +134,27 @@ scrape can't overwrite good data with an empty file.
 
 The LinkedIn step has failed with `HTTP 401 user-or-token-not-found` on every
 run so far, including after the token was rotated on 4 Sep. Everything else
-succeeds; the site is running on the free sources alone. **Next step: verify the
-token at console.apify.com → Settings → API tokens and re-set it with
-`gh secret set APIFY_TOKEN` (check for stray whitespace on paste).**
+succeeds; the site is running on the free sources alone.
+
+Ruled out: the actor is live and not deprecated, pricing still $0.0007/result,
+and the request fails in 90ms at `POST acts/.../runs` — i.e. at authentication,
+before any work. So the stored secret is the only suspect.
+
+`scripts/check-apify.mjs` now diagnoses this in five seconds and costs nothing:
+it prints the token's *shape* (length, whether trimming changed it, whether the
+`apify_api_` prefix is there) before it prints Apify's answer, so a mis-paste is
+distinguishable from a dead token. The **Check Apify token** workflow runs it
+against the real secret from the Actions tab — twenty seconds instead of the
+fifteen-minute round trip through the full refresh.
+
+`fetch-linkedin.mjs` also trims the token now. A secret pasted with a trailing
+newline and a genuinely invalid one produce the identical bare 401, which is
+most of why this took so long to pin down.
+
+**Next step: mint a fresh token at console.apify.com → Settings → API &
+Integrations, store it with `printf %s "apify_api_..." | gh secret set
+APIFY_TOKEN` (note `printf`, not `echo` — no trailing newline), then dispatch
+Check Apify token to confirm before waiting on a refresh run.**
 
 ---
 
@@ -241,7 +259,7 @@ digits); tier noise (BCG X, BairesDev); `/submit` logs to console.
 ## What's left
 
 **Blocked on you**
-- Fix the **Apify 401** — the daily LinkedIn pull has never succeeded in CI
+- Fix the **Apify 401** — re-set the secret, then dispatch **Check Apify token**
 - `RESEND_API_KEY` in Vercel — without it `/advertise` submissions vanish silently
 - Domain (~₹1,000/yr)
 

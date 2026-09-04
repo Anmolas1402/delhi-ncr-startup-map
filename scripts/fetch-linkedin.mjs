@@ -17,7 +17,9 @@ import { fileURLToPath } from "node:url";
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const outDir = join(root, "scripts/raw/linkedin");
 
-const TOKEN = process.env.APIFY_TOKEN;
+// Trimmed, because a secret pasted with a trailing newline is indistinguishable
+// from a dead one in the API's reply — both come back as a bare 401.
+const TOKEN = (process.env.APIFY_TOKEN ?? "").trim().replace(/^["']|["']$/g, "");
 if (!TOKEN) {
   console.error(
     "Missing APIFY_TOKEN.\n" +
@@ -63,6 +65,13 @@ const start = await api(
 );
 if (!start.ok) {
   console.error(`failed to start run: HTTP ${start.status} ${await start.text()}`);
+  if (start.status === 401) {
+    console.error(
+      `\nThe token Apify saw was ${TOKEN.length} chars and ` +
+        `${TOKEN.startsWith("apify_api_") ? "had" : "did NOT have"} the expected apify_api_ prefix.\n` +
+        "Run `node scripts/check-apify.mjs` with the same environment for a full diagnosis.",
+    );
+  }
   process.exit(1);
 }
 const { data: run } = await start.json();
