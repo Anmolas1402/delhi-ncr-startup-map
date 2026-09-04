@@ -190,7 +190,21 @@ for (const c of companies) {
 }
 writeFileSync(join(root, "data/companies.json"), JSON.stringify(companies, null, 2) + "\n");
 writeFileSync(join(root, "data/jobs.json"), JSON.stringify(index, null, 2) + "\n");
-writeFileSync(join(root, "data/open-jobs.json"), JSON.stringify(standalone, null, 2) + "\n");
+/**
+ * Standalone roles get classified too.
+ *
+ * They were written straight through, so 1,919 of the board's 4,125 roles --
+ * every listing whose employer is not on the map -- carried no function and no
+ * seniority. The field and level filters could not reach them, and each one
+ * rendered as "Other". They are half the board; they were invisible to every
+ * filter on it.
+ */
+const classifiedStandalone = standalone.map((j) => ({
+  ...j,
+  fn: functionOf(j.title),
+  level: seniorityOf(j.title, j.level),
+}));
+writeFileSync(join(root, "data/open-jobs.json"), JSON.stringify(classifiedStandalone, null, 2) + "\n");
 
 const roles = Object.values(index).flat();
 console.log(`LinkedIn jobs matched: ${matched} of ${jobs.length}`);

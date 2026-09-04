@@ -18,6 +18,8 @@ export const FUNCTIONS = [
   "Product",
   "Design",
   "Data",
+  "Content",
+  "Strategy",
   "Sales & Marketing",
   "Operations",
   "Finance",
@@ -30,14 +32,28 @@ export type JobFunction = (typeof FUNCTIONS)[number];
 
 const FUNCTION_RULES: Array<[JobFunction, RegExp]> = [
   ["Design", /\b(designer|design|ux|ui|creative|graphic|motion|illustrat)/i],
-  ["Data", /\b(data scien|data analy|data engineer|analytics|machine learning|ml engineer|ai engineer|research scien|business intelligence|statistic)/i],
-  ["Engineering", /\b(engineer|developer|sde|programmer|architect|devops|sre|qa\b|quality assurance|tester|testing|full[- ]?stack|backend|back[- ]end|frontend|front[- ]end|android|ios\b|mobile dev|platform|infrastructur|security|technical program)/i],
+  ["Data", /\b(data scien|data analy|data engineer|analytics|machine learning|ml engineer|ai engineer|research scien|business intelligence|statistic|business analyst|systems analyst|decision intelligence)/i],
+  // A few tokens here carry a trailing \b against this file's usual rule,
+  // because without one they swallow real words: react/reaction, sap/sapient,
+  // java/javascript-adjacent noise, cto/october.
+  ["Engineering", /\b(engineer|developer|sde|programmer|architect|devops|sre|qa\b|quality assurance|tester|testing|test analyst|full[- ]?stack|backend|back[- ]end|frontend|front[- ]end|android|ios\b|mobile dev|platform|infrastructur|security|technical program|tech(nical)? lead|react\b|node\.?js|java\b|python|\.net\b|sap\b|oracle|app(lication)?s? development|itsm|solution implementation|technician|draughtsman|drafting|chief technology|cto\b|network (routing|engineer|admin)|workday|intune|sharepoint|windows \d|linux)/i],
   ["Product", /\b(product manag|product owner|associate product|group product|technical product|product analy|product ops)/i],
   ["Finance", /\b(financ|accountant|accounts|audit|tax\b|treasury|controller|payroll|billing|invest(?:ment)? bank)/i],
   ["People", /\b(recruit|talent|human resource|hr\b|people ops|people partner|learning|training)/i],
-  ["Support", /\b(customer support|customer success|customer service|technical support|help ?desk|client servicing|customer experience)/i],
-  ["Sales & Marketing", /\b(sales|marketing|growth|business development|account manag|account executive|partnership|seo\b|content|social media|brand|public relation|category manag|demand gen|crm\b|key account)/i],
-  ["Operations", /\b(operation|ops\b|supply chain|logistic|warehouse|procurement|vendor|program manag|project manag|admin|legal|complian|risk|quality|process|delivery manag|store manag|facilit)/i],
+  ["Support", /\b(customer support|customer success|customer service|technical support|help ?desk|service desk|client servicing|customer experience|client success|creator success|client service|retention|renewals|relationship manag)/i],
+  // Ahead of Sales & Marketing, which used to own the word "content". A
+  // copywriter is not a marketer, and lumping them together made the biggest
+  // bucket on the board bigger still.
+  ["Content", /\b(copy ?writer|copy ?writing|content\b|video edit|video making|videograph|youtube|podcast|journalist|editor\b|writer\b)/i],
+  // Counselling and admissions sit here on purpose: at an edtech, an
+  // "Admissions Counselor" is an inside sales job, and there are enough of
+  // them on this board to matter.
+  ["Sales & Marketing", /\b(sales|marketing|market(er|ers)\b|growth|business development|account manag|account executive|account development|account direct|partnership|seo\b|search engine optimi|paid media|social media|brand|public relation|category manag|demand gen|crm\b|key account|orm\b|bdr\b|e-?commerce|outreach|counsel(or|lor|ling)|admission|inside sales|telecall|pre-?sales)/i],
+  // After Sales & Marketing so a "growth strategist" stays with growth. What
+  // is left is the founder's-office cluster, which is its own career in Indian
+  // startups and worth being able to filter for.
+  ["Strategy", /\b(founder.?s office|entrepreneur in residence|chief of staff|strateg(y|ist|ic)|corporate development)/i],
+  ["Operations", /\b(operation|ops\b|supply chain|logistic|warehouse|procurement|purchasing|sourcing|inventory|vendor|program manag|project (manag|lead|direct)|executive assistant|virtual assistant|personal assistant|admin|legal|complian|risk|quality|process|delivery manag|store manag|facilit)/i],
 ];
 
 export function functionOf(title: string): JobFunction {

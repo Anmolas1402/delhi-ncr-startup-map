@@ -14,6 +14,8 @@ export const INTERESTS = [
   "Product",
   "Design",
   "Data",
+  "Content",
+  "Strategy",
   "Sales & Marketing",
   "Operations",
   "Finance",

@@ -5,8 +5,8 @@ import { useMemo, useState, useSyncExternalStore } from "react";
 import type { BoardJob } from "@/lib/data";
 
 const FUNCTIONS = [
-  "Engineering", "Sales & Marketing", "Design", "Operations",
-  "People", "Product", "Support", "Data", "Finance", "Other",
+  "Engineering", "Sales & Marketing", "Design", "Operations", "Content",
+  "Strategy", "People", "Product", "Support", "Data", "Finance", "Other",
 ] as const;
 const LEVELS = ["Intern", "Junior", "Mid", "Senior", "Lead", "Exec"] as const;
 const AGES = [

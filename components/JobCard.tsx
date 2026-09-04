@@ -6,6 +6,8 @@ const FN_TINT: Record<string, string> = {
   Product: "bg-violet-50 text-violet-700",
   Design: "bg-pink-50 text-pink-700",
   Data: "bg-indigo-50 text-indigo-700",
+  Content: "bg-orange-50 text-orange-700",
+  Strategy: "bg-emerald-50 text-emerald-700",
   "Sales & Marketing": "bg-rose-50 text-rose-700",
   Operations: "bg-amber-50 text-amber-700",
   Finance: "bg-teal-50 text-teal-700",

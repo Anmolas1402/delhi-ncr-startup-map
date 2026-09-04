@@ -11,8 +11,8 @@ import type { BoardJob } from "@/lib/data";
 type View = "jobs" | "companies" | "map";
 
 const JOB_FUNCTIONS = [
-  "Engineering", "Sales & Marketing", "Design", "Product",
-  "Data", "Operations", "People", "Finance", "Support", "Other",
+  "Engineering", "Sales & Marketing", "Design", "Product", "Content",
+  "Strategy", "Data", "Operations", "People", "Finance", "Support", "Other",
 ] as const;
 const JOB_LEVELS = ["Intern", "Junior", "Mid", "Senior", "Lead", "Exec"] as const;
 const JOB_AGES = [
