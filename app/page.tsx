@@ -1,0 +1,34 @@
+import { Explorer } from "@/components/Explorer";
+import { areas, companies, news, sectors, stages, stats } from "@/lib/data";
+
+export default function Home() {
+  return (
+    <>
+      <Explorer
+        companies={companies}
+        areas={areas}
+        sectors={sectors}
+        stages={stages}
+        news={news}
+      />
+      {/* Crawlable copy + links; the interactive UI above is client-rendered. */}
+      <div className="sr-only">
+        <h1>Delhi NCR Startup Map</h1>
+        <p>
+          {stats.startupTier} startups and VC firms across Gurugram, Noida, Delhi, Faridabad
+          and Ghaziabad, on an interactive map. {stats.hiring} companies are hiring right now,
+          with {stats.openJobs} open roles.
+        </p>
+        <ul>
+          {companies.map((c) => (
+            <li key={c.slug}>
+              <a href={`/company/${c.slug}`}>
+                {c.name} — {c.tagline}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </>
+  );
+}

@@ -1,0 +1,70 @@
+import raw from "@/data/companies.json";
+import jobsIndex from "@/data/jobs.json";
+import newsFeed from "@/data/news.json";
+import fundingIndex from "@/data/funding.json";
+import type { Company } from "./types";
+
+export type Job = {
+  title: string;
+  url: string;
+  location: string;
+  posted: string;
+  type?: string;
+  /** Derived seniority: Intern | Junior | Mid | Senior | Lead | Exec. */
+  level?: string;
+  /** Derived function: Engineering, Product, Design, Data, ... */
+  fn?: string;
+  /** "careers" = the company's own job board; "linkedin" = a LinkedIn posting. */
+  source?: "careers" | "linkedin";
+};
+
+const jobs = jobsIndex as Record<string, Job[]>;
+
+/** Open roles for a company, freshest first. Empty when we have none. */
+export const getJobs = (slug: string): Job[] => jobs[slug] ?? [];
+
+export type NewsItem = { title: string; url: string; date: string; source: string; company?: string };
+export type Funding = {
+  amount?: string;
+  round?: string;
+  title: string;
+  url: string;
+  date: string;
+  source: string;
+  /** Earlier rounds we found for the same company, newest first. */
+  history: Omit<Funding, "history">[];
+};
+
+export const news = newsFeed as NewsItem[];
+const funding = fundingIndex as Record<string, Funding>;
+
+/** Most recent funding round we saw in the news for this company, if any. */
+export const getFunding = (slug: string): Funding | undefined => funding[slug];
+
+/** Headlines that mention this company. */
+export const getNews = (slug: string): NewsItem[] => news.filter((n) => n.company === slug);
+
+export const companies = raw as Company[];
+
+const bySlug = new Map(companies.map((c) => [c.slug, c]));
+export const getCompany = (slug: string) => bySlug.get(slug);
+
+/** Distinct values for a field, ordered by how many companies carry them. */
+function facet(key: "area" | "sector" | "stage"): string[] {
+  const counts = new Map<string, number>();
+  for (const c of companies) counts.set(c[key], (counts.get(c[key]) ?? 0) + 1);
+  return [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([v]) => v);
+}
+
+export const areas = facet("area");
+export const sectors = facet("sector");
+export const stages = facet("stage");
+
+export const stats = {
+  total: companies.length,
+  startups: companies.filter((c) => c.type === "startup").length,
+  vcs: companies.filter((c) => c.type === "vc").length,
+  startupTier: companies.filter((c) => c.tier !== "company").length,
+  hiring: companies.filter((c) => c.hiring).length,
+  openJobs: companies.reduce((n, c) => n + (c.openJobs ?? 0), 0),
+};

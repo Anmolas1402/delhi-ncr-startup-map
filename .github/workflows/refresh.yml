@@ -1,0 +1,67 @@
+# Daily data refresh. Runs on GitHub's servers, so it works with your laptop
+# shut. Commits the updated data/*.json, which triggers a Vercel redeploy.
+#
+# Everything in this workflow is free — public RSS, public careers pages, and
+# public job-board APIs. The LinkedIn pull costs Apify credit and is deliberately
+# NOT here; run it manually or on the monthly workflow below.
+
+name: Refresh data
+
+on:
+  schedule:
+    # 02:30 UTC = 08:00 IST, so the site is fresh before anyone looks at it.
+    - cron: "30 2 * * *"
+  workflow_dispatch: {}
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - run: npm ci
+
+      # Needed by fetch-spa-jobs.mjs for the JS-only boards (Keka, Darwinbox).
+      - run: npx playwright install --with-deps chromium
+
+      # 1. Verify every listed role is still open; drop filled and expired ones.
+      #    This is the step that keeps the board worth returning to.
+      - name: Validate open roles
+        run: node scripts/validate-jobs.mjs
+
+      # 2. Re-read company careers pages and their job boards.
+      - name: Refresh career-page jobs
+        run: |
+          node scripts/discover-careers.mjs
+          node scripts/fetch-ats-jobs.mjs
+          node scripts/fetch-spa-jobs.mjs
+
+      # 3. Rebuild the jobs index from all sources.
+      - name: Rebuild jobs
+        run: npx tsx scripts/build-jobs.mjs
+
+      # 4. Pull today's headlines and any new funding rounds.
+      - name: Refresh news and funding
+        run: node scripts/fetch-news.mjs
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ scripts/raw/
+          if git diff --staged --quiet; then
+            echo "no changes"
+          else
+            git commit -m "chore: daily data refresh $(date -u +%Y-%m-%d)"
+            git push
+          fi
