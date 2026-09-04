@@ -4,7 +4,7 @@ import dynamic from "next/dynamic";
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 
-import { GridView } from "./GridView";
+import { ListView } from "./ListView";
 import { NewsPanel } from "./NewsPanel";
 import { SponsorStrip, type SponsorConfig } from "./SponsorStrip";
 import { Byline } from "./Byline";
@@ -74,7 +74,7 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, spo
    */
   // Safe to read directly: ClientOnly guarantees this never renders on the server.
   const params = new URLSearchParams(window.location.search);
-  const [view, setView] = useState<"map" | "grid">(params.get("view") === "grid" ? "grid" : "map");
+  const [view, setView] = useState<"map" | "grid">(params.get("view") === "map" ? "map" : "grid");
   const [q, setQ] = useState(params.get("q") ?? "");
   const [type, setType] = useState(params.get("type") ?? "");
   const [area, setArea] = useState(params.get("area") ?? "");
@@ -90,7 +90,7 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, spo
    */
   useEffect(() => {
     const next = new URLSearchParams();
-    if (view === "grid") next.set("view", "grid");
+    if (view === "map") next.set("view", "map");
     if (q) next.set("q", q);
     if (type) next.set("type", type);
     if (area) next.set("area", area);
@@ -215,15 +215,15 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, spo
         </button>
 
         <div className="flex overflow-hidden rounded-lg border border-neutral-200">
-          {(["map", "grid"] as const).map((v) => (
+          {(["grid", "map"] as const).map((v) => (
             <button
               key={v}
               onClick={() => setView(v)}
-              className={`h-9 px-3.5 text-sm font-medium capitalize transition ${
+              className={`h-9 px-3.5 text-sm font-medium transition ${
                 view === v ? "bg-neutral-900 text-white" : "bg-white text-neutral-600 hover:bg-neutral-50"
               }`}
             >
-              {v}
+              {v === "grid" ? "List" : "Map"}
             </button>
           ))}
         </div>
@@ -268,11 +268,11 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, spo
           </>
         ) : (
           <>
-            <div className="flex flex-wrap items-center justify-between gap-2 px-3 pt-3">
+            <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-2 px-3 pb-3 pt-3">
               <div className="flex flex-wrap items-center gap-2">{counts}</div>
               <Byline />
             </div>
-            <GridView companies={filtered} />
+            <ListView companies={filtered} />
           </>
         )}
       </main>
