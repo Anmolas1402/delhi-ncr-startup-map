@@ -1,4 +1,6 @@
 import { Explorer } from "@/components/Explorer";
+import sponsors from "@/data/sponsors.json";
+import type { SponsorConfig } from "@/components/SponsorStrip";
 import { areas, companies, jobText, news, sectors, stages, stats } from "@/lib/data";
 
 export default function Home() {
@@ -11,6 +13,7 @@ export default function Home() {
         stages={stages}
         news={news}
         jobText={jobText}
+        sponsors={sponsors as SponsorConfig}
       />
       {/* Crawlable copy + links; the interactive UI above is client-rendered. */}
       <div className="sr-only">

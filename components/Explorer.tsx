@@ -5,6 +5,8 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import { GridView } from "./GridView";
 import { NewsPanel } from "./NewsPanel";
+import { SponsorStrip, type SponsorConfig } from "./SponsorStrip";
+import { Byline } from "./Byline";
 import type { Company } from "@/lib/types";
 import type { NewsItem } from "@/lib/data";
 
@@ -26,6 +28,7 @@ type Props = {
   news: NewsItem[];
   /** slug -> lowercased text of that company's open roles, for search. */
   jobText: Record<string, string>;
+  sponsors: SponsorConfig;
 };
 
 function Select({
@@ -58,7 +61,7 @@ function Select({
   );
 }
 
-export function Explorer({ companies, areas, sectors, stages, news, jobText }: Props) {
+export function Explorer({ companies, areas, sectors, stages, news, jobText, sponsors }: Props) {
   const [view, setView] = useState<"map" | "grid">("map");
   const [q, setQ] = useState("");
   const [type, setType] = useState("");
@@ -176,8 +179,10 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText }: P
       <main className="relative min-h-0 flex-1 overflow-auto bg-neutral-50">
         {view === "map" ? <MapView companies={filtered} /> : <GridView companies={filtered} />}
         {view === "map" ? <NewsPanel items={news} /> : null}
+        {view === "map" ? <SponsorStrip config={sponsors} /> : null}
 
-        <div className="pointer-events-none absolute bottom-3 left-3 z-[500] flex items-center gap-2">
+        <div className="pointer-events-none absolute bottom-3 left-3 z-[600] flex flex-wrap items-center gap-2">
+          <Byline />
           <span className="pointer-events-auto rounded-full bg-white px-3 py-1.5 text-xs font-medium text-neutral-700 shadow ring-1 ring-black/5">
             {filtered.length} {filtered.length === 1 ? "company" : "companies"}
           </span>
