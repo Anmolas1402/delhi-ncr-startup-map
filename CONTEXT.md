@@ -311,12 +311,18 @@ digits); tier noise (BCG X, BairesDev); `/submit` logs to console.
 ## What's left
 
 **Blocked on you**
-- `SMTP_USER` and `SMTP_PASS` in GitHub Actions — a dedicated Gmail account and
-  a Google *app password*. Everything else in the digest is done and tested.
+- Nothing. The digest is live: it sends from `delhincrstartups@gmail.com` over
+  SMTP, and the first real one went out 4 Sep.
 
 **Next up**
+- Get the first subscribers who are not you. The machine works and has an
+  audience of one.
 - Free MapTiler key → clean grey basemap (CARTO watermarks keyless tiles)
 - ₹300 of Maps geocoding to convert approximate pins to verified
+- Stale copy: the GitHub repo description still says "1,279 companies, 1,900+
+  live roles" and the site's meta description says "260+ startups". Both are
+  hand-written and neither is generated from the data, so both go stale on
+  every refresh.
 
 ---
 
