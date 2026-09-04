@@ -57,6 +57,12 @@ const INDUSTRIES = (arg("industries", "") || "").split(",").filter(Boolean).map(
  * "talent acquisition" or "recruiter" — those are the headlines this is trying
  * to avoid.
  */
+/** The actor rejects more than 20 names in authorsCompanies, so the mapped
+ *  pass runs in batches and the budget is divided between them. */
+const COMPANIES_PER_RUN = 20;
+
+const NCR_QUERIES = ["hiring Gurgaon", "hiring Noida", "hiring Delhi NCR"];
+
 const IN_HOUSE_KEYWORDS = "founder, co-founder, ceo, cto, hiring manager, people ops, head of people";
 
 const TOKEN = (process.env.APIFY_TOKEN ?? "").trim().replace(/^["']|["']$/g, "");
@@ -104,23 +110,6 @@ if (DRY) {
 }
 
 const ACTOR = "harvestapi~linkedin-post-search";
-const input = {
-  searchQueries: MODE === "discover" ? ["hiring Gurgaon", "hiring Noida", "hiring Delhi"] : ["hiring"],
-  ...(MODE === "discover"
-    ? {
-        authorKeywords: IN_HOUSE_KEYWORDS,
-        ...(INDUSTRIES.length ? { authorsIndustryId: INDUSTRIES } : {}),
-      }
-    : { authorsCompanies: names }),
-  postedLimit: SINCE,
-  sortBy: "date",
-  maxPosts: Math.floor(BUDGET / 0.002),
-  // 82% of posts in the sample carried an email, phone or link in the body.
-  // Comments cost the same $0.002 each and would more than double the bill to
-  // recover the rest.
-  scrapeComments: false,
-  scrapeReactions: false,
-};
 
 const api = (path, init) =>
   fetch(`https://api.apify.com/v2/${path}`, {
@@ -128,35 +117,98 @@ const api = (path, init) =>
     headers: { Authorization: `Bearer ${TOKEN}`, "Content-Type": "application/json", ...init?.headers },
   });
 
-const start = await api(`acts/${ACTOR}/runs?maxTotalChargeUsd=${BUDGET}`, {
-  method: "POST",
-  body: JSON.stringify(input),
-});
-if (!start.ok) {
-  console.error(`failed to start run: HTTP ${start.status} ${await start.text()}`);
-  if (start.status === 401) console.error("Run `node scripts/check-apify.mjs` for a full diagnosis.");
-  process.exit(1);
-}
-const { data: run } = await start.json();
-console.log(`run ${run.id} started, spend cap $${BUDGET.toFixed(2)}`);
-
-let info = run;
-const deadline = Date.now() + 20 * 60_000;
-while (!["SUCCEEDED", "FAILED", "ABORTED", "TIMED-OUT"].includes(info.status)) {
-  if (Date.now() > deadline) {
-    console.error("run exceeded 20 minutes; giving up on the wait");
-    break;
+/** One actor run, start to dataset. Returns the items it produced. */
+async function runOnce(input, budget, label) {
+  const start = await api(`acts/${ACTOR}/runs?maxTotalChargeUsd=${budget}`, {
+    method: "POST",
+    body: JSON.stringify(input),
+  });
+  if (!start.ok) {
+    console.error(`${label}: failed to start — HTTP ${start.status} ${await start.text()}`);
+    if (start.status === 401) console.error("Run `node scripts/check-apify.mjs` for a full diagnosis.");
+    return { items: [], spent: 0 };
   }
-  await new Promise((r) => setTimeout(r, 15_000));
-  const res = await api(`actor-runs/${run.id}`);
-  if (!res.ok) continue;
-  ({ data: info } = await res.json());
-  console.log(`  ${info.status}`);
+  const { data: run } = await start.json();
+
+  let info = run;
+  const deadline = Date.now() + 12 * 60_000;
+  while (!["SUCCEEDED", "FAILED", "ABORTED", "TIMED-OUT"].includes(info.status)) {
+    if (Date.now() > deadline) {
+      console.error(`${label}: still running after 12 minutes; moving on`);
+      break;
+    }
+    await new Promise((r) => setTimeout(r, 10_000));
+    const res = await api(`actor-runs/${run.id}`);
+    if (!res.ok) continue;
+    ({ data: info } = await res.json());
+  }
+
+  if (!info.defaultDatasetId) return { items: [], spent: info.usageTotalUsd ?? 0 };
+  const res = await api(`datasets/${info.defaultDatasetId}/items?clean=true&format=json`);
+  const items = res.ok ? await res.json() : [];
+  const spent = info.usageTotalUsd ?? 0;
+  console.log(`  ${label}: ${items.length} posts, $${spent.toFixed(4)}`);
+  return { items, spent };
 }
 
-const res = await api(`datasets/${info.defaultDatasetId}/items?clean=true&format=json`);
-const items = await res.json();
-console.log(`\nfetched ${items.length} posts`);
+const batches =
+  MODE === "discover"
+    ? [null]
+    : Array.from({ length: Math.ceil(names.length / COMPANIES_PER_RUN) }, (_, i) =>
+        names.slice(i * COMPANIES_PER_RUN, (i + 1) * COMPANIES_PER_RUN),
+      );
+
+const perRun = BUDGET / batches.length;
+console.log(`${batches.length} run(s), $${perRun.toFixed(3)} each\n`);
+
+const items = [];
+let spent = 0;
+for (const [i, batch] of batches.entries()) {
+  const input = {
+    // Measured: with a bare "hiring" query, 25 of 50 returned posts were
+    // rejected as not-NCR. authorsCompanies filters on where the *author*
+    // works, not where the role is, so an NCR company's Bangalore opening
+    // comes back and is paid for. The city goes in the query for both modes.
+    searchQueries: NCR_QUERIES,
+    ...(MODE === "discover"
+      ? {
+          authorKeywords: IN_HOUSE_KEYWORDS,
+          ...(INDUSTRIES.length ? { authorsIndustryId: INDUSTRIES } : {}),
+        }
+      : { authorsCompanies: batch }),
+    postedLimit: SINCE,
+    sortBy: "date",
+    maxPosts: Math.max(1, Math.floor(perRun / 0.002)),
+    // 82% of posts in the sample carried an email, phone or link in the body.
+    // Comments cost the same $0.002 each to recover the rest.
+    scrapeComments: false,
+    scrapeReactions: false,
+  };
+  const label = MODE === "discover" ? "discovery" : `batch ${i + 1}/${batches.length}`;
+  const out = await runOnce(input, perRun, label);
+  items.push(...out.items);
+  spent += out.spent;
+}
+
+console.log(`\nfetched ${items.length} posts, spent $${spent.toFixed(4)}`);
+
+/**
+ * The actor's post item has no company field — only the author's name and
+ * headline. Asking for one means `profileScraperMode: "main"`, billed as a
+ * second $0.002 event per post, which doubles the cost of the whole pass.
+ *
+ * Headlines carry it often enough to be worth reading for free: "HR Specialist
+ * at Tensech", "CEO & Co-Founder at HYRE". Measured on 120 posts, this
+ * recovers 33% of them. The rest stay blank, which means they cannot match a
+ * mapped company and cannot become a candidate — a real ceiling on this pass
+ * until someone decides the doubled cost is worth it.
+ */
+function companyFromHeadline(headline = "") {
+  const m =
+    headline.match(/\bat\s+([A-Z][\w&.'-]*(?:\s+[A-Z][\w&.'-]*){0,3})/) ??
+    headline.match(/@\s*([A-Z][\w&.'-]*(?:\s+[A-Z][\w&.'-]*){0,3})/);
+  return m ? m[1].trim().replace(/\s+(Pvt|Ltd|Inc)\.?$/i, "") : "";
+}
 
 /* ---------- screen ---------- */
 const reasons = {};
@@ -171,7 +223,7 @@ for (const p of items) {
   }
   kept.push({
     ...verdict.parsed,
-    company: p["author.company"] ?? p.author?.company ?? "",
+    company: companyFromHeadline(author),
     author: p["author.name"] ?? p.author?.name ?? "",
     postUrl: p.linkedinUrl ?? p.url,
     postedAt: p["postedAt.timestamp"]
@@ -225,4 +277,4 @@ for (const k of kept) {
 }
 writeFileSync(candPath, JSON.stringify([...cand.values()].sort((a, b) => b.seen - a.seen), null, 2) + "\n");
 console.log(`unmapped employers: ${cand.size} known (${newNames} first seen this run) -> ${candPath.replace(root + "/", "")}`);
-console.log(`spent: $${(info.stats?.computeUnits ? "" : "") || ""}${(info.usageTotalUsd ?? 0).toFixed(4)}`);
+console.log(`spent: $${spent.toFixed(4)}`);

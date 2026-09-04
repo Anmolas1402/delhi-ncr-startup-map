@@ -287,6 +287,36 @@ their own LinkedIn industry), but the two lookups of HarvestAPI's code list
 disagreed on what ID 11 is, so it stays an unset `--industries` flag. Verify
 against the CSV before trusting any ID.
 
+#### What the first real run actually showed (40 companies, $0.096)
+
+The prediction above — that filtering by company moves the filter ahead of the
+invoice and makes this ~17× cheaper — **did not survive contact with the data**:
+
+```
+50 posts fetched, $0.096
+kept 6:  25 not-ncr · 15 agency · 2 bulk-hiring · 2 no-apply-route
+4 of the 6 had a parseable title
+```
+
+Three things were wrong:
+
+1. **not-NCR was the dominant loss, not agency.** `authorsCompanies` filters on
+   where the *author works*, not where the role is, so an NCR company's
+   Bangalore opening comes back and is billed. Fixed by putting the city in the
+   query — untested, and the next run should be measured against these numbers.
+2. **The company filter is not structural.** The actor matches "employees *or
+   ex-employees*", so 15 agency posts still arrived. A recruiter who once
+   worked at a mapped company still matches it.
+3. **The post item carries no company at all** — only author name and headline.
+   Getting one properly means `profileScraperMode: "main"`, a second $0.002
+   event per post, doubling the cost. Headlines yield it for free 33% of the
+   time; the rest cannot be matched to a mapped company or become a candidate.
+
+Measured cost per *usable* role: **$0.024** — roughly what the broad keyword
+search it was meant to replace would cost. Do not widen the company list on the
+strength of the argument alone; re-run 40 companies with the city query first
+and compare against the block above.
+
 **Doesn't**
 
 - **Startup India / DPIIT** — `api.startupindiahub.org.in` unreachable from
