@@ -211,7 +211,8 @@ daily limit: a half-sent digest is worse than a late one.
 
 ## Costs
 
-Apify free tier is $5/month. Only the LinkedIn step spends anything.
+Apify free tier is $10/month (it was $5 when this was first written).
+Only the LinkedIn step spends anything.
 
 Measured 4 Sep: a 24-hour NCR sweep returned **693 jobs for $0.49**, with 1,338
 of 2,158 requests failing to LinkedIn throttling — so 693 is a floor.
