@@ -5,6 +5,7 @@ import Link from "next/link";
 import { Fragment, useEffect, useMemo, useState } from "react";
 
 import { CardGrid } from "./CardGrid";
+import { AddYoursCard } from "./AddYoursCard";
 import { MultiSelect } from "./MultiSelect";
 import { JobCard } from "./JobCard";
 import type { BoardJob } from "@/lib/data";
@@ -484,10 +485,10 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
           </Link>
           <Link
             href="/submit"
-            title="List your startup or a job — free"
-            className="h-9 rounded-lg bg-orange-500 px-3.5 text-sm font-medium leading-9 text-white transition hover:bg-orange-600"
+            title="Add your startup or a job — free"
+            className="h-9 rounded-lg border border-neutral-200 bg-white px-3.5 text-sm font-medium leading-9 text-neutral-700 transition hover:bg-neutral-50"
           >
-            List yours
+            Add yours
           </Link>
         </div>
       </header>
@@ -544,8 +545,9 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
 
             {/* Narrow screens have no column to put the slots in, so they get a
                 strip here — still above the fold, still covering nothing. */}
-            <div className="mt-4 lg:hidden">
+            <div className="mt-4 space-y-3 lg:hidden">
               <SponsorStrip config={sponsors} variant="inline" />
+              <AddYoursCard />
             </div>
 
             <div className="mt-6 flex flex-wrap items-center justify-between gap-2 border-t border-neutral-200 pt-5">
@@ -597,7 +599,10 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
               </div>
 
               <aside className="hidden w-[260px] shrink-0 lg:block">
-                <SponsorStrip config={sponsors} variant="sidebar" />
+                <div className="sticky top-4 space-y-3">
+                  <SponsorStrip config={sponsors} variant="sidebar" />
+                  <AddYoursCard />
+                </div>
               </aside>
             </div>
           </div>
