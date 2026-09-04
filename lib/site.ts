@@ -34,26 +34,30 @@ export const SITE = {
 
   /**
    * Support tiers, priced against what the site actually costs to run rather
-   * than picked to look nice. The jokes are on top of real numbers, not
-   * instead of them: the LinkedIn pull is metered per job at $0.0007, ~400
-   * roles is a measured day's delta, and the pins really are approximate —
-   * they render hollow on the map for exactly that reason.
+   * than picked to look nice.
+   *
+   * The notes are the thank-you, because there is nowhere else to put one: UPI
+   * takes people out to their bank app and never sends them back, so the page
+   * never learns that anyone paid. The gratitude has to be spent before the
+   * money arrives. Underneath the jokes the numbers are still real — a day's
+   * pull is a measured ~400 roles, and the pins really are guesses, which is
+   * why they render hollow on the map.
    */
   coffee: [
     {
       amount: 49,
       label: "One cold coffee",
-      note: "One day of scraping. Four hundred-odd roles land at 7:30am whether anyone is reading or not.",
+      note: "Thank you, genuinely. That is one whole day of the scraper doing my job for me.",
     },
     {
       amount: 99,
       label: "The one with ice cream",
-      note: "Un-guesses about a hundred map pins. A fair few are currently lying to you about where the office is.",
+      note: "Now you are spoiling me. A hundred map pins stop guessing where the office is.",
     },
     {
       amount: 249,
       label: "A round for the team",
-      note: "A month of scraping, including the day it falls over and has to be run twice.",
+      note: "This is far too much and I am absolutely keeping it. A month of scraping, breakdowns included.",
     },
   ],
 } as const;
