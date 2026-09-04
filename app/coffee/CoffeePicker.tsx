@@ -53,7 +53,7 @@ export function CoffeePicker({
       pn: payeeName,
       am: String(amount),
       cu: "INR",
-      tn: "Chai - NCR Startup Map",
+      tn: "Cold coffee - NCR Startup Map",
     })}`;
 
   const customQr = qr && qr.amount === parsed ? qr.svg : "";

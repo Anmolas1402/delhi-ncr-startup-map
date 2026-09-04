@@ -482,9 +482,9 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
             title="This board costs about ₹25 a day to run"
             className="flex h-9 items-center gap-1.5 rounded-lg border border-amber-200 bg-amber-50 px-3 text-sm font-medium text-amber-800 transition hover:border-amber-300 hover:bg-amber-100"
           >
-            <span aria-hidden>☕</span>
-            <span className="hidden sm:inline">Buy me a chai</span>
-            <span className="sr-only sm:hidden">Buy me a chai</span>
+            <span aria-hidden>🥤</span>
+            <span className="hidden sm:inline">Buy me a cold coffee</span>
+            <span className="sr-only sm:hidden">Buy me a cold coffee</span>
           </Link>
         </div>
       </header>

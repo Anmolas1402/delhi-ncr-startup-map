@@ -6,7 +6,7 @@ import { stats } from "@/lib/data";
 import { CoffeePicker, type CoffeeOption } from "./CoffeePicker";
 
 export const metadata: Metadata = {
-  title: "Buy me a chai",
+  title: "Buy me a cold coffee",
   description:
     "The Delhi NCR Startup Map is free and always will be. If it helped you find something, you can chip in for what it costs to run.",
   alternates: { canonical: "/coffee" },
@@ -16,8 +16,8 @@ export default async function CoffeePage() {
   const options: CoffeeOption[] = await Promise.all(
     SITE.coffee.map(async (c) => ({
       ...c,
-      deepLink: upiLink(c.amount, "Chai - NCR Startup Map"),
-      qrSvg: await QRCode.toString(upiLink(c.amount, "Chai - NCR Startup Map"), {
+      deepLink: upiLink(c.amount, "Cold coffee - NCR Startup Map"),
+      qrSvg: await QRCode.toString(upiLink(c.amount, "Cold coffee - NCR Startup Map"), {
         type: "svg",
         margin: 1,
         width: 220,
@@ -33,7 +33,7 @@ export default async function CoffeePage() {
       </Link>
 
       <h1 className="mt-6 flex items-center gap-2 text-2xl font-bold tracking-tight">
-        <span aria-hidden>☕</span> Buy me a chai
+        <span aria-hidden>🥤</span> Buy me a cold coffee
       </h1>
       <p className="mt-2 leading-relaxed text-neutral-600">
         The map is free, the jobs board is free, and the daily digest is free. None of that is

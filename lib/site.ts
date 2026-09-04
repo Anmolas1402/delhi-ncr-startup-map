@@ -39,9 +39,9 @@ export const SITE = {
    * price for the pins still marked approximate.
    */
   coffee: [
-    { amount: 49, label: "Two chais", note: "Covers one daily LinkedIn pull — about 400 fresh roles." },
-    { amount: 99, label: "A round for four", note: "Turns roughly 100 guessed map pins into verified street addresses." },
-    { amount: 249, label: "Chai for the week", note: "Four weeks of the paid pull, with room for a re-sweep when one fails." },
+    { amount: 49, label: "One cold coffee", note: "Covers one daily LinkedIn pull — about 400 fresh roles." },
+    { amount: 99, label: "A proper one", note: "Turns roughly 100 guessed map pins into verified street addresses." },
+    { amount: 249, label: "A round for the team", note: "Four weeks of the paid pull, with room for a re-sweep when one fails." },
   ],
 } as const;
 
