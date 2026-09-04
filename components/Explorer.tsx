@@ -181,8 +181,9 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, spo
         {view === "map" ? <NewsPanel items={news} /> : null}
         {view === "map" ? <SponsorStrip config={sponsors} /> : null}
 
-        <div className="pointer-events-none absolute bottom-3 left-3 z-[600] flex flex-wrap items-center gap-2">
+        <div className="pointer-events-none absolute bottom-3 left-3 z-[600] flex flex-col items-start gap-2">
           <Byline />
+          <div className="flex items-center gap-2">
           <span className="pointer-events-auto rounded-full bg-white px-3 py-1.5 text-xs font-medium text-neutral-700 shadow ring-1 ring-black/5">
             {filtered.length} {filtered.length === 1 ? "company" : "companies"}
           </span>
@@ -207,6 +208,7 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, spo
               Clear filters
             </button>
           ) : null}
+          </div>
         </div>
       </main>
     </div>
