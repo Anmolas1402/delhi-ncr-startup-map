@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { allJobs } from "@/lib/data";
 import { JobsBoard } from "./JobsBoard";
+import { SubscribeCard } from "@/components/SubscribeCard";
 
 export const metadata: Metadata = {
   title: "Jobs in Delhi NCR",
@@ -10,5 +11,10 @@ export const metadata: Metadata = {
 };
 
 export default function JobsPage() {
-  return <JobsBoard jobs={allJobs} />;
+  return (
+    <>
+      <JobsBoard jobs={allJobs} />
+      <SubscribeCard enabled={!!process.env.SUBSCRIBERS_URL} />
+    </>
+  );
 }

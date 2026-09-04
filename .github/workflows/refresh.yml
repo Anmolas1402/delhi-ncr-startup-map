@@ -11,7 +11,10 @@ name: Refresh data
 
 on:
   schedule:
-    - cron: "30 2 * * *" # 08:00 IST — fresh before anyone looks
+    # 07:30 IST. The refresh takes 15-20 minutes, so the digest that runs at
+    # the end of it lands in inboxes around 8am, which is the time that was
+    # promised on the signup form.
+    - cron: "0 2 * * *"
   workflow_dispatch:
     inputs:
       days:
@@ -38,6 +41,11 @@ jobs:
       APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
       ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
       ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
+      SUBSCRIBERS_URL: ${{ secrets.SUBSCRIBERS_URL }}
+      SUBSCRIBERS_TOKEN: ${{ secrets.SUBSCRIBERS_TOKEN }}
+      RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+      DIGEST_FROM: ${{ secrets.DIGEST_FROM }}
+      SITE_URL: ${{ vars.SITE_URL }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -94,11 +102,18 @@ jobs:
           console.log('ok: '+c.length+' companies, '+roles+' roles');
           "
 
+      # 5. The digest, last, and only once the board has been checked — an
+      #    empty or collapsed dataset must never reach anyone's inbox. Silent
+      #    until the subscriber sheet and Resend are both configured.
+      - name: Send daily digest
+        if: env.SUBSCRIBERS_URL != '' && env.RESEND_API_KEY != ''
+        run: npx tsx scripts/send-digest.mjs || echo "DIGEST_FAILED=1" >> "$GITHUB_ENV"
+
       - name: Report source failures
         if: always()
         run: |
           failed=""
-          for s in VALIDATE INTERNSHALA ADZUNA CAREERS LINKEDIN; do
+          for s in VALIDATE INTERNSHALA ADZUNA CAREERS LINKEDIN DIGEST; do
             var="${s}_FAILED"
             [ -n "${!var:-}" ] && failed="$failed $s"
           done

@@ -35,7 +35,7 @@ const ENGAGEMENT_FARMING =
   /type your .{0,12}in the comment|comment .{0,15}(and|to) (get|receive|i.?ll)|links? will be sent|dm .{0,10}for (the )?link|tag your friends|like (this|the) post ?(&|and)|repost (this|for)/i;
 
 /** Staffing and consultancy shops posting on behalf of unnamed clients. */
-const AGENCY =
+export const AGENCY =
   /\b(recruitment|staffing|manpower|placement|consultancy|consultants|hr solutions|hiring solutions|talent solutions)\b|recruitbyte|hiringwings|outpace consulting|socialrecruit|naukripay/i;
 
 /**
@@ -47,11 +47,11 @@ const AGENCY_AUTHOR =
   /\b(technical recruiter|recruitment (consultant|specialist)|talent acquisition (specialist|consultant|partner)|hr recruiter|freelance recruiter|staffing|headhunter|placement)\b/i;
 
 /** Household and personal-staff roles — not company hiring. */
-const DOMESTIC =
+export const DOMESTIC =
   /\b(lifestyle manager|residence manager|household (manager|staff)|domestic help|nanny|caretaker|driver cum|personal attendant|elderly)/i;
 
 /** High-volume non-startup hiring that would swamp the board. */
-const BULK =
+export const BULK =
   /\b(bpo|voice process|blended (support|process)|tele.?call|field sales executive|delivery boy|security guard|housekeeping|fabrication|welder|fitter|machine operator|production operator|real estate sales|loan sales|insurance agent|walk.?in interview)/i;
 
 const HIRING = /\b(hiring|we.?re hiring|job opening|open (role|position)|now hiring|urgent(ly)? (hiring|required)|looking for a)\b/i;

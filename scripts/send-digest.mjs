@@ -1,0 +1,290 @@
+/**
+ * Sends the 8am digest: yesterday's new NCR roles, filtered to each
+ * subscriber's chosen functions.
+ *
+ *   npx tsx scripts/send-digest.mjs --dry-run     # render, print, send nothing
+ *   npx tsx scripts/send-digest.mjs --to=me@x.com --interests=Engineering
+ *   npx tsx scripts/send-digest.mjs               # the real thing
+ *
+ * Needs SUBSCRIBERS_URL, SUBSCRIBERS_TOKEN, RESEND_API_KEY and DIGEST_FROM.
+ * Runs under tsx rather than plain node so it can share lib/subscribe.ts with
+ * the site — the interest list and the matching rule must not drift.
+ *
+ * ── The window ─────────────────────────────────────────────────────────────
+ * Postings carry a date, not a timestamp, so "the last 24 hours" has to be
+ * expressed in whole days. The default window is exactly *yesterday*: every
+ * role is sent once, on the morning after it appeared, with no gaps and no
+ * repeats between consecutive runs. Widening it with --days would re-send
+ * anything already covered, so that flag is for filling a gap after a failed
+ * run, not for everyday use.
+ */
+import { readFileSync } from "node:fs";
+import { join, dirname } from "node:path";
+import { fileURLToPath } from "node:url";
+import { matchesInterests } from "../lib/subscribe.ts";
+import { AGENCY, BULK, DOMESTIC } from "../lib/hrpost.ts";
+
+const root = join(dirname(fileURLToPath(import.meta.url)), "..");
+const read = (f) => JSON.parse(readFileSync(join(root, "data", f), "utf8"));
+
+const arg = (k, d) => (process.argv.find((a) => a.startsWith(`--${k}=`)) || "").split("=")[1] ?? d;
+const has = (k) => process.argv.includes(`--${k}`);
+
+const DRY = has("dry-run");
+const ONLY = arg("to", "");
+const DAYS = Math.max(1, Number(arg("days", 1)));
+const MAX_ROLES = Number(arg("max", 20));
+const SITE_URL = process.env.SITE_URL || "https://delhi-ncr-startup-map.vercel.app";
+
+/* ---------- the window ---------- */
+const day = (offset) => {
+  const d = new Date();
+  d.setUTCDate(d.getUTCDate() - offset);
+  return d.toISOString().slice(0, 10);
+};
+const from = day(DAYS);
+const to = day(1);
+const label = from === to ? from : `${from} to ${to}`;
+
+/* ---------- the roles ---------- */
+const companies = read("companies.json");
+const funded = new Set(Object.keys(read("funding.json")));
+const bySlug = new Map(companies.map((c) => [c.slug, c]));
+
+/**
+ * The board is not the digest.
+ *
+ * A first draft sent whatever was newest, and the top of the email was Office
+ * Boy, Delivery Boy, Picker & Packer and car Driver — twelve roles from one
+ * staffing agency. That is a defensible jobs *board*, since someone searching
+ * "delivery" wants them; it is an indefensible *digest* from something called a
+ * startup map, and it is the kind of first email that earns an unsubscribe.
+ *
+ * So the digest is curated where the board is inclusive:
+ *
+ *   - Mapped companies only. Standalone listings are mostly micro-agencies —
+ *     that is precisely why they were kept off the map in the first place.
+ *   - The agency, bulk-hiring and domestic-staffing patterns already written
+ *     for LinkedIn HR posts, applied to the employer name and the job title.
+ *   - Funded and address-verified companies rank above the rest, because the
+ *     tier rules cannot tell a product startup from a digital-marketing shop.
+ *   - At most two roles per company, so one employer with fourteen openings
+ *     cannot become the whole email.
+ */
+const MAX_PER_COMPANY = 2;
+
+const board = Object.entries(read("jobs.json")).flatMap(([slug, list]) =>
+  list.map((j) => ({ ...j, company: bySlug.get(slug)?.name ?? slug, companySlug: slug })),
+);
+const standalone = read("open-jobs.json");
+
+const inWindow = (j) => j.postedAt && j.postedAt >= from && j.postedAt <= to;
+const isNoise = (j) =>
+  AGENCY.test(j.company ?? "") || BULK.test(j.title ?? "") || DOMESTIC.test(j.title ?? "");
+
+/** Lower sorts first. */
+function rank(j) {
+  const c = bySlug.get(j.companySlug);
+  if (!c) return 4;
+  if (c.tier === "company") return 3;
+  if (funded.has(j.companySlug)) return 0;
+  if (!c.approx) return 1;
+  return 2;
+}
+
+const pool = (has("include-standalone") ? [...board, ...standalone] : board)
+  .filter(inWindow)
+  .filter((j) => !isNoise(j))
+  .sort(
+    (a, b) =>
+      rank(a) - rank(b) ||
+      (b.salary ? 1 : 0) - (a.salary ? 1 : 0) ||
+      (b.postedAt ?? "").localeCompare(a.postedAt ?? ""),
+  );
+
+const perCompany = new Map();
+const fresh = pool.filter((j) => {
+  const key = j.companySlug ?? j.company;
+  const n = perCompany.get(key) ?? 0;
+  if (n >= MAX_PER_COMPANY) return false;
+  perCompany.set(key, n + 1);
+  return true;
+});
+
+const dropped = pool.length - fresh.length;
+console.log(
+  `window ${label} — ${fresh.length} roles selected ` +
+    `(from ${board.length + standalone.length} on the board; ` +
+    `${dropped} trimmed by the ${MAX_PER_COMPANY}-per-company cap)`,
+);
+if (!fresh.length) {
+  console.log("nothing new; no digest today");
+  process.exit(0);
+}
+
+/* ---------- the subscribers ---------- */
+const SUB_URL = process.env.SUBSCRIBERS_URL;
+const SUB_TOKEN = process.env.SUBSCRIBERS_TOKEN;
+let subscribers = [];
+
+if (ONLY) {
+  const interests = arg("interests", "").split(",").map((x) => x.trim()).filter(Boolean);
+  subscribers = [{ id: "test", name: "", email: ONLY, interests }];
+  console.log(`--to given: sending only to ${ONLY}${interests.length ? ` (${interests.join(", ")})` : ""}`);
+} else if (!SUB_URL || !SUB_TOKEN) {
+  console.error("Missing SUBSCRIBERS_URL / SUBSCRIBERS_TOKEN — cannot read the subscriber sheet.");
+  process.exit(1);
+} else {
+  const res = await fetch(`${SUB_URL}?token=${encodeURIComponent(SUB_TOKEN)}`, { redirect: "follow" });
+  const out = await res.json().catch(() => ({}));
+  if (!res.ok || !out.subscribers) {
+    console.error(`subscriber sheet returned HTTP ${res.status}:`, JSON.stringify(out).slice(0, 300));
+    process.exit(1);
+  }
+  subscribers = out.subscribers;
+  console.log(`${subscribers.length} active subscribers`);
+}
+
+/* ---------- rendering ---------- */
+const esc = (s) =>
+  String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+
+function renderHtml(sub, roles, extra) {
+  const total = roles.length + extra;
+  const rows = roles
+    .map(
+      (j) => `
+    <tr><td style="padding:12px 0;border-bottom:1px solid #f0f0ef">
+      <a href="${esc(j.url)}" style="color:#171717;font-size:15px;font-weight:600;text-decoration:none">${esc(j.title)}</a>
+      <div style="margin-top:3px;font-size:13px;color:#525252">${esc(j.company)}</div>
+      <div style="margin-top:4px;font-size:12px;color:#a3a3a3">
+        ${esc(j.location || "Delhi NCR")}${j.level ? " · " + esc(j.level) : ""}${j.fn ? " · " + esc(j.fn) : ""}${
+          j.salary ? ` · <span style="color:#059669;font-weight:600">${esc(j.salary)}</span>` : ""
+        }
+      </div>
+    </td></tr>`,
+    )
+    .join("");
+
+  return `<!doctype html><html><body style="margin:0;background:#f8f8f6;font-family:ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f8f8f6;padding:24px 12px">
+    <tr><td align="center">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;background:#fff;border-radius:12px;padding:28px">
+        <tr><td>
+          <div style="font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#a3a3a3">Delhi NCR Startup Map</div>
+          <h1 style="margin:6px 0 0;font-size:20px;color:#171717">${total} new role${total === 1 ? "" : "s"}${sub.name ? `, ${esc(sub.name)}` : ""}</h1>
+          <p style="margin:6px 0 0;font-size:13px;color:#737373">
+            Posted across Gurugram, Noida and Delhi on ${esc(label)}.${
+              sub.interests?.length ? ` Filtered to ${esc(sub.interests.join(", "))}.` : ""
+            }${extra > 0 ? ` Showing the first ${roles.length}.` : ""}
+          </p>
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top:18px">${rows}</table>
+          ${
+            extra > 0
+              ? `<p style="margin:18px 0 0;font-size:13px"><a href="${SITE_URL}/jobs" style="color:#171717;font-weight:600">See ${extra} more on the board →</a></p>`
+              : `<p style="margin:18px 0 0;font-size:13px"><a href="${SITE_URL}/jobs" style="color:#171717;font-weight:600">Browse the full board →</a></p>`
+          }
+        </td></tr>
+      </table>
+      <p style="max-width:560px;margin:16px auto 0;font-size:11px;line-height:1.6;color:#a3a3a3;text-align:center">
+        You asked for this digest at ${SITE_URL}.<br>
+        <a href="${SITE_URL}/unsubscribe?id=${encodeURIComponent(sub.id)}" style="color:#a3a3a3">Unsubscribe</a>
+      </p>
+    </td></tr>
+  </table>
+</body></html>`;
+}
+
+const renderText = (sub, roles, extra) =>
+  [
+    `${roles.length + extra} new role${roles.length + extra === 1 ? "" : "s"} across Delhi NCR — ${label}`,
+    extra > 0 ? `Showing the first ${roles.length}.` : "",
+    "",
+    ...roles.map((j) => `• ${j.title} — ${j.company}${j.salary ? ` (${j.salary})` : ""}\n  ${j.url}`),
+    "",
+    extra > 0 ? `${extra} more at ${SITE_URL}/jobs` : `Full board: ${SITE_URL}/jobs`,
+    "",
+    `Unsubscribe: ${SITE_URL}/unsubscribe?id=${sub.id}`,
+  ].join("\n");
+
+/* ---------- build one email per subscriber ---------- */
+const FROM = process.env.DIGEST_FROM || "NCR Startup Map <jobs@resend.dev>";
+const emails = [];
+let skipped = 0;
+
+for (const sub of subscribers) {
+  const mine = fresh.filter((j) => matchesInterests(j, sub.interests ?? []));
+  if (!mine.length) {
+    skipped++;
+    continue;
+  }
+  const shown = mine.slice(0, MAX_ROLES);
+  emails.push({
+    id: sub.id,
+    payload: {
+      from: FROM,
+      to: [sub.email],
+      subject: `${mine.length} new NCR role${mine.length === 1 ? "" : "s"} — ${shown[0].company} and more`,
+      html: renderHtml(sub, shown, mine.length - shown.length),
+      text: renderText(sub, shown, mine.length - shown.length),
+      headers: {
+        // Gmail and Outlook surface a native unsubscribe control from these,
+        // which keeps the digest out of spam far better than a footer link.
+        "List-Unsubscribe": `<${SITE_URL}/unsubscribe?id=${sub.id}>`,
+        "List-Unsubscribe-Post": "List-Unsubscribe=One-Click",
+      },
+    },
+  });
+}
+
+console.log(`${emails.length} to send, ${skipped} skipped (nothing matched their interests)`);
+
+if (DRY) {
+  const sample = emails[0];
+  if (sample) {
+    console.log(`\n--- dry run, first email ---\nto: ${sample.payload.to}\nsubject: ${sample.payload.subject}\n`);
+    console.log(sample.payload.text);
+  }
+  console.log("\ndry run: nothing sent");
+  process.exit(0);
+}
+if (!emails.length) process.exit(0);
+
+/* ---------- send ---------- */
+const KEY = process.env.RESEND_API_KEY;
+if (!KEY) {
+  console.error("Missing RESEND_API_KEY. Run with --dry-run to preview without sending.");
+  process.exit(1);
+}
+
+const sent = [];
+for (let i = 0; i < emails.length; i += 100) {
+  const chunk = emails.slice(i, i + 100);
+  const res = await fetch("https://api.resend.com/emails/batch", {
+    method: "POST",
+    headers: { Authorization: `Bearer ${KEY}`, "Content-Type": "application/json" },
+    body: JSON.stringify(chunk.map((e) => e.payload)),
+  });
+  if (!res.ok) {
+    console.error(`batch ${i / 100 + 1} failed: HTTP ${res.status} ${await res.text()}`);
+    // Keep going: one rejected batch should not cost every later subscriber
+    // their digest, and the ones already sent are recorded below.
+    continue;
+  }
+  sent.push(...chunk.map((e) => e.id));
+  console.log(`  sent ${sent.length}/${emails.length}`);
+  if (i + 100 < emails.length) await new Promise((r) => setTimeout(r, 1000));
+}
+
+/* ---------- record it, so a partial send is visible rather than guessed at ---------- */
+if (SUB_URL && SUB_TOKEN && sent.length && !ONLY) {
+  await fetch(SUB_URL, {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    redirect: "follow",
+    body: JSON.stringify({ token: SUB_TOKEN, action: "mark-sent", ids: sent }),
+  }).catch((e) => console.error("could not record the send:", e.message));
+}
+
+console.log(`\ndone: ${sent.length} sent, ${emails.length - sent.length} failed`);
+if (sent.length < emails.length) process.exit(1);

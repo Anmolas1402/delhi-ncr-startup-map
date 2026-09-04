@@ -1,4 +1,5 @@
 import { Explorer } from "@/components/Explorer";
+import { SubscribeCard } from "@/components/SubscribeCard";
 import sponsors from "@/data/sponsors.json";
 import type { SponsorConfig } from "@/components/SponsorStrip";
 import { areas, companies, jobText, news, sectors, stages, stats } from "@/lib/data";
@@ -15,6 +16,7 @@ export default function Home() {
         jobText={jobText}
         sponsors={sponsors as SponsorConfig}
       />
+      <SubscribeCard enabled={!!process.env.SUBSCRIBERS_URL} />
       {/* Crawlable copy + links; the interactive UI above is client-rendered. */}
       <div className="sr-only">
         <h1>Delhi NCR Startup Map</h1>
