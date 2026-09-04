@@ -126,7 +126,7 @@ export function CoffeePicker({
           <span
             className={`mt-0.5 block text-[11px] leading-tight ${custom ? "text-neutral-300" : "text-neutral-500"}`}
           >
-            You decide
+            Go on then
           </span>
         </button>
       </div>

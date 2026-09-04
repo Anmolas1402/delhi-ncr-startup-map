@@ -34,14 +34,27 @@ export const SITE = {
 
   /**
    * Support tiers, priced against what the site actually costs to run rather
-   * than picked to look nice. Every line here is checkable: the LinkedIn pull
-   * is metered per job at $0.0007, and the geocoding figure is Google's list
-   * price for the pins still marked approximate.
+   * than picked to look nice. The jokes are on top of real numbers, not
+   * instead of them: the LinkedIn pull is metered per job at $0.0007, ~400
+   * roles is a measured day's delta, and the pins really are approximate —
+   * they render hollow on the map for exactly that reason.
    */
   coffee: [
-    { amount: 49, label: "One cold coffee", note: "Covers one daily LinkedIn pull — about 400 fresh roles." },
-    { amount: 99, label: "A proper one", note: "Turns roughly 100 guessed map pins into verified street addresses." },
-    { amount: 249, label: "A round for the team", note: "Four weeks of the paid pull, with room for a re-sweep when one fails." },
+    {
+      amount: 49,
+      label: "One cold coffee",
+      note: "One day of scraping. Four hundred-odd roles land at 7:30am whether anyone is reading or not.",
+    },
+    {
+      amount: 99,
+      label: "The one with ice cream",
+      note: "Un-guesses about a hundred map pins. A fair few are currently lying to you about where the office is.",
+    },
+    {
+      amount: 249,
+      label: "A round for the team",
+      note: "A month of scraping, including the day it falls over and has to be run twice.",
+    },
   ],
 } as const;
 
