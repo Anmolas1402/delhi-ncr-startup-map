@@ -44,6 +44,18 @@ export const getFunding = (slug: string): Funding | undefined => funding[slug];
 /** Headlines that mention this company. */
 export const getNews = (slug: string): NewsItem[] => news.filter((n) => n.company === slug);
 
+/**
+ * Searchable text for each company's open roles — titles, functions and
+ * seniority. Without this, searching "intern" can only match company names and
+ * taglines, so it misses every company actually hiring interns.
+ */
+export const jobText: Record<string, string> = Object.fromEntries(
+  Object.entries(jobs).map(([slug, list]) => [
+    slug,
+    list.map((j) => `${j.title} ${j.fn ?? ""} ${j.level ?? ""}`).join(" ").toLowerCase(),
+  ]),
+);
+
 export const companies = raw as Company[];
 
 const bySlug = new Map(companies.map((c) => [c.slug, c]));

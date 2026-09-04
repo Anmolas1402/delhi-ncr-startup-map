@@ -1,5 +1,5 @@
 import { Explorer } from "@/components/Explorer";
-import { areas, companies, news, sectors, stages, stats } from "@/lib/data";
+import { areas, companies, jobText, news, sectors, stages, stats } from "@/lib/data";
 
 export default function Home() {
   return (
@@ -10,6 +10,7 @@ export default function Home() {
         sectors={sectors}
         stages={stages}
         news={news}
+        jobText={jobText}
       />
       {/* Crawlable copy + links; the interactive UI above is client-rendered. */}
       <div className="sr-only">

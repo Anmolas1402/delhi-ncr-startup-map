@@ -15,7 +15,8 @@ function ago(date: string) {
 }
 
 export function NewsPanel({ items }: { items: NewsItem[] }) {
-  const [open, setOpen] = useState(true);
+  // Closed by default — the map is what people came for. News is opt-in.
+  const [open, setOpen] = useState(false);
   const [page, setPage] = useState(0);
   const perPage = 5;
   const pages = Math.ceil(items.length / perPage);
@@ -26,9 +27,11 @@ export function NewsPanel({ items }: { items: NewsItem[] }) {
     return (
       <button
         onClick={() => setOpen(true)}
-        className="absolute right-3 top-3 z-[500] rounded-lg bg-white px-3 py-2 text-xs font-medium text-neutral-700 shadow ring-1 ring-black/5 hover:bg-neutral-50"
+        className="absolute right-3 top-3 z-[500] flex items-center gap-1.5 rounded-lg bg-white px-3 py-2 text-xs font-medium text-neutral-700 shadow ring-1 ring-black/5 transition hover:bg-neutral-50"
       >
+        <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
         Latest news
+        <span className="text-neutral-400">({items.length})</span>
       </button>
     );
   }

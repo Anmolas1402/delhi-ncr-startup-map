@@ -24,6 +24,8 @@ type Props = {
   sectors: string[];
   stages: string[];
   news: NewsItem[];
+  /** slug -> lowercased text of that company's open roles, for search. */
+  jobText: Record<string, string>;
 };
 
 function Select({
@@ -56,7 +58,7 @@ function Select({
   );
 }
 
-export function Explorer({ companies, areas, sectors, stages, news }: Props) {
+export function Explorer({ companies, areas, sectors, stages, news, jobText }: Props) {
   const [view, setView] = useState<"map" | "grid">("map");
   const [q, setQ] = useState("");
   const [type, setType] = useState("");
@@ -68,6 +70,15 @@ export function Explorer({ companies, areas, sectors, stages, news }: Props) {
 
   const filtered = useMemo(() => {
     const needle = q.trim().toLowerCase();
+    /**
+     * Two strictnesses. Names, sectors and job titles allow a prefix match, so
+     * "engineer" finds "Engineering". Free prose (taglines, tags) requires a
+     * whole word, otherwise "intern" matches "international" and every global
+     * company floods a search for internships.
+     */
+    const esc = needle.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    const prefix = needle ? new RegExp(`\\b${esc}`, "i") : null;
+    const exact = needle ? new RegExp(`\\b${esc}\\b`, "i") : null;
     return companies.filter((c) => {
       if (!showAll && c.tier === "company") return false;
       if (hiringOnly && !c.hiring) return false;
@@ -75,16 +86,17 @@ export function Explorer({ companies, areas, sectors, stages, news }: Props) {
       if (area && c.area !== area) return false;
       if (stage && c.stage !== stage) return false;
       if (sector && c.sector !== sector) return false;
-      if (!needle) return true;
+      if (!prefix || !exact) return true;
       return (
-        c.name.toLowerCase().includes(needle) ||
-        c.tagline.toLowerCase().includes(needle) ||
-        c.sector.toLowerCase().includes(needle) ||
-        c.area.toLowerCase().includes(needle) ||
-        c.tags.some((t) => t.toLowerCase().includes(needle))
+        prefix.test(c.name) ||
+        prefix.test(c.sector) ||
+        prefix.test(c.area) ||
+        prefix.test(jobText[c.slug] ?? "") ||
+        exact.test(c.tagline) ||
+        c.tags.some((t) => exact.test(t))
       );
     });
-  }, [companies, q, type, area, stage, sector, hiringOnly, showAll]);
+  }, [companies, q, type, area, stage, sector, hiringOnly, showAll, jobText]);
 
   const anyFilter = q || type || area || stage || sector || hiringOnly || showAll;
   const otherCount = companies.filter((c) => c.tier === "company").length;
