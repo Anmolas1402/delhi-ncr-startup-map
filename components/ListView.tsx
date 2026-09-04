@@ -21,7 +21,7 @@ export function ListView({ companies }: { companies: Company[] }) {
   }
 
   return (
-    <div className="mx-auto max-w-6xl px-3 pb-10">
+    <div>
       <ul className="divide-y divide-neutral-100 overflow-hidden rounded-xl border border-neutral-200 bg-white">
         {companies.map((c) => (
           <li key={c.slug}>

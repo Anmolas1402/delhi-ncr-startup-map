@@ -51,6 +51,17 @@ const funding = fundingIndex as Record<string, Funding>;
 /** Most recent funding round we saw in the news for this company, if any. */
 export const getFunding = (slug: string): Funding | undefined => funding[slug];
 
+/**
+ * slug -> latest round amount, e.g. "$70 Mn". Passed to the cards on the home
+ * page: 157 short strings, which is far cheaper than shipping the whole
+ * funding index just to print one line per company.
+ */
+export const fundingAmounts: Record<string, string> = Object.fromEntries(
+  Object.entries(funding)
+    .filter(([, f]) => f.amount)
+    .map(([slug, f]) => [slug, f.amount as string]),
+);
+
 /** Headlines that mention this company. */
 export const getNews = (slug: string): NewsItem[] => news.filter((n) => n.company === slug);
 
