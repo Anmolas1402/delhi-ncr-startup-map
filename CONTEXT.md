@@ -27,16 +27,15 @@ hiring today.
 
 | | |
 |---|---|
-| Companies | **1,279** (678 startup tier, 601 other, 13 VCs) |
-| Roles on company pages | **1,963** |
-| Standalone roles (employer not on the map) | 1,392 |
-| **Jobs board total** | **3,355** |
-| Roles with salary/stipend | 210 |
+| Companies | **1,414** (739 startup tier, 675 other) |
+| Roles on company pages | **2,206** |
+| Standalone roles (employer not on the map) | 1,919 |
+| **Jobs board total** | **4,125** |
 | Companies with a careers-page link | 889 |
-| Funding rounds | 344 across 155 companies |
-| Verified map pins | 268 · approximate 1,011 |
+| Funding rounds | 346 across 157 companies |
+| Verified map pins | 268 · approximate 1,146 |
 
-Roles by source: LinkedIn 1,681 · Adzuna 1,221 · Internshala 355 · career pages 98.
+Roles by source, company pages: LinkedIn 1,896 · Adzuna 164 · career pages 98 · Internshala 48.
 
 ---
 
@@ -45,8 +44,8 @@ Roles by source: LinkedIn 1,681 · Adzuna 1,221 · Internshala 355 · career pag
 | Route | What |
 |---|---|
 | `/` | Map + grid, filters, news panel, sponsor strip, byline |
-| `/jobs` | Jobs board — field/level/age/salary chips, 3,355 roles |
-| `/company/[slug]` | 1,279 static pages: roles, funding history, news, address |
+| `/jobs` | Jobs board — field/level/age/salary chips, 4,125 roles |
+| `/company/[slug]` | 1,414 static pages: roles, funding history, news, address |
 | `/advertise` | UPI payment + ad submission form |
 | `/submit` | Company submission |
 
@@ -130,33 +129,33 @@ irrelevant. Validate → Internshala → Adzuna → career pages → LinkedIn �
 The sanity check fails the run if companies or roles drop below 500, so a broken
 scrape can't overwrite good data with an empty file.
 
-### ⚠️ Open issue: Apify 401
+### Apify 401 — fixed 4 Sep
 
-The LinkedIn step has failed with `HTTP 401 user-or-token-not-found` on every
-run so far, including after the token was rotated on 4 Sep. Everything else
-succeeds; the site is running on the free sources alone.
+For a week the LinkedIn step returned `HTTP 401 user-or-token-not-found` on
+every run, including after a token rotation. The stored secret was simply not
+valid for any account; a fresh token set with `printf` (not `echo`) fixed it.
+First fully green run: **401 jobs for $0.30**, `all sources ok`.
 
-Ruled out: the actor is live and not deprecated, pricing still $0.0007/result,
-and the request fails in 90ms at `POST acts/.../runs` — i.e. at authentication,
-before any work. So the stored secret is the only suspect.
+What made this take a week is worth keeping: **Apify answers a dead token and a
+good token pasted with a trailing newline identically.** There was nothing in
+the logs to tell the two apart, and each attempt to check cost a fifteen-minute
+round trip, because the LinkedIn step sits thirteen minutes into the refresh.
 
-`scripts/check-apify.mjs` now diagnoses this in five seconds and costs nothing:
-it prints the token's *shape* (length, whether trimming changed it, whether the
-`apify_api_` prefix is there) before it prints Apify's answer, so a mis-paste is
-distinguishable from a dead token. The **Check Apify token** workflow runs it
-against the real secret from the Actions tab — twenty seconds instead of the
-fifteen-minute round trip through the full refresh.
+Both halves are now fixed:
 
-`fetch-linkedin.mjs` also trims the token now. A secret pasted with a trailing
-newline and a genuinely invalid one produce the identical bare 401, which is
-most of why this took so long to pin down.
+- `scripts/check-apify.mjs` prints the token's *shape* — length, whether
+  trimming changed it, whether the `apify_api_` prefix is there — before it
+  prints Apify's answer. It never prints the token, and costs nothing.
+- The **Check Apify token** workflow runs it against the real secret from the
+  Actions tab in about twenty seconds.
+- `fetch-linkedin.mjs` trims the token, so the newline case can no longer
+  happen at all.
 
-**Next step: mint a fresh token at console.apify.com → Settings → API &
-Integrations, store it with `printf %s "apify_api_..." | gh secret set
-APIFY_TOKEN` (note `printf`, not `echo` — no trailing newline), then dispatch
-Check Apify token to confirm before waiting on a refresh run.**
+Always set the secret with `printf`, which appends nothing:
 
----
+```bash
+printf %s "apify_api_..." | gh secret set APIFY_TOKEN
+```
 
 ## Costs
 
@@ -259,7 +258,6 @@ digits); tier noise (BCG X, BairesDev); `/submit` logs to console.
 ## What's left
 
 **Blocked on you**
-- Fix the **Apify 401** — re-set the secret, then dispatch **Check Apify token**
 - `RESEND_API_KEY` in Vercel — without it `/advertise` submissions vanish silently
 - Domain (~₹1,000/yr)
 
