@@ -1,56 +1,37 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { SubmitForm } from "./SubmitForm";
 
 export const metadata: Metadata = {
-  title: "Submit a company",
-  description: "Add a Delhi NCR startup or VC firm to the map, or send a correction.",
+  title: "List your startup or a job",
+  description:
+    "Add a Delhi NCR startup to the map, or put an open role on the jobs board. Free, checked by hand.",
+  alternates: { canonical: "/submit" },
 };
-
-const FIELDS = [
-  { name: "name", label: "Company name", required: true },
-  { name: "website", label: "Website", required: true },
-  { name: "tagline", label: "One-line description", required: true },
-  { name: "address", label: "NCR office address", required: true },
-  { name: "sector", label: "Sector" },
-  { name: "stage", label: "Stage" },
-  { name: "founded", label: "Founded (year)" },
-  { name: "contact", label: "Your email" },
-];
 
 export default function SubmitPage() {
   return (
     <div className="mx-auto max-w-xl px-5 py-10">
-      <Link href="/" className="text-sm text-neutral-500 hover:text-neutral-900">
-        ← Back to the map
+      <Link href="/" className="text-sm text-neutral-500 transition hover:text-neutral-900">
+        ← Back to the board
       </Link>
 
-      <h1 className="mt-6 text-2xl font-bold tracking-tight">Submit a company</h1>
-      <p className="mt-2 text-neutral-600">
-        Building something out of Gurugram, Noida, Delhi, Faridabad or Ghaziabad? Add it here.
-        Corrections to existing entries are welcome too.
+      <h1 className="mt-6 text-2xl font-bold tracking-tight">
+        Want your startup or a job on here?
+      </h1>
+      <p className="mt-2 leading-relaxed text-neutral-600">
+        Free, and it stays free. Everything else on this board is scraped, so this is the one way
+        in for a company the crawlers missed or a role that was never posted publicly.
       </p>
 
-      <form action="/api/submit" method="post" className="mt-8 grid gap-4">
-        {FIELDS.map((f) => (
-          <label key={f.name} className="grid gap-1.5">
-            <span className="text-sm font-medium text-neutral-700">
-              {f.label}
-              {f.required ? <span className="text-orange-500"> *</span> : null}
-            </span>
-            <input
-              name={f.name}
-              required={f.required}
-              className="h-10 rounded-lg border border-neutral-200 px-3 text-sm outline-none focus:ring-2 focus:ring-neutral-900/10"
-            />
-          </label>
-        ))}
-        <button
-          type="submit"
-          className="mt-2 h-10 rounded-lg bg-orange-500 font-medium text-white transition hover:bg-orange-600"
-        >
-          Submit
-        </button>
-      </form>
+      <p className="mt-3 rounded-lg bg-neutral-50 px-3.5 py-2.5 text-sm leading-relaxed text-neutral-600">
+        Every submission is checked by hand before it appears — usually within a day. The whole
+        point of the board is that what&apos;s on it is real, so nothing publishes straight
+        through. If something doesn&apos;t check out I&apos;ll email you rather than quietly drop
+        it.
+      </p>
+
+      <SubmitForm />
     </div>
   );
 }

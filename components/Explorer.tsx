@@ -484,9 +484,10 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
           </Link>
           <Link
             href="/submit"
+            title="List your startup or a job — free"
             className="h-9 rounded-lg bg-orange-500 px-3.5 text-sm font-medium leading-9 text-white transition hover:bg-orange-600"
           >
-            Submit
+            List yours
           </Link>
         </div>
       </header>

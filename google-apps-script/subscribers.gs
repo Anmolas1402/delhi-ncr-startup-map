@@ -40,6 +40,11 @@
 const SHARED_TOKEN = "PUT_A_LONG_RANDOM_STRING_HERE";
 const SHEET_NAME = "subscribers";
 const ADS_SHEET = "ads";
+const SUBS_SHEET = "submissions";
+const SUBS_HEADERS = [
+  "receivedAt", "type", "company", "website", "roleTitle", "oneLiner", "location",
+  "sector", "stage", "founded", "applyUrl", "salary", "contact", "notes", "status",
+];
 const ADS_HEADERS = [
   "receivedAt", "company", "website", "cta", "poc", "email", "phone",
   "slot", "amount", "notes", "bannerUrl", "proofUrl", "status",
@@ -167,6 +172,35 @@ function doPost(e) {
         saveUpload_(body.banner, "banner"),
         saveUpload_(body.proof, "proof"),
         "new",
+      ]);
+      return json_({ ok: true });
+    }
+
+    /**
+     * A startup or a job someone wants listed. Same failure as the ad form had:
+     * these were posted to a webhook that was never configured and then logged
+     * to a server nobody reads, so anyone who filled the form was told "thanks"
+     * and heard nothing again.
+     *
+     * Everything lands as `pending`. Nothing here reaches the site until it is
+     * checked by hand -- an open form on a board whose whole claim is that the
+     * data is real cannot publish straight through.
+     */
+    if (body.action === "submission") {
+      const ss = SpreadsheetApp.getActiveSpreadsheet();
+      let ssh = ss.getSheetByName(SUBS_SHEET);
+      if (!ssh) {
+        ssh = ss.insertSheet(SUBS_SHEET);
+        ssh.appendRow(SUBS_HEADERS);
+        ssh.setFrozenRows(1);
+      }
+      const f = body.fields || {};
+      ssh.appendRow([
+        new Date().toISOString(),
+        f.type || "startup", f.company || "", f.website || "", f.roleTitle || "",
+        f.oneLiner || "", f.location || "", f.sector || "", f.stage || "",
+        f.founded || "", f.applyUrl || "", f.salary || "", f.contact || "",
+        f.notes || "", "pending",
       ]);
       return json_({ ok: true });
     }
