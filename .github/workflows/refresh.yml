@@ -1,5 +1,7 @@
 # Daily data refresh, run on GitHub's servers so it works with the laptop shut.
-# Commits updated data/*.json, which triggers a Vercel redeploy automatically.
+# Commits updated data/*.json, which triggers a Vercel redeploy automatically
+# -- true only since 4 Sep, when the Vercel project was finally connected to this
+# repo. Before that the commits landed and production never moved.
 #
 # Cost: only the LinkedIn step spends Apify credit (~$0.49/day for a 24h delta,
 # hard-capped by --budget). Everything else is free.

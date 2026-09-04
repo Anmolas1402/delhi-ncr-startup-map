@@ -124,9 +124,18 @@ node scripts/fetch-news.mjs            # news.json + funding.json
 
 ## Daily refresh
 
-`.github/workflows/refresh.yml` — 08:00 IST daily, on GitHub's servers, laptop
+`.github/workflows/refresh.yml` — 07:30 IST daily, on GitHub's servers, laptop
 irrelevant. Validate → Internshala → Adzuna → career pages → LinkedIn → rebuild
-→ sanity check → commit → Vercel redeploys.
+→ sanity check → digest → commit → Vercel redeploys.
+
+That last step was a lie until 4 Sep. The Vercel project had **no Git
+repository connected** — it was created by a CLI deploy and had never been
+wired to GitHub, so every refresh commit since this workflow was written landed
+in the repo and stopped there. The run went green, the sanity check passed, the
+data was committed, and production kept serving whatever the last manual
+`vercel` deploy had built. Caught only by noticing that the live `/unsubscribe`
+route 404ed and the live board still showed the pre-Apify-fix numbers. The repo
+is connected now; a push deploys.
 
 **Secrets required:** `APIFY_TOKEN`, `ADZUNA_APP_ID`, `ADZUNA_APP_KEY`.
 
@@ -249,9 +258,13 @@ not the site. Fields worth copying: `stipend_or_salary`, `batch`,
    Long crawls must checkpoint, never write only at the end.
 5. **The archive crawler returned less on 1,500 days than on 60** — a shared
    stop-flag aborted all workers on one transient failure.
-6. **Trailing `\b` breaks prefix matches** — "Data Scien**tist**",
+6. **Nothing was deploying.** Vercel was never connected to the repo, so a
+   green refresh, a clean commit and a stale production site all coexisted
+   happily. Check the live site, not the pipeline, before believing a fix
+   shipped.
+7. **Trailing `\b` breaks prefix matches** — "Data Scien**tist**",
    "Engineer**ing**", "TELE-CALLER**S**" all escaped their patterns.
-7. **Shell cwd resets between commands.** Several edits silently didn't apply.
+8. **Shell cwd resets between commands.** Several edits silently didn't apply.
    Use absolute paths and verify the edit landed before trusting output.
 
 **Still open:** duplicate funding rounds (₹727 Cr vs ₹727.4 Cr dedupe by exact
