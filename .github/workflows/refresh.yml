@@ -48,25 +48,25 @@ jobs:
 
       # 1. Drop roles that are filled or past their expiry. Free, and the step
       #    that keeps the board worth returning to.
+      # Each source is allowed to fail without killing the run, but the failure
+      # must stay visible. `continue-on-error: true` reports the step green,
+      # which hid a 401 from the LinkedIn pull for a whole run.
       - name: Validate open roles
-        run: node scripts/validate-jobs.mjs
-        continue-on-error: true
+        id: validate
+        run: node scripts/validate-jobs.mjs || echo "VALIDATE_FAILED=1" >> "$GITHUB_ENV"
 
       # 2. Free sources.
       - name: Internshala
-        run: node scripts/fetch-internshala.mjs --pages=4
-        continue-on-error: true
+        run: node scripts/fetch-internshala.mjs --pages=4 || echo "INTERNSHALA_FAILED=1" >> "$GITHUB_ENV"
 
       - name: Adzuna
         if: env.ADZUNA_APP_ID != ''
-        run: node scripts/fetch-adzuna.mjs --pages=4
-        continue-on-error: true
+        run: node scripts/fetch-adzuna.mjs --pages=4 || echo "ADZUNA_FAILED=1" >> "$GITHUB_ENV"
 
       - name: Company career pages
         run: |
-          node scripts/discover-careers.mjs
-          node scripts/fetch-ats-jobs.mjs
-        continue-on-error: true
+          { node scripts/discover-careers.mjs && node scripts/fetch-ats-jobs.mjs; } \
+            || echo "CAREERS_FAILED=1" >> "$GITHUB_ENV"
 
       # 3. The one paid step. Capped so a bad run cannot drain credit.
       - name: LinkedIn (last 24h)
@@ -74,8 +74,8 @@ jobs:
         run: |
           node scripts/fetch-linkedin.mjs \
             --days=${{ github.event.inputs.days || '1' }} \
-            --budget=${{ github.event.inputs.budget || '0.90' }}
-        continue-on-error: true
+            --budget=${{ github.event.inputs.budget || '0.90' }} \
+            || echo "LINKEDIN_FAILED=1" >> "$GITHUB_ENV"
 
       # 4. Rebuild everything the site reads.
       - name: Rebuild data
@@ -94,7 +94,23 @@ jobs:
           console.log('ok: '+c.length+' companies, '+roles+' roles');
           "
 
+      - name: Report source failures
+        if: always()
+        run: |
+          failed=""
+          for s in VALIDATE INTERNSHALA ADZUNA CAREERS LINKEDIN; do
+            var="${s}_FAILED"
+            [ -n "${!var:-}" ] && failed="$failed $s"
+          done
+          if [ -n "$failed" ]; then
+            echo "::warning title=Sources failed::$failed — data was rebuilt from what did succeed"
+            echo "### ⚠️ Failed sources:$failed" >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
+          echo "all sources ok"
+
       - name: Commit
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
