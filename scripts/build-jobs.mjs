@@ -43,6 +43,9 @@ const internshala = existsSync(internshalaPath)
 const adzunaPath = join(root, "scripts/raw/adzuna.json");
 const adzuna = existsSync(adzunaPath) ? JSON.parse(readFileSync(adzunaPath, "utf8")) : [];
 
+const hrPostsPath = join(root, "scripts/raw/posts/hr-posts.json");
+const hrPosts = existsSync(hrPostsPath) ? JSON.parse(readFileSync(hrPostsPath, "utf8")) : [];
+
 const careersPath = join(root, "scripts/raw/careers.json");
 const careers = existsSync(careersPath)
   ? new Map(JSON.parse(readFileSync(careersPath, "utf8")).map((r) => [r.slug, r]))
@@ -139,6 +142,32 @@ for (const r of adzuna) {
   }
 }
 
+/**
+ * Hiring posts written by people at mapped companies. These carry no listing
+ * URL of their own -- the apply route is an email, a phone number or a link
+ * inside the post -- so the post itself is the destination.
+ */
+let hrMatched = 0;
+for (const r of hrPosts) {
+  if (!r.title) continue; // a post with no parseable role is not a listing
+  const role = {
+    title: r.title,
+    url: r.applyUrl || r.postUrl,
+    location: r.location ?? "Delhi NCR",
+    posted: "",
+    postedAt: r.postedAt,
+    salary: r.salary,
+    source: "linkedin-post",
+  };
+  const slug = employerIndex.get(slugify(stripSuffix(r.company ?? "")));
+  if (slug) {
+    hrMatched++;
+    (index[slug] ??= []).push(role);
+  } else if (r.company) {
+    standalone.push({ ...role, company: r.company });
+  }
+}
+
 let internshalaMatched = 0;
 for (const r of internshala) {
   const role = {
@@ -209,6 +238,7 @@ writeFileSync(join(root, "data/open-jobs.json"), JSON.stringify(classifiedStanda
 const roles = Object.values(index).flat();
 console.log(`LinkedIn jobs matched: ${matched} of ${jobs.length}`);
 console.log(`careers-page roles added: ${fromCareers}`);
+if (hrPosts.length) console.log(`hiring posts: ${hrPosts.length} in pool, ${hrMatched} matched to a company`);
 console.log(`after dedupe: ${roles.length} roles across ${Object.keys(index).length} companies`);
 console.log(`  from company careers pages: ${roles.filter((r) => r.source === "careers").length}`);
 console.log(`  from LinkedIn: ${roles.filter((r) => r.source === "linkedin").length}`);

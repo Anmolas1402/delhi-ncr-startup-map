@@ -21,6 +21,7 @@ const SOURCE_LABEL: Record<string, string> = {
   internshala: "Internshala",
   adzuna: "Adzuna",
   linkedin: "LinkedIn",
+  "linkedin-post": "a LinkedIn post",
 };
 
 function Row({ icon, children }: { icon: string; children: React.ReactNode }) {

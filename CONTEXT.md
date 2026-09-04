@@ -117,6 +117,7 @@ node scripts/fetch-news.mjs            # news.json + funding.json
 | `fetch-spa-jobs.mjs` | Headless Chromium for JS-only boards (Keka, Darwinbox) | free |
 | `fetch-archive.mjs` | Entrackr sitemaps + Inc42 API → 13,115 articles | free |
 | `fetch-news.mjs` | RSS + archive → news feed and funding history | free |
+| `fetch-hr-posts.mjs` | "We're hiring" posts by people at mapped companies, every 3 days | **paid** |
 | `validate-jobs.mjs` | Verifies roles are still open; rolling batch of 400 | free |
 | `build-from-linkedin.mjs` · `build-jobs.mjs` · `build-data.mjs` | Merge, filter, tier, classify | free |
 
@@ -245,6 +246,29 @@ national zoom. City-by-city instead — each city is its own ~$2 sweep.
 - **Inc42** — WordPress REST API fully open.
 - **Greenhouse / Ashby / Lever / Workable / Recruitee / SmartRecruiters** — public JSON.
 - **Keka** — JS-only, needs headless Chromium. Works.
+
+### Hiring posts: search by company, not by keyword
+
+A broad `hiring Gurgaon` search was tried first and measured on 120 real posts:
+41 came from recruitment-agency headlines, 21 were bulk BPO/factory hiring, and
+only **20 authors were founders or in-house leaders**. Filtering that afterwards
+means paying $0.002 for every post you then throw away — 83% of the spend buys
+noise.
+
+`authorsCompanies` on `harvestapi/linkedin-post-search` moves the filter to
+before the invoice: it returns only posts by people who work at named
+companies, and the names come from the map itself. A recruiter at "ABC
+Staffing" is not an employee of anything on this map, so they never enter the
+dataset. The list widens on its own as the map grows.
+
+Measured on the same 120 posts, for anyone tempted to add an LLM extraction
+pass: **only 27% of the posts that survive screening mention pay at all**, and
+the regexes already find 16%. The ceiling is 27%, not "near-perfect" — an LLM
+cannot extract what was never written. The real gap is titles: only 28 of 44
+kept posts yield one, and that is where an extraction pass would earn its keep.
+
+82% carry an email, phone or link in the post body, so comment scraping is off
+— it costs the same $0.002 per comment to recover the other 18%.
 
 **Doesn't**
 

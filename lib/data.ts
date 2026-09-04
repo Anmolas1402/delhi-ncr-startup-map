@@ -20,7 +20,7 @@ export type Job = {
   /** When we last confirmed this role was still open. */
   checkedAt?: string;
   /** Where the listing came from. */
-  source?: "careers" | "linkedin" | "internshala" | "adzuna";
+  source?: "careers" | "linkedin" | "internshala" | "adzuna" | "linkedin-post";
   /** Stipend or salary as written by the source, e.g. "₹ 12,000 /month". */
   salary?: string;
 };
