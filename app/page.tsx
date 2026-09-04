@@ -1,3 +1,4 @@
+import { ClientOnly } from "@/components/ClientOnly";
 import { Explorer } from "@/components/Explorer";
 import { SubscribeCard } from "@/components/SubscribeCard";
 import sponsors from "@/data/sponsors.json";
@@ -7,15 +8,20 @@ import { areas, companies, jobText, news, sectors, stages, stats } from "@/lib/d
 export default function Home() {
   return (
     <>
-      <Explorer
-        companies={companies}
-        areas={areas}
-        sectors={sectors}
-        stages={stages}
-        news={news}
-        jobText={jobText}
-        sponsors={sponsors as SponsorConfig}
-      />
+      {/* Explorer seeds its filters from the query string, which only exists in
+          the browser. A Suspense boundary was tried first and broke hydration
+          outright — the header rendered but nothing was interactive. */}
+      <ClientOnly fallback={<div className="h-dvh bg-neutral-50" />}>
+        <Explorer
+          companies={companies}
+          areas={areas}
+          sectors={sectors}
+          stages={stages}
+          news={news}
+          jobText={jobText}
+          sponsors={sponsors as SponsorConfig}
+        />
+      </ClientOnly>
       <SubscribeCard enabled={!!process.env.SUBSCRIBERS_URL} />
       {/* Crawlable copy + links; the interactive UI above is client-rendered. */}
       <div className="sr-only">

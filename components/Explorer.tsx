@@ -2,7 +2,8 @@
 
 import dynamic from "next/dynamic";
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
+
 import { GridView } from "./GridView";
 import { NewsPanel } from "./NewsPanel";
 import { SponsorStrip, type SponsorConfig } from "./SponsorStrip";
@@ -62,14 +63,44 @@ function Select({
 }
 
 export function Explorer({ companies, areas, sectors, stages, news, jobText, sponsors }: Props) {
-  const [view, setView] = useState<"map" | "grid">("map");
-  const [q, setQ] = useState("");
-  const [type, setType] = useState("");
-  const [area, setArea] = useState("");
-  const [stage, setStage] = useState("");
-  const [sector, setSector] = useState("");
-  const [hiringOnly, setHiringOnly] = useState(false);
-  const [showAll, setShowAll] = useState(false);
+  /**
+   * The view and the filters live in the URL, not only in React state.
+   *
+   * Opening a company and pressing back used to drop you on the map with every
+   * filter cleared, however deep into the grid you were. The page remounts on
+   * that navigation, so anything held only in useState is gone. Reading the
+   * initial values from the query string fixes that, and makes a filtered view
+   * something you can send to someone — "Fintech, Noida, hiring now" is a link.
+   */
+  // Safe to read directly: ClientOnly guarantees this never renders on the server.
+  const params = new URLSearchParams(window.location.search);
+  const [view, setView] = useState<"map" | "grid">(params.get("view") === "grid" ? "grid" : "map");
+  const [q, setQ] = useState(params.get("q") ?? "");
+  const [type, setType] = useState(params.get("type") ?? "");
+  const [area, setArea] = useState(params.get("area") ?? "");
+  const [stage, setStage] = useState(params.get("stage") ?? "");
+  const [sector, setSector] = useState(params.get("sector") ?? "");
+  const [hiringOnly, setHiringOnly] = useState(params.get("hiring") === "1");
+  const [showAll, setShowAll] = useState(params.get("all") === "1");
+
+  /**
+   * Written with history.replaceState rather than router.replace: this only
+   * needs the address bar to keep up, and going through the router would
+   * re-render the whole tree — including the map — on every keystroke.
+   */
+  useEffect(() => {
+    const next = new URLSearchParams();
+    if (view === "grid") next.set("view", "grid");
+    if (q) next.set("q", q);
+    if (type) next.set("type", type);
+    if (area) next.set("area", area);
+    if (stage) next.set("stage", stage);
+    if (sector) next.set("sector", sector);
+    if (hiringOnly) next.set("hiring", "1");
+    if (showAll) next.set("all", "1");
+    const qs = next.toString();
+    window.history.replaceState(null, "", qs ? `?${qs}` : window.location.pathname);
+  }, [view, q, type, area, stage, sector, hiringOnly, showAll]);
 
   const filtered = useMemo(() => {
     const needle = q.trim().toLowerCase();
@@ -104,6 +135,35 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, spo
   const anyFilter = q || type || area || stage || sector || hiringOnly || showAll;
   const otherCount = companies.filter((c) => c.tier === "company").length;
   const openJobs = filtered.reduce((n, c) => n + (c.openJobs ?? 0), 0);
+
+  const counts = (
+    <>
+      <span className="pointer-events-auto rounded-full bg-white px-3 py-1.5 text-xs font-medium text-neutral-700 shadow ring-1 ring-black/5">
+        {filtered.length} {filtered.length === 1 ? "company" : "companies"}
+      </span>
+      {openJobs > 0 ? (
+        <span className="pointer-events-auto rounded-full bg-emerald-600 px-3 py-1.5 text-xs font-medium text-white shadow">
+          {openJobs} open jobs
+        </span>
+      ) : null}
+      {anyFilter ? (
+        <button
+          onClick={() => {
+            setQ("");
+            setType("");
+            setArea("");
+            setStage("");
+            setSector("");
+            setHiringOnly(false);
+            setShowAll(false);
+          }}
+          className="pointer-events-auto rounded-full bg-white px-3 py-1.5 text-xs font-medium text-neutral-500 shadow ring-1 ring-black/5 hover:text-neutral-900"
+        >
+          Clear filters
+        </button>
+      ) : null}
+    </>
+  );
 
   return (
     <div className="flex h-dvh flex-col">
@@ -193,39 +253,28 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, spo
       </header>
 
       <main className="relative min-h-0 flex-1 overflow-auto bg-neutral-50">
-        {view === "map" ? <MapView companies={filtered} /> : <GridView companies={filtered} />}
-        {view === "map" ? <NewsPanel items={news} /> : null}
-        {view === "map" ? <SponsorStrip config={sponsors} /> : null}
-
-        <div className="pointer-events-none absolute bottom-3 left-3 z-[600] flex flex-col items-start gap-2">
-          <Byline />
-          <div className="flex items-center gap-2">
-          <span className="pointer-events-auto rounded-full bg-white px-3 py-1.5 text-xs font-medium text-neutral-700 shadow ring-1 ring-black/5">
-            {filtered.length} {filtered.length === 1 ? "company" : "companies"}
-          </span>
-          {openJobs > 0 ? (
-            <span className="pointer-events-auto rounded-full bg-emerald-600 px-3 py-1.5 text-xs font-medium text-white shadow">
-              {openJobs} open jobs
-            </span>
-          ) : null}
-          {anyFilter ? (
-            <button
-              onClick={() => {
-                setQ("");
-                setType("");
-                setArea("");
-                setStage("");
-                setSector("");
-                setHiringOnly(false);
-                setShowAll(false);
-              }}
-              className="pointer-events-auto rounded-full bg-white px-3 py-1.5 text-xs font-medium text-neutral-500 shadow ring-1 ring-black/5 hover:text-neutral-900"
-            >
-              Clear filters
-            </button>
-          ) : null}
-          </div>
-        </div>
+        {view === "map" ? (
+          <>
+            <MapView companies={filtered} />
+            <NewsPanel items={news} />
+            <SponsorStrip config={sponsors} />
+            {/* Floating is right over a map — it is a layer on top of a canvas
+                that has no reading order. Over a grid it simply covers cards,
+                so the same counts move into the flow below. */}
+            <div className="pointer-events-none absolute bottom-3 left-3 z-[600] flex flex-col items-start gap-2">
+              <Byline />
+              <div className="flex items-center gap-2">{counts}</div>
+            </div>
+          </>
+        ) : (
+          <>
+            <div className="flex flex-wrap items-center justify-between gap-2 px-3 pt-3">
+              <div className="flex flex-wrap items-center gap-2">{counts}</div>
+              <Byline />
+            </div>
+            <GridView companies={filtered} />
+          </>
+        )}
       </main>
     </div>
   );

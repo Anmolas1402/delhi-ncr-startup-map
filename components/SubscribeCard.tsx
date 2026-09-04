@@ -85,7 +85,7 @@ export function SubscribeCard({ enabled }: { enabled: boolean }) {
   }
 
   const shell =
-    "fixed bottom-3 left-3 z-[600] max-w-[calc(100vw-1.5rem)] rounded-xl bg-white shadow-lg ring-1 ring-black/5";
+    "fixed bottom-3 right-3 z-[600] max-w-[calc(100vw-1.5rem)] rounded-xl bg-white shadow-lg ring-1 ring-black/5";
 
   if (state === "done") {
     return (
@@ -108,7 +108,7 @@ export function SubscribeCard({ enabled }: { enabled: boolean }) {
 
   if (!open) {
     return (
-      <div className="fixed bottom-3 left-3 z-[600] flex items-center gap-1">
+      <div className="fixed bottom-3 right-3 z-[600] flex items-center gap-1">
         <button
           onClick={() => setOpen(true)}
           className="flex items-center gap-1.5 rounded-lg bg-white px-3 py-2 text-xs font-medium text-neutral-700 shadow ring-1 ring-black/5 transition hover:bg-neutral-50"
