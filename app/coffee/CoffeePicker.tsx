@@ -99,7 +99,7 @@ export function CoffeePicker({
               aria-pressed={on}
               className={`rounded-xl border px-3 py-3 text-left transition ${
                 on
-                  ? "border-neutral-900 bg-neutral-900 text-white"
+                  ? "border-indigo-300 bg-indigo-50 font-medium text-indigo-700"
                   : "border-neutral-200 bg-white hover:border-neutral-300 hover:bg-neutral-50"
               }`}
             >
@@ -118,7 +118,7 @@ export function CoffeePicker({
           aria-pressed={custom}
           className={`rounded-xl border px-3 py-3 text-left transition ${
             custom
-              ? "border-neutral-900 bg-neutral-900 text-white"
+              ? "border-indigo-300 bg-indigo-50 font-medium text-indigo-700"
               : "border-neutral-200 bg-white hover:border-neutral-300 hover:bg-neutral-50"
           }`}
         >

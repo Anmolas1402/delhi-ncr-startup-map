@@ -5,6 +5,7 @@ import Link from "next/link";
 import { Fragment, useEffect, useMemo, useState } from "react";
 
 import { CardGrid } from "./CardGrid";
+import { MultiSelect } from "./MultiSelect";
 import { JobCard } from "./JobCard";
 import type { BoardJob } from "@/lib/data";
 
@@ -59,11 +60,14 @@ type Props = {
  */
 function CountSelect({
   label,
+  allLabel,
   value,
   options,
   onChange,
 }: {
   label: string;
+  /** What the empty option reads as once something is chosen — the way back. */
+  allLabel: string;
   value: string;
   options: { value: string; label: string }[];
   onChange: (v: string) => void;
@@ -74,43 +78,15 @@ function CountSelect({
       onChange={(e) => onChange(e.target.value)}
       aria-label={label}
       className={`h-9 rounded-lg border px-3 text-sm outline-none transition focus:ring-2 focus:ring-neutral-900/10 ${
-        value ? "border-neutral-900 bg-neutral-900 text-white" : "border-neutral-200 bg-white text-neutral-700"
+        value ? "border-indigo-300 bg-indigo-50 font-medium text-indigo-700" : "border-neutral-200 bg-white text-neutral-700"
       }`}
     >
-      <option value="">{label}</option>
+      {/* The question is a prompt, not a choice. Once a filter is on, the same
+          option has to read as the way back out of it. */}
+      <option value="">{value ? allLabel : label}</option>
       {options.map((o) => (
         <option key={o.value} value={o.value} className="bg-white text-neutral-900">
           {o.label}
-        </option>
-      ))}
-    </select>
-  );
-}
-
-function Select({
-  label,
-  value,
-  options,
-  onChange,
-}: {
-  label: string;
-  value: string;
-  options: string[];
-  onChange: (v: string) => void;
-}) {
-  return (
-    <select
-      value={value}
-      onChange={(e) => onChange(e.target.value)}
-      aria-label={label}
-      className={`h-9 rounded-lg border px-3 text-sm outline-none transition focus:ring-2 focus:ring-neutral-900/10 ${
-        value ? "border-neutral-900 bg-neutral-900 text-white" : "border-neutral-200 bg-white text-neutral-700"
-      }`}
-    >
-      <option value="">{label}</option>
-      {options.map((o) => (
-        <option key={o} value={o} className="bg-white text-neutral-900">
-          {o}
         </option>
       ))}
     </select>
@@ -137,8 +113,9 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
   /* ---- Jobs tab filters. Separate from the company ones: they describe
      different things, and carrying a sector filter into a list of roles would
      silently drop most of the board. ---- */
-  const [fn, setFn] = useState(params.get("fn") ?? "");
-  const [level, setLevel] = useState(params.get("level") ?? "");
+  const list = (k: string) => (params.get(k) ?? "").split(",").filter(Boolean);
+  const [fn, setFn] = useState<string[]>(list("fn"));
+  const [level, setLevel] = useState<string[]>(list("level"));
   const [maxAge, setMaxAge] = useState(Number(params.get("age") ?? 0));
   const [salaryOnly, setSalaryOnly] = useState(params.get("pay") === "1");
   const [shown, setShown] = useState(60);
@@ -151,10 +128,10 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
    */
   const [now] = useState(() => Date.now());
   const [q, setQ] = useState(params.get("q") ?? "");
-  const [type, setType] = useState(params.get("type") ?? "");
-  const [area, setArea] = useState(params.get("area") ?? "");
-  const [stage, setStage] = useState(params.get("stage") ?? "");
-  const [sector, setSector] = useState(params.get("sector") ?? "");
+  const [type, setType] = useState<string[]>(list("type"));
+  const [area, setArea] = useState<string[]>(list("area"));
+  const [stage, setStage] = useState<string[]>(list("stage"));
+  const [sector, setSector] = useState<string[]>(list("sector"));
   const [hiringOnly, setHiringOnly] = useState(params.get("hiring") === "1");
   const [showAll, setShowAll] = useState(params.get("all") === "1");
 
@@ -164,7 +141,7 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
    * leave a stale window, and resetting it in an effect costs an extra render
    * of the old list first.
    */
-  const filterKey = [view, q, fn, level, maxAge, salaryOnly, type, area, stage, sector, hiringOnly, showAll].join("|");
+  const filterKey = [view, q, maxAge, salaryOnly, hiringOnly, showAll, ...fn, ...level, ...type, ...area, ...stage, ...sector].join("|");
   const [lastKey, setLastKey] = useState(filterKey);
   if (lastKey !== filterKey) {
     setLastKey(filterKey);
@@ -179,15 +156,15 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
   useEffect(() => {
     const next = new URLSearchParams();
     if (view !== "jobs") next.set("view", view);
-    if (fn) next.set("fn", fn);
-    if (level) next.set("level", level);
+    if (fn.length) next.set("fn", fn.join(","));
+    if (level.length) next.set("level", level.join(","));
     if (maxAge) next.set("age", String(maxAge));
     if (salaryOnly) next.set("pay", "1");
     if (q) next.set("q", q);
-    if (type) next.set("type", type);
-    if (area) next.set("area", area);
-    if (stage) next.set("stage", stage);
-    if (sector) next.set("sector", sector);
+    if (type.length) next.set("type", type.join(","));
+    if (area.length) next.set("area", area.join(","));
+    if (stage.length) next.set("stage", stage.join(","));
+    if (sector.length) next.set("sector", sector.join(","));
     if (hiringOnly) next.set("hiring", "1");
     if (showAll) next.set("all", "1");
     const qs = next.toString();
@@ -208,10 +185,10 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
     return companies.filter((c) => {
       if (!showAll && c.tier === "company") return false;
       if (hiringOnly && !c.hiring) return false;
-      if (type && c.type !== type) return false;
-      if (area && c.area !== area) return false;
-      if (stage && c.stage !== stage) return false;
-      if (sector && c.sector !== sector) return false;
+      if (type.length && !type.includes(c.type)) return false;
+      if (area.length && !area.includes(c.area)) return false;
+      if (stage.length && !stage.includes(c.stage)) return false;
+      if (sector.length && !sector.includes(c.sector)) return false;
       if (!prefix || !exact) return true;
       return (
         prefix.test(c.name) ||
@@ -229,8 +206,8 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
     const re = needle ? new RegExp(`\\b${needle.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}`, "i") : null;
     const cutoff = maxAge ? now - maxAge * 864e5 : null;
     return jobs.filter((j) => {
-      if (fn && j.fn !== fn) return false;
-      if (level && j.level !== level) return false;
+      if (fn.length && !fn.includes(j.fn ?? "")) return false;
+      if (level.length && !level.includes(j.level ?? "")) return false;
       if (salaryOnly && !j.salary) return false;
       if (cutoff && (!j.postedAt || Date.parse(j.postedAt) < cutoff)) return false;
       if (!re) return true;
@@ -244,8 +221,8 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
     [companies],
   );
 
-  const anyFilter = q || type || area || stage || sector || hiringOnly || showAll;
-  const anyJobFilter = q || fn || level || maxAge || salaryOnly;
+  const anyFilter = q || type.length || area.length || stage.length || sector.length || hiringOnly || showAll;
+  const anyJobFilter = q || fn.length || level.length || maxAge || salaryOnly;
   const otherCount = companies.filter((c) => c.tier === "company").length;
   const startupCount = companies.length - otherCount;
   const openJobs = filtered.reduce((n, c) => n + (c.openJobs ?? 0), 0);
@@ -266,14 +243,14 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
         <button
           onClick={() => {
             setQ("");
-            setType("");
-            setArea("");
-            setStage("");
-            setSector("");
+            setType([]);
+            setArea([]);
+            setStage([]);
+            setSector([]);
             setHiringOnly(false);
             setShowAll(false);
-            setFn("");
-            setLevel("");
+            setFn([]);
+            setLevel([]);
             setMaxAge(0);
             setSalaryOnly(false);
           }}
@@ -316,7 +293,7 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
         title={`Also show ${otherCount} companies that are hiring in NCR but aren't startup-shaped — consultancies, hotels, MNC arms, local firms`}
         className={`h-9 rounded-full border px-3.5 text-sm font-medium transition ${
           showAll
-            ? "border-neutral-900 bg-neutral-900 text-white"
+            ? "border-indigo-300 bg-indigo-50 font-medium text-indigo-700"
             : "border-neutral-200 bg-white text-neutral-700 hover:bg-neutral-50"
         }`}
       >
@@ -327,9 +304,30 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
 
   const dropdowns = (
     <>
-      <Select label="Which area?" value={area} options={areas} onChange={setArea} />
-      <Select label="Which stage?" value={stage} options={stages} onChange={setStage} />
-      <Select label="Startup or VC?" value={type} options={["startup", "vc"]} onChange={setType} />
+      <MultiSelect
+        label="Which area?"
+        allLabel="All areas"
+        selected={area}
+        onChange={setArea}
+        options={areas.map((a) => ({ value: a, label: a, count: companies.filter((c) => c.area === a).length }))}
+      />
+      <MultiSelect
+        label="Which stage?"
+        allLabel="All stages"
+        selected={stage}
+        onChange={setStage}
+        options={stages.map((st) => ({ value: st, label: st, count: companies.filter((c) => c.stage === st).length }))}
+      />
+      <MultiSelect
+        label="Startup or VC?"
+        allLabel="Both"
+        selected={type}
+        onChange={setType}
+        options={[
+          { value: "startup", label: "Startups" },
+          { value: "vc", label: "VC firms" },
+        ]}
+      />
     </>
   );
 
@@ -342,9 +340,9 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
   const sectorPills = (
     <div className="flex flex-wrap gap-1.5">
       <button
-        onClick={() => setSector("")}
+        onClick={() => setSector([])}
         className={`h-8 rounded-full px-3 text-[13px] font-medium transition ${
-          sector === "" ? "bg-neutral-900 text-white" : "bg-white text-neutral-600 ring-1 ring-neutral-200 hover:bg-neutral-50"
+          sector.length === 0 ? "bg-indigo-50 font-medium text-indigo-700 ring-1 ring-indigo-300" : "bg-white text-neutral-600 ring-1 ring-neutral-200 hover:bg-neutral-50"
         }`}
       >
         Every sector
@@ -352,9 +350,11 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
       {sectors.map((sc) => (
         <button
           key={sc}
-          onClick={() => setSector(sector === sc ? "" : sc)}
+          onClick={() => setSector(sector.includes(sc) ? sector.filter((x) => x !== sc) : [...sector, sc])}
           className={`h-8 rounded-full px-3 text-[13px] font-medium transition ${
-            sector === sc ? "bg-neutral-900 text-white" : "bg-white text-neutral-600 ring-1 ring-neutral-200 hover:bg-neutral-50"
+            sector.includes(sc)
+              ? "bg-indigo-50 text-indigo-700 ring-1 ring-indigo-300"
+              : "bg-white text-neutral-600 ring-1 ring-neutral-200 hover:bg-neutral-50"
           }`}
         >
           {sc}
@@ -365,40 +365,45 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
 
   const jobFilters = (
     <div className="flex flex-wrap items-center gap-2">
-      <CountSelect
+      <MultiSelect
         label="What kind of work?"
-        value={fn}
+        allLabel={`All fields (${jobs.length.toLocaleString("en-IN")})`}
+        selected={fn}
         onChange={setFn}
         options={JOB_FUNCTIONS.map((f) => ({
           value: f,
-          label: `${f} (${jobs.filter((j) => j.fn === f).length})`,
+          label: f,
+          count: jobs.filter((j) => j.fn === f).length,
         }))}
       />
-      <CountSelect
+      <MultiSelect
         label="How senior?"
-        value={level}
+        allLabel="All levels"
+        selected={level}
         onChange={setLevel}
         options={JOB_LEVELS.map((l) => ({
           value: l,
-          label: `${l} (${jobs.filter((j) => j.level === l).length})`,
+          label: l,
+          count: jobs.filter((j) => j.level === l).length,
         }))}
       />
       <CountSelect
         label="Posted when?"
+        allLabel="Any time"
         value={maxAge ? String(maxAge) : ""}
         onChange={(v) => setMaxAge(Number(v))}
         options={JOB_AGES.map(([lbl, days]) => ({ value: String(days), label: lbl }))}
       />
       <button
         onClick={() => setSalaryOnly((v) => !v)}
-        className={`h-9 rounded-lg border px-3.5 text-sm font-medium transition ${
+        className={`h-9 rounded-lg border px-3.5 text-sm transition ${
           salaryOnly
-            ? "border-emerald-600 bg-emerald-600 text-white"
+            ? "border-emerald-300 bg-emerald-50 font-medium text-emerald-700"
             : "border-neutral-200 bg-white text-neutral-700 hover:bg-neutral-50"
         }`}
       >
         💰 With salary
-        <span className={salaryOnly ? "ml-1.5 text-white/60" : "ml-1.5 text-neutral-400"}>
+        <span className={salaryOnly ? "ml-1.5 text-emerald-500" : "ml-1.5 text-neutral-400"}>
           {jobs.filter((j) => j.salary).length}
         </span>
       </button>
@@ -456,7 +461,13 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
         <>
           <div className="flex flex-wrap items-center gap-2 border-b border-neutral-200 bg-white px-4 py-2.5">
             <div className="flex min-w-[200px] flex-1">{searchBox}</div>
-            <Select label="Which sector?" value={sector} options={sectors} onChange={setSector} />
+            <MultiSelect
+              label="Which sector?"
+              allLabel="All sectors"
+              selected={sector}
+              onChange={setSector}
+              options={sectors.map((sc) => ({ value: sc, label: sc, count: companies.filter((c) => c.sector === sc).length }))}
+            />
             {dropdowns}
             {toggles}
           </div>

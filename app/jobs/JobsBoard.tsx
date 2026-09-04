@@ -71,7 +71,7 @@ function Chip({
       onClick={onClick}
       className={`rounded-full border px-3 py-1.5 text-sm transition ${
         active
-          ? "border-neutral-900 bg-neutral-900 text-white"
+          ? "border-indigo-300 bg-indigo-50 font-medium text-indigo-700"
           : "border-neutral-200 bg-white text-neutral-700 hover:border-neutral-300"
       }`}
     >

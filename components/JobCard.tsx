@@ -77,7 +77,7 @@ export function JobCard({ job, domain, now }: { job: BoardJob; domain?: string; 
         <div className="min-w-0 flex-1">
           {/* Two lines fixed: role titles vary wildly in length and a one-line
               title would pull the panel up and misalign the row. */}
-          <h2 className="line-clamp-2 min-h-[2.5em] text-[15px] font-bold leading-tight text-neutral-900 group-hover:underline">
+          <h2 className="line-clamp-2 min-h-[2.5em] text-[15px] font-bold leading-tight text-neutral-900 decoration-neutral-300 group-hover:underline">
             {job.title}
           </h2>
           <p className="mt-1 truncate text-[12px] font-medium text-neutral-500">{job.company}</p>
@@ -101,7 +101,7 @@ export function JobCard({ job, domain, now }: { job: BoardJob; domain?: string; 
         <Row icon="🔗">via {SOURCE_LABEL[job.source ?? ""] ?? job.source}</Row>
       </div>
 
-      <span className="mt-3.5 block rounded-xl bg-neutral-900 py-2 text-center text-[13px] font-semibold text-white transition group-hover:bg-neutral-700">
+      <span className="mt-3.5 block rounded-xl border border-indigo-200 bg-indigo-50 py-2 text-center text-[13px] font-semibold text-indigo-700 transition group-hover:border-indigo-300 group-hover:bg-indigo-100">
         Apply ↗
       </span>
     </a>

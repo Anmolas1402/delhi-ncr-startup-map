@@ -92,7 +92,7 @@ export function CompanyCard({ company: c, funding }: { company: Company; funding
         {c.founded ? <Row icon="📅">Founded {c.founded}</Row> : null}
       </div>
 
-      <span className="mt-3.5 block rounded-xl bg-neutral-900 py-2 text-center text-[13px] font-semibold text-white transition group-hover:bg-neutral-700">
+      <span className="mt-3.5 block rounded-xl border border-indigo-200 bg-indigo-50 py-2 text-center text-[13px] font-semibold text-indigo-700 transition group-hover:border-indigo-300 group-hover:bg-indigo-100">
         {c.hiring ? `See ${c.openJobs} ${c.openJobs === 1 ? "role" : "roles"}` : "View company"} →
       </span>
     </Link>

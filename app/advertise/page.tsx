@@ -63,7 +63,7 @@ export default async function AdvertisePage({
           </span>
           <span className="mt-1 flex items-baseline gap-2">
             <span className="text-2xl font-bold">₹{tilePrice.toLocaleString("en-IN")}</span>
-            <span className={`text-sm line-through ${flash ? "text-neutral-400" : "text-white/50"}`}>
+            <span className={`text-sm line-through ${flash ? "text-neutral-400" : "text-white/60"}`}>
               ₹{tileListPrice.toLocaleString("en-IN")}
             </span>
           </span>
