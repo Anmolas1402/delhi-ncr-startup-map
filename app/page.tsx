@@ -3,7 +3,7 @@ import { Explorer } from "@/components/Explorer";
 import { SubscribeCard } from "@/components/SubscribeCard";
 import sponsors from "@/data/sponsors.json";
 import type { SponsorConfig } from "@/components/SponsorStrip";
-import { areas, companies, fundingAmounts, jobText, news, sectors, stages, stats } from "@/lib/data";
+import { allJobs, areas, companies, fundingAmounts, jobText, news, sectors, stages, stats } from "@/lib/data";
 
 export default function Home() {
   return (
@@ -20,6 +20,7 @@ export default function Home() {
           news={news}
           jobText={jobText}
           funding={fundingAmounts}
+          jobs={allJobs}
           sponsors={sponsors as SponsorConfig}
         />
       </ClientOnly>

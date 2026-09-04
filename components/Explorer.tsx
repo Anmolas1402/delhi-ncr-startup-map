@@ -4,10 +4,23 @@ import dynamic from "next/dynamic";
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 
-import { ListView } from "./ListView";
 import { CardGrid } from "./CardGrid";
+import { JobCard } from "./JobCard";
+import type { BoardJob } from "@/lib/data";
 
-type View = "cards" | "list" | "map";
+type View = "jobs" | "companies" | "map";
+
+const JOB_FUNCTIONS = [
+  "Engineering", "Sales & Marketing", "Design", "Product",
+  "Data", "Operations", "People", "Finance", "Support", "Other",
+] as const;
+const JOB_LEVELS = ["Intern", "Junior", "Mid", "Senior", "Lead", "Exec"] as const;
+const JOB_AGES = [
+  ["Today", 1],
+  ["3 days", 3],
+  ["This week", 7],
+  ["This month", 30],
+] as const;
 import { NewsPanel } from "./NewsPanel";
 import { SponsorStrip, type SponsorConfig } from "./SponsorStrip";
 import { Byline } from "./Byline";
@@ -34,8 +47,36 @@ type Props = {
   jobText: Record<string, string>;
   /** slug -> latest round amount, shown on the cards. */
   funding: Record<string, string>;
+  /** Every open role on the board, for the Jobs tab. */
+  jobs: BoardJob[];
   sponsors: SponsorConfig;
 };
+
+function Pill({
+  label,
+  count,
+  active,
+  onClick,
+}: {
+  label: string;
+  count?: number;
+  active: boolean;
+  onClick: () => void;
+}) {
+  return (
+    <button
+      onClick={onClick}
+      className={`h-8 rounded-full px-3 text-[13px] font-medium transition ${
+        active ? "bg-neutral-900 text-white" : "bg-white text-neutral-600 ring-1 ring-neutral-200 hover:bg-neutral-50"
+      }`}
+    >
+      {label}
+      {count !== undefined ? (
+        <span className={active ? "ml-1.5 text-white/50" : "ml-1.5 text-neutral-400"}>{count}</span>
+      ) : null}
+    </button>
+  );
+}
 
 function Select({
   label,
@@ -67,7 +108,7 @@ function Select({
   );
 }
 
-export function Explorer({ companies, areas, sectors, stages, news, jobText, funding, sponsors }: Props) {
+export function Explorer({ companies, areas, sectors, stages, news, jobText, funding, jobs, sponsors }: Props) {
   /**
    * The view and the filters live in the URL, not only in React state.
    *
@@ -81,8 +122,25 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
   const params = new URLSearchParams(window.location.search);
   const urlView = params.get("view");
   const [view, setView] = useState<View>(
-    urlView === "map" ? "map" : urlView === "list" ? "list" : "cards",
+    urlView === "map" ? "map" : urlView === "companies" ? "companies" : "jobs",
   );
+
+  /* ---- Jobs tab filters. Separate from the company ones: they describe
+     different things, and carrying a sector filter into a list of roles would
+     silently drop most of the board. ---- */
+  const [fn, setFn] = useState(params.get("fn") ?? "");
+  const [level, setLevel] = useState(params.get("level") ?? "");
+  const [maxAge, setMaxAge] = useState(Number(params.get("age") ?? 0));
+  const [salaryOnly, setSalaryOnly] = useState(params.get("pay") === "1");
+  const [shown, setShown] = useState(60);
+
+  /**
+   * The viewer's clock, not the build's, read once when the component mounts.
+   * Reading it during render would make the value change on every re-render;
+   * reading it at build time would put the machine's clock in the HTML and
+   * fail hydration, which is what once killed every filter on /jobs.
+   */
+  const [now] = useState(() => Date.now());
   const [q, setQ] = useState(params.get("q") ?? "");
   const [type, setType] = useState(params.get("type") ?? "");
   const [area, setArea] = useState(params.get("area") ?? "");
@@ -92,13 +150,30 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
   const [showAll, setShowAll] = useState(params.get("all") === "1");
 
   /**
+   * The page size resets whenever the filters change. Held as a key rather than
+   * an effect: narrowing 4,125 roles to 12 while "showing" 300 would otherwise
+   * leave a stale window, and resetting it in an effect costs an extra render
+   * of the old list first.
+   */
+  const filterKey = [view, q, fn, level, maxAge, salaryOnly, type, area, stage, sector, hiringOnly, showAll].join("|");
+  const [lastKey, setLastKey] = useState(filterKey);
+  if (lastKey !== filterKey) {
+    setLastKey(filterKey);
+    setShown(60);
+  }
+
+  /**
    * Written with history.replaceState rather than router.replace: this only
    * needs the address bar to keep up, and going through the router would
    * re-render the whole tree — including the map — on every keystroke.
    */
   useEffect(() => {
     const next = new URLSearchParams();
-    if (view !== "cards") next.set("view", view);
+    if (view !== "jobs") next.set("view", view);
+    if (fn) next.set("fn", fn);
+    if (level) next.set("level", level);
+    if (maxAge) next.set("age", String(maxAge));
+    if (salaryOnly) next.set("pay", "1");
     if (q) next.set("q", q);
     if (type) next.set("type", type);
     if (area) next.set("area", area);
@@ -108,7 +183,7 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
     if (showAll) next.set("all", "1");
     const qs = next.toString();
     window.history.replaceState(null, "", qs ? `?${qs}` : window.location.pathname);
-  }, [view, q, type, area, stage, sector, hiringOnly, showAll]);
+  }, [view, q, type, area, stage, sector, hiringOnly, showAll, fn, level, maxAge, salaryOnly]);
 
   const filtered = useMemo(() => {
     const needle = q.trim().toLowerCase();
@@ -140,7 +215,28 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
     });
   }, [companies, q, type, area, stage, sector, hiringOnly, showAll, jobText]);
 
+  const jobsFiltered = useMemo(() => {
+    const needle = q.trim().toLowerCase();
+    const re = needle ? new RegExp(`\\b${needle.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}`, "i") : null;
+    const cutoff = maxAge ? now - maxAge * 864e5 : null;
+    return jobs.filter((j) => {
+      if (fn && j.fn !== fn) return false;
+      if (level && j.level !== level) return false;
+      if (salaryOnly && !j.salary) return false;
+      if (cutoff && (!j.postedAt || Date.parse(j.postedAt) < cutoff)) return false;
+      if (!re) return true;
+      return re.test(j.title) || re.test(j.company) || re.test(j.location ?? "");
+    });
+  }, [jobs, q, fn, level, maxAge, salaryOnly, now]);
+
+  /** slug -> domain, so a role card can show its employer's logo. */
+  const domains = useMemo(
+    () => Object.fromEntries(companies.filter((c) => c.domain).map((c) => [c.slug, c.domain!])),
+    [companies],
+  );
+
   const anyFilter = q || type || area || stage || sector || hiringOnly || showAll;
+  const anyJobFilter = q || fn || level || maxAge || salaryOnly;
   const otherCount = companies.filter((c) => c.tier === "company").length;
   const startupCount = companies.length - otherCount;
   const openJobs = filtered.reduce((n, c) => n + (c.openJobs ?? 0), 0);
@@ -148,14 +244,16 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
   const counts = (
     <>
       <span className="pointer-events-auto rounded-full bg-white px-3 py-1.5 text-xs font-medium text-neutral-700 shadow ring-1 ring-black/5">
-        {filtered.length} {filtered.length === 1 ? "company" : "companies"}
+        {view === "jobs"
+          ? `${jobsFiltered.length.toLocaleString("en-IN")} ${jobsFiltered.length === 1 ? "role" : "roles"}`
+          : `${filtered.length} ${filtered.length === 1 ? "company" : "companies"}`}
       </span>
-      {openJobs > 0 ? (
+      {view !== "jobs" && openJobs > 0 ? (
         <span className="pointer-events-auto rounded-full bg-emerald-600 px-3 py-1.5 text-xs font-medium text-white shadow">
           {openJobs} open jobs
         </span>
       ) : null}
-      {anyFilter ? (
+      {(view === "jobs" ? anyJobFilter : anyFilter) ? (
         <button
           onClick={() => {
             setQ("");
@@ -165,6 +263,10 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
             setSector("");
             setHiringOnly(false);
             setShowAll(false);
+            setFn("");
+            setLevel("");
+            setMaxAge(0);
+            setSalaryOnly(false);
           }}
           className="pointer-events-auto rounded-full bg-white px-3 py-1.5 text-xs font-medium text-neutral-500 shadow ring-1 ring-black/5 hover:text-neutral-900"
         >
@@ -252,9 +354,58 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
     </div>
   );
 
+  const jobFilters = (
+    <>
+      <div className="flex flex-wrap gap-1.5">
+        <Pill label="All fields" active={fn === ""} onClick={() => setFn("")} />
+        {JOB_FUNCTIONS.map((f) => (
+          <Pill
+            key={f}
+            label={f}
+            count={jobs.filter((j) => j.fn === f).length}
+            active={fn === f}
+            onClick={() => setFn(fn === f ? "" : f)}
+          />
+        ))}
+      </div>
+      <div className="mt-2 flex flex-wrap items-center gap-1.5">
+        {JOB_LEVELS.map((l) => (
+          <Pill
+            key={l}
+            label={l}
+            count={jobs.filter((j) => j.level === l).length}
+            active={level === l}
+            onClick={() => setLevel(level === l ? "" : l)}
+          />
+        ))}
+        <span className="mx-1 h-5 w-px bg-neutral-200" />
+        {JOB_AGES.map(([label, days]) => (
+          <Pill
+            key={label}
+            label={label}
+            active={maxAge === days}
+            onClick={() => setMaxAge(maxAge === days ? 0 : days)}
+          />
+        ))}
+        <span className="mx-1 h-5 w-px bg-neutral-200" />
+        <button
+          onClick={() => setSalaryOnly((v) => !v)}
+          className={`h-8 rounded-full px-3 text-[13px] font-medium transition ${
+            salaryOnly ? "bg-emerald-600 text-white" : "bg-white text-neutral-600 ring-1 ring-neutral-200 hover:bg-neutral-50"
+          }`}
+        >
+          💰 With salary
+          <span className={salaryOnly ? "ml-1.5 text-white/50" : "ml-1.5 text-neutral-400"}>
+            {jobs.filter((j) => j.salary).length}
+          </span>
+        </button>
+      </div>
+    </>
+  );
+
   const viewToggle = (
     <div className="flex overflow-hidden rounded-lg border border-neutral-200 bg-white">
-      {(["cards", "list", "map"] as const).map((v) => (
+      {(["jobs", "companies", "map"] as const).map((v) => (
         <button
           key={v}
           onClick={() => setView(v)}
@@ -282,12 +433,6 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
 
         <div className="ml-auto flex items-center gap-1.5">
           {viewToggle}
-          <Link
-            href="/jobs"
-            className="hidden h-9 rounded-lg border border-neutral-200 bg-white px-3.5 text-sm font-medium leading-9 text-neutral-700 transition hover:bg-neutral-50 sm:block"
-          >
-            Jobs
-          </Link>
           <Link
             href="/coffee"
             title="Buy me a coffee"
@@ -327,22 +472,27 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
         <main className="min-h-0 flex-1 overflow-auto">
           <div className="mx-auto max-w-6xl px-4 pb-14 pt-7">
             <h1 className="text-[26px] font-bold leading-tight tracking-tight text-neutral-900 sm:text-3xl">
-              Startups hiring in Delhi NCR
+              {view === "jobs" ? "Jobs at Delhi NCR startups" : "Startups hiring in Delhi NCR"}
             </h1>
             <p className="mt-1.5 max-w-2xl text-[15px] leading-relaxed text-neutral-500">
-              {startupCount.toLocaleString("en-IN")} startups across Gurugram, Noida and Delhi,
-              rebuilt every morning from what they are actually advertising. No hand-curation,
-              no stale listings.
+              {view === "jobs"
+                ? `${jobs.length.toLocaleString("en-IN")} open roles across Gurugram, Noida and Delhi, refreshed every morning. Nothing here is older than 30 days — filled roles are dropped, not left to rot.`
+                : `${startupCount.toLocaleString("en-IN")} startups across Gurugram, Noida and Delhi, rebuilt every morning from what they are actually advertising. No hand-curation, no stale listings.`}
             </p>
 
             <div className="mt-5 flex flex-wrap items-center gap-2">
               {searchBox}
-              {toggles}
+              {view === "companies" ? toggles : null}
             </div>
 
-            <div className="mt-3.5">{sectorPills}</div>
-
-            <div className="mt-3 flex flex-wrap items-center gap-2">{dropdowns}</div>
+            {view === "jobs" ? (
+              <div className="mt-3.5">{jobFilters}</div>
+            ) : (
+              <>
+                <div className="mt-3.5">{sectorPills}</div>
+                <div className="mt-3 flex flex-wrap items-center gap-2">{dropdowns}</div>
+              </>
+            )}
 
             <div className="mt-6 flex flex-wrap items-center justify-between gap-2 border-t border-neutral-200 pt-5">
               <div className="flex flex-wrap items-center gap-2">{counts}</div>
@@ -350,10 +500,42 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
             </div>
 
             <div className="mt-4">
-              {view === "cards" ? (
-                <CardGrid companies={filtered} funding={funding} />
+              {view === "jobs" ? (
+                jobsFiltered.length === 0 ? (
+                  <p className="px-4 py-24 text-center text-sm text-neutral-500">
+                    No roles match these filters.
+                  </p>
+                ) : (
+                  <>
+                    <div className="grid gap-3.5 sm:grid-cols-2 xl:grid-cols-3">
+                      {jobsFiltered.slice(0, shown).map((j) => (
+                        <JobCard key={j.url} job={j} domain={domains[j.companySlug ?? ""]} now={now} />
+                      ))}
+                    </div>
+                    {/* Four thousand cards at once is a second of jank and a
+                        hundred megabytes of DOM; nobody scrolls that far. */}
+                    {shown < jobsFiltered.length ? (
+                      <button
+                        onClick={() => setShown((n) => n + 60)}
+                        className="mx-auto mt-6 block rounded-xl border border-neutral-200 bg-white px-5 py-2.5 text-sm font-medium text-neutral-700 transition hover:bg-neutral-50"
+                      >
+                        Show 60 more · {(jobsFiltered.length - shown).toLocaleString("en-IN")} left
+                      </button>
+                    ) : null}
+                  </>
+                )
               ) : (
-                <ListView companies={filtered} />
+                <>
+                  <CardGrid companies={filtered.slice(0, shown)} funding={funding} />
+                  {shown < filtered.length ? (
+                    <button
+                      onClick={() => setShown((n) => n + 60)}
+                      className="mx-auto mt-6 block rounded-xl border border-neutral-200 bg-white px-5 py-2.5 text-sm font-medium text-neutral-700 transition hover:bg-neutral-50"
+                    >
+                      Show 60 more · {(filtered.length - shown).toLocaleString("en-IN")} left
+                    </button>
+                  ) : null}
+                </>
               )}
             </div>
           </div>
