@@ -270,8 +270,6 @@ digits); tier noise (BCG X, BairesDev); `/submit` logs to console.
   in GitHub Actions) — until then the signup card stays hidden on the live site
 
 **Next up**
-- Telegram digest — the email one is built; Telegram needs no domain, and the
-  old `opportunity-radar` repo already has a working bot.
 - Free MapTiler key → clean grey basemap (CARTO watermarks keyless tiles)
 - ₹300 of Maps geocoding to convert approximate pins to verified
 
@@ -285,3 +283,6 @@ digits); tier noise (BCG X, BairesDev); `/submit` logs to console.
 - Don't scrape ApplyNest's data; copy the field schema, build from our sources
 - No multi-accounting on Apify to dodge the free tier
 - Ads stay manual (UPI + screenshot) until volume justifies a gateway
+- **Email only, no Telegram.** Telegram would have shipped sooner — it needs no
+  domain — but the digest is the retention loop, and a second channel to
+  maintain before the first one has a single subscriber is work, not progress.
