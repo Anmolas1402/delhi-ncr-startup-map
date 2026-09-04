@@ -169,6 +169,13 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, spo
         </div>
 
         <Link
+          href="/jobs"
+          className="h-9 rounded-lg border border-neutral-200 bg-white px-3.5 text-sm font-medium leading-9 text-neutral-700 transition hover:bg-neutral-50"
+        >
+          Jobs
+        </Link>
+
+        <Link
           href="/submit"
           className="h-9 rounded-lg bg-orange-500 px-3.5 text-sm font-medium leading-9 text-white transition hover:bg-orange-600"
         >

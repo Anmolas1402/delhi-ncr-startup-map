@@ -1,5 +1,6 @@
 import raw from "@/data/companies.json";
 import jobsIndex from "@/data/jobs.json";
+import standalone from "@/data/open-jobs.json";
 import newsFeed from "@/data/news.json";
 import fundingIndex from "@/data/funding.json";
 import type { Company } from "./types";
@@ -14,6 +15,10 @@ export type Job = {
   level?: string;
   /** Derived function: Engineering, Product, Design, Data, ... */
   fn?: string;
+  /** Absolute posting date (YYYY-MM-DD), so age stays correct as time passes. */
+  postedAt?: string;
+  /** When we last confirmed this role was still open. */
+  checkedAt?: string;
   /** Where the listing came from. */
   source?: "careers" | "linkedin" | "internshala" | "adzuna";
   /** Stipend or salary as written by the source, e.g. "₹ 12,000 /month". */
@@ -26,6 +31,9 @@ const jobs = jobsIndex as Record<string, Job[]>;
 export const getJobs = (slug: string): Job[] => jobs[slug] ?? [];
 
 export type NewsItem = { title: string; url: string; date: string; source: string; company?: string };
+
+/** A role as shown on the jobs board — company page roles plus standalone ones. */
+export type BoardJob = Job & { company: string; companySlug?: string };
 export type Funding = {
   amount?: string;
   round?: string;
@@ -62,6 +70,21 @@ export const companies = raw as Company[];
 
 const bySlug = new Map(companies.map((c) => [c.slug, c]));
 export const getCompany = (slug: string) => bySlug.get(slug);
+
+/**
+ * Every role in one flat list for the jobs board: roles attached to a mapped
+ * company, plus the standalone listings whose employer is not on the map.
+ */
+export const allJobs: BoardJob[] = [
+  ...Object.entries(jobs).flatMap(([slug, list]) =>
+    list.map((j) => ({
+      ...j,
+      company: bySlug.get(slug)?.name ?? slug,
+      companySlug: slug,
+    })),
+  ),
+  ...(standalone as BoardJob[]),
+].sort((a, b) => (b.postedAt ?? "").localeCompare(a.postedAt ?? ""));
 
 /** Distinct values for a field, ordered by how many companies carry them. */
 function facet(key: "area" | "sector" | "stage"): string[] {
