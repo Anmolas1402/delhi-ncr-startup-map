@@ -45,6 +45,8 @@ jobs:
       ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
       SUBSCRIBERS_URL: ${{ secrets.SUBSCRIBERS_URL }}
       SUBSCRIBERS_TOKEN: ${{ secrets.SUBSCRIBERS_TOKEN }}
+      SMTP_USER: ${{ secrets.SMTP_USER }}
+      SMTP_PASS: ${{ secrets.SMTP_PASS }}
       RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
       DIGEST_FROM: ${{ secrets.DIGEST_FROM }}
       SITE_URL: ${{ vars.SITE_URL }}
@@ -108,7 +110,7 @@ jobs:
       #    empty or collapsed dataset must never reach anyone's inbox. Silent
       #    until the subscriber sheet and Resend are both configured.
       - name: Send daily digest
-        if: env.SUBSCRIBERS_URL != '' && env.RESEND_API_KEY != ''
+        if: env.SUBSCRIBERS_URL != '' && (env.SMTP_USER != '' || env.RESEND_API_KEY != '')
         run: npx tsx scripts/send-digest.mjs || echo "DIGEST_FAILED=1" >> "$GITHUB_ENV"
 
       - name: Report source failures

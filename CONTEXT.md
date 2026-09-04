@@ -170,6 +170,23 @@ Always set the secret with `printf`, which appends nothing:
 printf %s "apify_api_..." | gh secret set APIFY_TOKEN
 ```
 
+### Sending without a domain
+
+The digest sends over **Gmail SMTP**, not Resend. Resend is the better product —
+bounce handling, analytics, batch sends — but its shared `onboarding@resend.dev`
+sender only delivers to the account holder's own address, so it cannot reach a
+single subscriber until a domain is bought and verified. A domain was not worth
+buying to unblock a list with no subscribers on it yet.
+
+Gmail gives ~500 recipients/day from a dedicated account, which is far above
+what this list needs now. `send-digest.mjs` picks its transport from whichever
+credentials exist and prefers SMTP, so moving to Resend later is two env vars
+and no code. `--cap` (default 450) refuses to start a run that would exceed the
+daily limit: a half-sent digest is worse than a late one.
+
+`SMTP_PASS` is a Google **app password**, not the account password. It needs
+2-Step Verification switched on first.
+
 ## Costs
 
 Apify free tier is $5/month. Only the LinkedIn step spends anything.
@@ -294,12 +311,8 @@ digits); tier noise (BCG X, BairesDev); `/submit` logs to console.
 ## What's left
 
 **Blocked on you**
-- Domain (~₹1,000/yr) — now a hard dependency, not a nicety: Resend's
-  `onboarding@resend.dev` only delivers to the account's own address, so the
-  digest cannot reach a single subscriber until a domain is verified in Resend
-- `RESEND_API_KEY` and `DIGEST_FROM` in Vercel and GitHub Actions
-- `SUBSCRIBERS_URL` and `SUBSCRIBERS_TOKEN` in **Vercel** (both are already set
-  in GitHub Actions) — until then the signup card stays hidden on the live site
+- `SMTP_USER` and `SMTP_PASS` in GitHub Actions — a dedicated Gmail account and
+  a Google *app password*. Everything else in the digest is done and tested.
 
 **Next up**
 - Free MapTiler key → clean grey basemap (CARTO watermarks keyless tiles)

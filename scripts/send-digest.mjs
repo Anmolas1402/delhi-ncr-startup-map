@@ -6,7 +6,9 @@
  *   npx tsx scripts/send-digest.mjs --to=me@x.com --interests=Engineering
  *   npx tsx scripts/send-digest.mjs               # the real thing
  *
- * Needs SUBSCRIBERS_URL, SUBSCRIBERS_TOKEN, RESEND_API_KEY and DIGEST_FROM.
+ * Needs SUBSCRIBERS_URL and SUBSCRIBERS_TOKEN to know who to write to, plus
+ * one transport: SMTP_USER + SMTP_PASS (a Gmail app password), or
+ * RESEND_API_KEY + DIGEST_FROM once a domain is verified with Resend.
  * Runs under tsx rather than plain node so it can share lib/subscribe.ts with
  * the site — the interest list and the matching rule must not drift.
  *
@@ -209,6 +211,7 @@ const renderText = (sub, roles, extra) =>
 
 /* ---------- build one email per subscriber ---------- */
 const FROM = process.env.DIGEST_FROM || "NCR Startup Map <jobs@resend.dev>";
+const FROM_SMTP = `NCR Startup Map <${process.env.SMTP_USER ?? ""}>`;
 const emails = [];
 let skipped = 0;
 
@@ -251,29 +254,98 @@ if (DRY) {
 if (!emails.length) process.exit(0);
 
 /* ---------- send ---------- */
+/**
+ * Two transports, chosen by which credentials exist.
+ *
+ * Gmail SMTP is the one that works without a domain. Resend — the better
+ * long-term answer, with proper bounce handling and analytics — will only
+ * deliver to the account's own address until a domain is verified with them,
+ * which makes it useless for actual subscribers until that domain is bought.
+ * So SMTP wins when both are set, and the switch later is two env vars.
+ *
+ * Gmail's free limit is about 500 recipients a day. That is far above what
+ * this list needs now and far below what it should reach before moving to
+ * Resend; SEND_CAP below refuses to start a run that would blow through it,
+ * because a half-sent digest is worse than a late one.
+ */
+const SMTP_USER = process.env.SMTP_USER;
+const SMTP_PASS = process.env.SMTP_PASS;
 const KEY = process.env.RESEND_API_KEY;
-if (!KEY) {
-  console.error("Missing RESEND_API_KEY. Run with --dry-run to preview without sending.");
+const SEND_CAP = Number(arg("cap", 450));
+
+if (!SMTP_USER && !KEY) {
+  console.error(
+    "No way to send: set SMTP_USER + SMTP_PASS (Gmail app password), or\n" +
+      "RESEND_API_KEY. Run with --dry-run to preview without sending.",
+  );
+  process.exit(1);
+}
+if (emails.length > SEND_CAP) {
+  console.error(
+    `refusing to send: ${emails.length} emails exceeds the ${SEND_CAP} daily cap.\n` +
+      "Raise it with --cap once the transport can take it, or move to Resend.",
+  );
   process.exit(1);
 }
 
 const sent = [];
-for (let i = 0; i < emails.length; i += 100) {
-  const chunk = emails.slice(i, i + 100);
-  const res = await fetch("https://api.resend.com/emails/batch", {
-    method: "POST",
-    headers: { Authorization: `Bearer ${KEY}`, "Content-Type": "application/json" },
-    body: JSON.stringify(chunk.map((e) => e.payload)),
-  });
-  if (!res.ok) {
-    console.error(`batch ${i / 100 + 1} failed: HTTP ${res.status} ${await res.text()}`);
-    // Keep going: one rejected batch should not cost every later subscriber
-    // their digest, and the ones already sent are recorded below.
-    continue;
+
+if (SMTP_USER) {
+  if (!SMTP_PASS) {
+    console.error("SMTP_USER is set but SMTP_PASS is not. Use a Google app password, not the account password.");
+    process.exit(1);
   }
-  sent.push(...chunk.map((e) => e.id));
-  console.log(`  sent ${sent.length}/${emails.length}`);
-  if (i + 100 < emails.length) await new Promise((r) => setTimeout(r, 1000));
+  const { default: nodemailer } = await import("nodemailer");
+  const transport = nodemailer.createTransport({
+    host: process.env.SMTP_HOST || "smtp.gmail.com",
+    port: Number(process.env.SMTP_PORT || 465),
+    secure: true,
+    auth: { user: SMTP_USER, pass: SMTP_PASS },
+  });
+
+  // Fail loudly here rather than one message at a time: a wrong app password
+  // should not look like 40 individual delivery failures.
+  try {
+    await transport.verify();
+  } catch (err) {
+    console.error("SMTP login failed:", err.message);
+    console.error("Gmail needs 2-Step Verification on, and an app password — not the account password.");
+    process.exit(1);
+  }
+  console.log(`sending over SMTP as ${SMTP_USER}`);
+
+  for (const e of emails) {
+    try {
+      // Gmail rewrites From to the authenticated account anyway, so send as
+      // that address with a display name rather than pretending otherwise.
+      await transport.sendMail({ ...e.payload, from: FROM_SMTP, to: e.payload.to[0] });
+      sent.push(e.id);
+      if (sent.length % 10 === 0) console.log(`  sent ${sent.length}/${emails.length}`);
+    } catch (err) {
+      console.error(`  failed for one recipient: ${err.message}`);
+    }
+    // Gentle enough that Gmail never sees a burst.
+    await new Promise((r) => setTimeout(r, 400));
+  }
+  transport.close();
+} else {
+  for (let i = 0; i < emails.length; i += 100) {
+    const chunk = emails.slice(i, i + 100);
+    const res = await fetch("https://api.resend.com/emails/batch", {
+      method: "POST",
+      headers: { Authorization: `Bearer ${KEY}`, "Content-Type": "application/json" },
+      body: JSON.stringify(chunk.map((e) => e.payload)),
+    });
+    if (!res.ok) {
+      console.error(`batch ${i / 100 + 1} failed: HTTP ${res.status} ${await res.text()}`);
+      // Keep going: one rejected batch should not cost every later subscriber
+      // their digest, and the ones already sent are recorded below.
+      continue;
+    }
+    sent.push(...chunk.map((e) => e.id));
+    console.log(`  sent ${sent.length}/${emails.length}`);
+    if (i + 100 < emails.length) await new Promise((r) => setTimeout(r, 1000));
+  }
 }
 
 /* ---------- record it, so a partial send is visible rather than guessed at ---------- */
