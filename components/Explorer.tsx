@@ -171,7 +171,8 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
     window.history.replaceState(null, "", qs ? `?${qs}` : window.location.pathname);
   }, [view, q, type, area, stage, sector, hiringOnly, showAll, fn, level, maxAge, salaryOnly]);
 
-  const filtered = useMemo(() => {
+  /** Same idea as jobPasses, for the company side. */
+  const companyPasses = useMemo(() => {
     const needle = q.trim().toLowerCase();
     /**
      * Two strictnesses. Names, sectors and job titles allow a prefix match, so
@@ -182,13 +183,13 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
     const esc = needle.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
     const prefix = needle ? new RegExp(`\\b${esc}`, "i") : null;
     const exact = needle ? new RegExp(`\\b${esc}\\b`, "i") : null;
-    return companies.filter((c) => {
+    return (c: Company, skip?: "area" | "stage" | "type" | "sector") => {
       if (!showAll && c.tier === "company") return false;
       if (hiringOnly && !c.hiring) return false;
-      if (type.length && !type.includes(c.type)) return false;
-      if (area.length && !area.includes(c.area)) return false;
-      if (stage.length && !stage.includes(c.stage)) return false;
-      if (sector.length && !sector.includes(c.sector)) return false;
+      if (skip !== "type" && type.length && !type.includes(c.type)) return false;
+      if (skip !== "area" && area.length && !area.includes(c.area)) return false;
+      if (skip !== "stage" && stage.length && !stage.includes(c.stage)) return false;
+      if (skip !== "sector" && sector.length && !sector.includes(c.sector)) return false;
       if (!prefix || !exact) return true;
       return (
         prefix.test(c.name) ||
@@ -198,22 +199,63 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
         exact.test(c.tagline) ||
         c.tags.some((t) => exact.test(t))
       );
-    });
-  }, [companies, q, type, area, stage, sector, hiringOnly, showAll, jobText]);
+    };
+  }, [q, type, area, stage, sector, hiringOnly, showAll, jobText]);
 
-  const jobsFiltered = useMemo(() => {
+  const filtered = useMemo(() => companies.filter((c) => companyPasses(c)), [companies, companyPasses]);
+
+  const [areaCounts, stageCounts, sectorCounts] = useMemo(() => {
+    const tally = (key: "area" | "stage" | "sector") => {
+      const m = new Map<string, number>();
+      for (const c of companies) if (companyPasses(c, key)) m.set(c[key], (m.get(c[key]) ?? 0) + 1);
+      return m;
+    };
+    return [tally("area"), tally("stage"), tally("sector")] as const;
+  }, [companies, companyPasses]);
+
+  /**
+   * A role passes every active filter except the one named in `skip`.
+   *
+   * The counts beside each option are what makes this necessary. Counting
+   * against the whole board tells you "Intern 284" while the salary filter is
+   * on and only ten of those pay — a number the board will not honour the
+   * moment you click it. Counting against everything *else* answers the
+   * question the number is actually asked: how many would I have if I added
+   * this one too.
+   */
+  const jobPasses = useMemo(() => {
     const needle = q.trim().toLowerCase();
     const re = needle ? new RegExp(`\\b${needle.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}`, "i") : null;
     const cutoff = maxAge ? now - maxAge * 864e5 : null;
-    return jobs.filter((j) => {
-      if (fn.length && !fn.includes(j.fn ?? "")) return false;
-      if (level.length && !level.includes(j.level ?? "")) return false;
-      if (salaryOnly && !j.salary) return false;
-      if (cutoff && (!j.postedAt || Date.parse(j.postedAt) < cutoff)) return false;
+    return (j: BoardJob, skip?: "fn" | "level" | "age" | "pay") => {
+      if (skip !== "fn" && fn.length && !fn.includes(j.fn ?? "")) return false;
+      if (skip !== "level" && level.length && !level.includes(j.level ?? "")) return false;
+      if (skip !== "pay" && salaryOnly && !j.salary) return false;
+      if (skip !== "age" && cutoff && (!j.postedAt || Date.parse(j.postedAt) < cutoff)) return false;
       if (!re) return true;
       return re.test(j.title) || re.test(j.company) || re.test(j.location ?? "");
-    });
-  }, [jobs, q, fn, level, maxAge, salaryOnly, now]);
+    };
+  }, [q, fn, level, maxAge, salaryOnly, now]);
+
+  const jobsFiltered = useMemo(() => jobs.filter((j) => jobPasses(j)), [jobs, jobPasses]);
+
+  const tally = (list: BoardJob[], key: "fn" | "level") => {
+    const m = new Map<string, number>();
+    for (const j of list) {
+      const v = j[key];
+      if (v) m.set(v, (m.get(v) ?? 0) + 1);
+    }
+    return m;
+  };
+  const fnCounts = useMemo(() => tally(jobs.filter((j) => jobPasses(j, "fn")), "fn"), [jobs, jobPasses]);
+  const levelCounts = useMemo(
+    () => tally(jobs.filter((j) => jobPasses(j, "level")), "level"),
+    [jobs, jobPasses],
+  );
+  const salaryCount = useMemo(
+    () => jobs.filter((j) => j.salary && jobPasses(j, "pay")).length,
+    [jobs, jobPasses],
+  );
 
   /** slug -> domain, so a role card can show its employer's logo. */
   const domains = useMemo(
@@ -309,14 +351,14 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
         allLabel="All areas"
         selected={area}
         onChange={setArea}
-        options={areas.map((a) => ({ value: a, label: a, count: companies.filter((c) => c.area === a).length }))}
+        options={areas.map((a) => ({ value: a, label: a, count: areaCounts.get(a) ?? 0 }))}
       />
       <MultiSelect
         label="Which stage?"
         allLabel="All stages"
         selected={stage}
         onChange={setStage}
-        options={stages.map((st) => ({ value: st, label: st, count: companies.filter((c) => c.stage === st).length }))}
+        options={stages.map((st) => ({ value: st, label: st, count: stageCounts.get(st) ?? 0 }))}
       />
       <MultiSelect
         label="Startup or VC?"
@@ -367,25 +409,17 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
     <div className="flex flex-wrap items-center gap-2">
       <MultiSelect
         label="What kind of work?"
-        allLabel={`All fields (${jobs.length.toLocaleString("en-IN")})`}
+        allLabel={`All fields (${[...fnCounts.values()].reduce((a, b) => a + b, 0).toLocaleString("en-IN")})`}
         selected={fn}
         onChange={setFn}
-        options={JOB_FUNCTIONS.map((f) => ({
-          value: f,
-          label: f,
-          count: jobs.filter((j) => j.fn === f).length,
-        }))}
+        options={JOB_FUNCTIONS.map((f) => ({ value: f, label: f, count: fnCounts.get(f) ?? 0 }))}
       />
       <MultiSelect
         label="How senior?"
         allLabel="All levels"
         selected={level}
         onChange={setLevel}
-        options={JOB_LEVELS.map((l) => ({
-          value: l,
-          label: l,
-          count: jobs.filter((j) => j.level === l).length,
-        }))}
+        options={JOB_LEVELS.map((l) => ({ value: l, label: l, count: levelCounts.get(l) ?? 0 }))}
       />
       <CountSelect
         label="Posted when?"
@@ -404,7 +438,7 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
       >
         💰 With salary
         <span className={salaryOnly ? "ml-1.5 text-emerald-500" : "ml-1.5 text-neutral-400"}>
-          {jobs.filter((j) => j.salary).length}
+          {salaryCount}
         </span>
       </button>
     </div>
@@ -466,7 +500,7 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
               allLabel="All sectors"
               selected={sector}
               onChange={setSector}
-              options={sectors.map((sc) => ({ value: sc, label: sc, count: companies.filter((c) => c.sector === sc).length }))}
+              options={sectors.map((sc) => ({ value: sc, label: sc, count: sectorCounts.get(sc) ?? 0 }))}
             />
             {dropdowns}
             {toggles}
