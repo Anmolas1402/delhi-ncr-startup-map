@@ -126,11 +126,11 @@ export function JobsBoard({ jobs }: { jobs: BoardJob[] }) {
             />
             <Link
               href="/coffee"
-              title="Buy me a coffee"
-              className="rounded-lg border border-neutral-200 px-3 py-1.5 text-sm hover:bg-neutral-50"
+              title="This board costs about ₹25 a day to run"
+              className="flex items-center gap-1.5 rounded-lg border border-amber-200 bg-amber-50 px-3 py-1.5 text-sm font-medium text-amber-800 transition hover:bg-amber-100"
             >
               <span aria-hidden>☕</span>
-              <span className="sr-only">Buy me a coffee</span>
+              <span className="hidden sm:inline">Buy me a chai</span>
             </Link>
             <Link
               href="/"
