@@ -21,6 +21,21 @@
  * Everything that comes back still goes through screenHrPost — the search
  * narrows *who* posts, not *what* they post, and a real employee still posts
  * referral spam and engagement bait.
+ *
+ * ── Two passes, because the map is not the territory ───────────────────────
+ * Listening only to mapped companies has an obvious hole: the whole reason to
+ * read hiring posts is to reach companies the crawlers missed, and a company
+ * that is not on the map cannot be in the filter.
+ *
+ * So `--mode=discover` drops the company filter and narrows on the author
+ * instead — headlines containing "founder", "co-founder", "we're hiring" and
+ * so on, which an agency recruiter's headline does not carry. It is less
+ * precise than the mapped pass and screenHrPost throws more of it away.
+ *
+ * Its more valuable output is not the roles. Any employer that appears in a
+ * kept post and is *not* on the map is written to candidates.json — a list of
+ * companies hiring in NCR that the pipeline has never seen. That is the loop
+ * that grows the map, and nothing else in this repo does it.
  */
 import { writeFileSync, existsSync, readFileSync, mkdirSync } from "node:fs";
 import { join, dirname } from "node:path";
@@ -34,6 +49,15 @@ const DRY = process.argv.includes("--dry-run");
 const MAX_COMPANIES = Number(arg("companies", 200));
 const BUDGET = Number(arg("budget", 0.4));
 const SINCE = arg("since", "week");
+const MODE = arg("mode", "map"); // "map" = mapped companies, "discover" = anyone in-house
+const INDUSTRIES = (arg("industries", "") || "").split(",").filter(Boolean).map(Number);
+
+/**
+ * Headline signals for someone hiring into their own company. Deliberately not
+ * "talent acquisition" or "recruiter" — those are the headlines this is trying
+ * to avoid.
+ */
+const IN_HOUSE_KEYWORDS = "founder, co-founder, ceo, cto, hiring manager, people ops, head of people";
 
 const TOKEN = (process.env.APIFY_TOKEN ?? "").trim().replace(/^["']|["']$/g, "");
 if (!TOKEN && !DRY) {
@@ -53,25 +77,41 @@ const names = companies
   .slice(0, MAX_COMPANIES)
   .map((c) => c.name);
 
-console.log(`${names.length} companies (startup-tier, currently hiring), window: last ${SINCE}`);
+/** Everything already mapped, for deciding what counts as a new employer. */
+const known = new Set(companies.map((c) => c.name.toLowerCase().replace(/[^a-z0-9]/g, "")));
+
+console.log(
+  MODE === "discover"
+    ? `discovery pass: in-house authors anywhere in NCR, window: last ${SINCE}`
+    : `${names.length} mapped companies (startup-tier, hiring), window: last ${SINCE}`,
+);
 
 if (DRY) {
   // The actor bills $0.002 a post and $0.001 for a query that returns nothing.
   // The second number is the one that surprises people: most companies will
   // have no hiring post in any given week.
-  const worstCase = names.length * 0.001 + Math.floor(BUDGET / 0.002) * 0.002;
+  // In map mode each company name is a query that can come back empty; in
+  // discovery mode there are only the three city queries.
+  const queries = MODE === "discover" ? 3 : names.length;
+  const floor = queries * 0.001;
   console.log(`\nposts cost $0.002 each; a query with no results still costs $0.001`);
-  console.log(`empty-query floor if every company returns nothing: $${(names.length * 0.001).toFixed(2)}`);
+  console.log(`queries this run: ${queries}`);
+  console.log(`empty-query floor if none of them return a post: $${floor.toFixed(2)}`);
   console.log(`spend cap sent to Apify: $${BUDGET.toFixed(2)}`);
-  console.log(`\nworst case this run: ~$${Math.min(worstCase, BUDGET).toFixed(2)}`);
+  console.log(`\nworst case this run: ~$${Math.min(floor + BUDGET, BUDGET).toFixed(2)}`);
   console.log("dry run: nothing fetched");
   process.exit(0);
 }
 
 const ACTOR = "harvestapi~linkedin-post-search";
 const input = {
-  searchQueries: ["hiring"],
-  authorsCompanies: names,
+  searchQueries: MODE === "discover" ? ["hiring Gurgaon", "hiring Noida", "hiring Delhi"] : ["hiring"],
+  ...(MODE === "discover"
+    ? {
+        authorKeywords: IN_HOUSE_KEYWORDS,
+        ...(INDUSTRIES.length ? { authorsIndustryId: INDUSTRIES } : {}),
+      }
+    : { authorsCompanies: names }),
   postedLimit: SINCE,
   sortBy: "date",
   maxPosts: Math.floor(BUDGET / 0.002),
@@ -161,4 +201,28 @@ const fresh = [...pool.values()].filter((p) => (p.postedAt ?? "") >= cutoff);
 
 writeFileSync(poolPath, JSON.stringify(fresh, null, 2) + "\n");
 console.log(`\npool: ${fresh.length} posts (${pool.size - before} new, ${pool.size - fresh.length} aged out)`);
+
+/* ---------- employers nobody has mapped yet ---------- */
+const candPath = join(outDir, "candidates.json");
+const cand = new Map(
+  (existsSync(candPath) ? JSON.parse(readFileSync(candPath, "utf8")) : []).map((c) => [c.key, c]),
+);
+let newNames = 0;
+for (const k of kept) {
+  const name = (k.company ?? "").trim();
+  if (!name) continue;
+  const key = name.toLowerCase().replace(/[^a-z0-9]/g, "");
+  if (!key || known.has(key)) continue;
+  const prev = cand.get(key);
+  cand.set(key, {
+    key,
+    name,
+    seen: (prev?.seen ?? 0) + 1,
+    lastSeen: k.postedAt,
+    example: prev?.example ?? k.postUrl,
+  });
+  if (!prev) newNames++;
+}
+writeFileSync(candPath, JSON.stringify([...cand.values()].sort((a, b) => b.seen - a.seen), null, 2) + "\n");
+console.log(`unmapped employers: ${cand.size} known (${newNames} first seen this run) -> ${candPath.replace(root + "/", "")}`);
 console.log(`spent: $${(info.stats?.computeUnits ? "" : "") || ""}${(info.usageTotalUsd ?? 0).toFixed(4)}`);

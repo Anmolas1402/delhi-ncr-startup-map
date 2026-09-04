@@ -270,6 +270,23 @@ kept posts yield one, and that is where an extraction pass would earn its keep.
 82% carry an email, phone or link in the post body, so comment scraping is off
 — it costs the same $0.002 per comment to recover the other 18%.
 
+**The mapped pass has an obvious hole**, so there are two. Listening only to
+companies on the map cannot reach a startup the crawlers never found, which is
+the main reason to read hiring posts at all. `--mode=discover` drops the company
+filter and narrows on the author's headline instead (founder, co-founder, CEO,
+head of people — not "recruiter" or "talent acquisition"). It is less precise,
+and screenHrPost discards more of it.
+
+Its real output is not roles. Any employer in a kept post that is not already on
+the map goes to `scripts/raw/posts/candidates.json` with a seen-count — a list
+of companies hiring in NCR that no other part of this pipeline can produce. That
+is the loop that grows the map.
+
+`authorsIndustryId` would sharpen the discovery pass further (recruiters sit in
+their own LinkedIn industry), but the two lookups of HarvestAPI's code list
+disagreed on what ID 11 is, so it stays an unset `--industries` flag. Verify
+against the CSV before trusting any ID.
+
 **Doesn't**
 
 - **Startup India / DPIIT** — `api.startupindiahub.org.in` unreachable from

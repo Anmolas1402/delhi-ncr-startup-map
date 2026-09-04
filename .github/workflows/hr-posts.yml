@@ -19,8 +19,11 @@ on:
         description: "How many mapped companies to listen to"
         default: "200"
       budget:
-        description: "Max USD to spend"
-        default: "0.40"
+        description: "Max USD for the mapped-companies pass"
+        default: "0.30"
+      discoverBudget:
+        description: "Max USD for the discovery pass"
+        default: "0.15"
       since:
         description: "Window: 24h, week, month"
         default: "week"
@@ -46,12 +49,26 @@ jobs:
           cache: npm
       - run: npm ci
 
-      - name: Fetch hiring posts
+      # Pass one: people at companies already on the map. High precision, and
+      # the filter is free because the names come from our own data.
+      - name: Hiring posts from mapped companies
         if: env.APIFY_TOKEN != ''
         run: |
           npx tsx scripts/fetch-hr-posts.mjs \
+            --mode=map \
             --companies=${{ github.event.inputs.companies || '200' }} \
-            --budget=${{ github.event.inputs.budget || '0.40' }} \
+            --budget=${{ github.event.inputs.budget || '0.30' }} \
+            --since=${{ github.event.inputs.since || 'week' }}
+
+      # Pass two: in-house authors anywhere in NCR. Lower precision, but it is
+      # the only step that can see a startup the crawlers have never found —
+      # and it writes those employers to candidates.json.
+      - name: Discover unmapped employers
+        if: env.APIFY_TOKEN != ''
+        run: |
+          npx tsx scripts/fetch-hr-posts.mjs \
+            --mode=discover \
+            --budget=${{ github.event.inputs.discoverBudget || '0.15' }} \
             --since=${{ github.event.inputs.since || 'week' }}
 
       - name: Commit the pool
