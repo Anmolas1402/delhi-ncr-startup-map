@@ -14,8 +14,10 @@ export type Job = {
   level?: string;
   /** Derived function: Engineering, Product, Design, Data, ... */
   fn?: string;
-  /** "careers" = the company's own job board; "linkedin" = a LinkedIn posting. */
-  source?: "careers" | "linkedin";
+  /** Where the listing came from. */
+  source?: "careers" | "linkedin" | "internshala";
+  /** Stipend or salary as written by the source, e.g. "₹ 12,000 /month". */
+  salary?: string;
 };
 
 const jobs = jobsIndex as Record<string, Job[]>;

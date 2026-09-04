@@ -68,7 +68,7 @@
     "lng": 77.20229874185817,
     "approx": true,
     "hiring": true,
-    "openJobs": 4,
+    "openJobs": 8,
     "domain": "360digitalidea.com",
     "founded": 2017,
     "teamSize": "51-200"
@@ -3448,7 +3448,7 @@
     "lng": 77.1869351959492,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "berolling.in",
     "founded": 2023,
     "teamSize": "11-50"
@@ -4678,7 +4678,7 @@
     "lng": 77.3704438111615,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 3,
     "domain": "Brightrays.com",
     "teamSize": "201-500",
     "careersUrl": "https://Brightrays.com/career"
@@ -6413,7 +6413,7 @@
     "lng": 77.10067143494133,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "corecorporates.in",
     "founded": 2013,
     "teamSize": "11-50"
@@ -8878,7 +8878,7 @@
     "lng": 77.23575894280799,
     "approx": true,
     "hiring": true,
-    "openJobs": 6,
+    "openJobs": 8,
     "domain": "ets.org",
     "teamSize": "5000+",
     "careersUrl": "https://ets.org/careers.html"
@@ -11329,7 +11329,7 @@
     "lng": 77.06867772603984,
     "approx": true,
     "hiring": true,
-    "openJobs": 7,
+    "openJobs": 8,
     "domain": "headsupfortails.com",
     "founded": 2008,
     "teamSize": "501-1000",
@@ -13243,7 +13243,7 @@
     "lng": 77.38156499163982,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "instaastro.app.link",
     "founded": 2021,
     "teamSize": "201-500",
@@ -13364,7 +13364,7 @@
     "lng": 77.10475289959868,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 5,
     "domain": "internshala.com",
     "founded": 2010,
     "teamSize": "5000+",
@@ -13747,7 +13747,7 @@
     "lng": 77.18739599540521,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "jarvis.consulting",
     "founded": 2016,
     "teamSize": "501-1000"
@@ -14079,7 +14079,7 @@
     "lng": 77.35467052989506,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "justdial.com",
     "founded": 1996,
     "teamSize": "5000+",
@@ -16481,8 +16481,9 @@
     "founded": 1990,
     "teamSize": "5000+",
     "tier": "startup",
-    "hiring": false,
-    "careersUrl": "https://careers.microsoft.com/"
+    "hiring": true,
+    "careersUrl": "https://careers.microsoft.com/",
+    "openJobs": 1
   },
   {
     "slug": "milliman-india",
@@ -19886,7 +19887,7 @@
     "lng": 77.09963937411564,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 3,
     "domain": "shorturl.at",
     "founded": 2017,
     "teamSize": "5000+"
@@ -20289,8 +20290,9 @@
     "founded": 2018,
     "teamSize": "1001-5000",
     "tier": "startup",
-    "hiring": false,
-    "careersUrl": "https://www.pristyncare.com/company/careers/"
+    "hiring": true,
+    "careersUrl": "https://www.pristyncare.com/company/careers/",
+    "openJobs": 1
   },
   {
     "slug": "prithu",
@@ -21146,7 +21148,7 @@
     "lng": 77.24206974866559,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "rakshaksecuritas.com",
     "founded": 2002,
     "teamSize": "51-200"
@@ -21551,7 +21553,7 @@
     "lng": 77.05752451984179,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 4,
     "domain": "RegisterKaro.in",
     "teamSize": "201-500"
   },
@@ -22882,8 +22884,9 @@
     "founded": 2019,
     "teamSize": "501-1000",
     "tier": "startup",
-    "hiring": false,
-    "careersUrl": "https://www.scaler.com/blog/will-ai-replace-software-engineers-truth-opinions-and-career-impact/"
+    "hiring": true,
+    "careersUrl": "https://www.scaler.com/blog/will-ai-replace-software-engineers-truth-opinions-and-career-impact/",
+    "openJobs": 1
   },
   {
     "slug": "scatter",
@@ -23326,8 +23329,9 @@
     "founded": 2015,
     "teamSize": "201-500",
     "tier": "startup",
-    "hiring": false,
-    "careersUrl": "https://signzy.com/careers"
+    "hiring": true,
+    "careersUrl": "https://signzy.com/careers",
+    "openJobs": 1
   },
   {
     "slug": "simcorp",
@@ -24856,8 +24860,9 @@
     "founded": 2018,
     "teamSize": "501-1000",
     "tier": "startup",
-    "hiring": false,
-    "careersUrl": "https://sunstone.in/careers"
+    "hiring": true,
+    "careersUrl": "https://sunstone.in/careers",
+    "openJobs": 2
   },
   {
     "slug": "suntory-global-spirits",
@@ -25878,7 +25883,7 @@
     "lng": 77.25121203756323,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "thedesigncart.com",
     "founded": 2018,
     "teamSize": "11-50"
@@ -26369,7 +26374,7 @@
     "founded": 1999,
     "teamSize": "1001-5000",
     "tier": "startup",
-    "openJobs": 3,
+    "openJobs": 8,
     "hiring": true,
     "careersUrl": "https://timesinternet.in/careers"
   },
@@ -27273,7 +27278,7 @@
     "lng": 77.05445842523932,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 4,
     "domain": "unimonks.co.in",
     "teamSize": "11-50"
   },

@@ -140,16 +140,27 @@ export default async function CompanyPage({ params }: Props) {
                         </span>
                       ) : null}
                       {j.level ? <span className="text-neutral-400">{j.level}</span> : null}
+                      {j.salary ? (
+                        <span className="rounded bg-amber-50 px-1.5 py-0.5 font-medium text-amber-800">
+                          {j.salary}
+                        </span>
+                      ) : null}
                       <span className="text-neutral-300">·</span>
                       <span>{j.location}</span>
                       <span
                         className={`rounded px-1.5 py-0.5 text-[10px] font-medium ${
                           j.source === "careers"
                             ? "bg-emerald-50 text-emerald-700"
-                            : "bg-sky-50 text-sky-700"
+                            : j.source === "internshala"
+                              ? "bg-violet-50 text-violet-700"
+                              : "bg-sky-50 text-sky-700"
                         }`}
                       >
-                        {j.source === "careers" ? "careers page" : "LinkedIn"}
+                        {j.source === "careers"
+                          ? "careers page"
+                          : j.source === "internshala"
+                            ? "Internshala"
+                            : "LinkedIn"}
                       </span>
                     </span>
                   </span>

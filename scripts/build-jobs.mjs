@@ -29,6 +29,17 @@ for (const f of ["scripts/raw/ats-jobs.json", "scripts/raw/spa-jobs.json"]) {
   }
 }
 
+/**
+ * Internshala listings split two ways. Where the employer is already a company
+ * on the map, the role joins that company's page. The rest are overwhelmingly
+ * tiny consultancies and one-person agencies — adding them as companies would
+ * undo the tiering work, so they are kept aside for the standalone jobs board.
+ */
+const internshalaPath = join(root, "scripts/raw/internshala.json");
+const internshala = existsSync(internshalaPath)
+  ? JSON.parse(readFileSync(internshalaPath, "utf8"))
+  : [];
+
 const careersPath = join(root, "scripts/raw/careers.json");
 const careers = existsSync(careersPath)
   ? new Map(JSON.parse(readFileSync(careersPath, "utf8")).map((r) => [r.slug, r]))
@@ -97,6 +108,33 @@ for (const [slug, list] of Object.entries(atsJobs)) {
   ];
 }
 
+/** Employer name -> company slug, ignoring the Pvt/Ltd/LLP noise. */
+const stripSuffix = (n = "") =>
+  n.replace(/\s*(pvt\.?|private|ltd\.?|limited|llp|inc\.?|technologies|solutions|india)\s*/gi, " ").trim();
+const employerIndex = new Map(companies.map((c) => [slugify(stripSuffix(c.name)), c.slug]));
+
+const standalone = [];
+let internshalaMatched = 0;
+for (const r of internshala) {
+  const role = {
+    title: r.title,
+    url: r.url,
+    location: r.location ?? "Delhi NCR",
+    posted: r.posted ?? "",
+    postedAt: new Date().toISOString().slice(0, 10),
+    salary: r.stipend,
+    type: r.kind === "internship" ? "Internship" : "Full-time",
+    source: "internshala",
+  };
+  const slug = employerIndex.get(slugify(stripSuffix(r.company ?? "")));
+  if (slug) {
+    internshalaMatched++;
+    (index[slug] ??= []).push(role);
+  } else {
+    standalone.push({ ...role, company: r.company });
+  }
+}
+
 for (const slug of Object.keys(index)) {
   // LinkedIn reposts the same role under several ids; collapse by title+location.
   const uniq = new Map();
@@ -127,6 +165,7 @@ for (const c of companies) {
 }
 writeFileSync(join(root, "data/companies.json"), JSON.stringify(companies, null, 2) + "\n");
 writeFileSync(join(root, "data/jobs.json"), JSON.stringify(index, null, 2) + "\n");
+writeFileSync(join(root, "data/open-jobs.json"), JSON.stringify(standalone, null, 2) + "\n");
 
 const roles = Object.values(index).flat();
 console.log(`LinkedIn jobs matched: ${matched} of ${jobs.length}`);
@@ -135,5 +174,7 @@ console.log(`after dedupe: ${roles.length} roles across ${Object.keys(index).len
 console.log(`  from company careers pages: ${roles.filter((r) => r.source === "careers").length}`);
 console.log(`  from LinkedIn: ${roles.filter((r) => r.source === "linkedin").length}`);
 console.log(`companies with a real careers link: ${companies.filter((c) => c.careersUrl).length}`);
+console.log(`internshala: ${internshalaMatched} matched to a company, ${standalone.length} standalone`);
+console.log(`  with a stipend/salary: ${[...roles, ...standalone].filter((r) => r.salary).length}`);
 const fnCounts = roles.reduce((a, r) => ((a[r.fn] = (a[r.fn] ?? 0) + 1), a), {});
 console.log(`roles by function: ${JSON.stringify(fnCounts)}`);
