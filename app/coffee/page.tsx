@@ -8,7 +8,7 @@ import { CoffeePicker, type CoffeeOption } from "./CoffeePicker";
 export const metadata: Metadata = {
   title: "Buy me a cold coffee",
   description:
-    `${SITE.name} is free and always will be. If it helped you find something, you can chip in for what it costs to run.`,
+    `${SITE.name} is free and always will be. If it found you a job, a cold coffee is a reasonable finder's fee.`,
   alternates: { canonical: "/coffee" },
 };
 
@@ -36,53 +36,66 @@ export default async function CoffeePage() {
         <span aria-hidden>🥤</span> Buy me a cold coffee
       </h1>
       <p className="mt-2 leading-relaxed text-neutral-600">
-        The map is free, the jobs board is free, and the daily digest is free. None of that is
-        going to change. But it isn&apos;t free to run — about ₹25 a day — so if it put a job in
-        front of you that you wouldn&apos;t have found otherwise, this is the tip jar.
+        The map is free. The jobs board is free. The 8am digest is free. That is not changing,
+        because charging job seekers money feels like charging someone for the ladder while
+        they&apos;re in the well.
+      </p>
+      <p className="mt-3 leading-relaxed text-neutral-600">
+        It is not free for me, though. The scraper alone runs about{" "}
+        <span className="font-medium text-neutral-900">₹50 a day</span>, which is a genuinely
+        annoying amount to be paying so that strangers can find work — and yes, that is more than
+        the cold coffee. So if this board put a job in front of you that you would never have
+        found by scrolling, this is the tip jar. No login, no subscription, no email begging you
+        to come back.
       </p>
 
-      {/* Concrete beats grateful. Someone deciding whether to pay ₹99 wants to
-          know what ₹99 does, and this project happens to be metered finely
-          enough to answer that honestly. */}
+      {/* Concrete beats grateful. Someone deciding whether to pay ₹129 wants to
+          know what ₹129 does, and this project happens to be metered finely
+          enough to answer that honestly — so it says so, instead of thanking
+          them vaguely for their "support". */}
       <section className="mt-7 rounded-xl border border-neutral-200 bg-neutral-50 px-4 py-4">
         <h2 className="text-xs font-semibold uppercase tracking-wide text-neutral-500">
-          Where the money goes
+          Where it actually goes (no yacht)
         </h2>
         <ul className="mt-2.5 space-y-1.5 text-sm text-neutral-600">
           <li>
-            • <span className="font-medium text-neutral-900">The LinkedIn pull.</span> The only
-            paid part of the pipeline, metered per job. It&apos;s what keeps{" "}
-            {stats.hiring.toLocaleString("en-IN")} companies&apos; roles current instead of stale.
+            • <span className="font-medium text-neutral-900">The LinkedIn pull.</span> Billed per
+            job, every single morning. It is what keeps{" "}
+            {stats.hiring.toLocaleString("en-IN")} companies&apos; roles fresh instead of quietly
+            rotting like every other job list you have opened this month.
           </li>
           <li>
             • <span className="font-medium text-neutral-900">Verified pins.</span> Most pins are
-            city-level guesses, drawn hollow because a guess shouldn&apos;t look like a fact.
-            Geocoding turns them into real addresses.
+            city-level guesses, drawn hollow because a guess should not cosplay as a fact.
+            Geocoding upgrades them from &ldquo;somewhere in Noida&rdquo; to an actual building.
           </li>
           <li>
-            • <span className="font-medium text-neutral-900">A domain.</span> Still on a
-            vercel.app URL.
+            • <span className="font-medium text-neutral-900">A domain.</span> Still living on a
+            vercel.app URL like it is 2013.
           </li>
         </ul>
       </section>
 
       <section className="mt-8">
-        <h2 className="mb-3 text-sm font-semibold text-neutral-900">Pick an amount</h2>
+        <h2 className="mb-3 text-sm font-semibold text-neutral-900">
+          Pick your size
+        </h2>
         <CoffeePicker options={options} upiId={SITE.upi.id} payeeName={SITE.upi.payeeName} />
       </section>
 
       <p className="mt-8 border-t border-neutral-100 pt-5 text-sm leading-relaxed text-neutral-500">
-        Not in a position to chip in? Genuinely fine — the most useful thing you can do instead is
-        send it to someone who&apos;s job hunting, or{" "}
+        Broke? Been there, that is roughly why this site exists. Send it to a friend who is job
+        hunting instead, or{" "}
         <Link href="/submit" className="underline hover:text-neutral-900">
           tell me about a startup
         </Link>{" "}
-        the map is missing.
+        the map is missing — honestly that helps more than ₹59 does.
       </p>
 
       <p className="mt-4 text-xs text-neutral-400">
-        Payments go to {SITE.upi.payeeName} over UPI. This is a personal project, not a company —
-        there&apos;s no invoice, and nothing is tax-deductible.
+        Payments go to {SITE.upi.payeeName} over UPI. This is one person and a laptop, not a
+        company — no invoice, no GST, nothing tax-deductible, and no refunds because the coffee
+        will already be gone.
       </p>
     </div>
   );

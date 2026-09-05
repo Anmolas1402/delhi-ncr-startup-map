@@ -59,19 +59,19 @@ export const SITE = {
    */
   coffee: [
     {
-      amount: 49,
+      amount: 59,
       label: "One cold coffee",
-      note: "Thank you, genuinely. That is one whole day of the scraper doing my job for me.",
+      note: "Standard cold coffee, no ice cream. Covers roughly one day of a robot reading LinkedIn so you don't have to. Thank you.",
     },
     {
-      amount: 99,
+      amount: 129,
       label: "The one with ice cream",
-      note: "Now you are spoiling me. A hundred map pins stop guessing where the office is.",
+      note: "You went for the upgrade. Now a hundred map pins stop saying 'somewhere in Gurugram, probably' and start giving actual addresses.",
     },
     {
-      amount: 249,
-      label: "A round for the team",
-      note: "This is far too much and I am absolutely keeping it. A month of scraping, breakdowns included.",
+      amount: 299,
+      label: "A round for the whole floor",
+      note: "This is more than the site costs to run for a week and I am absolutely not arguing. If you ever want a job posting looked at by a human, that human is now me.",
     },
   ],
 } as const;
