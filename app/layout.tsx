@@ -4,7 +4,7 @@ import "leaflet/dist/leaflet.css";
 import "leaflet.markercluster/dist/MarkerCluster.css";
 import "./globals.css";
 
-const url = "https://delhincrstartupmap.com";
+const url = SITE.url;
 
 export const metadata: Metadata = {
   metadataBase: new URL(url),

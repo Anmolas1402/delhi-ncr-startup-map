@@ -39,7 +39,7 @@ const DRY = has("dry-run");
 const ONLY = arg("to", "");
 const DAYS = Math.max(1, Number(arg("days", 1)));
 const MAX_ROLES = Number(arg("max", 20));
-const SITE_URL = process.env.SITE_URL || "https://delhi-ncr-startup-map.vercel.app";
+const SITE_URL = process.env.SITE_URL || SITE.url;
 
 /* ---------- the window ---------- */
 const day = (offset) => {

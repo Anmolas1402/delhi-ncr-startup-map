@@ -1,7 +1,8 @@
+import { SITE } from "@/lib/site";
 import type { MetadataRoute } from "next";
 import { companies } from "@/lib/data";
 
-const base = "https://delhincrstartupmap.com";
+const base = SITE.url;
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [

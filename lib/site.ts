@@ -14,6 +14,20 @@ export const SITE = {
   shortName: "NCR Hiring",
   tagline: "Who's hiring across Delhi NCR, refreshed every morning",
 
+  /**
+   * The canonical origin, and the only place it is written.
+   *
+   * It used to be hardcoded in four files — and three of them named
+   * delhincrstartupmap.com, a domain nobody ever registered. So the sitemap,
+   * the canonical tags and robots.txt were all pointing search engines at a
+   * hostname that does not resolve, while the site itself lived on a
+   * vercel.app subdomain. Moving to a real domain means changing this line and
+   * nothing else.
+   *
+   * No trailing slash: everything downstream appends its own path.
+   */
+  url: "https://delhi-ncr-startup-map.vercel.app",
+
   author: "Anmol Sethi",
   authorUrl: "https://www.linkedin.com/in/anmol-sethi-79ba03228/",
   contactEmail: "anmolas999@gmail.com",
