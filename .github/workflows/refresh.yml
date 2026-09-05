@@ -90,6 +90,13 @@ jobs:
             || echo "LINKEDIN_FAILED=1" >> "$GITHUB_ENV"
 
       # 4. Rebuild everything the site reads.
+      # Before the rebuild, so anything approved overnight is merged by it
+      # rather than waiting a further day. Failing here must not stop the
+      # refresh — a submission can wait; the whole board going stale cannot.
+      - name: Publish approved submissions
+        if: env.SUBSCRIBERS_URL != ''
+        run: node scripts/publish-submissions.mjs || echo "PUBLISH_FAILED=1" >> "$GITHUB_ENV"
+
       - name: Rebuild data
         run: |
           node scripts/build-from-linkedin.mjs
@@ -117,7 +124,7 @@ jobs:
         if: always()
         run: |
           failed=""
-          for s in VALIDATE INTERNSHALA ADZUNA CAREERS LINKEDIN DIGEST; do
+          for s in VALIDATE INTERNSHALA ADZUNA CAREERS LINKEDIN PUBLISH DIGEST; do
             var="${s}_FAILED"
             [ -n "${!var:-}" ] && failed="$failed $s"
           done

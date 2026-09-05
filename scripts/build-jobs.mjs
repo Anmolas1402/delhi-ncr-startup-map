@@ -46,6 +46,16 @@ const adzuna = existsSync(adzunaPath) ? JSON.parse(readFileSync(adzunaPath, "utf
 const hrPostsPath = join(root, "scripts/raw/posts/hr-posts.json");
 const hrPosts = existsSync(hrPostsPath) ? JSON.parse(readFileSync(hrPostsPath, "utf8")) : [];
 
+/**
+ * Roles people submitted and a human approved. Merged like any other source
+ * rather than written into open-jobs.json directly, because that file is
+ * rebuilt from scratch every morning and a direct write would last until 07:30.
+ */
+const submittedPath = join(root, "data/submitted.json");
+const submitted = existsSync(submittedPath)
+  ? JSON.parse(readFileSync(submittedPath, "utf8")).filter((s) => s.kind === "job")
+  : [];
+
 const careersPath = join(root, "scripts/raw/careers.json");
 const careers = existsSync(careersPath)
   ? new Map(JSON.parse(readFileSync(careersPath, "utf8")).map((r) => [r.slug, r]))
@@ -221,6 +231,27 @@ for (const r of hrPosts) {
   }
 }
 
+let submittedMatched = 0;
+for (const r of submitted) {
+  const role = {
+    title: r.title,
+    url: r.url,
+    location: r.location,
+    posted: "",
+    // Stamped once when it was published; never recomputed here.
+    postedAt: r.postedAt,
+    salary: r.salary,
+    source: "submitted",
+  };
+  const slug = employerIndex.get(slugify(stripSuffix(r.company ?? "")));
+  if (slug) {
+    submittedMatched++;
+    (index[slug] ??= []).push(role);
+  } else {
+    standalone.push({ ...role, company: r.company });
+  }
+}
+
 let internshalaMatched = 0;
 for (const r of internshala) {
   const role = {
@@ -307,6 +338,8 @@ const roles = Object.values(index).flat();
 console.log(`LinkedIn jobs matched: ${matched} of ${jobs.length}`);
 console.log(`careers-page roles added: ${fromCareers}`);
 if (hrPosts.length) console.log(`hiring posts: ${hrPosts.length} in pool, ${hrMatched} matched to a company`);
+if (submitted.length)
+  console.log(`submitted roles: ${submitted.length} (${submittedMatched} matched to a company)`);
 console.log(`after dedupe: ${roles.length} roles across ${Object.keys(index).length} companies`);
 console.log(`  from company careers pages: ${roles.filter((r) => r.source === "careers").length}`);
 console.log(`  from LinkedIn: ${roles.filter((r) => r.source === "linkedin").length}`);

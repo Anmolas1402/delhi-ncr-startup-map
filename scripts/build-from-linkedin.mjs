@@ -14,7 +14,8 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
-const read = (p) => JSON.parse(readFileSync(join(root, p), "utf8"));
+const read = (p) =>
+  existsSync(join(root, p)) ? JSON.parse(readFileSync(join(root, p), "utf8")) : [];
 
 const curated = read("data/companies.json").filter((c) => !c.approx);
 
@@ -219,9 +220,45 @@ for (const r of raw) {
   });
 }
 
+/**
+ * Companies people submitted and a human approved. They live in their own file
+ * because this script rewrites companies.json from scratch every morning —
+ * anything written directly into it survives until 07:30 and no longer.
+ *
+ * approx: true, so they draw as hollow pins. A form cannot give an exact
+ * address, and the map is careful to say which locations are guesses.
+ */
+const submitted = read("data/submitted.json")
+  .filter((s) => s.kind === "company")
+  .map((s) => ({
+    slug: s.slug,
+    name: s.name,
+    type: "startup",
+    tier: "startup",
+    tagline: s.tagline,
+    sector: s.sector,
+    stage: s.stage,
+    tags: [],
+    area: s.area,
+    address: s.address,
+    lat: s.lat,
+    lng: s.lng,
+    approx: true,
+    hiring: false,
+    domain: s.website ? s.website.replace(/^https?:\/\//, "").replace(/^www\./, "").split("/")[0] : undefined,
+    founded: s.founded,
+    careersUrl: s.careersUrl,
+    source: "submitted",
+  }));
+
+const submittedSlugs = new Set(submitted.map((s) => s.slug));
+
 // Curated entries were vetted by hand, so they are startup-tier by definition.
-const merged = [...curated.map((c) => ({ ...c, tier: c.tier ?? "startup" })), ...out]
-  .sort((a, b) => a.name.localeCompare(b.name));
+const merged = [
+  ...submitted,
+  ...curated.filter((c) => !submittedSlugs.has(c.slug)).map((c) => ({ ...c, tier: c.tier ?? "startup" })),
+  ...out.filter((c) => !submittedSlugs.has(c.slug)),
+].sort((a, b) => a.name.localeCompare(b.name));
 writeFileSync(join(root, "data/companies.json"), JSON.stringify(merged, null, 2) + "\n");
 
 console.log(`curated (verified pins): ${curated.length}`);

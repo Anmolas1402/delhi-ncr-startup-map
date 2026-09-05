@@ -25,10 +25,10 @@ export default function SubmitPage() {
       </p>
 
       <p className="mt-3 rounded-lg bg-neutral-50 px-3.5 py-2.5 text-sm leading-relaxed text-neutral-600">
-        Every submission is checked by hand before it appears — usually within a day. The whole
-        point of the board is that what&apos;s on it is real, so nothing publishes straight
-        through. If something doesn&apos;t check out I&apos;ll email you rather than quietly drop
-        it.
+        Every submission is read by hand before it appears — usually within a day. Approved ones
+        go up with the next morning&apos;s rebuild. The whole point of the board is that
+        what&apos;s on it is real, so nothing publishes straight through. If something
+        doesn&apos;t check out I&apos;ll email you rather than quietly drop it.
       </p>
 
       <SubmitForm />
