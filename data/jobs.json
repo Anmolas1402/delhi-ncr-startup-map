@@ -5,7 +5,7 @@
       "url": "https://in.linkedin.com/jobs/view/staff-software-developer-salesforce-at-par-technology-4442299744?trk=public_jobs_topcard-title",
       "location": "Gurugram, Haryana",
       "posted": "10 hours ago",
-      "postedAt": "2026-09-04",
+      "postedAt": "2026-09-05",
       "type": "Full-time",
       "level": "Mid",
       "source": "linkedin",
@@ -587,7 +587,7 @@
       "url": "https://in.linkedin.com/jobs/view/business-development-executive-at-afterconcept-4460945822?trk=public_jobs_topcard-title",
       "location": "Delhi",
       "posted": "10 hours ago",
-      "postedAt": "2026-09-04",
+      "postedAt": "2026-09-05",
       "type": "Full-time",
       "level": "Junior",
       "source": "linkedin",
@@ -910,7 +910,7 @@
       "url": "https://in.linkedin.com/jobs/view/business-development-manager-at-konverz-ai-4459926712?trk=public_jobs_topcard-title",
       "location": "Gurgaon, Haryana",
       "posted": "10 hours ago",
-      "postedAt": "2026-09-04",
+      "postedAt": "2026-09-05",
       "type": "Full-time",
       "level": "Senior",
       "source": "linkedin",
@@ -3027,7 +3027,8 @@
       "level": "Senior",
       "source": "linkedin",
       "fn": "Engineering",
-      "specialty": "Backend"
+      "specialty": "Backend",
+      "remote": true
     },
     {
       "title": "SDET - QA Automation(Remote)",
@@ -3038,7 +3039,8 @@
       "source": "adzuna",
       "fn": "Engineering",
       "specialty": "QA & Testing",
-      "level": "Mid"
+      "level": "Mid",
+      "remote": true
     }
   ],
   "makemytrip": [
@@ -3295,7 +3297,7 @@
       "url": "https://in.linkedin.com/jobs/view/product-manager-at-clearwater-analytics-4459940196?trk=public_jobs_topcard-title",
       "location": "Noida, Uttar Pradesh",
       "posted": "10 hours ago",
-      "postedAt": "2026-09-04",
+      "postedAt": "2026-09-05",
       "type": "Full-time",
       "level": "Senior",
       "source": "linkedin",
@@ -5235,7 +5237,8 @@
       "posted": "",
       "postedAt": "2026-09-05",
       "fn": "Engineering",
-      "level": "Lead"
+      "level": "Lead",
+      "remote": true
     },
     {
       "title": "QA Automation Engineer (Remote, Full-Time) [HR189]",
@@ -5246,7 +5249,8 @@
       "postedAt": "2026-09-05",
       "fn": "Engineering",
       "specialty": "QA & Testing",
-      "level": "Mid"
+      "level": "Mid",
+      "remote": true
     },
     {
       "title": "Senior Full Stack AI Engineer (Remote, Contractual) [AS282]",
@@ -5256,7 +5260,8 @@
       "posted": "",
       "postedAt": "2026-09-05",
       "fn": "Data",
-      "level": "Senior"
+      "level": "Senior",
+      "remote": true
     },
     {
       "title": "Founding Engineer – Full-Stack Generalist (Remote, Full-Time) [AS324]",
@@ -5268,7 +5273,8 @@
       "level": "Mid",
       "source": "linkedin",
       "fn": "Engineering",
-      "specialty": "Full-stack"
+      "specialty": "Full-stack",
+      "remote": true
     },
     {
       "title": "Frontend-Focused Full Stack Developer - Angular / .NET (Remote, Full-Time) [AS313]",
@@ -5280,7 +5286,8 @@
       "level": "Mid",
       "source": "linkedin",
       "fn": "Engineering",
-      "specialty": "Full-stack"
+      "specialty": "Full-stack",
+      "remote": true
     },
     {
       "title": "Cloud Engineer - Frontend-leaning (Remote, Full-Time) [AS315]",
@@ -5292,7 +5299,8 @@
       "level": "Mid",
       "source": "linkedin",
       "fn": "Engineering",
-      "specialty": "DevOps & Cloud"
+      "specialty": "DevOps & Cloud",
+      "remote": true
     },
     {
       "title": "Senior Full Stack Engineer – C# & Angular (Remote, Full-Time) [HR209]",
@@ -5304,7 +5312,8 @@
       "level": "Senior",
       "source": "linkedin",
       "fn": "Engineering",
-      "specialty": "Full-stack"
+      "specialty": "Full-stack",
+      "remote": true
     },
     {
       "title": "LLM Systems / AI Agent Engineer (Remote, Full-Time) [AS311]",
@@ -5315,7 +5324,8 @@
       "type": "Full-time",
       "level": "Mid",
       "source": "linkedin",
-      "fn": "Engineering"
+      "fn": "Engineering",
+      "remote": true
     }
   ],
   "taazaa-inc": [
@@ -5365,7 +5375,8 @@
       "level": "Senior",
       "source": "linkedin",
       "fn": "Engineering",
-      "specialty": "Frontend"
+      "specialty": "Frontend",
+      "remote": true
     },
     {
       "title": "Senior React Developer - Remote Work | REF#296950",
@@ -5377,7 +5388,8 @@
       "level": "Senior",
       "source": "linkedin",
       "fn": "Engineering",
-      "specialty": "Frontend"
+      "specialty": "Frontend",
+      "remote": true
     },
     {
       "title": "Semi Senior Python Developer - Remote Work | REF#296568",
@@ -5388,7 +5400,8 @@
       "type": "Full-time",
       "level": "Senior",
       "source": "linkedin",
-      "fn": "Engineering"
+      "fn": "Engineering",
+      "remote": true
     },
     {
       "title": "Fullstack Python Developer - Remote Work | REF#296999",
@@ -5400,7 +5413,8 @@
       "level": "Junior",
       "source": "linkedin",
       "fn": "Engineering",
-      "specialty": "Full-stack"
+      "specialty": "Full-stack",
+      "remote": true
     },
     {
       "title": "Fullstack Python Developer - Remote Work | REF#297000",
@@ -5412,7 +5426,8 @@
       "level": "Junior",
       "source": "linkedin",
       "fn": "Engineering",
-      "specialty": "Full-stack"
+      "specialty": "Full-stack",
+      "remote": true
     }
   ],
   "onespan": [
@@ -8953,7 +8968,7 @@
       "url": "https://in.linkedin.com/jobs/view/procurement-manager-electronics-and-medical-devices-at-mobilab-by-primary-healthtech-4459936377?trk=public_jobs_topcard-title",
       "location": "Noida, Uttar Pradesh",
       "posted": "10 hours ago",
-      "postedAt": "2026-09-04",
+      "postedAt": "2026-09-05",
       "type": "Full-time",
       "level": "Senior",
       "source": "linkedin",
@@ -10024,7 +10039,7 @@
       "url": "https://in.linkedin.com/jobs/view/customer-retention-manager-at-nicobar-design-pvt-ltd-4459914881?trk=public_jobs_topcard-title",
       "location": "Delhi",
       "posted": "10 hours ago",
-      "postedAt": "2026-09-04",
+      "postedAt": "2026-09-05",
       "type": "Full-time",
       "level": "Senior",
       "source": "linkedin",
@@ -11989,7 +12004,7 @@
       "url": "https://in.linkedin.com/jobs/view/senior-executive-human-resources-at-concept-conferences-pvt-ltd-4405986376?trk=public_jobs_topcard-title",
       "location": "Delhi",
       "posted": "10 hours ago",
-      "postedAt": "2026-09-04",
+      "postedAt": "2026-09-05",
       "type": "Full-time",
       "level": "Senior",
       "source": "linkedin",
@@ -12280,7 +12295,7 @@
       "url": "https://in.linkedin.com/jobs/view/ai-operations-strategist-at-netambit-4462355716?trk=public_jobs_topcard-title",
       "location": "Noida, Uttar Pradesh",
       "posted": "34 minutes ago",
-      "postedAt": "2026-09-03",
+      "postedAt": "2026-09-04",
       "type": "Full-time",
       "level": "Senior",
       "source": "linkedin",
@@ -12391,7 +12406,7 @@
       "url": "https://in.linkedin.com/jobs/view/business-development-executive-at-focaccia-digital-4460962704?trk=public_jobs_topcard-title",
       "location": "Gurgaon, Haryana",
       "posted": "10 hours ago",
-      "postedAt": "2026-09-04",
+      "postedAt": "2026-09-05",
       "type": "Full-time",
       "level": "Junior",
       "source": "linkedin",
@@ -15827,7 +15842,7 @@
       "url": "https://in.linkedin.com/jobs/view/business-operations-senior-manager-at-accenture-services-pvt-ltd-4460965717?trk=public_jobs_topcard-title",
       "location": "Gurugram, Haryana",
       "posted": "10 hours ago",
-      "postedAt": "2026-09-04",
+      "postedAt": "2026-09-05",
       "type": "Full-time",
       "level": "Senior",
       "source": "linkedin",
@@ -15986,7 +16001,7 @@
       "url": "https://in.linkedin.com/jobs/view/analyst-at-niit-4463625714?trk=public_jobs_topcard-title",
       "location": "Gurgaon, Haryana",
       "posted": "10 hours ago",
-      "postedAt": "2026-09-04",
+      "postedAt": "2026-09-05",
       "type": "Full-time",
       "level": "Junior",
       "source": "linkedin",
@@ -18207,7 +18222,7 @@
       "url": "https://in.linkedin.com/jobs/view/software-engineer-at-scoutit-4460960785?trk=public_jobs_topcard-title",
       "location": "Noida, Uttar Pradesh",
       "posted": "10 hours ago",
-      "postedAt": "2026-09-04",
+      "postedAt": "2026-09-05",
       "type": "Full-time",
       "level": "Junior",
       "source": "linkedin",
@@ -18858,7 +18873,7 @@
       "url": "https://in.linkedin.com/jobs/view/content-writer-intern-onsite-at-backdropsource-4456577526?trk=public_jobs_topcard-title",
       "location": "Noida, Uttar Pradesh",
       "posted": "10 hours ago",
-      "postedAt": "2026-09-04",
+      "postedAt": "2026-09-05",
       "type": "Full-time",
       "level": "Intern",
       "source": "linkedin",
@@ -19446,7 +19461,7 @@
       "url": "https://in.linkedin.com/jobs/view/influencer-marketing-intern-at-greenapple-media-4459944234?trk=public_jobs_topcard-title",
       "location": "Noida, Uttar Pradesh",
       "posted": "10 hours ago",
-      "postedAt": "2026-09-04",
+      "postedAt": "2026-09-05",
       "type": "Full-time",
       "level": "Intern",
       "source": "linkedin",
@@ -20461,7 +20476,7 @@
       "url": "https://in.linkedin.com/jobs/view/patient-experience-intern-at-kyno-health-4460968486?trk=public_jobs_topcard-title",
       "location": "Gurugram, Haryana",
       "posted": "10 hours ago",
-      "postedAt": "2026-09-04",
+      "postedAt": "2026-09-05",
       "type": "Internship",
       "level": "Intern",
       "source": "linkedin",
@@ -21830,7 +21845,7 @@
       "url": "https://in.linkedin.com/jobs/view/marketing-director-%E2%80%93-india-middle-east-africa-eurasia-at-brown-forman-4462315893?trk=public_jobs_topcard-title",
       "location": "Gurgaon, Haryana",
       "posted": "10 hours ago",
-      "postedAt": "2026-09-04",
+      "postedAt": "2026-09-05",
       "type": "Full-time",
       "level": "Lead",
       "source": "linkedin",
@@ -22443,7 +22458,7 @@
       "url": "https://in.linkedin.com/jobs/view/senior-talent-acquisition-partner-at-revx-4460952867?trk=public_jobs_topcard-title",
       "location": "Gurugram, Haryana",
       "posted": "10 hours ago",
-      "postedAt": "2026-09-04",
+      "postedAt": "2026-09-05",
       "type": "Full-time",
       "level": "Senior",
       "source": "linkedin",
@@ -22986,7 +23001,8 @@
       "type": "Part-time",
       "level": "Junior",
       "source": "linkedin",
-      "fn": "Data"
+      "fn": "Data",
+      "remote": true
     }
   ],
   "mtg-learning-media-pvt-ltd-mtg-books": [
@@ -24974,7 +24990,7 @@
       "url": "https://in.linkedin.com/jobs/view/ip-admin-analyst-at-clarivate-4463612016?trk=public_jobs_topcard-title",
       "location": "Noida, Uttar Pradesh",
       "posted": "10 hours ago",
-      "postedAt": "2026-09-04",
+      "postedAt": "2026-09-05",
       "type": "Full-time",
       "level": "Junior",
       "source": "linkedin",
@@ -25172,7 +25188,7 @@
       "url": "https://in.linkedin.com/jobs/view/corporate-sales-manager-at-gamlaa-4459927591?trk=public_jobs_topcard-title",
       "location": "Gurugram, Haryana",
       "posted": "10 hours ago",
-      "postedAt": "2026-09-04",
+      "postedAt": "2026-09-05",
       "type": "Full-time",
       "level": "Senior",
       "source": "linkedin",
@@ -30627,7 +30643,7 @@
       "url": "https://in.linkedin.com/jobs/view/lead-engineer-it-at-guardian-life-4461400462?trk=public_jobs_topcard-title",
       "location": "Gurgaon, Haryana",
       "posted": "10 hours ago",
-      "postedAt": "2026-09-04",
+      "postedAt": "2026-09-05",
       "type": "Full-time",
       "level": "Lead",
       "source": "linkedin",
@@ -30638,7 +30654,7 @@
       "url": "https://in.linkedin.com/jobs/view/devops-lead-engineer-it-at-guardian-life-4461410306?trk=public_jobs_topcard-title",
       "location": "Gurgaon, Haryana",
       "posted": "10 hours ago",
-      "postedAt": "2026-09-04",
+      "postedAt": "2026-09-05",
       "type": "Full-time",
       "level": "Lead",
       "source": "linkedin",
@@ -30650,7 +30666,7 @@
       "url": "https://in.linkedin.com/jobs/view/senior-engineer-it-etl-at-guardian-life-4461408346?trk=public_jobs_topcard-title",
       "location": "Gurgaon, Haryana",
       "posted": "10 hours ago",
-      "postedAt": "2026-09-04",
+      "postedAt": "2026-09-05",
       "type": "Full-time",
       "level": "Senior",
       "source": "linkedin",
@@ -30661,7 +30677,7 @@
       "url": "https://in.linkedin.com/jobs/view/senior-lead-engineer-it-at-guardian-life-4461412143?trk=public_jobs_topcard-title",
       "location": "Gurgaon, Haryana",
       "posted": "10 hours ago",
-      "postedAt": "2026-09-04",
+      "postedAt": "2026-09-05",
       "type": "Full-time",
       "level": "Lead",
       "source": "linkedin",
@@ -31407,7 +31423,8 @@
       "type": "Contract",
       "level": "Senior",
       "source": "linkedin",
-      "fn": "Other"
+      "fn": "Other",
+      "remote": true
     }
   ],
   "renesas-electronics": [
@@ -31849,7 +31866,7 @@
       "url": "https://in.linkedin.com/jobs/view/application-engineer-m-f-x-at-beckhoff-automation-brazil-4462322152?trk=public_jobs_topcard-title",
       "location": "Noida, Uttar Pradesh",
       "posted": "10 hours ago",
-      "postedAt": "2026-09-04",
+      "postedAt": "2026-09-05",
       "type": "Full-time",
       "level": "Mid",
       "source": "linkedin",
@@ -32750,7 +32767,7 @@
       "url": "https://in.linkedin.com/jobs/view/engineering-lead-full-stack-data-ai-at-bloom-ai-4463626521?trk=public_jobs_topcard-title",
       "location": "New Delhi, Delhi",
       "posted": "10 hours ago",
-      "postedAt": "2026-09-04",
+      "postedAt": "2026-09-05",
       "type": "Full-time",
       "level": "Lead",
       "source": "linkedin",
@@ -32777,7 +32794,7 @@
       "url": "https://in.linkedin.com/jobs/view/regional-operations-lead-apac-at-vylor-4461186089?trk=public_jobs_topcard-title",
       "location": "Gurgaon, Haryana",
       "posted": "10 hours ago",
-      "postedAt": "2026-09-04",
+      "postedAt": "2026-09-05",
       "type": "Full-time",
       "level": "Lead",
       "source": "linkedin",
@@ -32863,7 +32880,7 @@
       "url": "https://in.linkedin.com/jobs/view/avp-acquisition-fraud-strategy-and-model-governance-l10-at-synchrony-4463624720?trk=public_jobs_topcard-title",
       "location": "Delhi, Delhi",
       "posted": "10 hours ago",
-      "postedAt": "2026-09-04",
+      "postedAt": "2026-09-05",
       "type": "Full-time",
       "level": "Mid",
       "source": "linkedin",
@@ -33697,7 +33714,8 @@
       "type": "Full-time",
       "level": "Senior",
       "source": "linkedin",
-      "fn": "Finance"
+      "fn": "Finance",
+      "remote": true
     }
   ],
   "robot-payment": [

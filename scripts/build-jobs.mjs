@@ -12,7 +12,7 @@ import { fileURLToPath } from "node:url";
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 
 // The classifier is TypeScript; run this script with `npx tsx` so it loads.
-const { functionOf, seniorityOf, specialtyOf } = await import(join(root, "lib/classify.ts"));
+const { functionOf, seniorityOf, specialtyOf, isRemote } = await import(join(root, "lib/classify.ts"));
 const jobs = JSON.parse(readFileSync(join(root, "scripts/raw/linkedin/jobs.json"), "utf8"));
 const companies = JSON.parse(readFileSync(join(root, "data/companies.json"), "utf8"));
 
@@ -203,7 +203,8 @@ for (const slug of Object.keys(index)) {
   index[slug] = [...uniq.values()]
     .map((j) => {
       const fn = functionOf(j.title);
-      return { ...j, fn, specialty: specialtyOf(j.title, fn), level: seniorityOf(j.title, j.level) };
+      const remote = isRemote(j.title, j.location) || undefined;
+      return { ...j, fn, specialty: specialtyOf(j.title, fn), level: seniorityOf(j.title, j.level), remote };
     })
     .sort(
       (a, b) =>
@@ -233,7 +234,8 @@ writeFileSync(join(root, "data/jobs.json"), JSON.stringify(index, null, 2) + "\n
  */
 const classifiedStandalone = standalone.map((j) => {
   const fn = functionOf(j.title);
-  return { ...j, fn, specialty: specialtyOf(j.title, fn), level: seniorityOf(j.title, j.level) };
+  const remote = isRemote(j.title, j.location) || undefined;
+      return { ...j, fn, specialty: specialtyOf(j.title, fn), level: seniorityOf(j.title, j.level), remote };
 });
 writeFileSync(join(root, "data/open-jobs.json"), JSON.stringify(classifiedStandalone, null, 2) + "\n");
 

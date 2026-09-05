@@ -17,6 +17,8 @@ export type Job = {
   fn?: string;
   /** The narrower label under `fn`, where the title says enough to pick one. */
   specialty?: string;
+  /** True only where the listing says so. Absent means not stated, not on-site. */
+  remote?: boolean;
   /** Absolute posting date (YYYY-MM-DD), so age stays correct as time passes. */
   postedAt?: string;
   /** When we last confirmed this role was still open. */

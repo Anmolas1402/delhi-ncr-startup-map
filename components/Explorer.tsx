@@ -136,6 +136,7 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
   const [salaryOnly, setSalaryOnly] = useState(params.get("pay") === "1");
   const [startupsOnly, setStartupsOnly] = useState(params.get("su") === "1");
   const [specialty, setSpecialty] = useState<string[]>(list("spec"));
+  const [remoteOnly, setRemoteOnly] = useState(params.get("remote") === "1");
   const [shown, setShown] = useState(60);
 
   /**
@@ -159,7 +160,7 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
    * leave a stale window, and resetting it in an effect costs an extra render
    * of the old list first.
    */
-  const filterKey = [view, q, maxAge, salaryOnly, hiringOnly, showAll, startupsOnly, ...specialty, ...fn, ...level, ...type, ...area, ...stage, ...sector].join("|");
+  const filterKey = [view, q, maxAge, salaryOnly, hiringOnly, showAll, startupsOnly, remoteOnly, ...specialty, ...fn, ...level, ...type, ...area, ...stage, ...sector].join("|");
   const [lastKey, setLastKey] = useState(filterKey);
   if (lastKey !== filterKey) {
     setLastKey(filterKey);
@@ -180,6 +181,7 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
     if (salaryOnly) next.set("pay", "1");
     if (startupsOnly) next.set("su", "1");
     if (specialty.length) next.set("spec", specialty.join(","));
+    if (remoteOnly) next.set("remote", "1");
     if (q) next.set("q", q);
     if (type.length) next.set("type", type.join(","));
     if (area.length) next.set("area", area.join(","));
@@ -189,7 +191,7 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
     if (showAll) next.set("all", "1");
     const qs = next.toString();
     window.history.replaceState(null, "", qs ? `?${qs}` : window.location.pathname);
-  }, [view, q, type, area, stage, sector, hiringOnly, showAll, fn, level, maxAge, salaryOnly, startupsOnly, specialty]);
+  }, [view, q, type, area, stage, sector, hiringOnly, showAll, fn, level, maxAge, salaryOnly, startupsOnly, specialty, remoteOnly]);
 
   /** Same idea as jobPasses, for the company side. */
   const companyPasses = useMemo(() => {
@@ -258,17 +260,18 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
     const needle = q.trim().toLowerCase();
     const re = needle ? new RegExp(`\\b${needle.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}`, "i") : null;
     const cutoff = maxAge ? now - maxAge * 864e5 : null;
-    return (j: BoardJob, skip?: "fn" | "level" | "age" | "pay" | "su" | "spec") => {
+    return (j: BoardJob, skip?: "fn" | "level" | "age" | "pay" | "su" | "spec" | "remote") => {
       if (skip !== "su" && startupsOnly && !startupSlugs.has(j.companySlug ?? "")) return false;
       if (skip !== "fn" && fn.length && !fn.includes(j.fn ?? "")) return false;
       if (skip !== "level" && level.length && !level.includes(j.level ?? "")) return false;
       if (skip !== "spec" && specialty.length && !specialty.includes(j.specialty ?? "")) return false;
+      if (skip !== "remote" && remoteOnly && !j.remote) return false;
       if (skip !== "pay" && salaryOnly && !j.salary) return false;
       if (skip !== "age" && cutoff && (!j.postedAt || Date.parse(j.postedAt) < cutoff)) return false;
       if (!re) return true;
       return re.test(j.title) || re.test(j.company) || re.test(j.location ?? "");
     };
-  }, [q, fn, level, maxAge, salaryOnly, now, startupsOnly, startupSlugs, specialty]);
+  }, [q, fn, level, maxAge, salaryOnly, now, startupsOnly, startupSlugs, specialty, remoteOnly]);
 
   const jobsFiltered = useMemo(() => jobs.filter((j) => jobPasses(j)), [jobs, jobPasses]);
 
@@ -313,7 +316,7 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
   );
 
   const anyFilter = q || type.length || area.length || stage.length || sector.length || hiringOnly || showAll;
-  const anyJobFilter = q || fn.length || level.length || maxAge || salaryOnly || startupsOnly || specialty.length;
+  const anyJobFilter = q || fn.length || level.length || maxAge || salaryOnly || startupsOnly || specialty.length || remoteOnly;
   const otherCount = companies.filter((c) => c.tier === "company").length;
   const startupCount = companies.length - otherCount;
   const openJobs = filtered.reduce((n, c) => n + (c.openJobs ?? 0), 0);
@@ -346,6 +349,7 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
             setSalaryOnly(false);
             setStartupsOnly(false);
             setSpecialty([]);
+            setRemoteOnly(false);
           }}
           className="pointer-events-auto rounded-full bg-white px-3 py-1.5 text-xs font-medium text-neutral-500 shadow ring-1 ring-black/5 hover:text-neutral-900"
         >
@@ -492,6 +496,23 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
         onChange={(v) => setMaxAge(Number(v))}
         options={JOB_AGES.map(([lbl, days]) => ({ value: String(days), label: lbl }))}
       />
+      {/* The count is the disclosure. No source carries a workplace field, so
+          this is only what listings volunteer in their titles — 22 of 5,228.
+          Showing the number stops it reading as "the board has no remote work". */}
+      <button
+        onClick={() => setRemoteOnly((v) => !v)}
+        title="Only listings that say remote in the title. Most listings do not say either way."
+        className={`h-9 rounded-lg border px-3.5 text-sm transition ${
+          remoteOnly
+            ? "border-sky-300 bg-sky-50 font-medium text-sky-700"
+            : "border-neutral-200 bg-white text-neutral-700 hover:bg-neutral-50"
+        }`}
+      >
+        🏠 Remote
+        <span className={remoteOnly ? "ml-1.5 text-sky-400" : "ml-1.5 text-neutral-400"}>
+          {jobs.filter((j) => j.remote && jobPasses(j, "remote")).length}
+        </span>
+      </button>
       <button
         onClick={() => setStartupsOnly((v) => !v)}
         title="Only roles at companies that look startup-shaped — the same tier filter the Companies tab uses"
@@ -641,7 +662,13 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
                   <>
                     <div className="grid gap-3.5 sm:grid-cols-2 xl:grid-cols-3">
                       {jobsFiltered.slice(0, shown).map((j) => (
-                        <JobCard key={j.url} job={j} domain={domains[j.companySlug ?? ""]} now={now} />
+                        <JobCard
+                          key={j.url}
+                          job={j}
+                          domain={domains[j.companySlug ?? ""]}
+                          now={now}
+                          isStartup={startupSlugs.has(j.companySlug ?? "")}
+                        />
                       ))}
                     </div>
                     {/* Four thousand cards at once is a second of jank and a

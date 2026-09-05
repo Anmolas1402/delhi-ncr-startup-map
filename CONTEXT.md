@@ -116,6 +116,16 @@ city centroid computed from the 268 Maps-verified points, with deterministic
 scatter. Approximate pins render **hollow**, show `Gurugram~`, and say so on the
 detail page. Never present a guess as verified.
 
+### What the sources do not carry
+
+No source has a workplace-type field. LinkedIn's `workType` is the job function
+("Engineering and Information Technology"), not the arrangement; Adzuna and
+Internshala have nothing at all. So the Remote filter matches only titles that
+volunteer it — **22 of 5,228** — and the toggle shows that count on purpose. A
+missing flag means "not stated", never "on-site", and 22 with the number
+visible is honest where a bare "Remote" toggle would imply the board has almost
+no remote work.
+
 ### Standalone jobs
 
 Only 37 of 269 Internshala employers and 161 of 649 Adzuna employers matched a

@@ -2747,7 +2747,8 @@
     "source": "adzuna",
     "company": "Toronto French Academy ",
     "fn": "Education",
-    "level": "Mid"
+    "level": "Mid",
+    "remote": true
   },
   {
     "title": "Information System Security Engineer",
@@ -8816,7 +8817,8 @@
     "source": "adzuna",
     "company": "Toronto French Academy ",
     "fn": "Education",
-    "level": "Mid"
+    "level": "Mid",
+    "remote": true
   },
   {
     "title": "Inside Sales Executive",
@@ -15402,7 +15404,8 @@
     "source": "adzuna",
     "company": "Toronto French Academy ",
     "fn": "Education",
-    "level": "Mid"
+    "level": "Mid",
+    "remote": true
   },
   {
     "title": "Relationship Manager",
@@ -22255,7 +22258,8 @@
     "source": "adzuna",
     "company": "Toronto French Academy ",
     "fn": "Education",
-    "level": "Mid"
+    "level": "Mid",
+    "remote": true
   },
   {
     "title": "Sales Consultant",

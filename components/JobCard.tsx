@@ -45,7 +45,18 @@ function age(date: string | undefined, now: number) {
   return `${Math.floor(d / 30)}mo ago`;
 }
 
-export function JobCard({ job, domain, now }: { job: BoardJob; domain?: string; now: number }) {
+export function JobCard({
+  job,
+  domain,
+  now,
+  isStartup,
+}: {
+  job: BoardJob;
+  domain?: string;
+  now: number;
+  /** Employer is startup-tier. Marked, not shouted — see the note below. */
+  isStartup?: boolean;
+}) {
   const fresh = job.postedAt ? now - Date.parse(job.postedAt) < 2 * 864e5 : false;
 
   return (
@@ -64,6 +75,11 @@ export function JobCard({ job, domain, now }: { job: BoardJob; domain?: string; 
           {job.specialty ?? job.fn ?? "Other"}
         </span>
         <span className="flex items-center gap-1.5 text-[11px] font-medium text-neutral-400">
+          {job.remote ? (
+            <span className="rounded-full bg-sky-50 px-1.5 py-0.5 text-[10px] font-semibold text-sky-700">
+              REMOTE
+            </span>
+          ) : null}
           {fresh ? (
             <span className="rounded-full bg-emerald-600 px-1.5 py-0.5 text-[10px] font-bold text-white">
               NEW
@@ -81,7 +97,17 @@ export function JobCard({ job, domain, now }: { job: BoardJob; domain?: string; 
           <h2 className="line-clamp-2 min-h-[2.5em] text-[15px] font-bold leading-tight text-neutral-900 decoration-neutral-300 group-hover:underline">
             {job.title}
           </h2>
-          <p className="mt-1 truncate text-[12px] font-medium text-neutral-500">{job.company}</p>
+          {/* A quiet mark rather than a badge. Startup-tier is a fifth of the
+              board; anything louder would turn every other card into a
+              negative statement about the company on it. */}
+          <p className="mt-1 flex items-center gap-1 truncate text-[12px] font-medium text-neutral-500">
+            <span className="truncate">{job.company}</span>
+            {isStartup ? (
+              <span title="Startup-shaped: privately held, small enough, founded recently" aria-label="startup">
+                🚀
+              </span>
+            ) : null}
+          </p>
         </div>
       </div>
 

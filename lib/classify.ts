@@ -125,6 +125,20 @@ export function functionOf(title: string): JobFunction {
   return "Other";
 }
 
+/**
+ * Whether the listing says it is remote.
+ *
+ * "Says" is doing real work in that sentence. None of the four sources carries
+ * a workplace-type field — LinkedIn's `workType` is the job function, not the
+ * arrangement — so the only evidence is the words in the title, and 22 of 5,228
+ * listings volunteer them. A false here means "not stated", never "on-site",
+ * which is why the filter shows its count: 22 is the honest size of what we
+ * know, not a claim about the rest of the board.
+ */
+export function isRemote(title = "", location = ""): boolean {
+  return /\b(remote|work from home|wfh)\b/i.test(`${title} ${location}`);
+}
+
 export const SENIORITIES = ["Intern", "Junior", "Mid", "Senior", "Lead", "Exec"] as const;
 export type Seniority = (typeof SENIORITIES)[number];
 
