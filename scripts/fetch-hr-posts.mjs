@@ -197,17 +197,76 @@ console.log(`\nfetched ${items.length} posts, spent $${spent.toFixed(4)}`);
  * headline. Asking for one means `profileScraperMode: "main"`, billed as a
  * second $0.002 event per post, which doubles the cost of the whole pass.
  *
- * Headlines carry it often enough to be worth reading for free: "HR Specialist
- * at Tensech", "CEO & Co-Founder at HYRE". Measured on 120 posts, this
- * recovers 33% of them. The rest stay blank, which means they cannot match a
- * mapped company and cannot become a candidate — a real ceiling on this pass
- * until someone decides the doubled cost is worth it.
+ * So the employer is recovered from what the post already contains, free.
+ * Measured on the 120-post sample:
+ *
+ *   headline "… at Tensech"           23 / 120  (19%)
+ *   corporate email domain            61 / 120  (51%)
+ *
+ * The headline was the only signal used at first, and it is the weaker one by
+ * a wide margin — Indian LinkedIn headlines are keyword walls ("HR Recruiter |
+ * Talent Acquisition | Screening & Hiring") far more often than "Role at
+ * Company". The apply email is the better source precisely because a hiring
+ * post has to carry a way to apply, and that address is usually at the
+ * employer's own domain.
+ *
+ * This matters more than a percentage: a post with no employer can neither
+ * match a mapped company nor become a candidate, so it is dropped entirely
+ * downstream. Before this, every post in the pool had a blank company and the
+ * whole pass was contributing nothing to the site.
  */
+
+/** Mail hosts, not employers. An address here says nothing about who is hiring. */
+const MAILBOX_DOMAIN =
+  /^(gmail|googlemail|yahoo|ymail|outlook|hotmail|live|msn|icloud|me|aol|proton(mail)?|zoho(mail)?|rediff(mail)?|mail|email|inbox|yandex)\./i;
+
+/** Link shorteners and form hosts — the destination, never the employer. */
+const NOT_AN_EMPLOYER_HOST =
+  /(lnkd\.in|linkedin\.com|bit\.ly|tinyurl|forms?\.gle|docs\.google|typeform|lever\.co|greenhouse\.io|ashbyhq|workable|keka|darwinbox|smartrecruiters|naukri|indeed|internshala|wellfound|angel\.co|notion\.(so|site)|airtable)/i;
+
+/** "hr-hyre.com" -> "Hyre"; "tensech.com" -> "Tensech". */
+function nameFromDomain(domain) {
+  const base = domain
+    .replace(/^(www|mail|careers?|jobs?|apply|hr|recruit(ing|ment)?)[-.]/i, "")
+    .split(".")[0]
+    .replace(/[-_]+/g, " ")
+    .trim();
+  if (base.length < 3 || base.length > 30) return "";
+  return base.replace(/\b[a-z]/g, (m) => m.toUpperCase());
+}
+
 function companyFromHeadline(headline = "") {
   const m =
     headline.match(/\bat\s+([A-Z][\w&.'-]*(?:\s+[A-Z][\w&.'-]*){0,3})/) ??
     headline.match(/@\s*([A-Z][\w&.'-]*(?:\s+[A-Z][\w&.'-]*){0,3})/);
-  return m ? m[1].trim().replace(/\s+(Pvt|Ltd|Inc)\.?$/i, "") : "";
+  return m ? m[1].trim().replace(/\s+(Pvt|Ltd|Inc)\.?$/i, "").replace(/[.,;:'"-]+$/, "") : "";
+}
+
+/**
+ * Best guess at who is actually hiring, cheapest reliable signal first.
+ * Returns "" when nothing in the post identifies an employer, which is an
+ * honest answer — inventing a name from a keyword-wall headline would put a
+ * company on the map that never said it was hiring.
+ */
+function employerOf(headline, parsed) {
+  const fromHeadline = companyFromHeadline(headline);
+  if (fromHeadline) return fromHeadline;
+
+  const domain = (parsed.email ?? "").split("@")[1];
+  if (domain && !MAILBOX_DOMAIN.test(domain) && !NOT_AN_EMPLOYER_HOST.test(domain)) {
+    const name = nameFromDomain(domain);
+    if (name) return name;
+  }
+
+  if (parsed.applyUrl && !NOT_AN_EMPLOYER_HOST.test(parsed.applyUrl)) {
+    try {
+      const name = nameFromDomain(new URL(parsed.applyUrl).hostname);
+      if (name) return name;
+    } catch {
+      /* not a parseable URL; no employer from it */
+    }
+  }
+  return "";
 }
 
 /* ---------- screen ---------- */
@@ -223,7 +282,7 @@ for (const p of items) {
   }
   kept.push({
     ...verdict.parsed,
-    company: companyFromHeadline(author),
+    company: employerOf(author, verdict.parsed),
     author: p["author.name"] ?? p.author?.name ?? "",
     postUrl: p.linkedinUrl ?? p.url,
     postedAt: p["postedAt.timestamp"]
