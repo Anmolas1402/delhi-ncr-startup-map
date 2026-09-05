@@ -22,6 +22,10 @@ type View = "jobs" | "companies" | "map";
 const JOB_FUNCTIONS = FUNCTIONS;
 
 const JOB_LEVELS = SENIORITIES;
+/** Job cards to show before the sponsor slots on a phone. Two is one thumb
+ *  scroll: a role is read first, the slot is met immediately after. */
+const MOBILE_SPONSOR_AFTER = 2;
+
 const JOB_AGES = [
   ["Today", 1],
   ["3 days", 3],
@@ -446,7 +450,11 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
   );
 
   const jobFilters = (
-    <div className="flex flex-wrap items-center gap-2">
+    /* One scrolling row on a phone, wrapping only once there is width to wrap
+       into. Five controls wrapped to two rows cost 44px and read as a spill;
+       in a row they read as a set. -mx-4 px-4 lets the row bleed to both
+       edges so the last chip is visibly cut, which is what says "scrollable". */
+    <div className="-mx-4 flex items-center gap-2 overflow-x-auto px-4 pb-1 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0 sm:pb-0">
       {/* Plain nouns, not questions. "What kind of work?" and "How senior?"
           were friendly the first time and furniture by the third, and a row of
           questions makes the eye read four sentences to find one control.
@@ -618,10 +626,31 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
             <h1 className="text-[26px] font-bold leading-tight tracking-tight text-neutral-900 sm:text-3xl">
               {view === "jobs" ? "Jobs across Delhi NCR" : "Companies hiring in Delhi NCR"}
             </h1>
+            {/* The full sentence is four lines on a 375px screen — 98px of
+                preamble on the one size that has none to spare. The phone gets
+                the count and the promise; the desktop, which has the room,
+                gets the reasoning behind the promise. */}
             <p className="mt-1.5 max-w-2xl text-[15px] leading-relaxed text-neutral-500">
-              {view === "jobs"
-                ? `${jobs.length.toLocaleString("en-IN")} open roles across Gurugram, Noida and Delhi, refreshed every morning. Nothing here is older than 30 days — filled roles are dropped, not left to rot.`
-                : `${companies.length.toLocaleString("en-IN")} companies hiring across Gurugram, Noida and Delhi — ${startupCount.toLocaleString("en-IN")} of them startup-shaped. Rebuilt every morning from what they are actually advertising.`}
+              {view === "jobs" ? (
+                <>
+                  {jobs.length.toLocaleString("en-IN")} open roles across Gurugram, Noida and
+                  Delhi, refreshed every morning.
+                  <span className="hidden sm:inline">
+                    {" "}
+                    Nothing here is older than 30 days — filled roles are dropped, not left to
+                    rot.
+                  </span>
+                </>
+              ) : (
+                <>
+                  {companies.length.toLocaleString("en-IN")} companies hiring across Gurugram,
+                  Noida and Delhi — {startupCount.toLocaleString("en-IN")} of them startup-shaped.
+                  <span className="hidden sm:inline">
+                    {" "}
+                    Rebuilt every morning from what they are actually advertising.
+                  </span>
+                </>
+              )}
             </p>
 
             <div className="mt-5 flex flex-wrap items-center gap-2">
@@ -637,13 +666,6 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
                 <div className="mt-3 flex flex-wrap items-center gap-2">{dropdowns}</div>
               </>
             )}
-
-            {/* Narrow screens have no column to put the slots in, so they get a
-                strip here — still above the fold, still covering nothing. */}
-            <div className="mt-4 space-y-3 lg:hidden">
-              <SponsorStrip config={sponsors} variant="inline" />
-              <AddYoursCard />
-            </div>
 
             <div className="mt-6 flex flex-wrap items-center justify-between gap-2 border-t border-neutral-200 pt-5">
               <div className="flex flex-wrap items-center gap-2">{counts}</div>
@@ -662,15 +684,37 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
                 ) : (
                   <>
                     <div className="grid gap-3.5 sm:grid-cols-2 xl:grid-cols-3">
-                      {jobsFiltered.slice(0, shown).map((j) => (
-                        <JobCard
-                          key={j.url}
-                          job={j}
-                          domain={domains[j.companySlug ?? ""]}
-                          now={now}
-                          isStartup={startupSlugs.has(j.companySlug ?? "")}
-                        />
+                      {jobsFiltered.slice(0, shown).map((j, i) => (
+                        <Fragment key={j.url}>
+                          {/* Narrow screens have no sidebar, so the slots used
+                              to sit above the grid — 334px of them, which on a
+                              375px phone pushed the first Apply button to
+                              769px and left a jobs board showing no jobs on
+                              its first screen. Two cards up, so a role is the
+                              first thing seen and the slot is still the next
+                              thing scrolled to. */}
+                          {i === MOBILE_SPONSOR_AFTER ? (
+                            /* min-w-0: a grid item's min-content width sizes
+                               the column, and the strip's row of shrink-0
+                               tiles is 582px wide — without this it stretched
+                               the single mobile column to match and every job
+                               card overflowed the screen. */
+                            <div className="col-span-full min-w-0 lg:hidden">
+                              <SponsorStrip config={sponsors} variant="inline" />
+                            </div>
+                          ) : null}
+                          <JobCard
+                            job={j}
+                            domain={domains[j.companySlug ?? ""]}
+                            now={now}
+                            isStartup={startupSlugs.has(j.companySlug ?? "")}
+                          />
+                        </Fragment>
                       ))}
+                    </div>
+                    {/* Not paid for, so it waits its turn behind the roles. */}
+                    <div className="mt-3.5 lg:hidden">
+                      <AddYoursCard />
                     </div>
                     {/* Four thousand cards at once is a second of jank and a
                         hundred megabytes of DOM; nobody scrolls that far. */}
