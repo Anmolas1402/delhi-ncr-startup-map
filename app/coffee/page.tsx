@@ -70,8 +70,8 @@ export default async function CoffeePage() {
             Geocoding upgrades them from &ldquo;somewhere in Noida&rdquo; to an actual building.
           </li>
           <li>
-            • <span className="font-medium text-neutral-900">A domain.</span> Still living on a
-            vercel.app URL like it is 2013.
+            • <span className="font-medium text-neutral-900">The domain.</span> ncrhiring.in,
+            renewed every year whether or not anyone chips in.
           </li>
         </ul>
       </section>

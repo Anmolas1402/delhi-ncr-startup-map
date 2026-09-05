@@ -26,7 +26,7 @@ export const SITE = {
    *
    * No trailing slash: everything downstream appends its own path.
    */
-  url: "https://delhi-ncr-startup-map.vercel.app",
+  url: "https://ncrhiring.in",
 
   author: "Anmol Sethi",
   authorUrl: "https://www.linkedin.com/in/anmol-sethi-79ba03228/",
