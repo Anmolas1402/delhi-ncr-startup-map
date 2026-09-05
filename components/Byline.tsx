@@ -1,21 +1,18 @@
+import Image from "next/image";
 import { SITE } from "@/lib/site";
-
-/** "Anmol Sethi" -> "AS". Two letters is a monogram; three is a logo. */
-const initials = SITE.author
-  .split(/\s+/)
-  .slice(0, 2)
-  .map((w) => w[0])
-  .join("")
-  .toUpperCase();
 
 /**
  * Maker credit, signed the way these city maps usually are.
  *
  * It read as a disclaimer before — grey text in a grey pill, the same weight as
  * the "1,414 companies" chip beside it. One person built this and that is worth
- * a line of type: the monogram gives it an anchor, the name carries the weight,
+ * a line of type: the photo gives it an anchor, the name carries the weight,
  * and "Built by" stays quiet above it so the eye lands on the name rather than
  * the preposition.
+ *
+ * A face rather than initials, because the claim being made is that a person
+ * stands behind the data — and "AS" in a circle is what software puts there
+ * when it does not know who you are.
  */
 export function Byline() {
   return (
@@ -25,12 +22,15 @@ export function Byline() {
       rel="noopener noreferrer"
       className="group pointer-events-auto flex items-center gap-2 rounded-full bg-white/95 py-1 pl-1 pr-3.5 shadow-sm ring-1 ring-black/5 backdrop-blur transition hover:shadow-md hover:ring-black/10"
     >
-      <span
-        aria-hidden
-        className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-neutral-900 text-[10px] font-bold tracking-wide text-white transition group-hover:bg-[#0A66C2]"
-      >
-        {initials}
-      </span>
+      <Image
+        src="/anmol.png"
+        alt=""
+        width={96}
+        height={96}
+        // The ring is what keeps a photograph from bleeding into whichever
+        // surface it lands on — the header, the map, a dark page.
+        className="h-7 w-7 shrink-0 rounded-full object-cover ring-1 ring-black/10 transition group-hover:ring-[#0A66C2]"
+      />
 
       <span className="flex flex-col leading-none">
         <span className="text-[9px] font-medium uppercase tracking-[0.08em] text-neutral-400">

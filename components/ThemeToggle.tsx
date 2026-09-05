@@ -17,37 +17,18 @@ type Theme = "light" | "dark";
  */
 const EVENT = "ncr-theme-change";
 
+// No prefers-color-scheme listener: the page opens dark for everyone and only
+// an explicit press changes that, so there is nothing for the OS to say.
 function subscribe(onChange: () => void) {
-  const mq = window.matchMedia("(prefers-color-scheme: dark)");
-
-  // Someone who never touched the button is following their OS, so they should
-  // keep following it when it flips at sunset. Someone who did choose is not
-  // overruled.
-  const onSystem = () => {
-    let saved: string | null = null;
-    try {
-      saved = localStorage.getItem(THEME_KEY);
-    } catch {
-      /* private browsing throws on access */
-    }
-    if (saved) return;
-    document.documentElement.dataset.theme = mq.matches ? "dark" : "light";
-    onChange();
-  };
-
-  mq.addEventListener("change", onSystem);
   window.addEventListener(EVENT, onChange);
-  return () => {
-    mq.removeEventListener("change", onSystem);
-    window.removeEventListener(EVENT, onChange);
-  };
+  return () => window.removeEventListener(EVENT, onChange);
 }
 
 const read = (): Theme =>
   document.documentElement.dataset.theme === "dark" ? "dark" : "light";
 
-/** The server cannot know; light is what the pre-paint script defaults to. */
-const readOnServer = (): Theme => "light";
+/** The server cannot know; dark is what the pre-paint script defaults to. */
+const readOnServer = (): Theme => "dark";
 
 export function ThemeToggle() {
   const theme = useSyncExternalStore(subscribe, read, readOnServer);
