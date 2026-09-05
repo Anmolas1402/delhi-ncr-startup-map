@@ -21,6 +21,9 @@ const SUBSCRIBED_KEY = "ncr-digest-subscribed";
  */
 export function SubscribeCard({ enabled }: { enabled: boolean }) {
   const [mounted, setMounted] = useState(false);
+  /** Separate from `mounted` so the card can be in the DOM for one frame at
+   *  its off-screen start position before it is told to slide in. */
+  const [shown, setShown] = useState(false);
   const [open, setOpen] = useState(false);
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
@@ -36,11 +39,66 @@ export function SubscribeCard({ enabled }: { enabled: boolean }) {
       // Private browsing throws on access. A blocked read is not a reason to
       // hide the form, only a reason not to remember the answer.
     }
-    // Late enough that the map has painted and the visitor has seen what this
-    // is, early enough to catch them before they leave.
-    const t = setTimeout(() => setMounted(true), 6000);
-    return () => clearTimeout(t);
+    /**
+     * Wait for the visitor to scroll before asking for their address.
+     *
+     * A six-second timer used to do this, which meant the card arrived while
+     * people were still reading the first screen — an interruption, and the
+     * kind that gets dismissed reflexively. Scrolling is the cheapest evidence
+     * that someone is actually looking through the roles, and someone looking
+     * through the roles is exactly who wants them mailed to them.
+     *
+     * Capture-phase, on window: the jobs list scrolls inside `main`, not the
+     * document, so a plain window scroll listener never fires on the homepage.
+     * Capture sees the event on its way down from any scroller on the page.
+     */
+    const show = () => {
+      setMounted(true);
+      window.removeEventListener("scroll", onScroll, true);
+    };
+    const onScroll = (e: Event) => {
+      const el = e.target;
+      const y =
+        el instanceof HTMLElement ? el.scrollTop : window.scrollY || document.documentElement.scrollTop;
+      if (y > 500) show();
+    };
+    window.addEventListener("scroll", onScroll, true);
+
+    // A fallback for anyone who reads without scrolling — a short list on a
+    // tall screen, or a phone in landscape. Long enough not to interrupt.
+    const t = setTimeout(show, 25_000);
+    return () => {
+      window.removeEventListener("scroll", onScroll, true);
+      clearTimeout(t);
+    };
   }, [enabled]);
+
+  /**
+   * One frame between mounting and sliding in. Without it the browser has no
+   * "before" to animate from and the card simply appears, which is the thing
+   * that reads as an ad.
+   *
+   * The timer is not belt-and-braces: requestAnimationFrame does not fire
+   * while the page is not being rendered, and a card that mounted at
+   * opacity-0 waiting for a frame that never comes is invisible rather than
+   * merely un-animated. Whichever fires first wins; the other is cancelled.
+   */
+  useEffect(() => {
+    if (!mounted) return;
+    const frame = requestAnimationFrame(() => requestAnimationFrame(() => setShown(true)));
+    const timer = setTimeout(() => setShown(true), 80);
+    return () => {
+      cancelAnimationFrame(frame);
+      clearTimeout(timer);
+    };
+  }, [mounted]);
+
+  /** Closing resets both, so a later re-open slides in again rather than
+   *  appearing already in place. */
+  const hide = () => {
+    setShown(false);
+    setMounted(false);
+  };
 
   /**
    * The header's "Daily digest" button. It has to bypass the localStorage
@@ -69,7 +127,7 @@ export function SubscribeCard({ enabled }: { enabled: boolean }) {
 
   const close = () => {
     remember(DISMISSED_KEY);
-    setMounted(false);
+    hide();
   };
 
   async function submit(e: React.FormEvent) {
@@ -96,12 +154,28 @@ export function SubscribeCard({ enabled }: { enabled: boolean }) {
     }
   }
 
-  const shell =
-    "fixed bottom-3 right-3 z-[600] max-w-[calc(100vw-1.5rem)] rounded-xl bg-white shadow-lg ring-1 ring-black/5";
+  /**
+   * Full width on a phone, a card on the right on anything bigger. The old
+   * shell was a 330px box pinned bottom-right at every size, which on a 375px
+   * screen left a 21px margin and read as something that had escaped its
+   * container.
+   *
+   * The slide comes from the right on desktop and from the bottom on mobile,
+   * because that is the edge each one is attached to. motion-reduce drops the
+   * movement and keeps the fade.
+   */
+  const shell = [
+    "fixed z-[600] rounded-xl bg-white shadow-lg ring-1 ring-black/5",
+    "inset-x-3 bottom-3 sm:inset-x-auto sm:right-3 sm:w-[330px]",
+    "transition duration-500 ease-out motion-reduce:transition-opacity",
+    shown
+      ? "translate-y-0 opacity-100 sm:translate-x-0"
+      : "translate-y-6 opacity-0 sm:translate-y-0 sm:translate-x-8",
+  ].join(" ");
 
   if (state === "done") {
     return (
-      <aside className={`${shell} w-[330px] p-4`}>
+      <aside className={`${shell} p-4`}>
         <p className="text-sm font-semibold text-neutral-900">You&rsquo;re in.</p>
         <p className="mt-1 text-xs leading-relaxed text-neutral-600">
           Tomorrow at 8am you&rsquo;ll get the roles posted across Delhi NCR in the previous 24
@@ -109,7 +183,7 @@ export function SubscribeCard({ enabled }: { enabled: boolean }) {
           one-click unsubscribe.
         </p>
         <button
-          onClick={() => setMounted(false)}
+          onClick={hide}
           className="mt-3 text-xs font-medium text-neutral-500 transition hover:text-neutral-900"
         >
           Close
@@ -120,7 +194,11 @@ export function SubscribeCard({ enabled }: { enabled: boolean }) {
 
   if (!open) {
     return (
-      <div className="fixed bottom-3 right-3 z-[600] flex items-center gap-1">
+      <div
+        className={`fixed bottom-3 right-3 z-[600] flex items-center gap-1 transition duration-500 ease-out motion-reduce:transition-opacity ${
+          shown ? "translate-x-0 opacity-100" : "translate-x-8 opacity-0"
+        }`}
+      >
         <button
           onClick={() => setOpen(true)}
           className="flex items-center gap-1.5 rounded-lg bg-white px-3 py-2 text-xs font-medium text-neutral-700 shadow ring-1 ring-black/5 transition hover:bg-neutral-50"
@@ -140,7 +218,7 @@ export function SubscribeCard({ enabled }: { enabled: boolean }) {
   }
 
   return (
-    <aside className={`${shell} w-[330px]`}>
+    <aside className={shell}>
       <header className="flex items-start justify-between border-b border-neutral-100 px-3.5 py-2.5">
         <div>
           <h2 className="text-xs font-semibold uppercase tracking-wide text-neutral-500">
