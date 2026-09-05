@@ -11239,7 +11239,7 @@
     "lng": 77.03702171125784,
     "approx": true,
     "hiring": true,
-    "openJobs": 4,
+    "openJobs": 5,
     "domain": "evalueserve.com",
     "founded": 2000,
     "teamSize": "5000+",
@@ -17120,8 +17120,9 @@
     "founded": 1993,
     "teamSize": "1001-5000",
     "tier": "startup",
-    "hiring": false,
-    "careersUrl": "https://irissoftware.com/careers/"
+    "hiring": true,
+    "careersUrl": "https://irissoftware.com/careers/",
+    "openJobs": 1
   },
   {
     "slug": "isearch-solution-pvt-ltd",
@@ -20632,7 +20633,7 @@
     "tier": "startup",
     "hiring": true,
     "careersUrl": "https://careers.microsoft.com/",
-    "openJobs": 1
+    "openJobs": 2
   },
   {
     "slug": "mieux-display-private-limited",
@@ -33246,7 +33247,7 @@
     "lng": 77.09927979685257,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 6,
     "domain": "trademo.com",
     "founded": 2020,
     "teamSize": "51-200"

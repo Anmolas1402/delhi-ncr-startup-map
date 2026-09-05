@@ -4,12 +4,11 @@ import Link from "next/link";
 import { useMemo, useState, useSyncExternalStore } from "react";
 import type { BoardJob } from "@/lib/data";
 import { SITE } from "@/lib/site";
+// Imported rather than restated — this list had already drifted two roles
+// behind the classifier.
+import { FUNCTIONS, SENIORITIES } from "@/lib/classify";
 
-const FUNCTIONS = [
-  "Engineering", "Sales & Marketing", "Design", "Operations", "Content",
-  "Strategy", "People", "Product", "Support", "Data", "Finance", "Other",
-] as const;
-const LEVELS = ["Intern", "Junior", "Mid", "Senior", "Lead", "Exec"] as const;
+const LEVELS = SENIORITIES;
 const AGES = [
   ["Today", 1],
   ["3 days", 3],

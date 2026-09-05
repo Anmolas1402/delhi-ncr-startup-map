@@ -10,28 +10,18 @@ import { MultiSelect } from "./MultiSelect";
 import { ThemeToggle } from "./ThemeToggle";
 import { JobCard } from "./JobCard";
 import type { BoardJob } from "@/lib/data";
+import { FUNCTIONS, SENIORITIES, SPECIALTIES, type JobFunction } from "@/lib/classify";
 
 type View = "jobs" | "companies" | "map";
 
-const JOB_FUNCTIONS = [
-  "Engineering", "Sales & Marketing", "Design", "Product", "Content", "Strategy",
-  "Data", "Operations", "People", "Finance", "Support", "Education", "Healthcare", "Other",
-] as const;
-
 /**
- * The second level, and which functions have one. Kept in step with
- * SPECIALTIES in lib/classify.ts — only the buckets big enough to be worth
- * shopping inside get a breakdown.
+ * Imported, not restated. These used to be copied into this file and into
+ * JobsBoard, so a role added to the classifier appeared on no filter until
+ * someone remembered to add it in two more places.
  */
-const SPECIALTIES: Record<string, readonly string[]> = {
-  Engineering: [
-    "Frontend", "Backend", "Full-stack", "Mobile", "QA & Testing",
-    "DevOps & Cloud", "Security", "Enterprise & ERP", "IT support & infra",
-    "Embedded & hardware",
-  ],
-  "Sales & Marketing": ["Sales", "Marketing", "Growth", "Partnerships"],
-};
-const JOB_LEVELS = ["Intern", "Junior", "Mid", "Senior", "Lead", "Exec"] as const;
+const JOB_FUNCTIONS = FUNCTIONS;
+
+const JOB_LEVELS = SENIORITIES;
 const JOB_AGES = [
   ["Today", 1],
   ["3 days", 3],
@@ -295,7 +285,7 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
    * question than the one it is trying to refine.
    */
   const specialtyOptions = useMemo(() => {
-    const names = fn.flatMap((f) => SPECIALTIES[f] ?? []);
+    const names = fn.flatMap((f) => SPECIALTIES[f as JobFunction] ?? []);
     return [...new Set(names)];
   }, [fn]);
 

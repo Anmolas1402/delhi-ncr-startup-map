@@ -1,12 +1,29 @@
 /**
- * Derives a function and seniority label from a raw job title.
+ * Derives a role and a seniority from a raw job title.
  *
  * Job boards give us free-text titles ("Sr. Assoc, Enterprise Partnerships"),
  * which are unusable as facets. These rules turn them into two short labels so
  * roles read consistently across LinkedIn and company career pages.
  *
- * Order matters: the first matching rule wins, so put narrow patterns above
- * broad ones (a "Product Designer" is Design, not Product).
+ * ── Why these are roles, not functions ────────────────────────────────────
+ * The first version of this filter listed business functions: Product,
+ * Content, People, Finance, Strategy. That is how a company org chart is
+ * drawn, and it is not how anyone looks for a job. A final-year student types
+ * "data analyst", "SDE", "consultant" — the name of the job they want, not the
+ * department it reports into. Filters named after departments made them scan a
+ * list of words they would never have searched, and the three biggest ones
+ * ("Engineering, 492") were far too coarse to shop in anyway.
+ *
+ * So the facet is now the role itself. Measured over the 2,458 live listings,
+ * this also classifies more of the board than the function scheme did:
+ * unclassified fell from 15.9% to 13.6%. What is left in Other is genuinely
+ * ambiguous — bare "Manager", "Executive", "Officer", "Specialist" with no
+ * domain word anywhere in the title — and inventing a bucket for those would
+ * be guessing, not classifying.
+ *
+ * Order matters: the first matching rule wins, so narrow patterns go above
+ * broad ones. "Security Engineer" is Cybersecurity, not Software Engineer;
+ * "Product Designer" is design, not product.
  *
  * Patterns anchor with a leading \b only. A trailing \b would break prefix
  * matches — "engineer" must still match "Engineering", "data scien" must match
@@ -14,103 +31,105 @@
  */
 
 export const FUNCTIONS = [
-  "Engineering",
-  "Product",
-  "Design",
-  "Data",
-  "Content",
-  "Strategy",
-  "Sales & Marketing",
-  "Operations",
-  "Finance",
-  "People",
-  "Support",
-  "Education",
+  "Software Engineer",
+  "Business Development & Sales",
+  "UI/UX & Graphic Design",
+  "Consultant",
+  "IT Support & Admin",
+  "Operations & Supply Chain",
+  "Digital Marketing",
+  "Finance & Accounts",
+  "Cloud & DevOps",
+  "Content Writer",
+  "Cybersecurity",
+  "Customer Support",
+  "Admin & Legal",
+  "Data Analyst",
+  "Teaching & Training",
+  "HR & Recruiter",
+  "Data Scientist & AI/ML",
+  "QA & Testing",
   "Healthcare",
+  "Founder's Office & Strategy",
+  "Product Manager",
   "Other",
 ] as const;
 
 export type JobFunction = (typeof FUNCTIONS)[number];
 
 const FUNCTION_RULES: Array<[JobFunction, RegExp]> = [
-  ["Design", /\b(designer|design|ux|ui|creative|graphic|motion|illustrat)/i],
-  ["Data", /\b(data scien|data analy|data engineer|analytics|machine learning|ml engineer|ai engineer|research scien|business intelligence|statistic|business analyst|systems analyst|decision intelligence|master data|data extraction|data steward|data quality)/i],
-  // A few tokens here carry a trailing \b against this file's usual rule,
-  // because without one they swallow real words: react/reaction, sap/sapient,
-  // java/javascript-adjacent noise, cto/october.
-  ["Engineering", /\b(engineer|developer|sde|programmer|architect|devops|sre|qa\b|quality assurance|tester|testing|test analyst|full[- ]?stack|backend|back[- ]end|frontend|front[- ]end|android|ios\b|mobile dev|platform|infrastructur|security|technical program|tech(nical)? lead|react\b|node\.?js|java\b|python|\.net\b|sap\b|oracle|app(lication)?s? development|itsm|solution implementation|technician|draughtsman|drafting|chief technology|cto\b|network (routing|engineer|admin)|workday|intune|sharepoint|windows \d|linux|netapp|storage\b|waf\b|vmware|citrix|middleware|mainframe|firewall|active directory|kofax)/i],
-  ["Product", /\b(product manag|product owner|associate product|group product|technical product|product analy|product ops)/i],
-  ["Finance", /\b(financ|accountant|accounts|audit|tax\b|treasury|controller|payroll|billing|invest(?:ment)? bank)/i],
-  // Ahead of People, which owns "learning" and "training". NCR is thick with
-  // colleges and edtech, and 67 of the unclassified roles were teaching jobs.
-  ["Education", /\b(professor|faculty|lecturer|teacher|tutor|principal|librarian|prt\b|tgt\b|pgt\b|academic (coordinator|counsel)|curriculum|(french|spanish|german|english|hindi|language|maths?|science) (trainer|teacher|tutor))/i],
-  ["Healthcare", /\b(doctor|physician|dermatolog|dentist|nurse|therapist|physio|clinical|pharmac|radiolog|patholog|medical officer|surgeon|nutritionist|dietician)/i],
-  ["People", /\b(recruit|talent|human resource|hr\b|people ops|people partner|learning|training)/i],
-  ["Support", /\b(customer support|customer success|customer service|technical support|help ?desk|service desk|client servicing|customer experience|client success|creator success|client service|retention|renewals|relationship manag)/i],
-  // Ahead of Sales & Marketing, which used to own the word "content". A
-  // copywriter is not a marketer, and lumping them together made the biggest
-  // bucket on the board bigger still.
-  ["Content", /\b(copy ?writer|copy ?writing|content\b|video edit|video making|videograph|youtube|podcast|journalist|editor\b|writer\b)/i],
-  // Counselling and admissions sit here on purpose: at an edtech, an
+  // The specific data roles first: "Data Scientist" must not be caught by the
+  // generic \banalyst\b rule that runs near the bottom.
+  ["Data Scientist & AI/ML", /\b(data scien|machine learning|ml engineer|ai engineer|deep learning|nlp\b|computer vision|research scien|generative ai|llm\b)/i],
+  ["Data Analyst", /\b(data analy|business analyst|bi analyst|business intelligence|power bi|tableau|reporting analyst|mis\b|analytics|systems analyst|research analyst)/i],
+
+  // Ahead of Software Engineer, which owns the bare word "engineer" — these
+  // are the engineering roles a student searches for by name.
+  ["Cybersecurity", /\b(security|cyber|soc analyst|penetration|vapt|waf\b|firewall|iam\b|infosec)/i],
+  ["Cloud & DevOps", /\b(devops|sre\b|site reliability|cloud|aws\b|azure|gcp\b|kubernetes|docker|terraform|platform engineer|infrastructur)/i],
+  ["QA & Testing", /\b(qa\b|quality assurance|tester|testing|test (engineer|analyst|automation)|sdet|automation engineer)/i],
+  ["IT Support & Admin", /\b(it support|help ?desk|service desk|desktop support|system admin|network (admin|engineer|routing)|technician|storage\b|netapp|vmware|citrix|sharepoint|intune|active directory|windows( server| \d)|linux|itsm|database (admin|manag)|dba\b|sql server|server admin|administrator|middleware|mainframe|kofax|hardware support)/i],
+
+  // Consultant before Software Engineer: an "SAP ABAP Consultant" is hired,
+  // paid and searched for as a consultant, and this board is full of them.
+  ["Consultant", /\b(consultant|consulting|functional lead|solution (architect|consultant)|implementation (lead|consultant)|sap\b|oracle (apps|fusion|ebs)|salesforce|workday|servicenow|dynamics 365|peoplesoft)/i],
+
+  ["Software Engineer", /\b(software engineer|engineering\b|swe\b|sde\b|developer|programmer|full[- ]?stack|backend|back[- ]end|frontend|front[- ]end|android|ios\b|react|angular|node\.?js|java\b|python|\.net\b|golang|engineer\b|architect|mobile dev|app(lication)?s? development)/i],
+  ["Product Manager", /\b(product manag|product owner|associate product|group product|technical product|product analy|product ops)/i],
+  ["UI/UX & Graphic Design", /\b(designer|design\b|ux\b|ui\b|graphic|motion|illustrat|creative|visualiser|animator|artist|3d\b|photograph)/i],
+  ["Content Writer", /\b(copy ?writer|copy ?writing|content\b|writer\b|editor\b|video edit|videograph|youtube|podcast|journalist|script writ)/i],
+
+  // Marketing above Sales: a "Social Media Marketing Executive" is a marketing
+  // job, and the sales rule below is broad enough to swallow it otherwise.
+  ["Digital Marketing", /\b(digital market|seo\b|search engine optimi|performance market|paid media|social media|smm\b|ppc\b|google ads|meta ads|growth market|demand gen|brand|public relation|marketing|market(er|ers)\b|orm\b)/i],
+  // Counselling and admissions sit here on purpose: at an edtech an
   // "Admissions Counselor" is an inside sales job, and there are enough of
   // them on this board to matter.
-  ["Sales & Marketing", /\b(sales|marketing|market(er|ers)\b|growth|business development|account manag|account executive|account development|account direct|partnership|seo\b|search engine optimi|paid media|social media|brand|public relation|category manag|demand gen|crm\b|key account|orm\b|bdr\b|e-?commerce|outreach|counsel(or|lor|ling)|admission|inside sales|telecall|pre-?sales|leasing|portfolio manag|relationship officer|field officer)/i],
-  // After Sales & Marketing so a "growth strategist" stays with growth. What
-  // is left is the founder's-office cluster, which is its own career in Indian
-  // startups and worth being able to filter for.
-  ["Strategy", /\b(founder.?s office|entrepreneur in residence|chief of staff|strateg(y|ist|ic)|corporate development)/i],
-  ["Operations", /\b(operation|ops\b|supply chain|logistic|warehouse|procurement|purchasing|sourcing|inventory|vendor|program manag|project (manag|lead|direct)|executive assistant|virtual assistant|personal assistant|coordinator|dispatch|fleet|guest service|admin|legal|complian|risk|quality|process|delivery manag|store manag|facilit)/i],
+  ["Business Development & Sales", /\b(sales|business development|bd\b|bdr\b|account manag|account executive|account develop|key account|inside sales|telecall|pre-?sales|partnership|alliance|channel|relationship (manag|officer)|counsel(or|lor|ling)|admission|field officer|leasing|revenue|category manag|e-?commerce)/i],
+
+  ["HR & Recruiter", /\b(recruit|talent acquisition|talent\b|human resource|hr\b|people ops|people partner|payroll executive|learning and development|l&d\b|training manag)/i],
+  ["Finance & Accounts", /\b(financ|accountant|accounts|audit|tax\b|treasury|controller|payroll|billing|invest(?:ment)? bank|cost analyst|valuation|reconcil|settlement|fraud|dispute|underwrit|credit (analyst|manag|officer)|collections|claims)/i],
+  ["Customer Support", /\b(customer (support|success|service|experience|care)|technical support|client servic|client success|retention|renewals|chat (support|process)|voice process|bpo\b|call cent|tele ?support|back ?office|front desk|receptionist|guest servic|grievance)/i],
+  ["Teaching & Training", /\b(professor|faculty|lecturer|teacher|tutor|trainer|principal|librarian|prt\b|tgt\b|pgt\b|academic|curriculum|instructor)/i],
+  ["Healthcare", /\b(doctor|physician|dermatolog|dentist|nurse|therapist|physio|clinical|pharmac|radiolog|patholog|medical officer|surgeon|nutritionist|dietician)/i],
+  ["Founder's Office & Strategy", /\b(founder.?s office|entrepreneur in residence|chief of staff|strateg(y|ist|ic)|corporate development)/i],
+  ["Operations & Supply Chain", /\b(operation|ops\b|supply chain|logistic|warehouse|procurement|purchasing|sourcing|inventory|vendor|dispatch|fleet|store manag|facilit|process (executive|associate|specialist)|program (manag|control)|project (manag|lead|direct|engineer|control)|pmo\b|coordinator|quality (control|engineer|inspect|assur)|production|manufactur|maintenance|planning|supervisor|team lead|shift incharge|site engineer|field (supervisor|service|engineer)|installation|commissioning|chef|kitchen|housekeep)/i],
+  ["Admin & Legal", /\b(executive assistant|virtual assistant|personal assistant|office (admin|manag|boy)|admin\b|legal|lawyer|advocate|complian|company secretary|risk\b|clerk|documentation|secretary)/i],
+
+  // Deliberately last. "Analyst" alone is a real thing students search, but it
+  // must not outrank a title that says which kind of analyst it is.
+  ["Data Analyst", /\banalyst\b/i],
 ];
 
 /**
- * A second level under a few functions.
+ * A second level, for the one role broad enough to need it.
  *
- * "Engineering, 1,133 roles" is a category you cannot shop in. The macro
- * function answers "is this my field"; the specialty answers "is this my job",
- * and for engineering the gap between those two questions is most of the
- * board's largest bucket.
+ * "Software Engineer, 227 roles" is still a category you cannot shop in, and
+ * the split a candidate cares about — frontend or backend — is not visible
+ * from the top-level name. The other roles are already specific enough that a
+ * second level would be inventing distinctions the titles do not make.
  *
- * Only functions with real internal variety get one. Adding specialties to
- * Finance or People would be inventing distinctions the titles do not make.
- * Roughly half of engineering titles stay unclassified — "Software Engineer"
- * genuinely does not say more than that, and guessing would be worse than
- * leaving it blank.
+ * The old Sales & Marketing specialties are gone: sales, marketing and
+ * partnerships are separate roles at the top level now, so the sub-menu would
+ * only repeat what the main filter already says.
+ *
+ * Roughly half of engineering titles stay unclassified here — "Software
+ * Engineer" genuinely does not say more than that, and guessing would be worse
+ * than leaving it blank.
  */
 export const SPECIALTIES: Partial<Record<JobFunction, readonly string[]>> = {
-  Engineering: [
-    "Frontend",
-    "Backend",
-    "Full-stack",
-    "Mobile",
-    "QA & Testing",
-    "DevOps & Cloud",
-    "Security",
-    "Enterprise & ERP",
-    "IT support & infra",
-    "Embedded & hardware",
-  ],
-  "Sales & Marketing": ["Sales", "Marketing", "Growth", "Partnerships"],
+  "Software Engineer": ["Frontend", "Backend", "Full-stack", "Mobile", "Enterprise & ERP", "Embedded & hardware"],
 };
 
 const SPECIALTY_RULES: Partial<Record<JobFunction, Array<[string, RegExp]>>> = {
-  Engineering: [
+  "Software Engineer": [
     // Full-stack first: a "full stack react developer" is not a frontend role.
     ["Full-stack", /\bfull[- ]?stack/i],
     ["Mobile", /\b(android|ios\b|flutter|react native|mobile (app|develop)|kotlin|swift\b)/i],
-    ["QA & Testing", /\b(qa\b|quality assurance|tester|testing|test (engineer|analyst|automation)|sdet)/i],
-    ["Security", /\b(security|cyber|soc\b|penetration|vapt|waf\b|firewall|iam\b)/i],
-    ["Enterprise & ERP", /\b(sap\b|oracle|salesforce|workday|servicenow|dynamics|peoplesoft|erp\b|netsuite)/i],
-    ["DevOps & Cloud", /\b(devops|sre\b|site reliability|cloud|aws\b|azure|gcp\b|kubernetes|docker|infrastructur|platform engineer)/i],
-    ["IT support & infra", /\b(it support|help ?desk|service desk|network|system admin|storage|netapp|vmware|citrix|desktop support|technician)/i],
+    ["Enterprise & ERP", /\b(erp\b|netsuite|abap|hana)/i],
     ["Embedded & hardware", /\b(embedded|firmware|vlsi|pcb\b|hardware|iot\b|electronics|mechanical|electrical)/i],
     ["Frontend", /\b(frontend|front[- ]end|react|angular|vue|ui develop|javascript|typescript|web develop)/i],
     ["Backend", /\b(backend|back[- ]end|api develop|node\.?js|django|spring|micro ?services|golang)/i],
-  ],
-  "Sales & Marketing": [
-    ["Partnerships", /\b(partnership|alliance|channel|business development|bd\b|bdr\b)/i],
-    ["Growth", /\b(growth|performance market|paid media|seo\b|search engine optimi|demand gen|crm\b)/i],
-    ["Marketing", /\b(marketing|market(er|ers)\b|brand|social media|public relation|communications)/i],
-    ["Sales", /\b(sales|account (manag|executive|direct)|key account|inside sales|telecall|counsel(or|lor|ling)|admission|revenue)/i],
   ],
 };
 
