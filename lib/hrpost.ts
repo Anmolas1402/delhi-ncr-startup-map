@@ -134,6 +134,37 @@ function applyUrlIn(text: string): string | undefined {
   return (good ?? urls[0])?.replace(/[.,;]$/, "");
 }
 
+/**
+ * Lines that introduce a role in a numbered or bulleted list.
+ *
+ * A single post routinely advertises four openings — "1. BFSI Writer", "2. HR
+ * Intern", "3. SEO Intern" — and parseHrPost returns one title, so three of
+ * them were being thrown away. Worse, when the headline is a summary rather
+ * than a role ("We're expanding our team"), no title parses at all and
+ * build-jobs drops the post entirely: four real jobs, zero listings.
+ */
+const ROLE_LINE = /^[\t ]*(?:\d{1,2}[.)]|[•▪‣*]|[-–—](?=\s))[\t ]*([A-Za-z][^\n:]{3,60})$/gm;
+
+/** Field labels and boilerplate that share the list's shape but name no job. */
+const NOT_A_ROLE =
+  /^(experience|exp|location|salary|ctc|stipend|qualification|eligibility|skills?|notice|shift|timing|refer|apply|send|email|contact|requirements?|responsibilit|who|what|why|note|budget|joining|immediate|graduate|freshers?)\b/i;
+
+/**
+ * Every distinct role a post advertises, in the order written.
+ * Empty when the post is about a single role — the caller should fall back to
+ * `parsed.title` then.
+ */
+export function rolesIn(text: string): string[] {
+  const out: string[] = [];
+  for (const m of text.matchAll(ROLE_LINE)) {
+    const role = m[1].trim().replace(/\s*[—–-]\s*(freelancer|full.?time|part.?time|intern(ship)?|remote|contract|wfh|hybrid)\s*$/i, "").trim();
+    if (role.length < 4 || NOT_A_ROLE.test(role)) continue;
+    if (!/[a-z]/.test(role)) continue; // ALL-CAPS hashtag dumps
+    if (!out.includes(role)) out.push(role);
+  }
+  return out.length > 1 ? out : [];
+}
+
 export function parseHrPost(text: string): ParsedPost {
   const line = (re: RegExp) => text.match(re)?.[1]?.trim().replace(/\s+/g, " ");
   return {
@@ -153,7 +184,9 @@ export function parseHrPost(text: string): ParsedPost {
       line(/((?:₹|rs\.?\s?|inr\s?)[\d][\d.,]*\s*(?:k|lpa|lakh|lacs?|cr)?(?:\s*[-–—to]+\s*(?:₹|rs\.?)?[\d][\d.,]*\s*(?:k|lpa|lakh|lacs?|cr)?)?)/i) ??
       line(/\b(\d{2,3}\s?k\s*(?:[-–—]|to)\s*\d{2,3}\s?k)\b/i) ??
       line(/\b(\d{1,3}(?:\.\d)?\s*(?:-|–|to)?\s*\d{0,3}(?:\.\d)?\s*lpa)\b/i),
-    experience: line(/(?:experience|exp\.?)\s*[:\-]?\s*([^\n]{2,32})/i),
+    // \b on both sides: without the trailing one, "We're expanding our team"
+    // parsed as exp -> "anding our team and looking for".
+    experience: line(/\b(?:experience|exp\.?)\b\s*[:\-]?\s*([^\n]{2,32})/i),
     email: text.match(/[\w.+-]+@[\w-]+\.[\w.]{2,}/)?.[0],
     phone: text.match(/(?:\+?91[-\s]?)?\b[6-9]\d{9}\b/)?.[0],
     applyUrl: applyUrlIn(text),

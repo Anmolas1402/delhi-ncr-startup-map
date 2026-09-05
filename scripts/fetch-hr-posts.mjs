@@ -35,7 +35,7 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
-const { screenHrPost } = await import(join(root, "lib/hrpost.ts"));
+const { screenHrPost, rolesIn } = await import(join(root, "lib/hrpost.ts"));
 
 const arg = (k, d) => (process.argv.find((a) => a.startsWith(`--${k}=`)) || "").split("=")[1] ?? d;
 const DRY = process.argv.includes("--dry-run");
@@ -286,6 +286,9 @@ function employerOf(headline, parsed) {
   return "";
 }
 
+/** Stable per-role suffix for the pool key. */
+const slugRole = (t) => t.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 40);
+
 /* ---------- screen ---------- */
 const reasons = {};
 const kept = [];
@@ -297,7 +300,7 @@ for (const p of items) {
     reasons[verdict.reason] = (reasons[verdict.reason] ?? 0) + 1;
     continue;
   }
-  kept.push({
+  const base = {
     ...verdict.parsed,
     company: employerOf(author, verdict.parsed),
     author: p["author.name"] ?? p.author?.name ?? "",
@@ -305,9 +308,18 @@ for (const p of items) {
     postedAt: p["postedAt.timestamp"]
       ? new Date(p["postedAt.timestamp"]).toISOString().slice(0, 10)
       : new Date().toISOString().slice(0, 10),
-  });
+  };
+
+  // One post often advertises four openings. Emit each as its own listing,
+  // suffixing the key so the pool's postUrl dedupe does not collapse them.
+  const roles = rolesIn(text);
+  if (roles.length) {
+    for (const title of roles) kept.push({ ...base, title, postUrl: `${base.postUrl}#${slugRole(title)}` });
+  } else {
+    kept.push(base);
+  }
 }
-console.log(`kept ${kept.length}, rejected ${items.length - kept.length}`);
+console.log(`kept ${kept.length} listings from ${items.length - Object.values(reasons).reduce((a, b) => a + b, 0)} posts, rejected ${Object.values(reasons).reduce((a, b) => a + b, 0)}`);
 for (const [r, n] of Object.entries(reasons).sort((a, b) => b[1] - a[1])) {
   console.log(`  ${String(n).padStart(3)} ${r}`);
 }
