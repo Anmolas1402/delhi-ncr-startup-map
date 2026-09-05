@@ -332,6 +332,20 @@ mkdirSync(outDirEarly, { recursive: true });
 const authorName = (p) => p["author.name"] ?? p.author?.name ?? "";
 const authorHeadline = (p) => p["author.info"] ?? p.author?.info ?? "";
 
+/**
+ * When the post was actually written.
+ *
+ * Same flat-or-nested split as the author fields, and it was missed when those
+ * were fixed — so every post fell through to `new Date()` and 336 of them were
+ * stamped with the day we happened to fetch them. A hiring post written last
+ * Tuesday then showed up on the board as posted today, which is the one thing
+ * this board is not supposed to do.
+ */
+const postedDate = (p) => {
+  const ts = p["postedAt.timestamp"] ?? p.postedAt?.timestamp;
+  return ts ? new Date(ts).toISOString().slice(0, 10) : undefined;
+};
+
 /** Stable per-role suffix for the pool key. */
 const slugRole = (t) => t.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 40);
 
@@ -351,9 +365,9 @@ for (const p of items) {
     company: employerOf(author, verdict.parsed, p.linkedinUrl ?? p.url ?? ""),
     author: authorName(p),
     postUrl: p.linkedinUrl ?? p.url,
-    postedAt: p["postedAt.timestamp"]
-      ? new Date(p["postedAt.timestamp"]).toISOString().slice(0, 10)
-      : new Date().toISOString().slice(0, 10),
+    // No date rather than today's date: build-jobs falls back to when we first
+    // saw the row, which is at least honest about being an approximation.
+    postedAt: postedDate(p),
   };
 
   // One post often advertises four openings. Emit each as its own listing,

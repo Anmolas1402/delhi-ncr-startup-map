@@ -205,6 +205,23 @@ function doPost(e) {
       return json_({ ok: true });
     }
 
+    /**
+     * Stamps rows as published once they are on the board, so the next run
+     * does not re-add them. Sent after the data is committed, not before —
+     * a crash between the two should leave a row to retry, not lose it.
+     */
+    if (body.action === "mark-published") {
+      const ss = SpreadsheetApp.getActiveSpreadsheet();
+      const ssh = ss.getSheetByName(SUBS_SHEET);
+      if (!ssh) return json_({ ok: true, marked: 0 });
+      const statusCol = SUBS_HEADERS.indexOf("status") + 1;
+      const rowsToMark = body.rows || [];
+      for (const n of rowsToMark) {
+        if (n > 1 && n <= ssh.getLastRow()) ssh.getRange(n, statusCol).setValue("published");
+      }
+      return json_({ ok: true, marked: rowsToMark.length });
+    }
+
     if (body.action === "mark-sent") {
       // Recorded after a digest goes out, so a half-failed send is visible in
       // the sheet rather than guessed at.
@@ -223,8 +240,37 @@ function doPost(e) {
   }
 }
 
+/**
+ * Reads. Two of them now, chosen with ?want=.
+ *
+ * The submissions read is what makes the "usually live within a day" promise
+ * on the site true. Before it, a submission landed in this sheet and stopped
+ * there: the form said someone would check it and put it up, and nothing could
+ * — there was no way to get a row back out.
+ */
 function doGet(e) {
   if (e.parameter.token !== SHARED_TOKEN) return json_({ error: "unauthorised" });
+
+  if (e.parameter.want === "submissions") {
+    const ss = SpreadsheetApp.getActiveSpreadsheet();
+    const ssh = ss.getSheetByName(SUBS_SHEET);
+    if (!ssh || ssh.getLastRow() < 2) return json_({ submissions: [] });
+
+    const values = ssh.getDataRange().getValues();
+    const head = values[0].map(String);
+    // Only "approved". A row is pending until a human types that word, which
+    // is the entire point — this is a board whose claim is that its data is
+    // real, so nothing publishes itself.
+    const out = [];
+    for (let i = 1; i < values.length; i++) {
+      const row = {};
+      head.forEach((h, k) => (row[h] = String(values[i][k] == null ? "" : values[i][k]).trim()));
+      row.rowNumber = i + 1;
+      if (row.status.toLowerCase() === "approved") out.push(row);
+    }
+    return json_({ submissions: out });
+  }
+
   const active = rows_(sheet_())
     .filter((r) => r.status === "active" && r.email)
     .map((r) => ({

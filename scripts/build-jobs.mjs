@@ -90,6 +90,31 @@ const postedDate = (rel) => {
   return new Date(scrapedAt - hours * 36e5).toISOString().slice(0, 10);
 };
 
+/**
+ * When each dateless role was first seen, so it can age.
+ *
+ * Career pages and Internshala carry no posting date, and the code stamped
+ * both with `new Date()` — recomputed on every build, so 474 roles were
+ * permanently "posted today" no matter how long they had been up. A visitor
+ * filtering to the last 3 days saw roles from three weeks ago, all wearing a
+ * NEW badge, which makes the whole date column untrustworthy.
+ *
+ * A role's URL is its identity here. Recorded once, kept across rebuilds, and
+ * pruned to whatever is still on the board so the file cannot grow forever.
+ */
+const seenPath = join(root, "data/first-seen.json");
+const firstSeen = existsSync(seenPath) ? JSON.parse(readFileSync(seenPath, "utf8")) : {};
+const todayStamp = new Date().toISOString().slice(0, 10);
+const seenToday = new Set();
+
+/** The source's own date if it has one, else the day we first saw the role. */
+const dateFor = (url, sourceDate) => {
+  if (sourceDate) return sourceDate;
+  if (!url) return todayStamp;
+  seenToday.add(url);
+  return (firstSeen[url] ??= todayStamp);
+};
+
 const index = {};
 let matched = 0;
 for (const j of jobs) {
@@ -114,11 +139,9 @@ let fromCareers = 0;
 for (const [slug, list] of Object.entries(atsJobs)) {
   if (!bySlug.has(slug)) continue;
   fromCareers += list.length;
-  // Career-page roles carry no date; treat them as current since we just
-  // fetched them from the company's own live board.
-  const today = new Date().toISOString().slice(0, 10);
+  // Career-page roles carry no date, so they age from when we first saw them.
   index[slug] = [
-    ...list.map((j) => ({ ...j, posted: "", postedAt: today })),
+    ...list.map((j) => ({ ...j, posted: "", postedAt: dateFor(j.url, undefined) })),
     ...(index[slug] ?? []),
   ];
 }
@@ -181,7 +204,9 @@ for (const r of hrPosts) {
     url: withoutRoleKey(r.postUrl) || r.applyUrl,
     location: r.location ?? "Delhi NCR",
     posted: "",
-    postedAt: r.postedAt,
+    // The post's own timestamp when the actor gave one, else when we first
+    // pulled it — never simply "today".
+    postedAt: dateFor(r.postUrl, r.postedAt),
     salary: r.salary,
     applyUrl: r.applyUrl,
     applyEmail: r.email,
@@ -203,7 +228,7 @@ for (const r of internshala) {
     url: r.url,
     location: r.location ?? "Delhi NCR",
     posted: r.posted ?? "",
-    postedAt: new Date().toISOString().slice(0, 10),
+    postedAt: dateFor(r.url, undefined),
     salary: r.stipend,
     type: r.kind === "internship" ? "Internship" : "Full-time",
     source: "internshala",
@@ -266,6 +291,17 @@ const classifiedStandalone = standalone.map((j) => {
       return { ...j, fn, specialty: specialtyOf(j.title, fn), level: seniorityOf(j.title, j.level), remote };
 });
 writeFileSync(join(root, "data/open-jobs.json"), JSON.stringify(classifiedStandalone, null, 2) + "\n");
+
+// Keep only what is still listed, so this does not accumulate every URL the
+// board has ever carried.
+writeFileSync(
+  seenPath,
+  JSON.stringify(
+    Object.fromEntries(Object.entries(firstSeen).filter(([url]) => seenToday.has(url))),
+    null,
+    2,
+  ) + "\n",
+);
 
 const roles = Object.values(index).flat();
 console.log(`LinkedIn jobs matched: ${matched} of ${jobs.length}`);
