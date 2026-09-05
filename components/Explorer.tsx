@@ -293,14 +293,21 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
    * second dropdown at all — thirty options under "all fields" is a worse
    * question than the one it is trying to refine.
    */
-  /** Roles that exist only because someone posted "we're hiring" — no listing
-   *  behind them anywhere. The one number on this page that no other board
-   *  can print. */
-  const postCount = useMemo(() => jobs.filter((j) => j.source === "linkedin-post").length, [jobs]);
-
   /** Companies actually advertising something. `companies` also carries the
    *  ones with no open roles, and the headline was counting those as hiring. */
   const hiringCount = useMemo(() => companies.filter((c) => c.hiring).length, [companies]);
+
+  /** The two numbers a student actually scans for: is this fresh, and is
+   *  there anything here for someone with no experience yet. */
+  const freshCount = useMemo(() => {
+    const today = new Date(now).toISOString().slice(0, 10);
+    return jobs.filter((j) => j.postedAt === today).length;
+  }, [jobs, now]);
+
+  const internCount = useMemo(
+    () => jobs.filter((j) => j.level === "Intern" || /intern/i.test(j.type ?? "")).length,
+    [jobs],
+  );
 
   const specialtyOptions = useMemo(() => {
     const names = fn.flatMap((f) => SPECIALTIES[f as JobFunction] ?? []);
@@ -638,31 +645,34 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
         <main className="min-h-0 flex-1 overflow-auto">
           <div className="mx-auto max-w-7xl px-4 pb-14 pt-7">
             {/**
-             * The headline used to be "Jobs across Delhi NCR" over a sentence
-             * of housekeeping. Accurate, and it made the strongest thing about
-             * this board — that it deletes its own dead listings — read like a
-             * terms-of-service note. Anyone who has applied to a role that was
-             * filled two months ago already knows why that matters; the page
-             * just has to say it out loud.
+             * Written for a final-year student on a phone, because that is who
+             * this is for.
              *
-             * It says "we delete the dead ones", not "every one is still
-             * open". The second version was written first and it is a lie:
-             * only LinkedIn listings are re-checked, roughly half of those
-             * come back rate-limited on any given run, and the 3,000-odd roles
-             * from other sources are never checked at all. A page whose whole
-             * pitch is that it does not lie about staleness cannot open with
-             * an overclaim about staleness.
+             * Two earlier drafts failed on the same thing: they were about the
+             * board instead of about the reader. "Jobs across Delhi NCR" said
+             * nothing, and "We delete the dead ones" was a line the author
+             * enjoyed and nobody else understood — it takes knowing how job
+             * boards rot before it means anything.
+             *
+             * So the headline names the reader's actual evening (scrolling
+             * LinkedIn, finding nothing) and the sub-line answers the two
+             * questions they ask next: is it fresh, and what will it cost me.
+             * "No signup" is not a footnote here — it is the difference
+             * between this and every site that sells your number to six
+             * consultancies.
              */}
             <h1 className="max-w-3xl text-[28px] font-bold leading-[1.15] tracking-tight text-neutral-900 sm:text-[38px]">
               {view === "jobs" ? (
                 <>
-                  {jobs.length.toLocaleString("en-IN")} jobs in Delhi NCR.{" "}
-                  <span className="text-indigo-600">We delete the dead ones.</span>
+                  Stop scrolling LinkedIn.{" "}
+                  <span className="text-indigo-600">
+                    {jobs.length.toLocaleString("en-IN")} NCR jobs, one page.
+                  </span>
                 </>
               ) : (
                 <>
-                  {hiringCount.toLocaleString("en-IN")} companies in Delhi NCR.{" "}
-                  <span className="text-indigo-600">All of them hiring right now.</span>
+                  {hiringCount.toLocaleString("en-IN")} companies in NCR{" "}
+                  <span className="text-indigo-600">are hiring right now.</span>
                 </>
               )}
             </h1>
@@ -670,17 +680,18 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
             <p className="mt-2.5 max-w-2xl text-[15px] leading-relaxed text-neutral-500">
               {view === "jobs" ? (
                 <>
-                  Rebuilt every morning, and listings get re-checked against the source.
+                  Jobs and internships from LinkedIn, company career pages and job sites — all
+                  collected here every morning.
                   <span className="hidden sm:inline">
                     {" "}
-                    The ones that quietly filled up are deleted rather than archived — a job
-                    board of dead links is just a museum.
+                    You don&rsquo;t have to go anywhere else, and you don&rsquo;t have to sign up
+                    to anything.
                   </span>
                 </>
               ) : (
                 <>
-                  {startupCount.toLocaleString("en-IN")} of them startup-shaped, mapped across
-                  Gurugram, Noida and Delhi.
+                  {startupCount.toLocaleString("en-IN")} of them are startups. See exactly where
+                  each one sits on the map.
                   <span className="hidden sm:inline">
                     {" "}
                     Rebuilt every morning from what they are actually advertising, not from what
@@ -690,21 +701,41 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
               )}
             </p>
 
-            {/* Three claims, scannable. Each is a thing a visitor cannot get
-                from Naukri or LinkedIn, and each is checkable against the page
-                itself — no adjectives, no "curated", no "AI-powered". */}
+            {/* Plain words, no adjectives. Every one of these is a number or a
+                fact on this page, so a reader can check it in ten seconds. */}
             <div className="mt-4 flex flex-wrap gap-x-5 gap-y-1.5 text-[13px] text-neutral-500">
               <span className="flex items-center gap-1.5">
-                <span aria-hidden>🧹</span> Dead listings deleted, not archived
+                <span aria-hidden>🚫</span>
+                <span>
+                  <span className="font-medium text-neutral-900">No login, no signup</span> — no
+                  spam calls
+                </span>
               </span>
-              {postCount ? (
+              {freshCount ? (
                 <span className="flex items-center gap-1.5">
-                  <span aria-hidden>📮</span>
-                  {postCount.toLocaleString("en-IN")} roles that only exist as a hiring post
+                  <span aria-hidden>⚡</span>
+                  <span>
+                    <span className="font-medium text-neutral-900">
+                      {freshCount.toLocaleString("en-IN")} added today
+                    </span>{" "}
+                    — new ones every morning
+                  </span>
+                </span>
+              ) : null}
+              {internCount ? (
+                <span className="flex items-center gap-1.5">
+                  <span aria-hidden>🎓</span>
+                  <span>
+                    <span className="font-medium text-neutral-900">
+                      {internCount.toLocaleString("en-IN")} internships
+                    </span>{" "}
+                    for freshers
+                  </span>
                 </span>
               ) : null}
               <span className="flex items-center gap-1.5">
-                <span aria-hidden>🔓</span> No login, no recruiter spam
+                <span aria-hidden>🗑️</span>
+                <span>Already-filled jobs get deleted</span>
               </span>
             </div>
 
