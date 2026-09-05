@@ -42,7 +42,7 @@ const DRY = process.argv.includes("--dry-run");
 const MAX_COMPANIES = Number(arg("companies", 200));
 const BUDGET = Number(arg("budget", 0.4));
 const SINCE = arg("since", "week");
-const MODE = arg("mode", "discover"); // "discover" = the whole city, "map" = mapped companies only
+const MODE = arg("mode", "discover"); // "discover" = the whole city, "pages" = company pages, "map" = employees of mapped companies
 /** Each search page holds 100 posts. Page 1 only is how a post four hours old
  *  gets pushed out of reach on a busy query. */
 const PAGES = Number(arg("pages", 2));
@@ -103,11 +103,39 @@ const names = companies
   .slice(0, MAX_COMPANIES)
   .map((c) => c.name);
 
+/** Companies worth spending a page read on: on the map and known to be hiring. */
+const bySlugHiring = new Set(
+  companies.filter((c) => c.hiring).map((c) => c.slug),
+);
+
+/**
+ * Company page URLs, for --mode=pages.
+ *
+ * A city-wide keyword search ranks posts and returns the top N; a company that
+ * posts once a month is never in that N. authorUrls asks each page directly and
+ * returns its posts *and reposts*, which is how a hiring notice actually
+ * spreads — the Scalup.io post reached the person who reported it as a repost.
+ *
+ * Exact-confidence URLs only. A loose match is a page that might belong to a
+ * different company with a similar name, and paying to read the wrong
+ * company's feed is worse than not reading one.
+ */
+const urlsPath = join(root, "data/linkedin-urls.json");
+const companyUrls = existsSync(urlsPath)
+  ? Object.entries(JSON.parse(readFileSync(urlsPath, "utf8")))
+      .filter(([slug, v]) => v?.confidence === "exact" && bySlugHiring.has(slug))
+      .map(([, v]) => v.url)
+  : [];
+
+const URLS_PER_RUN = 20;
+
 /** Everything already mapped, for deciding what counts as a new employer. */
 const known = new Set(companies.map((c) => c.name.toLowerCase().replace(/[^a-z0-9]/g, "")));
 
 console.log(
-  MODE === "discover"
+  MODE === "pages"
+    ? `company-pages pass: ${companyUrls.length} verified company pages, window: last ${SINCE}`
+    : MODE === "discover"
     ? `discovery pass: ${NCR_QUERIES.length} city queries${NARROW_AUTHORS ? ", in-house authors only" : ""}, window: last ${SINCE}`
     : `${names.length} mapped companies (startup-tier, hiring), window: last ${SINCE}`,
 );
@@ -118,11 +146,17 @@ if (DRY) {
   // have no hiring post in any given week.
   // In map mode each company name is a query that can come back empty; in
   // discovery mode there are only the three city queries.
-  const queries = MODE === "discover" ? NCR_QUERIES.length : names.length;
+  const queries =
+    MODE === "discover" ? NCR_QUERIES.length : MODE === "pages" ? companyUrls.length : names.length;
   const floor = queries * 0.001;
   console.log(`\nposts cost $0.002 each; a query with no results still costs $0.001`);
   console.log(`queries this run: ${queries}`);
   console.log(`empty-query floor if none of them return a post: $${floor.toFixed(2)}`);
+  if (MODE === "pages")
+    console.log(
+      `note: that floor is the real cost here — most companies do not post in\n` +
+        `      any given week, and each silent page still bills $0.001.`,
+    );
   console.log(`spend cap sent to Apify: $${BUDGET.toFixed(2)}`);
   console.log(`\nworst case this run: ~$${Math.min(floor + BUDGET, BUDGET).toFixed(2)}`);
   console.log("dry run: nothing fetched");
@@ -171,8 +205,13 @@ async function runOnce(input, budget, label) {
   return { items, spent };
 }
 
+
 const batches =
-  MODE === "discover"
+  MODE === "pages"
+    ? Array.from({ length: Math.ceil(companyUrls.length / URLS_PER_RUN) }, (_, i) =>
+        companyUrls.slice(i * URLS_PER_RUN, (i + 1) * URLS_PER_RUN),
+      )
+    : MODE === "discover"
     ? [null]
     : Array.from({ length: Math.ceil(names.length / COMPANIES_PER_RUN) }, (_, i) =>
         names.slice(i * COMPANIES_PER_RUN, (i + 1) * COMPANIES_PER_RUN),
@@ -189,7 +228,9 @@ for (const [i, batch] of batches.entries()) {
     // rejected as not-NCR. authorsCompanies filters on where the *author*
     // works, not where the role is, so an NCR company's Bangalore opening
     // comes back and is paid for. The city goes in the query for both modes.
-    searchQueries: NCR_QUERIES,
+    // authorUrls is its own selector; a search query on top of it would just
+    // narrow the page's own feed for no reason.
+    ...(MODE === "pages" ? { authorUrls: batch } : { searchQueries: NCR_QUERIES }),
     ...(MODE === "discover"
       ? {
           ...(NARROW_AUTHORS ? { authorKeywords: IN_HOUSE_KEYWORDS } : {}),
@@ -203,7 +244,10 @@ for (const [i, batch] of batches.entries()) {
     // everything and leave "hiring Gurugram" — the query that would have found
     // the Scalup.io post — never executed. Divide by the query count so every
     // city gets a share.
-    maxPosts: Math.max(1, Math.floor(perRun / 0.002 / NCR_QUERIES.length)),
+    maxPosts: Math.max(
+      1,
+      Math.floor(perRun / 0.002 / (MODE === "pages" ? batch.length : NCR_QUERIES.length)),
+    ),
     scrapePages: PAGES,
     // 82% of posts in the sample carried an email, phone or link in the body.
     // Comments cost the same $0.002 each to recover the rest.

@@ -45,11 +45,7 @@
   "aavas-financiers-ltd": null,
   "ab-inbev-india": null,
   "abc-aditya-birla-housing-finance-limited": null,
-  "absolute": {
-    "url": "https://www.linkedin.com/company/absolute",
-    "title": "Absolute",
-    "confidence": "exact"
-  },
+  "absolute": null,
   "abhi-loans": {
     "url": "https://www.linkedin.com/company/abhiloans",
     "title": "Abhi Loans",
@@ -66,9 +62,79 @@
     "confidence": "exact"
   },
   "abusiness-sap-btp-integration-suite-developers": null,
-  "accenture-services-pvt-ltd": {
-    "url": "https://www.linkedin.com/company/accenture",
-    "title": "Accenture",
+  "accenture-services-pvt-ltd": null,
+  "acko": null,
+  "acl-digital": null,
+  "acme-solar": null,
+  "acuity-analytics": {
+    "url": "https://www.linkedin.com/company/acuityanalytics",
+    "title": "Acuity Analytics",
+    "confidence": "exact"
+  },
+  "acumeus-solutions": {
+    "url": "https://www.linkedin.com/company/acumeus-solutions",
+    "title": "ACUMEUS SOLUTIONS",
+    "confidence": "exact"
+  },
+  "acveti": null,
+  "adaniconnex": null,
+  "adani-realty": null,
+  "addensure-media-llp": {
+    "url": "https://www.linkedin.com/company/addensure-media",
+    "title": "Addensure Media",
+    "confidence": "exact"
+  },
+  "acumen-part-of-sannam-s4-group": {
+    "url": "https://www.linkedin.com/company/acumen",
+    "title": "Acumen",
     "confidence": "loose"
+  },
+  "adda247": {
+    "url": "https://www.linkedin.com/company/adda247",
+    "title": "Adda247",
+    "confidence": "exact"
+  },
+  "adfluence-hub": null,
+  "aditya-birla-chemicals": null,
+  "aditya-birla-health-insurance-company-limited": null,
+  "aditya-birla-lifestyle-brands-limited": {
+    "url": "https://www.linkedin.com/company/aditya-birla-lifestyle-brands-limited",
+    "title": "Aditya Birla Lifestyle Brands Limited",
+    "confidence": "loose"
+  },
+  "aditya-birla-sun-life-insurance": null,
+  "admitad": null,
+  "adlift-india": null,
+  "adobe-india": null,
+  "adroit-india": null,
+  "adsparkx": null,
+  "adstacks": null,
+  "adscrey-growth-marketing-agency": {
+    "url": "https://www.linkedin.com/company/adscrey",
+    "title": "Adscrey | Growth Marketing Agency",
+    "confidence": "exact"
+  },
+  "adsynergix": {
+    "url": "https://www.linkedin.com/company/adsynergix",
+    "title": "AdSynergiX.",
+    "confidence": "exact"
+  },
+  "adyogi": null,
+  "advantageclubai": null,
+  "aerospace-services-india": {
+    "url": "https://www.linkedin.com/company/aerospace-services-india",
+    "title": "Aerospace Services India",
+    "confidence": "exact"
+  },
+  "aecc-india": null,
+  "affle": {
+    "url": "https://www.linkedin.com/company/affle",
+    "title": "Affle",
+    "confidence": "exact"
+  },
+  "advatix-advanced-supply-chain-and-logistics": {
+    "url": "https://www.linkedin.com/company/advatix",
+    "title": "ADVATIX - Advanced Supply Chain and Logistics",
+    "confidence": "exact"
   }
 }
