@@ -1,5 +1,19 @@
 /** Single place for the maker credit and other site-level identity. */
 export const SITE = {
+  /**
+   * The name lives here and nowhere else.
+   *
+   * It was "Delhi NCR Startup Map", which stopped being true twice over: the
+   * map is the third tab now, and only 1,050 of the board's 4,125 roles are at
+   * startup-tier companies. Hiding the other three quarters to justify a word
+   * would have been the wrong trade — so the word went instead, and "Startups
+   * only" became a filter on both tabs.
+   */
+  name: "NCR Hiring",
+  /** For the header on narrow screens. */
+  shortName: "NCR Hiring",
+  tagline: "Who's hiring across Delhi NCR, refreshed every morning",
+
   author: "Anmol Sethi",
   authorUrl: "https://www.linkedin.com/in/anmol-sethi-79ba03228/",
   contactEmail: "anmolas999@gmail.com",

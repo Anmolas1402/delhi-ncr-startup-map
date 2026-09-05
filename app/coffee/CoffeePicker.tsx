@@ -1,5 +1,6 @@
 "use client";
 
+import { SITE } from "@/lib/site";
 import { useEffect, useState } from "react";
 import { UpiCard } from "@/components/UpiCard";
 
@@ -53,7 +54,7 @@ export function CoffeePicker({
       pn: payeeName,
       am: String(amount),
       cu: "INR",
-      tn: "Cold coffee - NCR Startup Map",
+      tn: `Cold coffee - ${SITE.name}`,
     })}`;
 
   const customQr = qr && qr.amount === parsed ? qr.svg : "";

@@ -8,7 +8,7 @@ import { UpiCard } from "@/components/UpiCard";
 export const metadata: Metadata = {
   title: "Advertise",
   description:
-    "Put your startup in front of everyone browsing the Delhi NCR Startup Map. Launch pricing: ₹1,999 for 7 days.",
+    "Put your startup in front of everyone browsing the board. Launch pricing: ₹1,999 for 7 days.",
 };
 
 export default async function AdvertisePage({
@@ -29,7 +29,7 @@ export default async function AdvertisePage({
 
   const price = flash ? flashPrice : tilePrice;
   const listPrice = flash ? flashListPrice : tileListPrice;
-  const note = flash ? `Flash slot - NCR Startup Map` : `Sponsor tile - NCR Startup Map`;
+  const note = flash ? `Flash slot - ${SITE.name}` : `Sponsor tile - ${SITE.name}`;
 
   const qr = await QRCode.toString(upiLink(price, note), {
     type: "svg",

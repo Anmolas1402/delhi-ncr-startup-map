@@ -1,3 +1,4 @@
+import { SITE } from "@/lib/site";
 import { ClientOnly } from "@/components/ClientOnly";
 import { Explorer } from "@/components/Explorer";
 import { SubscribeCard } from "@/components/SubscribeCard";
@@ -27,11 +28,12 @@ export default function Home() {
       <SubscribeCard enabled={!!process.env.SUBSCRIBERS_URL} />
       {/* Crawlable copy + links; the interactive UI above is client-rendered. */}
       <div className="sr-only">
-        <h1>Delhi NCR Startup Map</h1>
+        <h1>{SITE.name} — jobs at companies hiring across Delhi NCR</h1>
         <p>
-          {stats.startupTier} startups and VC firms across Gurugram, Noida, Delhi, Faridabad
-          and Ghaziabad, on an interactive map. {stats.hiring} companies are hiring right now,
-          with {stats.openJobs} open roles.
+          {stats.hiring} companies hiring across Gurugram, Noida, Delhi, Faridabad and
+          Ghaziabad, with {stats.openJobs} open roles between them. {stats.startupTier} of
+          them are startup-tier. Rebuilt every morning from what they are actually
+          advertising.
         </p>
         <ul>
           {companies.map((c) => (

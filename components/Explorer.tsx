@@ -27,6 +27,7 @@ import { NewsPanel } from "./NewsPanel";
 import { SponsorStrip, type SponsorConfig } from "./SponsorStrip";
 import { Byline } from "./Byline";
 import type { Company } from "@/lib/types";
+import { SITE } from "@/lib/site";
 import type { NewsItem } from "@/lib/data";
 
 // Leaflet touches `window` at import time, so it can never be server-rendered.
@@ -119,6 +120,7 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
   const [level, setLevel] = useState<string[]>(list("level"));
   const [maxAge, setMaxAge] = useState(Number(params.get("age") ?? 0));
   const [salaryOnly, setSalaryOnly] = useState(params.get("pay") === "1");
+  const [startupsOnly, setStartupsOnly] = useState(params.get("su") === "1");
   const [shown, setShown] = useState(60);
 
   /**
@@ -142,7 +144,7 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
    * leave a stale window, and resetting it in an effect costs an extra render
    * of the old list first.
    */
-  const filterKey = [view, q, maxAge, salaryOnly, hiringOnly, showAll, ...fn, ...level, ...type, ...area, ...stage, ...sector].join("|");
+  const filterKey = [view, q, maxAge, salaryOnly, hiringOnly, showAll, startupsOnly, ...fn, ...level, ...type, ...area, ...stage, ...sector].join("|");
   const [lastKey, setLastKey] = useState(filterKey);
   if (lastKey !== filterKey) {
     setLastKey(filterKey);
@@ -161,6 +163,7 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
     if (level.length) next.set("level", level.join(","));
     if (maxAge) next.set("age", String(maxAge));
     if (salaryOnly) next.set("pay", "1");
+    if (startupsOnly) next.set("su", "1");
     if (q) next.set("q", q);
     if (type.length) next.set("type", type.join(","));
     if (area.length) next.set("area", area.join(","));
@@ -170,7 +173,7 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
     if (showAll) next.set("all", "1");
     const qs = next.toString();
     window.history.replaceState(null, "", qs ? `?${qs}` : window.location.pathname);
-  }, [view, q, type, area, stage, sector, hiringOnly, showAll, fn, level, maxAge, salaryOnly]);
+  }, [view, q, type, area, stage, sector, hiringOnly, showAll, fn, level, maxAge, salaryOnly, startupsOnly]);
 
   /** Same idea as jobPasses, for the company side. */
   const companyPasses = useMemo(() => {
@@ -215,6 +218,17 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
   }, [companies, companyPasses]);
 
   /**
+   * Roles at startup-tier employers. A standalone listing has no company page
+   * and therefore no tier, so it cannot be verified as a startup and is left
+   * out when the filter is on — which is the honest reading of "startups only",
+   * and matches how the Companies tab already behaves.
+   */
+  const startupSlugs = useMemo(
+    () => new Set(companies.filter((c) => c.tier !== "company").map((c) => c.slug)),
+    [companies],
+  );
+
+  /**
    * A role passes every active filter except the one named in `skip`.
    *
    * The counts beside each option are what makes this necessary. Counting
@@ -228,7 +242,8 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
     const needle = q.trim().toLowerCase();
     const re = needle ? new RegExp(`\\b${needle.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}`, "i") : null;
     const cutoff = maxAge ? now - maxAge * 864e5 : null;
-    return (j: BoardJob, skip?: "fn" | "level" | "age" | "pay") => {
+    return (j: BoardJob, skip?: "fn" | "level" | "age" | "pay" | "su") => {
+      if (skip !== "su" && startupsOnly && !startupSlugs.has(j.companySlug ?? "")) return false;
       if (skip !== "fn" && fn.length && !fn.includes(j.fn ?? "")) return false;
       if (skip !== "level" && level.length && !level.includes(j.level ?? "")) return false;
       if (skip !== "pay" && salaryOnly && !j.salary) return false;
@@ -236,7 +251,7 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
       if (!re) return true;
       return re.test(j.title) || re.test(j.company) || re.test(j.location ?? "");
     };
-  }, [q, fn, level, maxAge, salaryOnly, now]);
+  }, [q, fn, level, maxAge, salaryOnly, now, startupsOnly, startupSlugs]);
 
   const jobsFiltered = useMemo(() => jobs.filter((j) => jobPasses(j)), [jobs, jobPasses]);
 
@@ -265,7 +280,7 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
   );
 
   const anyFilter = q || type.length || area.length || stage.length || sector.length || hiringOnly || showAll;
-  const anyJobFilter = q || fn.length || level.length || maxAge || salaryOnly;
+  const anyJobFilter = q || fn.length || level.length || maxAge || salaryOnly || startupsOnly;
   const otherCount = companies.filter((c) => c.tier === "company").length;
   const startupCount = companies.length - otherCount;
   const openJobs = filtered.reduce((n, c) => n + (c.openJobs ?? 0), 0);
@@ -296,6 +311,7 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
             setLevel([]);
             setMaxAge(0);
             setSalaryOnly(false);
+            setStartupsOnly(false);
           }}
           className="pointer-events-auto rounded-full bg-white px-3 py-1.5 text-xs font-medium text-neutral-500 shadow ring-1 ring-black/5 hover:text-neutral-900"
         >
@@ -430,6 +446,20 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
         options={JOB_AGES.map(([lbl, days]) => ({ value: String(days), label: lbl }))}
       />
       <button
+        onClick={() => setStartupsOnly((v) => !v)}
+        title="Only roles at companies that look startup-shaped — the same tier filter the Companies tab uses"
+        className={`h-9 rounded-lg border px-3.5 text-sm transition ${
+          startupsOnly
+            ? "border-indigo-300 bg-indigo-50 font-medium text-indigo-700"
+            : "border-neutral-200 bg-white text-neutral-700 hover:bg-neutral-50"
+        }`}
+      >
+        🚀 Startups only
+        <span className={startupsOnly ? "ml-1.5 text-indigo-400" : "ml-1.5 text-neutral-400"}>
+          {jobs.filter((j) => startupSlugs.has(j.companySlug ?? "") && jobPasses(j, "su")).length}
+        </span>
+      </button>
+      <button
         onClick={() => setSalaryOnly((v) => !v)}
         className={`h-9 rounded-lg border px-3.5 text-sm transition ${
           salaryOnly
@@ -469,8 +499,8 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
       <header className="z-[1000] flex items-center gap-2 border-b border-neutral-200 bg-white px-4 py-2.5">
         <Link href="/" className="flex items-center gap-1.5 font-semibold text-neutral-900">
           <span aria-hidden>📍</span>
-          <span className="hidden sm:inline">Delhi NCR Startup Map</span>
-          <span className="sm:hidden">NCR Startups</span>
+          <span className="hidden sm:inline">{SITE.name}</span>
+          <span className="sm:hidden">{SITE.shortName}</span>
         </Link>
 
         <div className="ml-auto flex items-center gap-1.5">

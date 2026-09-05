@@ -8,7 +8,7 @@ import { CoffeePicker, type CoffeeOption } from "./CoffeePicker";
 export const metadata: Metadata = {
   title: "Buy me a cold coffee",
   description:
-    "The Delhi NCR Startup Map is free and always will be. If it helped you find something, you can chip in for what it costs to run.",
+    `${SITE.name} is free and always will be. If it helped you find something, you can chip in for what it costs to run.`,
   alternates: { canonical: "/coffee" },
 };
 
@@ -16,8 +16,8 @@ export default async function CoffeePage() {
   const options: CoffeeOption[] = await Promise.all(
     SITE.coffee.map(async (c) => ({
       ...c,
-      deepLink: upiLink(c.amount, "Cold coffee - NCR Startup Map"),
-      qrSvg: await QRCode.toString(upiLink(c.amount, "Cold coffee - NCR Startup Map"), {
+      deepLink: upiLink(c.amount, `Cold coffee - ${SITE.name}`),
+      qrSvg: await QRCode.toString(upiLink(c.amount, `Cold coffee - ${SITE.name}`), {
         type: "svg",
         margin: 1,
         width: 220,

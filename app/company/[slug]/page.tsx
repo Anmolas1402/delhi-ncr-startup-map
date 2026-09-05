@@ -1,3 +1,4 @@
+import { SITE } from "@/lib/site";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -17,7 +18,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: c.name,
     description: c.tagline,
     alternates: { canonical: `/company/${c.slug}` },
-    openGraph: { title: `${c.name} — Delhi NCR Startup Map`, description: c.tagline },
+    openGraph: { title: `${c.name} — ${SITE.name}`, description: c.tagline },
   };
 }
 

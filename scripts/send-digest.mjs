@@ -25,6 +25,9 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { matchesInterests } from "../lib/subscribe.ts";
 import { AGENCY, BULK, DOMESTIC } from "../lib/hrpost.ts";
+import { SITE } from "../lib/site.ts";
+
+const BRAND = SITE.name;
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const read = (f) => JSON.parse(readFileSync(join(root, "data", f), "utf8"));
@@ -243,7 +246,7 @@ function renderHtml(sub, roles, extra) {
       <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:580px;background:#ffffff;border-radius:14px;overflow:hidden">
 
         <tr><td style="background:#171717;padding:16px 30px">
-          <span style="color:#ffffff;font-size:14px;font-weight:600;letter-spacing:-.01em">Delhi NCR Startup Map</span>
+          <span style="color:#ffffff;font-size:14px;font-weight:600;letter-spacing:-.01em">${BRAND}</span>
           <span style="float:right;color:#8a8a86;font-size:12px;line-height:21px">${esc(label)}</span>
         </td></tr>
 
@@ -329,8 +332,8 @@ function subjectFor(all, shown) {
 }
 
 /* ---------- build one email per subscriber ---------- */
-const FROM = process.env.DIGEST_FROM || "NCR Startup Map <jobs@resend.dev>";
-const FROM_SMTP = `NCR Startup Map <${process.env.SMTP_USER ?? ""}>`;
+const FROM = process.env.DIGEST_FROM || `${BRAND} <jobs@resend.dev>`;
+const FROM_SMTP = `${BRAND} <${process.env.SMTP_USER ?? ""}>`;
 const emails = [];
 let skipped = 0;
 

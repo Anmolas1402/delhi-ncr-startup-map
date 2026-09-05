@@ -98,7 +98,7 @@ export async function POST(req: Request) {
       method: "POST",
       headers: { Authorization: `Bearer ${resendKey}`, "Content-Type": "application/json" },
       body: JSON.stringify({
-        from: "NCR Startup Map <onboarding@resend.dev>",
+        from: `${SITE.name} <onboarding@resend.dev>`,
         to: [SITE.contactEmail],
         reply_to: text.email,
         subject: `Ad submission — ${text.company}`,

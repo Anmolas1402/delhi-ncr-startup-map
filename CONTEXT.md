@@ -1,6 +1,6 @@
 # Project context
 
-Working notes for the Delhi NCR Startup Map. Written so a new session — or a
+Working notes for **NCR Hiring** (renamed from "Delhi NCR Startup Map", 5 Sep). Written so a new session — or a
 future you — can pick this up without re-deriving anything. `README.md` covers
 how to run things; this covers *why things are the way they are*.
 
@@ -463,6 +463,12 @@ lives in the sidebar, and the map is full-bleed with no sidebar.
 - No multi-accounting on Apify to dodge the free tier
 - Ads stay manual (UPI + screenshot) until volume justifies a gateway
 - **Jobs first, map third.** The map is the differentiator, not the entry point.
+- **The name says "hiring", not "startups".** Only 1,050 of the board's 4,125
+  roles are at startup-tier companies; 1,156 are at the likes of Agilent and
+  SimCorp and 1,919 are standalone with no tier at all. Hiding three quarters of
+  the inventory to justify a word was the wrong trade, so the word moved into a
+  filter — "🚀 Startups only" on the Jobs tab, matching the toggle the Companies
+  tab already had. The name lives in `SITE.name` and nowhere else.
 - **Nothing an open form writes reaches the site unreviewed.** The board's whole
   claim is that its data is real; a form that publishes straight through ends
   that in a day.

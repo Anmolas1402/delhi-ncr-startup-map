@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useMemo, useState, useSyncExternalStore } from "react";
 import type { BoardJob } from "@/lib/data";
+import { SITE } from "@/lib/site";
 
 const FUNCTIONS = [
   "Engineering", "Sales & Marketing", "Design", "Operations", "Content",
@@ -116,7 +117,7 @@ export function JobsBoard({ jobs }: { jobs: BoardJob[] }) {
         <div className="mx-auto max-w-5xl px-4 py-3">
           <div className="flex flex-wrap items-center gap-2">
             <Link href="/" className="text-sm font-semibold text-neutral-900">
-              📍 <span className="hidden sm:inline">Delhi NCR Startup Map</span>
+              📍 <span className="hidden sm:inline">{SITE.name}</span>
             </Link>
             <input
               value={q}
