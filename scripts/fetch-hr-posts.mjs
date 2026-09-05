@@ -43,6 +43,9 @@ const MAX_COMPANIES = Number(arg("companies", 200));
 const BUDGET = Number(arg("budget", 0.4));
 const SINCE = arg("since", "week");
 const MODE = arg("mode", "discover"); // "discover" = the whole city, "map" = mapped companies only
+/** Each search page holds 100 posts. Page 1 only is how a post four hours old
+ *  gets pushed out of reach on a busy query. */
+const PAGES = Number(arg("pages", 2));
 const INDUSTRIES = (arg("industries", "") || "").split(",").filter(Boolean).map(Number);
 
 /**
@@ -195,7 +198,13 @@ for (const [i, batch] of batches.entries()) {
       : { authorsCompanies: batch }),
     postedLimit: SINCE,
     sortBy: "date",
-    maxPosts: Math.max(1, Math.floor(perRun / 0.002)),
+    // Per the actor's schema this is per *search query*, not per run. It was
+    // being set to the whole run's post budget, which let the first query eat
+    // everything and leave "hiring Gurugram" — the query that would have found
+    // the Scalup.io post — never executed. Divide by the query count so every
+    // city gets a share.
+    maxPosts: Math.max(1, Math.floor(perRun / 0.002 / NCR_QUERIES.length)),
+    scrapePages: PAGES,
     // 82% of posts in the sample carried an email, phone or link in the body.
     // Comments cost the same $0.002 each to recover the rest.
     scrapeComments: false,
@@ -286,6 +295,9 @@ function employerOf(headline, parsed) {
   return "";
 }
 
+const outDirEarly = join(root, "scripts/raw/posts");
+mkdirSync(outDirEarly, { recursive: true });
+
 /** Stable per-role suffix for the pool key. */
 const slugRole = (t) => t.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 40);
 
@@ -319,6 +331,32 @@ for (const p of items) {
     kept.push(base);
   }
 }
+/**
+ * Every post this run touched, with the verdict. Without it "why is X not on
+ * the board?" is unanswerable — the pool holds only what survived, so a miss
+ * looks identical whether the post was never fetched or was fetched and
+ * rejected. Small enough to keep in git, and it is the only record of what the
+ * spend actually bought.
+ */
+writeFileSync(
+  join(outDirEarly, "last-run.json"),
+  JSON.stringify(
+    items.map((p) => {
+      const text = p.content ?? p.text ?? "";
+      const v = screenHrPost(text, p["author.info"] ?? "", "");
+      return {
+        postUrl: p.linkedinUrl ?? p.url,
+        author: p["author.name"] ?? "",
+        headline: (p["author.info"] ?? "").slice(0, 90),
+        verdict: v.keep ? "kept" : v.reason,
+        text: text.replace(/\s+/g, " ").slice(0, 180),
+      };
+    }),
+    null,
+    2,
+  ) + "\n",
+);
+
 console.log(`kept ${kept.length} listings from ${items.length - Object.values(reasons).reduce((a, b) => a + b, 0)} posts, rejected ${Object.values(reasons).reduce((a, b) => a + b, 0)}`);
 for (const [r, n] of Object.entries(reasons).sort((a, b) => b[1] - a[1])) {
   console.log(`  ${String(n).padStart(3)} ${r}`);
