@@ -61,7 +61,7 @@ export function JobCard({ job, domain, now }: { job: BoardJob; domain?: string; 
             FN_TINT[job.fn ?? "Other"] ?? FN_TINT.Other
           }`}
         >
-          {job.fn ?? "Other"}
+          {job.specialty ?? job.fn ?? "Other"}
         </span>
         <span className="flex items-center gap-1.5 text-[11px] font-medium text-neutral-400">
           {fresh ? (

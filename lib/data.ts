@@ -15,6 +15,8 @@ export type Job = {
   level?: string;
   /** Derived function: Engineering, Product, Design, Data, ... */
   fn?: string;
+  /** The narrower label under `fn`, where the title says enough to pick one. */
+  specialty?: string;
   /** Absolute posting date (YYYY-MM-DD), so age stays correct as time passes. */
   postedAt?: string;
   /** When we last confirmed this role was still open. */

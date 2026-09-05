@@ -12,7 +12,7 @@ import { fileURLToPath } from "node:url";
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 
 // The classifier is TypeScript; run this script with `npx tsx` so it loads.
-const { functionOf, seniorityOf } = await import(join(root, "lib/classify.ts"));
+const { functionOf, seniorityOf, specialtyOf } = await import(join(root, "lib/classify.ts"));
 const jobs = JSON.parse(readFileSync(join(root, "scripts/raw/linkedin/jobs.json"), "utf8"));
 const companies = JSON.parse(readFileSync(join(root, "data/companies.json"), "utf8"));
 
@@ -201,7 +201,10 @@ for (const slug of Object.keys(index)) {
     else if (prev.source === j.source && ageRank(j.posted) < ageRank(prev.posted)) uniq.set(k, j);
   }
   index[slug] = [...uniq.values()]
-    .map((j) => ({ ...j, fn: functionOf(j.title), level: seniorityOf(j.title, j.level) }))
+    .map((j) => {
+      const fn = functionOf(j.title);
+      return { ...j, fn, specialty: specialtyOf(j.title, fn), level: seniorityOf(j.title, j.level) };
+    })
     .sort(
       (a, b) =>
         (a.source === "careers" ? 0 : 1) - (b.source === "careers" ? 0 : 1) ||
@@ -228,11 +231,10 @@ writeFileSync(join(root, "data/jobs.json"), JSON.stringify(index, null, 2) + "\n
  * rendered as "Other". They are half the board; they were invisible to every
  * filter on it.
  */
-const classifiedStandalone = standalone.map((j) => ({
-  ...j,
-  fn: functionOf(j.title),
-  level: seniorityOf(j.title, j.level),
-}));
+const classifiedStandalone = standalone.map((j) => {
+  const fn = functionOf(j.title);
+  return { ...j, fn, specialty: specialtyOf(j.title, fn), level: seniorityOf(j.title, j.level) };
+});
 writeFileSync(join(root, "data/open-jobs.json"), JSON.stringify(classifiedStandalone, null, 2) + "\n");
 
 const roles = Object.values(index).flat();

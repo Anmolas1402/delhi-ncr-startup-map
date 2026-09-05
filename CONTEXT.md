@@ -41,11 +41,17 @@ Roles by source across the whole board: LinkedIn 1,896 · Adzuna 1,776 ·
 Internshala 355 · career pages 98. Nothing on the board is older than 30 days —
 `validate-jobs.mjs` is doing its job.
 
-By function: Sales & Marketing 1,095 · Engineering 872 · **Other 698** ·
-Operations 319 · Design 290 · Content 164 · Data 152 · People 145 · Support 141
-· Finance 109 · Product 83 · Strategy 57. Every role now carries a function and
-a seniority — until 5 Sep the 1,919 standalone ones carried neither, so half the
-board was invisible to both filters.
+By function: Sales & Marketing 1,315 · Engineering 1,161 · **Other 820** ·
+Operations 432 · Design 365 · Data 212 · Content 182 · Finance 168 · People 160
+· Support 159 · Product 90 · Education 70 · Strategy 67 · Healthcare 27.
+
+Engineering carries a second level, because "1,161 roles" is not a category you
+can shop in: Enterprise & ERP 145 · QA & Testing 106 · Full-stack 84 · Security
+67 · DevOps & Cloud 61 · IT support & infra 56 · Backend 52 · Frontend 42 ·
+Embedded 15 · Mobile 13, with ~520 left as general engineering because
+"Software Engineer" genuinely does not say more than that. Sales & Marketing
+splits the same way. A second dropdown appears only once a function is picked —
+thirty options under "all fields" is a worse question than the one it refines.
 
 ---
 

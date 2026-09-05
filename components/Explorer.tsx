@@ -13,9 +13,23 @@ import type { BoardJob } from "@/lib/data";
 type View = "jobs" | "companies" | "map";
 
 const JOB_FUNCTIONS = [
-  "Engineering", "Sales & Marketing", "Design", "Product", "Content",
-  "Strategy", "Data", "Operations", "People", "Finance", "Support", "Other",
+  "Engineering", "Sales & Marketing", "Design", "Product", "Content", "Strategy",
+  "Data", "Operations", "People", "Finance", "Support", "Education", "Healthcare", "Other",
 ] as const;
+
+/**
+ * The second level, and which functions have one. Kept in step with
+ * SPECIALTIES in lib/classify.ts — only the buckets big enough to be worth
+ * shopping inside get a breakdown.
+ */
+const SPECIALTIES: Record<string, readonly string[]> = {
+  Engineering: [
+    "Frontend", "Backend", "Full-stack", "Mobile", "QA & Testing",
+    "DevOps & Cloud", "Security", "Enterprise & ERP", "IT support & infra",
+    "Embedded & hardware",
+  ],
+  "Sales & Marketing": ["Sales", "Marketing", "Growth", "Partnerships"],
+};
 const JOB_LEVELS = ["Intern", "Junior", "Mid", "Senior", "Lead", "Exec"] as const;
 const JOB_AGES = [
   ["Today", 1],
@@ -121,6 +135,7 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
   const [maxAge, setMaxAge] = useState(Number(params.get("age") ?? 0));
   const [salaryOnly, setSalaryOnly] = useState(params.get("pay") === "1");
   const [startupsOnly, setStartupsOnly] = useState(params.get("su") === "1");
+  const [specialty, setSpecialty] = useState<string[]>(list("spec"));
   const [shown, setShown] = useState(60);
 
   /**
@@ -144,7 +159,7 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
    * leave a stale window, and resetting it in an effect costs an extra render
    * of the old list first.
    */
-  const filterKey = [view, q, maxAge, salaryOnly, hiringOnly, showAll, startupsOnly, ...fn, ...level, ...type, ...area, ...stage, ...sector].join("|");
+  const filterKey = [view, q, maxAge, salaryOnly, hiringOnly, showAll, startupsOnly, ...specialty, ...fn, ...level, ...type, ...area, ...stage, ...sector].join("|");
   const [lastKey, setLastKey] = useState(filterKey);
   if (lastKey !== filterKey) {
     setLastKey(filterKey);
@@ -164,6 +179,7 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
     if (maxAge) next.set("age", String(maxAge));
     if (salaryOnly) next.set("pay", "1");
     if (startupsOnly) next.set("su", "1");
+    if (specialty.length) next.set("spec", specialty.join(","));
     if (q) next.set("q", q);
     if (type.length) next.set("type", type.join(","));
     if (area.length) next.set("area", area.join(","));
@@ -173,7 +189,7 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
     if (showAll) next.set("all", "1");
     const qs = next.toString();
     window.history.replaceState(null, "", qs ? `?${qs}` : window.location.pathname);
-  }, [view, q, type, area, stage, sector, hiringOnly, showAll, fn, level, maxAge, salaryOnly, startupsOnly]);
+  }, [view, q, type, area, stage, sector, hiringOnly, showAll, fn, level, maxAge, salaryOnly, startupsOnly, specialty]);
 
   /** Same idea as jobPasses, for the company side. */
   const companyPasses = useMemo(() => {
@@ -242,16 +258,17 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
     const needle = q.trim().toLowerCase();
     const re = needle ? new RegExp(`\\b${needle.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}`, "i") : null;
     const cutoff = maxAge ? now - maxAge * 864e5 : null;
-    return (j: BoardJob, skip?: "fn" | "level" | "age" | "pay" | "su") => {
+    return (j: BoardJob, skip?: "fn" | "level" | "age" | "pay" | "su" | "spec") => {
       if (skip !== "su" && startupsOnly && !startupSlugs.has(j.companySlug ?? "")) return false;
       if (skip !== "fn" && fn.length && !fn.includes(j.fn ?? "")) return false;
       if (skip !== "level" && level.length && !level.includes(j.level ?? "")) return false;
+      if (skip !== "spec" && specialty.length && !specialty.includes(j.specialty ?? "")) return false;
       if (skip !== "pay" && salaryOnly && !j.salary) return false;
       if (skip !== "age" && cutoff && (!j.postedAt || Date.parse(j.postedAt) < cutoff)) return false;
       if (!re) return true;
       return re.test(j.title) || re.test(j.company) || re.test(j.location ?? "");
     };
-  }, [q, fn, level, maxAge, salaryOnly, now, startupsOnly, startupSlugs]);
+  }, [q, fn, level, maxAge, salaryOnly, now, startupsOnly, startupSlugs, specialty]);
 
   const jobsFiltered = useMemo(() => jobs.filter((j) => jobPasses(j)), [jobs, jobPasses]);
 
@@ -268,6 +285,22 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
     () => tally(jobs.filter((j) => jobPasses(j, "level")), "level"),
     [jobs, jobPasses],
   );
+  /**
+   * Specialties on offer for whatever is selected. Nothing selected means no
+   * second dropdown at all — thirty options under "all fields" is a worse
+   * question than the one it is trying to refine.
+   */
+  const specialtyOptions = useMemo(() => {
+    const names = fn.flatMap((f) => SPECIALTIES[f] ?? []);
+    return [...new Set(names)];
+  }, [fn]);
+
+  const specialtyCounts = useMemo(() => {
+    const m = new Map<string, number>();
+    for (const j of jobs) if (j.specialty && jobPasses(j, "spec")) m.set(j.specialty, (m.get(j.specialty) ?? 0) + 1);
+    return m;
+  }, [jobs, jobPasses]);
+
   const salaryCount = useMemo(
     () => jobs.filter((j) => j.salary && jobPasses(j, "pay")).length,
     [jobs, jobPasses],
@@ -280,7 +313,7 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
   );
 
   const anyFilter = q || type.length || area.length || stage.length || sector.length || hiringOnly || showAll;
-  const anyJobFilter = q || fn.length || level.length || maxAge || salaryOnly || startupsOnly;
+  const anyJobFilter = q || fn.length || level.length || maxAge || salaryOnly || startupsOnly || specialty.length;
   const otherCount = companies.filter((c) => c.tier === "company").length;
   const startupCount = companies.length - otherCount;
   const openJobs = filtered.reduce((n, c) => n + (c.openJobs ?? 0), 0);
@@ -312,6 +345,7 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
             setMaxAge(0);
             setSalaryOnly(false);
             setStartupsOnly(false);
+            setSpecialty([]);
           }}
           className="pointer-events-auto rounded-full bg-white px-3 py-1.5 text-xs font-medium text-neutral-500 shadow ring-1 ring-black/5 hover:text-neutral-900"
         >
@@ -431,6 +465,19 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
         onChange={setFn}
         options={JOB_FUNCTIONS.map((f) => ({ value: f, label: f, count: fnCounts.get(f) ?? 0 }))}
       />
+      {specialtyOptions.length ? (
+        <MultiSelect
+          label="Which kind?"
+          allLabel="All of them"
+          selected={specialty}
+          onChange={setSpecialty}
+          options={specialtyOptions.map((sp) => ({
+            value: sp,
+            label: sp,
+            count: specialtyCounts.get(sp) ?? 0,
+          }))}
+        />
+      ) : null}
       <MultiSelect
         label="How senior?"
         allLabel="All levels"
@@ -547,12 +594,12 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
         <main className="min-h-0 flex-1 overflow-auto">
           <div className="mx-auto max-w-7xl px-4 pb-14 pt-7">
             <h1 className="text-[26px] font-bold leading-tight tracking-tight text-neutral-900 sm:text-3xl">
-              {view === "jobs" ? "Jobs at Delhi NCR startups" : "Startups hiring in Delhi NCR"}
+              {view === "jobs" ? "Jobs across Delhi NCR" : "Companies hiring in Delhi NCR"}
             </h1>
             <p className="mt-1.5 max-w-2xl text-[15px] leading-relaxed text-neutral-500">
               {view === "jobs"
                 ? `${jobs.length.toLocaleString("en-IN")} open roles across Gurugram, Noida and Delhi, refreshed every morning. Nothing here is older than 30 days — filled roles are dropped, not left to rot.`
-                : `${startupCount.toLocaleString("en-IN")} startups across Gurugram, Noida and Delhi, rebuilt every morning from what they are actually advertising. No hand-curation, no stale listings.`}
+                : `${companies.length.toLocaleString("en-IN")} companies hiring across Gurugram, Noida and Delhi — ${startupCount.toLocaleString("en-IN")} of them startup-shaped. Rebuilt every morning from what they are actually advertising.`}
             </p>
 
             <div className="mt-5 flex flex-wrap items-center gap-2">
