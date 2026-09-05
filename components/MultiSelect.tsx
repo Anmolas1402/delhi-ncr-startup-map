@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 
 export type Option = { value: string; label: string; count?: number };
 
@@ -11,6 +12,16 @@ export type Option = { value: string; label: string; count?: number };
  * takes permanent vertical space, needs ctrl-click to add a second value, and
  * is close to unusable on a phone. A button that opens a panel of checkboxes
  * is the shape people already know from every other filter on the web.
+ *
+ * The panel is portalled to the body and positioned fixed rather than absolute
+ * inside this component. It used to be absolute, and the day the filter row
+ * became a horizontal scroller on phones it stopped working entirely: setting
+ * `overflow-x: auto` computes `overflow-y` to `auto` as well, so a 40px-tall
+ * row clipped a 320px panel to nothing. The button appeared dead — it opened
+ * something invisible.
+ *
+ * A portal has no clipping ancestor by construction, so this cannot happen
+ * again the next time something upstream grows an overflow.
  */
 export function MultiSelect({
   label,
@@ -28,21 +39,51 @@ export function MultiSelect({
   onChange: (next: string[]) => void;
 }) {
   const [open, setOpen] = useState(false);
+  const [at, setAt] = useState<{ left: number; top: number; width: number } | null>(null);
   const root = useRef<HTMLDivElement>(null);
+  const button = useRef<HTMLButtonElement>(null);
+  const panel = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     if (!open) return;
+
+    /**
+     * Anchor the panel under the button, in viewport coordinates.
+     *
+     * Clamped to the screen: on a 375px phone a 260px panel opened under a
+     * chip near the right edge would otherwise hang off it, and the chip can
+     * be anywhere because the row scrolls.
+     */
+    const place = () => {
+      const b = button.current?.getBoundingClientRect();
+      if (!b) return;
+      const width = Math.min(260, window.innerWidth - 16);
+      setAt({
+        left: Math.max(8, Math.min(b.left, window.innerWidth - width - 8)),
+        top: b.bottom + 6,
+        width,
+      });
+    };
+    place();
+
     const onDocClick = (e: MouseEvent) => {
-      if (!root.current?.contains(e.target as Node)) setOpen(false);
+      const t = e.target as Node;
+      if (!root.current?.contains(t) && !panel.current?.contains(t)) setOpen(false);
     };
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") setOpen(false);
     };
     document.addEventListener("mousedown", onDocClick);
     document.addEventListener("keydown", onKey);
+    // Capture, so the panel follows the chip when the filter row itself is
+    // scrolled sideways, not only when the page moves.
+    window.addEventListener("scroll", place, true);
+    window.addEventListener("resize", place);
     return () => {
       document.removeEventListener("mousedown", onDocClick);
       document.removeEventListener("keydown", onKey);
+      window.removeEventListener("scroll", place, true);
+      window.removeEventListener("resize", place);
     };
   }, [open]);
 
@@ -61,6 +102,7 @@ export function MultiSelect({
   return (
     <div ref={root} className="relative">
       <button
+        ref={button}
         type="button"
         onClick={() => setOpen((v) => !v)}
         aria-expanded={open}
@@ -77,8 +119,13 @@ export function MultiSelect({
         </span>
       </button>
 
-      {open ? (
-        <div className="absolute left-0 z-[900] mt-1.5 max-h-[320px] w-[260px] overflow-auto rounded-xl border border-neutral-200 bg-white p-1 shadow-lg">
+      {open && at
+        ? createPortal(
+        <div
+          ref={panel}
+          style={{ left: at.left, top: at.top, width: at.width }}
+          className="fixed z-[900] max-h-[320px] overflow-auto rounded-xl border border-neutral-200 bg-white p-1 shadow-lg"
+        >
           <button
             type="button"
             onClick={() => onChange([])}
@@ -116,8 +163,10 @@ export function MultiSelect({
               </button>
             );
           })}
-        </div>
-      ) : null}
+        </div>,
+        document.body,
+      )
+        : null}
     </div>
   );
 }

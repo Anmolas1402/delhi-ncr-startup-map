@@ -22,9 +22,14 @@ type View = "jobs" | "companies" | "map";
 const JOB_FUNCTIONS = FUNCTIONS;
 
 const JOB_LEVELS = SENIORITIES;
-/** Job cards to show before the sponsor slots on a phone. Two is one thumb
- *  scroll: a role is read first, the slot is met immediately after. */
+/** Job cards before the sponsor slots on a phone. Two is one thumb scroll: a
+ *  role is read first, the slot is met immediately after. */
 const MOBILE_SPONSOR_AFTER = 2;
+
+/** And before the submit card. Far enough back that roles come first, near
+ *  enough that it is still found — it was below all sixty cards, which is the
+ *  same as not being there. */
+const MOBILE_SUBMIT_AFTER = 6;
 
 const JOB_AGES = [
   ["Today", 1],
@@ -703,6 +708,11 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
                               <SponsorStrip config={sponsors} variant="inline" />
                             </div>
                           ) : null}
+                          {i === MOBILE_SUBMIT_AFTER ? (
+                            <div className="col-span-full min-w-0 lg:hidden">
+                              <AddYoursCard />
+                            </div>
+                          ) : null}
                           <JobCard
                             job={j}
                             domain={domains[j.companySlug ?? ""]}
@@ -712,10 +722,7 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
                         </Fragment>
                       ))}
                     </div>
-                    {/* Not paid for, so it waits its turn behind the roles. */}
-                    <div className="mt-3.5 lg:hidden">
-                      <AddYoursCard />
-                    </div>
+
                     {/* Four thousand cards at once is a second of jank and a
                         hundred megabytes of DOM; nobody scrolls that far. */}
                     {shown < jobsFiltered.length ? (
