@@ -297,11 +297,27 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
    *  ones with no open roles, and the headline was counting those as hiring. */
   const hiringCount = useMemo(() => companies.filter((c) => c.hiring).length, [companies]);
 
-  /** The two numbers a student actually scans for: is this fresh, and is
-   *  there anything here for someone with no experience yet. */
-  const freshCount = useMemo(() => {
-    const today = new Date(now).toISOString().slice(0, 10);
-    return jobs.filter((j) => j.postedAt === today).length;
+  /**
+   * How many roles arrived in the newest batch, and whether that batch is
+   * today's.
+   *
+   * The first version compared postedAt against the reader's clock. Both are
+   * UTC, so they agree — until 05:30 IST, when the UTC date rolls over while
+   * the morning refresh has not run yet (07:30 IST). For those two hours the
+   * count is zero and the chip silently disappears, every single day.
+   *
+   * Counting the newest date *present in the data* instead can never be zero,
+   * and the label follows the truth: "today" while it is today, and something
+   * honest when the last refresh was not today.
+   */
+  const fresh = useMemo(() => {
+    let newest = "";
+    for (const j of jobs) if (j.postedAt && j.postedAt > newest) newest = j.postedAt;
+    if (!newest) return { count: 0, isToday: false };
+    return {
+      count: jobs.filter((j) => j.postedAt === newest).length,
+      isToday: newest === new Date(now).toISOString().slice(0, 10),
+    };
   }, [jobs, now]);
 
   /**
@@ -724,12 +740,13 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
                   spam calls
                 </span>
               </span>
-              {freshCount ? (
+              {fresh.count ? (
                 <span className="flex items-center gap-1.5">
                   <span aria-hidden>⚡</span>
                   <span>
                     <span className="font-medium text-neutral-900">
-                      {freshCount.toLocaleString("en-IN")} added today
+                      {fresh.count.toLocaleString("en-IN")} added{" "}
+                      {fresh.isToday ? "today" : "in the last refresh"}
                     </span>{" "}
                     — new ones every morning
                   </span>
@@ -746,10 +763,6 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
                   </span>
                 </span>
               ) : null}
-              <span className="flex items-center gap-1.5">
-                <span aria-hidden>🗑️</span>
-                <span>Already-filled jobs get deleted</span>
-              </span>
             </div>
 
             <div className="mt-5 flex flex-wrap items-center gap-2">
