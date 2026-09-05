@@ -162,7 +162,13 @@ export const SENIORITIES = ["Intern", "Junior", "Mid", "Senior", "Lead", "Exec"]
 export type Seniority = (typeof SENIORITIES)[number];
 
 const SENIORITY_RULES: Array<[Seniority, RegExp]> = [
-  ["Intern", /\b(intern|trainee|apprentice|campus)/i],
+  // `\bintern` with no closing boundary — this file's usual convention — also
+  // matched "Internal Communications Manager", "International Sales" and "For
+  // Internal Use Only". 38 roles on the board were filed as internships on the
+  // strength of a word that has nothing to do with one, and they were showing
+  // up under the Intern filter to people looking for their first job. The
+  // closing \b is required here; the optional ship/s keeps internship(s).
+  ["Intern", /\bintern(ship)?s?\b|\b(trainee|apprentice|campus)/i],
   ["Exec", /\b(chief|cxo|ceo\b|cto\b|cfo\b|coo\b|cmo\b|vp\b|vice president|president|founder)/i],
   ["Lead", /\b(head of|head[, -]|director|lead\b|principal|staff engineer|general manag)/i],
   ["Senior", /\b(senior|sr\.?\b|manager|specialist)/i],

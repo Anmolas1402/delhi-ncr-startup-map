@@ -304,8 +304,21 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
     return jobs.filter((j) => j.postedAt === today).length;
   }, [jobs, now]);
 
+  /**
+   * Counted strictly, because it is a claim on the homepage.
+   *
+   * The obvious version — everything the classifier files as level "Intern" —
+   * also sweeps in trainee, apprentice and campus roles. Those are real
+   * fresher openings and they belong under the Intern *filter*, but calling
+   * 48 of them "internships" on the front page would be stretching a word to
+   * make a number bigger. This counts only what the title or the source
+   * actually calls an internship.
+   */
   const internCount = useMemo(
-    () => jobs.filter((j) => j.level === "Intern" || /intern/i.test(j.type ?? "")).length,
+    () =>
+      jobs.filter(
+        (j) => /\bintern(ship)?s?\b/i.test(j.title) || /intern/i.test(j.type ?? ""),
+      ).length,
     [jobs],
   );
 
