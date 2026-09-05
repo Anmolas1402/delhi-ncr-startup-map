@@ -111,6 +111,37 @@ async function pool_(items, n, fn, onTick) {
   return out;
 }
 
+/**
+ * Freeze the posting date on any row that predates fetch-linkedin doing it.
+ *
+ * fetch-linkedin only stamps rows it touches, and it only touches what comes
+ * back from that morning's scrape — so a row already in the pool and no longer
+ * being returned would never get a date, and would keep being re-dated to look
+ * fresh forever. That is the whole bug, surviving in the rows most likely to
+ * be stale.
+ *
+ * This runs daily and costs nothing, and it sees every row. The date it writes
+ * is today's reading of the row's frozen relative string, which is the date the
+ * board is already showing — so nothing jumps, and from tomorrow it ages.
+ */
+const hoursOld = (str = "") => {
+  const n = parseInt(str, 10) || 0;
+  if (/hour|minute/i.test(str)) return n;
+  if (/day/i.test(str)) return n * 24;
+  if (/week/i.test(str)) return n * 24 * 7;
+  if (/month/i.test(str)) return n * 24 * 30;
+  return null;
+};
+let backfilled = 0;
+for (const j of pool) {
+  if (j.postedAt) continue;
+  const h = hoursOld(j.postedTime);
+  if (h === null) continue;
+  j.postedAt = new Date(Date.now() - h * 36e5).toISOString().slice(0, 10);
+  backfilled++;
+}
+if (backfilled) console.log(`froze a posting date on ${backfilled} rows that had none`);
+
 const cutoff = Date.now() - MAX_AGE_DAYS * 864e5;
 const candidates = [];
 let expired = 0;
