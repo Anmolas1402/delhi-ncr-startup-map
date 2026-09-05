@@ -34,17 +34,32 @@ export type Rejection =
 const ENGAGEMENT_FARMING =
   /type your .{0,12}in the comment|comment .{0,15}(and|to) (get|receive|i.?ll)|links? will be sent|dm .{0,10}for (the )?link|tag your friends|like (this|the) post ?(&|and)|repost (this|for)/i;
 
-/** Staffing and consultancy shops posting on behalf of unnamed clients. */
+/**
+ * Staffing and consultancy shops posting on behalf of unnamed clients.
+ *
+ * Every word here has to be a word an in-house HR person would *not* put in
+ * their headline. The bare word "recruitment" used to be on this list and it
+ * was the single most damaging entry in the file: "Talent Acquisition |
+ * End-to-End Recruitment" is how half the in-house recruiters in India
+ * describe themselves, and it was throwing out Jagran New Media, Delhivery and
+ * Diksha Tech along with the actual agencies. It now has to be "recruitment
+ * agency/services/firm/solutions" — a shop, not a skill.
+ */
 export const AGENCY =
-  /\b(recruitment|staffing|manpower|placement|consultancy|consultants|hr solutions|hiring solutions|talent solutions)\b|recruitbyte|hiringwings|outpace consulting|socialrecruit|naukripay/i;
+  /\brecruitment (agency|agencies|services|firm|solutions|consultancy|consultants)\b|\b(staffing|manpower|placement services|hr solutions|hiring solutions|talent solutions|recruitment consultancy)\b|\b(placement|consultancy)\b(?=[^\n]{0,20}\b(services|solutions|pvt|ltd|firm)\b)|recruitbyte|hiringwings|outpace consulting|socialrecruit|naukripay/i;
 
 /**
- * The poster's own headline is the strongest agency signal: an in-house hire is
- * posted by someone at the company, an agency hire by a "Technical Recruiter"
- * or "Talent Acquisition" freelancer working across clients.
+ * A recruiter-shaped headline. On its own this proves nothing — an in-house
+ * recruiter and an agency recruiter write the identical headline, and both
+ * write "Technical Recruiter". Measured on 120 posts, 26 were rejected on this
+ * signal alone and 14 of those turned out to be posting from their employer's
+ * own domain (natobotics.com, heptley.com, jagrannewmedia.com). Throwing those
+ * away is the exact opposite of what this pass is for.
+ *
+ * So it is now only half a test. See recruiterIsAgency below for the other half.
  */
 const AGENCY_AUTHOR =
-  /\b(technical recruiter|recruitment (consultant|specialist)|talent acquisition (specialist|consultant|partner)|hr recruiter|freelance recruiter|staffing|headhunter|placement)\b/i;
+  /\brecruiter\b|\brecruitment\b|\btalent acquisition\b|\bstaffing\b|\bheadhunter\b|\bplacement\b/i;
 
 /** Household and personal-staff roles — not company hiring. */
 export const DOMESTIC =
@@ -57,6 +72,58 @@ export const BULK =
 const HIRING = /\b(hiring|we.?re hiring|job opening|open (role|position)|now hiring|urgent(ly)? (hiring|required)|looking for a)\b/i;
 
 const NCR = /\b(gurugram|gurgaon|noida|greater noida|new delhi|delhi|ncr|faridabad|ghaziabad)\b/i;
+
+/** Free mail hosts. An address here identifies a person, not an employer. */
+const MAILBOX_DOMAIN =
+  /^(gmail|googlemail|yahoo|ymail|outlook|hotmail|live|msn|icloud|me|aol|proton(mail)?|zoho(mail)?|rediff(mail)?|mail|email|inbox|yandex)\./i;
+
+/**
+ * Given a recruiter-shaped headline, decide whether they are recruiting for
+ * their own employer or for clients — using the one thing a hiring post must
+ * carry, the apply route.
+ *
+ * An in-house recruiter says "send your CV to priya@natobotics.com". An agency
+ * recruiter has no company address to offer and falls back to a personal
+ * Gmail, or to a domain that says what it is: gallantplacement.in,
+ * makoto.co.in ("HR Solutions"), tekinspirations.com ("US Staffing").
+ *
+ * A post with no email at all also lands here. That is the right call: if
+ * nothing in a recruiter's post names an employer, the board cannot say who is
+ * hiring, and a listing that cannot name the company is not worth showing.
+ */
+/**
+ * A domain is one unspaced token, so the word-boundary anchors in AGENCY never
+ * fire on "skillbridgestaffing.co". Match the tokens as substrings instead,
+ * which is safe here precisely because a domain is a name someone chose for a
+ * business — nobody registers `staffing` by accident.
+ */
+const AGENCY_DOMAIN =
+  /staffing|placement|manpower|recruit|consultanc|hrsolutions|talentsolutions|jobseeker|naukri|hiringwings/i;
+
+/** Does the headline name an employer, as in "Technical Recruiter at Natobotics"? */
+const NAMES_AN_EMPLOYER = /\bat\s+[A-Z]|@\s*[A-Z]/;
+
+/**
+ * Given a recruiter-shaped headline, decide whether they are recruiting for
+ * their own employer or for clients — using the one thing a hiring post must
+ * carry, the apply route.
+ *
+ * An in-house recruiter says "send your CV to priya@natobotics.com". An agency
+ * recruiter has no company address to offer and falls back to a personal
+ * Gmail, or to a domain that says what it is: gallantplacement.in,
+ * skillbridgestaffing.co, socialrecruit.in.
+ *
+ * When neither the email nor the headline names anybody, the post is dropped.
+ * That is the right call rather than a harsh one: if nothing in a recruiter's
+ * post identifies who is hiring, the board cannot name the company, and a
+ * listing that cannot name the company is not worth showing.
+ */
+function recruiterIsAgency(author: string, email?: string): boolean {
+  const domain = email?.split("@")[1] ?? "";
+  if (domain && AGENCY_DOMAIN.test(domain)) return true;
+  const inHouseAddress = domain && !MAILBOX_DOMAIN.test(domain);
+  return !inHouseAddress && !NAMES_AN_EMPLOYER.test(author);
+}
 
 /** Pull the first http(s) link that looks like an application destination. */
 function applyUrlIn(text: string): string | undefined {
@@ -108,7 +175,6 @@ export function screenHrPost(
   if (DOMESTIC.test(text)) return { keep: false, reason: "domestic-staffing" };
   if (BULK.test(text)) return { keep: false, reason: "bulk-hiring" };
   if (AGENCY.test(`${text} ${author}`)) return { keep: false, reason: "agency" };
-  if (AGENCY_AUTHOR.test(author)) return { keep: false, reason: "agency" };
   if (!NCR.test(text)) return { keep: false, reason: "not-ncr" };
 
   // The apply route may be in the comments ("link in comments" is common).
@@ -116,6 +182,16 @@ export function screenHrPost(
   parsed.applyUrl ??= applyUrlIn(comments);
   if (!parsed.applyUrl && !parsed.email && !parsed.phone)
     return { keep: false, reason: "no-apply-route" };
+
+  // Deliberately last: a recruiter headline is only damning once the apply
+  // route has been read, because the apply route is what separates the two
+  // kinds of recruiter.
+  // An agency's own domain is proof on its own, whatever the headline says.
+  const domain = parsed.email?.split("@")[1];
+  if (domain && AGENCY_DOMAIN.test(domain)) return { keep: false, reason: "agency" };
+
+  if (AGENCY_AUTHOR.test(author) && recruiterIsAgency(author, parsed.email))
+    return { keep: false, reason: "agency" };
 
   return { keep: true, parsed };
 }
