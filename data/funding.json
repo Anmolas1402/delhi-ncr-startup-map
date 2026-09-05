@@ -1,4 +1,55 @@
 {
+  "invest-india": {
+    "amount": "$250 Mn",
+    "title": "KRAFTON To Invest $250 Mn In Indian AI &#038; Deeptech Startups",
+    "url": "https://inc42.com/buzz/krafton-to-invest-250-mn-in-indian-ai-deeptech-startups/",
+    "date": "Fri, 04 Sep 2026 19:45:47 +0000",
+    "source": "Inc42",
+    "history": [
+      {
+        "amount": "$550 Mn",
+        "title": "Accel Closes Ninth India Fund With $550 Mn Corpus To Invest In AI, Deeptech",
+        "url": "https://inc42.com/buzz/accel-closes-ninth-india-fund-with-550-mn-corpus-to-invest-in-ai-deeptech/",
+        "date": "2026-08-12",
+        "source": "Inc42"
+      },
+      {
+        "amount": "$250 Mn",
+        "title": "Semiconductor Major Marvell To Invest $250 Mn in India, Double Headcount",
+        "url": "https://inc42.com/buzz/semiconductor-major-marvell-to-invest-250-mn-in-india-double-headcount/",
+        "date": "2026-07-29",
+        "source": "Inc42"
+      },
+      {
+        "amount": "₹65 Cr",
+        "title": "IndiaMART To Invest ₹65 Cr More In Fleetx, Raise Stake To 25.8%",
+        "url": "https://inc42.com/buzz/indiamart-to-invest-%e2%82%b965-cr-more-in-fleetx-raise-stake-to-25-8/",
+        "date": "2026-07-27",
+        "source": "Inc42"
+      },
+      {
+        "amount": "₹100 Cr",
+        "title": "Paytm Drops Bonus Share Plan to Invest rs 100 cr in Paytm Money",
+        "url": "https://entrackr.com/news/paytm-drops-bonus-share-plan-to-invest-rs-100-cr-in-paytm-money-12183396",
+        "date": "2026-07-21",
+        "source": "Entrackr"
+      },
+      {
+        "amount": "₹15,000 Cr",
+        "title": "Delhi Government Plans To Invest ₹15,000 Cr To Fuel Electric Mobility",
+        "url": "https://inc42.com/buzz/delhi-government-plans-to-invest-%e2%82%b915000-cr-to-fuel-electric-mobility/",
+        "date": "2026-06-29",
+        "source": "Inc42"
+      },
+      {
+        "amount": "$30 Bn",
+        "title": "AirTrunk To Invest $30 Bn In India To Set Up 5 GW Data Centre",
+        "url": "https://inc42.com/buzz/airtrunk-to-invest-30-bn-in-india-to-set-up-5-gw-data-centre/",
+        "date": "2026-06-05",
+        "source": "Inc42"
+      }
+    ]
+  },
   "ultrahuman": {
     "amount": "$70 Mn",
     "title": "Ultrahuman Bags $70 Mn To Build An Integrated Healthtech Platform",
@@ -162,57 +213,6 @@
         "title": "Shiprocket To Raise INR 219 Cr From KDT Ventures, Others",
         "url": "https://inc42.com/buzz/shiprocket-to-raise-inr-219-cr-from-kdt-ventures-others/",
         "date": "2024-12-28",
-        "source": "Inc42"
-      }
-    ]
-  },
-  "invest-india": {
-    "amount": "$550 Mn",
-    "title": "Accel Closes Ninth India Fund With $550 Mn Corpus To Invest In AI, Deeptech",
-    "url": "https://inc42.com/buzz/accel-closes-ninth-india-fund-with-550-mn-corpus-to-invest-in-ai-deeptech/",
-    "date": "2026-08-12",
-    "source": "Inc42",
-    "history": [
-      {
-        "amount": "$250 Mn",
-        "title": "Semiconductor Major Marvell To Invest $250 Mn in India, Double Headcount",
-        "url": "https://inc42.com/buzz/semiconductor-major-marvell-to-invest-250-mn-in-india-double-headcount/",
-        "date": "2026-07-29",
-        "source": "Inc42"
-      },
-      {
-        "amount": "₹65 Cr",
-        "title": "IndiaMART To Invest ₹65 Cr More In Fleetx, Raise Stake To 25.8%",
-        "url": "https://inc42.com/buzz/indiamart-to-invest-%e2%82%b965-cr-more-in-fleetx-raise-stake-to-25-8/",
-        "date": "2026-07-27",
-        "source": "Inc42"
-      },
-      {
-        "amount": "₹100 Cr",
-        "title": "Paytm Drops Bonus Share Plan to Invest rs 100 cr in Paytm Money",
-        "url": "https://entrackr.com/news/paytm-drops-bonus-share-plan-to-invest-rs-100-cr-in-paytm-money-12183396",
-        "date": "2026-07-21",
-        "source": "Entrackr"
-      },
-      {
-        "amount": "₹15,000 Cr",
-        "title": "Delhi Government Plans To Invest ₹15,000 Cr To Fuel Electric Mobility",
-        "url": "https://inc42.com/buzz/delhi-government-plans-to-invest-%e2%82%b915000-cr-to-fuel-electric-mobility/",
-        "date": "2026-06-29",
-        "source": "Inc42"
-      },
-      {
-        "amount": "$30 Bn",
-        "title": "AirTrunk To Invest $30 Bn In India To Set Up 5 GW Data Centre",
-        "url": "https://inc42.com/buzz/airtrunk-to-invest-30-bn-in-india-to-set-up-5-gw-data-centre/",
-        "date": "2026-06-05",
-        "source": "Inc42"
-      },
-      {
-        "amount": "$20 Mn",
-        "title": "Cars24 To Invest $20 Mn In Early Stage AI Startups",
-        "url": "https://inc42.com/buzz/cars24-to-invest-20-mn-in-early-stage-ai-startups/",
-        "date": "2026-06-01",
         "source": "Inc42"
       }
     ]
@@ -1080,6 +1080,30 @@
       }
     ]
   },
+  "the-hosteller": {
+    "amount": "₹150 Cr",
+    "round": "Series B",
+    "title": "The Hosteller Raises rs 150 cr in Series b Round Led by Promaft And v3 Ventures",
+    "url": "https://entrackr.com/news/the-hosteller-raises-rs-150-cr-in-series-b-round-led-by-promaft-and-v3-ventures-11730910",
+    "date": "2026-04-16",
+    "source": "Entrackr",
+    "history": [
+      {
+        "round": "Series A",
+        "title": "The Hosteller Bags 57 mn in Series a Round",
+        "url": "https://entrackr.com/snippets/the-hosteller-bags-57-mn-in-series-a-round-7561753",
+        "date": "2024-11-07",
+        "source": "Entrackr"
+      },
+      {
+        "round": "Series A",
+        "title": "Exclusive The Hosteller Kicks Off Series a Round",
+        "url": "https://entrackr.com/2024/09/exclusive-the-hosteller-kicks-off-series-a-round/",
+        "date": "2024-09-04",
+        "source": "Entrackr"
+      }
+    ]
+  },
   "gobblecube": {
     "round": "Series A",
     "title": "Gobblecube Raises 15 mn in Series a Round Led by Susquehanna",
@@ -1125,6 +1149,14 @@
     "title": "Astranova Mobility Raises rs 60 cr in Series a Led by Ivycap Ventures",
     "url": "https://entrackr.com/snippets/astranova-mobility-raises-rs-60-cr-in-series-a-led-by-ivycap-ventures-11704150",
     "date": "2026-04-09",
+    "source": "Entrackr",
+    "history": []
+  },
+  "ecoil": {
+    "round": "Series A",
+    "title": "Ecoil Raises 25 mn in Series a Led by Fundalogical Ventures",
+    "url": "https://entrackr.com/snippets/ecoil-raises-25-mn-in-series-a-led-by-fundalogical-ventures-11461229",
+    "date": "2026-04-07",
     "source": "Entrackr",
     "history": []
   },
@@ -2703,6 +2735,14 @@
     "title": "Exclusive Classplus Set to Score 80 mn in Series d Round",
     "url": "https://entrackr.com/2022/03/exclusive-classplus-set-to-score-80-mn-in-series-d-round/",
     "date": "2022-03-11",
+    "source": "Entrackr",
+    "history": []
+  },
+  "filo": {
+    "round": "Series A",
+    "title": "Filo Raises 23 mn in Series a Led by Anthos Capital",
+    "url": "https://entrackr.com/2022/03/filo-raises-23-mn-in-series-a-led-by-anthos-capital/",
+    "date": "2022-03-03",
     "source": "Entrackr",
     "history": []
   },
