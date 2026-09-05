@@ -67,7 +67,7 @@ export const DOMESTIC =
 
 /** High-volume non-startup hiring that would swamp the board. */
 export const BULK =
-  /\b(bpo|voice process|blended (support|process)|tele.?call|field sales executive|delivery boy|security guard|housekeeping|fabrication|welder|fitter|machine operator|production operator|real estate sales|loan sales|insurance agent|walk.?in interview)/i;
+  /\b(bpo|voice process|(non.?)?voice (&|and) non.?voice|international voice|customer care (executive|roles)|blended (support|process)|tele.?call|field sales executive|delivery boy|security guard|housekeeping|fabrication|welder|fitter|machine operator|production operator|real estate sales|loan sales|insurance agent|walk.?in interview)/i;
 
 const HIRING = /\b(hiring|we.?re hiring|job opening|open (role|position)|now hiring|urgent(ly)? (hiring|required)|looking for a)\b/i;
 
