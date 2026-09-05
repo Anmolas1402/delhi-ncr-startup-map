@@ -447,16 +447,20 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
 
   const jobFilters = (
     <div className="flex flex-wrap items-center gap-2">
+      {/* Plain nouns, not questions. "What kind of work?" and "How senior?"
+          were friendly the first time and furniture by the third, and a row of
+          questions makes the eye read four sentences to find one control.
+          The label names what the filter holds; the options answer it. */}
       <MultiSelect
-        label="What kind of work?"
-        allLabel={`All fields (${[...fnCounts.values()].reduce((a, b) => a + b, 0).toLocaleString("en-IN")})`}
+        label="Role"
+        allLabel={`All roles (${[...fnCounts.values()].reduce((a, b) => a + b, 0).toLocaleString("en-IN")})`}
         selected={fn}
         onChange={setFn}
         options={JOB_FUNCTIONS.map((f) => ({ value: f, label: f, count: fnCounts.get(f) ?? 0 }))}
       />
       {specialtyOptions.length ? (
         <MultiSelect
-          label="Which kind?"
+          label="Specialisation"
           allLabel="All of them"
           selected={specialty}
           onChange={setSpecialty}
@@ -468,14 +472,14 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
         />
       ) : null}
       <MultiSelect
-        label="How senior?"
-        allLabel="All levels"
+        label="Experience"
+        allLabel="Any experience"
         selected={level}
         onChange={setLevel}
         options={JOB_LEVELS.map((l) => ({ value: l, label: l, count: levelCounts.get(l) ?? 0 }))}
       />
       <CountSelect
-        label="Posted when?"
+        label="Posted"
         allLabel="Any time"
         value={maxAge ? String(maxAge) : ""}
         onChange={(v) => setMaxAge(Number(v))}
