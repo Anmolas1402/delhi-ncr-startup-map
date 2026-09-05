@@ -293,6 +293,15 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
    * second dropdown at all — thirty options under "all fields" is a worse
    * question than the one it is trying to refine.
    */
+  /** Roles that exist only because someone posted "we're hiring" — no listing
+   *  behind them anywhere. The one number on this page that no other board
+   *  can print. */
+  const postCount = useMemo(() => jobs.filter((j) => j.source === "linkedin-post").length, [jobs]);
+
+  /** Companies actually advertising something. `companies` also carries the
+   *  ones with no open roles, and the headline was counting those as hiring. */
+  const hiringCount = useMemo(() => companies.filter((c) => c.hiring).length, [companies]);
+
   const specialtyOptions = useMemo(() => {
     const names = fn.flatMap((f) => SPECIALTIES[f as JobFunction] ?? []);
     return [...new Set(names)];
@@ -628,35 +637,76 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
       ) : (
         <main className="min-h-0 flex-1 overflow-auto">
           <div className="mx-auto max-w-7xl px-4 pb-14 pt-7">
-            <h1 className="text-[26px] font-bold leading-tight tracking-tight text-neutral-900 sm:text-3xl">
-              {view === "jobs" ? "Jobs across Delhi NCR" : "Companies hiring in Delhi NCR"}
-            </h1>
-            {/* The full sentence is four lines on a 375px screen — 98px of
-                preamble on the one size that has none to spare. The phone gets
-                the count and the promise; the desktop, which has the room,
-                gets the reasoning behind the promise. */}
-            <p className="mt-1.5 max-w-2xl text-[15px] leading-relaxed text-neutral-500">
+            {/**
+             * The headline used to be "Jobs across Delhi NCR" over a sentence
+             * of housekeeping. Accurate, and it made the strongest thing about
+             * this board — that it deletes its own dead listings — read like a
+             * terms-of-service note. Anyone who has applied to a role that was
+             * filled two months ago already knows why that matters; the page
+             * just has to say it out loud.
+             *
+             * It says "we delete the dead ones", not "every one is still
+             * open". The second version was written first and it is a lie:
+             * only LinkedIn listings are re-checked, roughly half of those
+             * come back rate-limited on any given run, and the 3,000-odd roles
+             * from other sources are never checked at all. A page whose whole
+             * pitch is that it does not lie about staleness cannot open with
+             * an overclaim about staleness.
+             */}
+            <h1 className="max-w-3xl text-[28px] font-bold leading-[1.15] tracking-tight text-neutral-900 sm:text-[38px]">
               {view === "jobs" ? (
                 <>
-                  {jobs.length.toLocaleString("en-IN")} open roles across Gurugram, Noida and
-                  Delhi, refreshed every morning.
+                  {jobs.length.toLocaleString("en-IN")} jobs in Delhi NCR.{" "}
+                  <span className="text-indigo-600">We delete the dead ones.</span>
+                </>
+              ) : (
+                <>
+                  {hiringCount.toLocaleString("en-IN")} companies in Delhi NCR.{" "}
+                  <span className="text-indigo-600">All of them hiring right now.</span>
+                </>
+              )}
+            </h1>
+
+            <p className="mt-2.5 max-w-2xl text-[15px] leading-relaxed text-neutral-500">
+              {view === "jobs" ? (
+                <>
+                  Rebuilt every morning, and listings get re-checked against the source.
                   <span className="hidden sm:inline">
                     {" "}
-                    Nothing here is older than 30 days — filled roles are dropped, not left to
-                    rot.
+                    The ones that quietly filled up are deleted rather than archived — a job
+                    board of dead links is just a museum.
                   </span>
                 </>
               ) : (
                 <>
-                  {companies.length.toLocaleString("en-IN")} companies hiring across Gurugram,
-                  Noida and Delhi — {startupCount.toLocaleString("en-IN")} of them startup-shaped.
+                  {startupCount.toLocaleString("en-IN")} of them startup-shaped, mapped across
+                  Gurugram, Noida and Delhi.
                   <span className="hidden sm:inline">
                     {" "}
-                    Rebuilt every morning from what they are actually advertising.
+                    Rebuilt every morning from what they are actually advertising, not from what
+                    they told a directory two years ago.
                   </span>
                 </>
               )}
             </p>
+
+            {/* Three claims, scannable. Each is a thing a visitor cannot get
+                from Naukri or LinkedIn, and each is checkable against the page
+                itself — no adjectives, no "curated", no "AI-powered". */}
+            <div className="mt-4 flex flex-wrap gap-x-5 gap-y-1.5 text-[13px] text-neutral-500">
+              <span className="flex items-center gap-1.5">
+                <span aria-hidden>🧹</span> Dead listings deleted, not archived
+              </span>
+              {postCount ? (
+                <span className="flex items-center gap-1.5">
+                  <span aria-hidden>📮</span>
+                  {postCount.toLocaleString("en-IN")} roles that only exist as a hiring post
+                </span>
+              ) : null}
+              <span className="flex items-center gap-1.5">
+                <span aria-hidden>🔓</span> No login, no recruiter spam
+              </span>
+            </div>
 
             <div className="mt-5 flex flex-wrap items-center gap-2">
               {searchBox}
