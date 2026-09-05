@@ -690,7 +690,11 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
                   <>
                     <div className="grid gap-3.5 sm:grid-cols-2 xl:grid-cols-3">
                       {jobsFiltered.slice(0, shown).map((j, i) => (
-                        <Fragment key={j.url}>
+                        /* id, not url: several roles can share one hiring
+                           post, and they used to be told apart by a #slug on
+                           the end of the link — which then showed up in the
+                           address bar of anyone who clicked. */
+                        <Fragment key={j.id ?? j.url}>
                           {/* Narrow screens have no sidebar, so the slots used
                               to sit above the grid — 334px of them, which on a
                               375px phone pushed the first Apply button to

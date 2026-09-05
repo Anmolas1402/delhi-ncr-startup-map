@@ -7,6 +7,17 @@
  * This is what makes the board worth returning to. Without it, filled roles sit
  * on the site forever and a visitor who clicks two dead links stops coming back.
  *
+ * ── It prunes the pool, not the built file ────────────────────────────────
+ * This used to edit data/jobs.json. In the daily workflow that file is
+ * regenerated from scripts/raw/linkedin/jobs.json four steps later, so every
+ * closed role this script removed was put straight back the same morning, and
+ * every checkedAt stamp was discarded — which also meant the "least recently
+ * verified first" ordering always started from scratch and the same rows were
+ * re-checked every day.
+ *
+ * The rolling pool is the durable store, so that is what gets pruned. A role
+ * removed here stays removed.
+ *
  * Free: LinkedIn's public job pages say "no longer accepting applications" once
  * a role closes, and 404 once it is removed. Career-page roles are re-fetched
  * from the company's own board each run, so they self-correct and are skipped.
@@ -33,11 +44,28 @@ const BATCH_SIZE = Number(
   (process.argv.find((a) => a.startsWith("--batch=")) || "").split("=")[1] || 400,
 );
 
-const jobs = JSON.parse(readFileSync(join(root, "data/jobs.json"), "utf8"));
-const companies = JSON.parse(readFileSync(join(root, "data/companies.json"), "utf8"));
+const poolPath = join(root, "scripts/raw/linkedin/jobs.json");
+const pool = JSON.parse(readFileSync(poolPath, "utf8"));
 
 const CLOSED =
   /no longer accepting applications|this job is no longer available|job is closed|position has been filled/i;
+
+/**
+ * LinkedIn embeds JobPosting structured data on a live posting and stops
+ * emitting it once the role closes. That is the signal that actually works.
+ *
+ * The text above was the only test before, and it was checked against the
+ * logged-out page — where it never appears. "No longer accepting applications"
+ * is rendered for signed-in visitors only. A SITA apprenticeship that had been
+ * closed for days returned 200, showed no such text, and was recorded as open;
+ * across a nine-page sample the phrase matched nothing at all, including the
+ * one role that was definitely shut.
+ *
+ * Absence of the schema is a structural fact about the page rather than a
+ * string in it, so it survives copy changes — and on that sample it separated
+ * the closed role from the eight open ones cleanly.
+ */
+const LIVE_SCHEMA = /"JobPosting"/;
 
 const check = async (url) => {
   for (let i = 0; i < 2; i++) {
@@ -56,7 +84,9 @@ const check = async (url) => {
         continue;
       }
       if (!r.ok) return "unknown";
-      return CLOSED.test(await r.text()) ? "closed" : "open";
+      const html = await r.text();
+      if (CLOSED.test(html)) return "closed";
+      return LIVE_SCHEMA.test(html) ? "open" : "closed";
     } catch {
       await new Promise((res) => setTimeout(res, 1000 * (i + 1)));
     }
@@ -65,7 +95,7 @@ const check = async (url) => {
   return "unknown";
 };
 
-async function pool(items, n, fn, onTick) {
+async function pool_(items, n, fn, onTick) {
   const out = [];
   let i = 0;
   const guard = (p, ms) => Promise.race([p, new Promise((r) => setTimeout(() => r("unknown"), ms))]);
@@ -84,38 +114,43 @@ async function pool(items, n, fn, onTick) {
 const cutoff = Date.now() - MAX_AGE_DAYS * 864e5;
 const candidates = [];
 let expired = 0;
+let undated = 0;
 
-for (const [slug, list] of Object.entries(jobs)) {
-  for (const j of list) {
-    if (j.postedAt && new Date(j.postedAt).getTime() < cutoff) {
-      j._drop = "expired";
-      expired++;
-    } else if (j.source === "linkedin") {
-      candidates.push({ slug, j });
-    }
+for (const j of pool) {
+  if (j.postedAt && new Date(j.postedAt).getTime() < cutoff) {
+    j._drop = "expired";
+    expired++;
+  } else if (!j.postedAt) {
+    // Stamped before fetch-linkedin froze the date. It will get one on the
+    // next build; until then it cannot be aged, only checked.
+    undated++;
+    candidates.push(j);
+  } else {
+    candidates.push(j);
   }
 }
 
 // Never-checked roles first, then whichever was verified longest ago.
 candidates.sort(
-  (a, b) => (a.j.checkedAt ? Date.parse(a.j.checkedAt) : 0) - (b.j.checkedAt ? Date.parse(b.j.checkedAt) : 0),
+  (a, b) => (a.checkedAt ? Date.parse(a.checkedAt) : 0) - (b.checkedAt ? Date.parse(b.checkedAt) : 0),
 );
 const toCheck = all ? candidates : candidates.slice(0, BATCH_SIZE);
 
-console.log(`${expired} roles past ${MAX_AGE_DAYS} days — expiring`);
+console.log(`pool: ${pool.length} rows, ${undated} without a posting date yet`);
+console.log(`${expired} past ${MAX_AGE_DAYS} days — expiring`);
 console.log(
-  `${toCheck.length} of ${candidates.length} LinkedIn roles to verify this run` +
+  `${toCheck.length} of ${candidates.length} to verify this run` +
     (all ? " (--all)" : ` (batch ${BATCH_SIZE})`),
 );
 
 let done = 0;
-const results = await pool(toCheck, 10, ({ j }) => check(j.url), () => {
+const results = await pool_(toCheck, 10, (j) => check(j.jobUrl), () => {
   if (++done % 100 === 0) console.log(`  ...${done}/${toCheck.length}`);
 });
 
 const tally = { open: 0, closed: 0, gone: 0, unknown: 0 };
 const now = new Date().toISOString();
-toCheck.forEach(({ j }, i) => {
+toCheck.forEach((j, i) => {
   const status = results[i] ?? "unknown";
   tally[status]++;
   if (status === "closed" || status === "gone") j._drop = status;
@@ -126,28 +161,20 @@ toCheck.forEach(({ j }, i) => {
 
 console.log(`\nverified: ${JSON.stringify(tally)}`);
 
-const cleaned = {};
-let kept = 0, dropped = 0;
-for (const [slug, list] of Object.entries(jobs)) {
-  const live = list.filter((j) => !j._drop);
-  dropped += list.length - live.length;
-  if (live.length) {
-    cleaned[slug] = live.map(({ _drop, ...rest }) => rest);
-    kept += live.length;
-  }
-}
+const live = pool.filter((j) => !j._drop).map(({ _drop, ...rest }) => rest);
+const kept = live.length;
+const dropped = pool.length - kept;
+
+if (!dry) writeFileSync(poolPath, JSON.stringify(live, null, 2) + "\n");
 
 console.log(`kept ${kept}, dropped ${dropped} (${expired} expired, ${tally.closed} closed, ${tally.gone} removed)`);
 
 if (dry) {
   console.log("\n--dry: nothing written");
 } else {
-  for (const c of companies) {
-    const n = cleaned[c.slug]?.length ?? 0;
-    c.openJobs = n || undefined;
-    c.hiring = n > 0;
-  }
-  writeFileSync(join(root, "data/jobs.json"), JSON.stringify(cleaned, null, 2) + "\n");
-  writeFileSync(join(root, "data/companies.json"), JSON.stringify(companies, null, 2) + "\n");
-  console.log(`\nwrote data/jobs.json and data/companies.json`);
+  // Only the pool is written. companies.json and data/jobs.json are outputs of
+  // build-jobs, which runs after this and will reflect the pruning on its own —
+  // writing them here is what made the removals look like they had happened
+  // when they had not.
+  console.log(`\nwrote ${poolPath.replace(root + "/", "")}`);
 }

@@ -6,6 +6,9 @@ import fundingIndex from "@/data/funding.json";
 import type { Company } from "./types";
 
 export type Job = {
+  /** Unique per listing. Only hiring posts need one: several roles can come
+   *  from a single post and so share a url. Absent everywhere else. */
+  id?: string;
   title: string;
   url: string;
   location: string;
@@ -27,6 +30,11 @@ export type Job = {
   source?: "careers" | "linkedin" | "internshala" | "adzuna" | "linkedin-post";
   /** Stipend or salary as written by the source, e.g. "₹ 12,000 /month". */
   salary?: string;
+  /** For hiring posts, where the post says to apply. The listing links to the
+   *  post itself, which has the context; this is what the post asks you to do
+   *  once you have read it. */
+  applyUrl?: string;
+  applyEmail?: string;
 };
 
 const jobs = jobsIndex as Record<string, Job[]>;

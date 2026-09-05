@@ -107,6 +107,36 @@ console.log(`\nfetched ${items.length} job rows`);
 mkdirSync(outDir, { recursive: true });
 
 /* ---------- jobs: append to the rolling job pool ---------- */
+
+/**
+ * "2 weeks ago" -> an absolute date, resolved once, on the day we first see
+ * the row.
+ *
+ * This has to happen here rather than at build time, and that distinction was
+ * silently costing the board its central promise. LinkedIn's age string is
+ * relative to the scrape, and the pool is rolling — so a row scraped in July
+ * still says "2 weeks ago" in September. Resolving it during the daily build
+ * meant every old row was re-dated to two weeks before *today*, every morning,
+ * forever. Nothing could age: the oldest date on a 4,551-row pool was 28 days,
+ * not because old roles were dropped but because none was allowed to get old.
+ *
+ * Resolved on arrival and never touched again, the date is what it claims to
+ * be, and the 30-day expiry downstream starts working for the first time.
+ */
+const hoursOld = (s = "") => {
+  const n = parseInt(s, 10) || 0;
+  if (/hour|minute/i.test(s)) return n;
+  if (/day/i.test(s)) return n * 24;
+  if (/week/i.test(s)) return n * 24 * 7;
+  if (/month/i.test(s)) return n * 24 * 30;
+  return null;
+};
+const today = new Date().toISOString().slice(0, 10);
+const absoluteDate = (rel) => {
+  const h = hoursOld(rel);
+  return h === null ? undefined : new Date(Date.now() - h * 36e5).toISOString().slice(0, 10);
+};
+
 const jobsPath = join(outDir, "jobs.json");
 const jobs = new Map(
   (existsSync(jobsPath) ? JSON.parse(readFileSync(jobsPath, "utf8")) : []).map((j) => [j.jobUrl, j]),
@@ -114,6 +144,7 @@ const jobs = new Map(
 const beforeJobs = jobs.size;
 for (const r of items) {
   if (!r.jobUrl) continue;
+  const prev = jobs.get(r.jobUrl);
   jobs.set(r.jobUrl, {
     companyName: r.companyName,
     jobTitle: r.jobTitle,
@@ -122,6 +153,13 @@ for (const r of items) {
     postedTime: r.postedTime,
     contractType: r.contractType,
     experienceLevel: r.experienceLevel,
+    // Both stamped on first sight only. A role we have seen before keeps the
+    // date it had; re-stamping is exactly the bug this replaces.
+    postedAt: prev?.postedAt ?? absoluteDate(r.postedTime),
+    firstSeen: prev?.firstSeen ?? today,
+    // Carried through so validate-jobs' work is not thrown away by the next
+    // rebuild, which is what happened while it lived on the built file.
+    ...(prev?.checkedAt ? { checkedAt: prev.checkedAt } : {}),
   });
 }
 writeFileSync(jobsPath, JSON.stringify([...jobs.values()], null, 2) + "\n");

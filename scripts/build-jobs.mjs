@@ -69,10 +69,19 @@ const ageRank = (s = "") => {
 };
 
 /**
- * LinkedIn reports age relative to scrape time ("2 weeks ago"). Storing that
- * string freezes it — a month later the page still claims "2 weeks ago" while
- * the role is six weeks old. Convert to an absolute date once, here, and let
- * the UI compute age at render.
+ * The posting date, resolved on the day the row arrived.
+ *
+ * This used to convert the relative string here, at build time, and the
+ * comment above it claimed that happened "once". It did not: the pool is
+ * rolling and the build runs daily, so a row that said "3 hours ago" when
+ * scraped was re-dated to three hours before *today*, every morning, forever.
+ * A SITA apprenticeship scraped three days ago and since closed was still
+ * being shown as posted today.
+ *
+ * fetch-linkedin now stamps postedAt when it first sees a row. This falls back
+ * to the old behaviour only for rows stamped before that change, which is a
+ * one-time migration: they get today's reading of their frozen string, the
+ * same date the board is already showing, and age correctly from then on.
  */
 const scrapedAt = Date.now();
 const postedDate = (rel) => {
@@ -92,7 +101,7 @@ for (const j of jobs) {
     url: j.jobUrl,
     location: (j.location || "").replace(/, India$/, ""),
     posted: j.postedTime || "",
-    postedAt: postedDate(j.postedTime),
+    postedAt: j.postedAt ?? postedDate(j.postedTime),
     type: j.contractType && j.contractType !== "Not Applicable" ? j.contractType : undefined,
     level: j.experienceLevel && j.experienceLevel !== "Not Applicable" ? j.experienceLevel : undefined,
     source: "linkedin",
@@ -143,20 +152,39 @@ for (const r of adzuna) {
 }
 
 /**
- * Hiring posts written by people at mapped companies. These carry no listing
- * URL of their own -- the apply route is an email, a phone number or a link
- * inside the post -- so the post itself is the destination.
+ * Hiring posts written by people at companies on the map.
+ *
+ * The post itself is the destination, always. It used to prefer whatever
+ * apply link the post contained, which sent people to a bare lnkd.in redirect
+ * or a Google Form with no context — no company name, no salary, no idea what
+ * they had clicked. The post has all of that plus the person who wrote it, and
+ * it is the only page that can be trusted to still say what the role was.
+ *
+ * The apply route is still parsed and kept on the listing; it is just not the
+ * link, because "read the post, then apply the way it asks" is the actual flow
+ * for these.
  */
+/**
+ * The pool keys several roles from one post as postUrl#role-slug, so they do
+ * not collapse into each other. That suffix is a private key and has no
+ * business in a link someone clicks — strip it for the destination and keep
+ * the full string as the listing's id.
+ */
+const withoutRoleKey = (u = "") => u.split("#")[0];
+
 let hrMatched = 0;
 for (const r of hrPosts) {
   if (!r.title) continue; // a post with no parseable role is not a listing
   const role = {
+    id: r.postUrl,
     title: r.title,
-    url: r.applyUrl || r.postUrl,
+    url: withoutRoleKey(r.postUrl) || r.applyUrl,
     location: r.location ?? "Delhi NCR",
     posted: "",
     postedAt: r.postedAt,
     salary: r.salary,
+    applyUrl: r.applyUrl,
+    applyEmail: r.email,
     source: "linkedin-post",
   };
   const slug = employerIndex.get(slugify(stripSuffix(r.company ?? "")));
