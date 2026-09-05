@@ -11,6 +11,7 @@ import { ThemeToggle } from "./ThemeToggle";
 import { JobCard } from "./JobCard";
 import type { BoardJob } from "@/lib/data";
 import { FUNCTIONS, SENIORITIES, SPECIALTIES, type JobFunction } from "@/lib/classify";
+import { istDay, istToday } from "@/lib/dates";
 
 type View = "jobs" | "companies" | "map";
 
@@ -260,14 +261,16 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
   const jobPasses = useMemo(() => {
     const needle = q.trim().toLowerCase();
     const re = needle ? new RegExp(`\\b${needle.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}`, "i") : null;
-    const cutoff = maxAge ? now - maxAge * 864e5 : null;
+    // Delhi days, like every other age on the page.
+    const oldestDay = maxAge ? istDay(now) - maxAge + 1 : null;
     return (j: BoardJob, skip?: "fn" | "level" | "age" | "su" | "spec" | "remote") => {
       if (skip !== "su" && startupsOnly && !startupSlugs.has(j.companySlug ?? "")) return false;
       if (skip !== "fn" && fn.length && !fn.includes(j.fn ?? "")) return false;
       if (skip !== "level" && level.length && !level.includes(j.level ?? "")) return false;
       if (skip !== "spec" && specialty.length && !specialty.includes(j.specialty ?? "")) return false;
       if (skip !== "remote" && remoteOnly && !j.remote) return false;
-      if (skip !== "age" && cutoff && (!j.postedAt || Date.parse(j.postedAt) < cutoff)) return false;
+      if (skip !== "age" && oldestDay !== null && (!j.postedAt || istDay(Date.parse(j.postedAt)) < oldestDay))
+        return false;
       if (!re) return true;
       return re.test(j.title) || re.test(j.company) || re.test(j.location ?? "");
     };
@@ -316,7 +319,7 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
     if (!newest) return { count: 0, isToday: false };
     return {
       count: jobs.filter((j) => j.postedAt === newest).length,
-      isToday: newest === new Date(now).toISOString().slice(0, 10),
+      isToday: newest === istToday(now),
     };
   }, [jobs, now]);
 

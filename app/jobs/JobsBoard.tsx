@@ -7,6 +7,7 @@ import { SITE } from "@/lib/site";
 // Imported rather than restated — this list had already drifted two roles
 // behind the classifier.
 import { FUNCTIONS, SENIORITIES } from "@/lib/classify";
+import { daysAgo, istDay } from "@/lib/dates";
 
 const LEVELS = SENIORITIES;
 const AGES = [
@@ -56,7 +57,7 @@ function useClientNow() {
 /** "2026-09-02" -> "2d", relative to `now` (0 before hydration). */
 function age(date: string | undefined, now: number) {
   if (!date || !now) return "";
-  const d = Math.floor((now - Date.parse(date)) / 864e5);
+  const d = daysAgo(date, now);
   if (d <= 0) return "today";
   if (d === 1) return "1d";
   if (d < 30) return `${d}d`;
@@ -98,13 +99,14 @@ export function JobsBoard({ jobs }: { jobs: BoardJob[] }) {
     const re = needle
       ? new RegExp(`\\b${needle.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}`, "i")
       : null;
-    const cutoff = maxAge && now ? now - maxAge * 864e5 : null;
+    const oldestDay = maxAge && now ? istDay(now) - maxAge + 1 : null;
 
     return jobs.filter((j) => {
       if (fn && j.fn !== fn) return false;
       if (level && j.level !== level) return false;
       if (salaryOnly && !j.salary) return false;
-      if (cutoff && (!j.postedAt || Date.parse(j.postedAt) < cutoff)) return false;
+      if (oldestDay !== null && (!j.postedAt || istDay(Date.parse(j.postedAt)) < oldestDay))
+        return false;
       if (!re) return true;
       return re.test(j.title) || re.test(j.company) || re.test(j.location ?? "");
     });

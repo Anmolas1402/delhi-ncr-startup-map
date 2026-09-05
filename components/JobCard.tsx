@@ -1,5 +1,6 @@
 import { Logo } from "./Logo";
 import type { BoardJob } from "@/lib/data";
+import { daysAgo } from "@/lib/dates";
 
 const FN_TINT: Record<string, string> = {
   Engineering: "bg-blue-50 text-blue-700",
@@ -38,7 +39,7 @@ function Row({ icon, children }: { icon: string; children: React.ReactNode }) {
 /** "2026-09-02" -> "2d ago". `now` is the viewer's clock, never the build's. */
 function age(date: string | undefined, now: number) {
   if (!date) return "";
-  const d = Math.floor((now - Date.parse(date)) / 864e5);
+  const d = daysAgo(date, now);
   if (d <= 0) return "today";
   if (d === 1) return "1d ago";
   if (d < 30) return `${d}d ago`;
@@ -57,7 +58,9 @@ export function JobCard({
   /** Employer is startup-tier. Marked, not shouted — see the note below. */
   isStartup?: boolean;
 }) {
-  const fresh = job.postedAt ? now - Date.parse(job.postedAt) < 2 * 864e5 : false;
+  // Two Delhi days, not 48 elapsed hours — otherwise the badge disagrees with
+  // the age printed beside it for part of every night.
+  const fresh = job.postedAt ? daysAgo(job.postedAt, now) < 2 : false;
 
   return (
     <a
