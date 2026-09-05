@@ -106,7 +106,7 @@ export function CoffeePicker({
             >
               <span className="block text-lg font-bold">₹{o.amount}</span>
               <span
-                className={`mt-0.5 block text-[11px] leading-tight ${on ? "text-neutral-300" : "text-neutral-500"}`}
+                className={`mt-0.5 block text-[11px] leading-tight ${on ? "text-indigo-700/75" : "text-neutral-500"}`}
               >
                 {o.label}
               </span>
@@ -125,7 +125,7 @@ export function CoffeePicker({
         >
           <span className="block text-lg font-bold">Other</span>
           <span
-            className={`mt-0.5 block text-[11px] leading-tight ${custom ? "text-neutral-300" : "text-neutral-500"}`}
+            className={`mt-0.5 block text-[11px] leading-tight ${custom ? "text-indigo-700/75" : "text-neutral-500"}`}
           >
             Go on then
           </span>

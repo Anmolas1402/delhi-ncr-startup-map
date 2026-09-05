@@ -42,6 +42,18 @@ export function SubscribeCard({ enabled }: { enabled: boolean }) {
     return () => clearTimeout(t);
   }, [enabled]);
 
+  /**
+   * The header's "Daily digest" button. It has to bypass the localStorage
+   * check above: someone clicking it is asking for the form, and refusing
+   * because they once closed the popup would be absurd.
+   */
+  useEffect(() => {
+    if (!enabled) return;
+    const open = () => setMounted(true);
+    window.addEventListener("ncr-open-digest", open);
+    return () => window.removeEventListener("ncr-open-digest", open);
+  }, [enabled]);
+
   if (!mounted) return null;
 
   const toggle = (i: string) =>

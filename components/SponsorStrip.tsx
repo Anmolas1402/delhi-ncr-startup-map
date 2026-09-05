@@ -69,7 +69,7 @@ export function SponsorStrip({
         className={
           inline || sidebar
             ? "rounded-2xl border border-neutral-200 bg-white p-3"
-            : "pointer-events-auto max-w-full rounded-xl bg-white p-2 shadow-lg ring-1 ring-black/5"
+            : "pointer-events-auto max-w-full overflow-hidden rounded-xl bg-white p-2 shadow-lg ring-1 ring-black/5"
         }
       >
         {inline || sidebar ? (
@@ -86,7 +86,10 @@ export function SponsorStrip({
           className={
             sidebar
               ? "grid grid-cols-2 gap-2"
-              : `flex items-stretch gap-2${inline ? " overflow-x-auto" : ""}`
+              : // Four 86px tiles do not fit a 320px phone. Without a scroller
+                // they were simply clipped, which put paying sponsors past the
+                // right edge with no way to reach them.
+                "flex items-stretch gap-2 overflow-x-auto"
           }
         >
           <a

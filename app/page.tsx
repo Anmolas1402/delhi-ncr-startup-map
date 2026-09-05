@@ -23,6 +23,7 @@ export default function Home() {
           funding={fundingAmounts}
           jobs={allJobs}
           sponsors={sponsors as SponsorConfig}
+          digest={!!process.env.SUBSCRIBERS_URL}
         />
       </ClientOnly>
       <SubscribeCard enabled={!!process.env.SUBSCRIBERS_URL} />

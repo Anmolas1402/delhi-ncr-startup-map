@@ -7,6 +7,7 @@ import { Fragment, useEffect, useMemo, useState } from "react";
 import { CardGrid } from "./CardGrid";
 import { AddYoursCard } from "./AddYoursCard";
 import { MultiSelect } from "./MultiSelect";
+import { ThemeToggle } from "./ThemeToggle";
 import { JobCard } from "./JobCard";
 import type { BoardJob } from "@/lib/data";
 
@@ -67,6 +68,9 @@ type Props = {
   /** Every open role on the board, for the Jobs tab. */
   jobs: BoardJob[];
   sponsors: SponsorConfig;
+  /** Whether the digest has somewhere to write. A button that opens a form
+   *  which cannot save an address is worse than no button. */
+  digest?: boolean;
 };
 
 /**
@@ -109,7 +113,7 @@ function CountSelect({
   );
 }
 
-export function Explorer({ companies, areas, sectors, stages, news, jobText, funding, jobs, sponsors }: Props) {
+export function Explorer({ companies, areas, sectors, stages, news, jobText, funding, jobs, sponsors, digest = false }: Props) {
   /**
    * The view and the filters live in the URL, not only in React state.
    *
@@ -527,7 +531,7 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
         <button
           key={v}
           onClick={() => setView(v)}
-          className={`h-9 px-3 text-sm font-medium capitalize transition ${
+          className={`h-9 shrink-0 px-2.5 text-sm font-medium capitalize transition sm:px-3 ${
             view === v ? "bg-neutral-900 text-white" : "text-neutral-600 hover:bg-neutral-50"
           }`}
         >
@@ -542,21 +546,40 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
       {/* Navigation only. The old header carried the brand, a search box, four
           dropdowns, two toggles and five links on one line; at that density
           nothing reads as more important than anything else. */}
-      <header className="z-[1000] flex items-center gap-2 border-b border-neutral-200 bg-white px-4 py-2.5">
-        <Link href="/" className="flex items-center gap-1.5 font-semibold text-neutral-900">
+      <header className="z-[1000] flex items-center gap-1.5 border-b border-neutral-200 bg-white px-3 py-2.5 sm:gap-2 sm:px-4">
+        {/* The wordmark is the first thing to go when space runs out: on a
+            375px screen the pin alone still says where you are, and the three
+            controls to its right are what people came to press. */}
+        <Link
+          href="/"
+          className="flex shrink-0 items-center gap-1.5 font-semibold whitespace-nowrap text-neutral-900"
+        >
           <span aria-hidden>📍</span>
-          <span className="hidden sm:inline">{SITE.name}</span>
-          <span className="sm:hidden">{SITE.shortName}</span>
+          <span className="hidden xs:inline">{SITE.name}</span>
         </Link>
 
-        <div className="ml-auto flex items-center gap-1.5">
+        <div className="ml-auto flex min-w-0 items-center gap-1.5">
           {viewToggle}
+          <ThemeToggle />
+          {/* Permanent way in to the digest. The popup fires once and then sets
+              a localStorage flag, so before this there was no route back for
+              anyone who had ever closed it. */}
+          {digest ? (
+          <button
+            onClick={() => window.dispatchEvent(new Event("ncr-open-digest"))}
+            title="Get tomorrow's new roles at 8am"
+            className="hidden h-9 items-center gap-1.5 rounded-lg border border-neutral-200 bg-white px-3 text-sm font-medium text-neutral-700 transition hover:bg-neutral-50 hover:text-neutral-900 sm:flex"
+          >
+            <span aria-hidden>✉️</span>
+            <span className="hidden md:inline">Daily digest</span>
+          </button>
+          ) : null}
           {/* The only "give" control left up here, so it stops looking like a
               disabled icon button and reads as an invitation. */}
           <Link
             href="/coffee"
             title="This board costs about ₹100 a day to run"
-            className="flex h-9 items-center gap-1.5 rounded-lg border border-amber-200 bg-amber-50 px-3 text-sm font-medium text-amber-800 transition hover:border-amber-300 hover:bg-amber-100"
+            className="flex h-9 shrink-0 items-center gap-1.5 rounded-lg border border-amber-200 bg-amber-50 px-2.5 text-sm font-medium text-amber-800 transition hover:border-amber-300 hover:bg-amber-100 sm:px-3"
           >
             <span aria-hidden>🥤</span>
             <span className="hidden sm:inline">Buy me a cold coffee</span>
@@ -583,9 +606,15 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
             <MapView companies={filtered} />
             <NewsPanel items={news} />
             <SponsorStrip config={sponsors} variant="floating" />
-            <div className="pointer-events-none absolute bottom-3 left-3 z-[600] flex flex-col items-start gap-2">
-              <Byline />
-              <div className="flex items-center gap-2">{counts}</div>
+            {/* The sponsor strip is centred along the same bottom edge. On a
+                phone there is no room for both, and the strip is the one that
+                pays — so the signature and the counts move above it rather
+                than sitting on top of it. */}
+            <div className="pointer-events-none absolute bottom-24 left-3 z-[600] flex flex-col items-start gap-2 sm:bottom-3">
+              <div className="hidden sm:block">
+                <Byline />
+              </div>
+              <div className="flex flex-wrap items-center gap-2">{counts}</div>
             </div>
           </main>
         </>
