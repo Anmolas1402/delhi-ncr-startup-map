@@ -1,0 +1,74 @@
+{
+  "36rpm": {
+    "url": "https://www.linkedin.com/company/36rpm",
+    "title": "36RPM",
+    "confidence": "exact"
+  },
+  "30-sundays": {
+    "url": "https://www.linkedin.com/company/30-sundays",
+    "title": "30 Sundays",
+    "confidence": "exact"
+  },
+  "360-digital-idea": null,
+  "and-done": {
+    "url": "https://www.linkedin.com/company/anddone",
+    "title": "AndDone",
+    "confidence": "loose"
+  },
+  "99acres": {
+    "url": "https://www.linkedin.com/company/99acres",
+    "title": "99acres.com",
+    "confidence": "loose"
+  },
+  "3d-engineering-automation-llp": null,
+  "a3-mediacom": {
+    "url": "https://www.linkedin.com/company/a3-mediacom",
+    "title": "A3 Mediacom",
+    "confidence": "exact"
+  },
+  "9ap-batteries-ambit-transmission-products-pvt-ltd": null,
+  "a10-networks-inc": {
+    "url": "https://www.linkedin.com/company/a10networks",
+    "title": "A10 Networks, Inc",
+    "confidence": "loose"
+  },
+  "aarc-environmental": {
+    "url": "https://www.linkedin.com/company/aarc-environmental",
+    "title": "AARC Environmental",
+    "confidence": "exact"
+  },
+  "aaizel-international-technologies-pvt-ltd": {
+    "url": "https://www.linkedin.com/company/aaizel-international-technologies-pvt-ltd",
+    "title": "Aaizel International Technologies Pvt Ltd",
+    "confidence": "loose"
+  },
+  "aavas-financiers-ltd": null,
+  "ab-inbev-india": null,
+  "abc-aditya-birla-housing-finance-limited": null,
+  "absolute": {
+    "url": "https://www.linkedin.com/company/absolute",
+    "title": "Absolute",
+    "confidence": "exact"
+  },
+  "abhi-loans": {
+    "url": "https://www.linkedin.com/company/abhiloans",
+    "title": "Abhi Loans",
+    "confidence": "exact"
+  },
+  "accadmix": {
+    "url": "https://www.linkedin.com/company/accadmix",
+    "title": "Accadmix",
+    "confidence": "exact"
+  },
+  "ace-group-india": {
+    "url": "https://www.linkedin.com/company/ace-group-india",
+    "title": "Ace Group India",
+    "confidence": "exact"
+  },
+  "abusiness-sap-btp-integration-suite-developers": null,
+  "accenture-services-pvt-ltd": {
+    "url": "https://www.linkedin.com/company/accenture",
+    "title": "Accenture",
+    "confidence": "loose"
+  }
+}
