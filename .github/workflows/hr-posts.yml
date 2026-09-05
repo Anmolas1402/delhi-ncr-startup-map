@@ -1,9 +1,16 @@
-# Hiring posts written by people at companies already on the map.
+# "We're hiring" posts from anyone hiring in NCR.
+#
+# This used to run the mapped-companies pass first and give it twice the
+# budget. That was backwards: filtering by companies already on the map means
+# the pass can only refresh what the job scraper already covers, and the whole
+# reason to read hiring posts is to reach the companies it does not.
+#
+# So discovery is the job now and gets the budget. The mapped pass is opt-in
+# via mapBudget, default 0, for when a targeted refresh is actually wanted.
 #
 # Separate from the daily refresh, and deliberately slower: a "we're hiring"
 # post stays relevant for well over a day, and this is the only other step that
-# spends Apify credit. Every three days keeps the pool fresh at a tenth of the
-# cost of running it with the jobs pull.
+# spends Apify credit.
 #
 # The pool it writes is picked up by build-jobs.mjs on the next daily refresh,
 # so this workflow does not rebuild anything itself.
@@ -15,15 +22,15 @@ on:
     - cron: "40 2 */3 * *" # every third day, just after the daily refresh
   workflow_dispatch:
     inputs:
-      companies:
-        description: "How many mapped companies to listen to"
-        default: "200"
-      budget:
-        description: "Max USD for the mapped-companies pass"
-        default: "0.30"
       discoverBudget:
-        description: "Max USD for the discovery pass"
-        default: "0.15"
+        description: "Max USD for the discovery pass (the one that finds new companies)"
+        default: "0.40"
+      mapBudget:
+        description: "Max USD for the mapped-companies pass — 0 to skip it"
+        default: "0"
+      companies:
+        description: "How many mapped companies to listen to, if mapBudget > 0"
+        default: "200"
       since:
         description: "Window: 24h, week, month"
         default: "week"
@@ -49,26 +56,25 @@ jobs:
           cache: npm
       - run: npm ci
 
-      # Pass one: people at companies already on the map. High precision, and
-      # the filter is free because the names come from our own data.
-      - name: Hiring posts from mapped companies
-        if: env.APIFY_TOKEN != ''
-        run: |
-          npx tsx scripts/fetch-hr-posts.mjs \
-            --mode=map \
-            --companies=${{ github.event.inputs.companies || '200' }} \
-            --budget=${{ github.event.inputs.budget || '0.30' }} \
-            --since=${{ github.event.inputs.since || 'week' }}
-
-      # Pass two: in-house authors anywhere in NCR. Lower precision, but it is
-      # the only step that can see a startup the crawlers have never found —
-      # and it writes those employers to candidates.json.
-      - name: Discover unmapped employers
+      # The job. Searches the city, screens afterwards, and writes any employer
+      # it finds that is not already on the map to candidates.json.
+      - name: Discover who is hiring in NCR
         if: env.APIFY_TOKEN != ''
         run: |
           npx tsx scripts/fetch-hr-posts.mjs \
             --mode=discover \
-            --budget=${{ github.event.inputs.discoverBudget || '0.15' }} \
+            --budget=${{ github.event.inputs.discoverBudget || '0.40' }} \
+            --since=${{ github.event.inputs.since || 'week' }}
+
+      # Opt-in. Cheap and precise, but it can only ever return companies the
+      # board already has, so it does not run on a schedule.
+      - name: Refresh mapped companies
+        if: env.APIFY_TOKEN != '' && github.event.inputs.mapBudget != '' && github.event.inputs.mapBudget != '0'
+        run: |
+          npx tsx scripts/fetch-hr-posts.mjs \
+            --mode=map \
+            --companies=${{ github.event.inputs.companies || '200' }} \
+            --budget=${{ github.event.inputs.mapBudget }} \
             --since=${{ github.event.inputs.since || 'week' }}
 
       - name: Commit the pool

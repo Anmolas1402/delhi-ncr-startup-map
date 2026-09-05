@@ -1,41 +1,34 @@
 /**
- * Pulls "we're hiring" text posts written by people *at the companies on the
- * map*, via Apify.
+ * Pulls "we're hiring" text posts off LinkedIn — the ones a person writes in
+ * their feed, which never become a LinkedIn job listing and so never reach the
+ * board any other way.
  *
  *   APIFY_TOKEN=xxx node scripts/fetch-hr-posts.mjs
- *   APIFY_TOKEN=xxx node scripts/fetch-hr-posts.mjs --companies=30 --budget=0.20
+ *   APIFY_TOKEN=xxx node scripts/fetch-hr-posts.mjs --budget=0.30 --since=week
  *   APIFY_TOKEN=xxx node scripts/fetch-hr-posts.mjs --dry-run   # cost estimate only
  *
- * ── Why it searches by company, not by keyword ─────────────────────────────
- * A broad "hiring Gurgaon" search was tried first and measured on 120 real
- * posts: 41 came from recruitment-agency headlines, 21 were bulk BPO/factory
- * hiring, and only 20 authors were founders or in-house leaders. Filtering
- * that afterwards means paying $0.002 for every post you then throw away —
- * 83% of the spend bought noise.
+ * ── Why this searches the whole city, not a list of companies ──────────────
+ * The first version filtered by `authorsCompanies`, built from the companies
+ * already on the map. It was cheap and it was pointless: a company that is not
+ * on the map cannot be in the filter, so the pass could only ever refresh
+ * companies the LinkedIn job scraper already covers. The one post that started
+ * this — a Scaleup.io role someone saw in their feed — could never have been
+ * found that way, because Scaleup.io is not on the map. That is the entire
+ * reason to read hiring posts.
  *
- * `authorsCompanies` moves the filter to before the invoice. A recruiter at
- * "ABC Staffing" is not an employee of any company on this map, so they never
- * enter the dataset at all. The company list comes from the map itself, so it
- * widens on its own as the map grows.
+ * So the search is now the city itself, and the filtering happens in
+ * screenHrPost after the posts arrive. That costs more per useful post — a
+ * broad query pays $0.002 for agency noise it then throws away — and it is the
+ * only shape that can find a company nobody has mapped yet.
  *
- * Everything that comes back still goes through screenHrPost — the search
- * narrows *who* posts, not *what* they post, and a real employee still posts
- * referral spam and engagement bait.
+ * `--mode=map` still exists for a cheap targeted refresh of known companies,
+ * but it is no longer the default and no longer the scheduled job.
  *
- * ── Two passes, because the map is not the territory ───────────────────────
- * Listening only to mapped companies has an obvious hole: the whole reason to
- * read hiring posts is to reach companies the crawlers missed, and a company
- * that is not on the map cannot be in the filter.
- *
- * So `--mode=discover` drops the company filter and narrows on the author
- * instead — headlines containing "founder", "co-founder", "we're hiring" and
- * so on, which an agency recruiter's headline does not carry. It is less
- * precise than the mapped pass and screenHrPost throws more of it away.
- *
- * Its more valuable output is not the roles. Any employer that appears in a
- * kept post and is *not* on the map is written to candidates.json — a list of
- * companies hiring in NCR that the pipeline has never seen. That is the loop
- * that grows the map, and nothing else in this repo does it.
+ * ── What comes out ────────────────────────────────────────────────────────
+ * Two things. Roles, merged into the board by build-jobs. And, more valuable,
+ * `candidates.json`: employers that appear in a kept post and are not on the
+ * map — companies hiring in NCR that the pipeline has never seen. Nothing else
+ * in this repo grows the map.
  */
 import { writeFileSync, existsSync, readFileSync, mkdirSync } from "node:fs";
 import { join, dirname } from "node:path";
@@ -49,7 +42,7 @@ const DRY = process.argv.includes("--dry-run");
 const MAX_COMPANIES = Number(arg("companies", 200));
 const BUDGET = Number(arg("budget", 0.4));
 const SINCE = arg("since", "week");
-const MODE = arg("mode", "map"); // "map" = mapped companies, "discover" = anyone in-house
+const MODE = arg("mode", "discover"); // "discover" = the whole city, "map" = mapped companies only
 const INDUSTRIES = (arg("industries", "") || "").split(",").filter(Boolean).map(Number);
 
 /**
@@ -61,9 +54,33 @@ const INDUSTRIES = (arg("industries", "") || "").split(",").filter(Boolean).map(
  *  pass runs in batches and the budget is divided between them. */
 const COMPANIES_PER_RUN = 20;
 
-const NCR_QUERIES = ["hiring Gurgaon", "hiring Noida", "hiring Delhi NCR"];
+/**
+ * An empty query costs $0.001 and a post costs $0.002, so extra queries are
+ * nearly free next to the posts they surface. People write the city a dozen
+ * ways and the actor matches text, not geography — "Gurgaon" and "Gurugram"
+ * return different posts from the same offices.
+ */
+const NCR_QUERIES = [
+  "hiring Gurgaon",
+  "hiring Gurugram",
+  "hiring Noida",
+  "hiring Delhi NCR",
+  "we are hiring Delhi",
+  "we're hiring Gurugram",
+  "job opening Noida",
+  "urgently hiring Gurgaon",
+];
 
+/**
+ * Opt-in via --authors=inhouse. It was on by default and it was cutting off
+ * the search's best source: most hiring posts are written by the company's own
+ * HR, not its founder, and "Talent Acquisition" is not in this list. With
+ * screenHrPost now separating in-house recruiters from agency ones by their
+ * apply route, narrowing the author up front costs more coverage than it saves
+ * in noise.
+ */
 const IN_HOUSE_KEYWORDS = "founder, co-founder, ceo, cto, hiring manager, people ops, head of people";
+const NARROW_AUTHORS = arg("authors", "") === "inhouse";
 
 const TOKEN = (process.env.APIFY_TOKEN ?? "").trim().replace(/^["']|["']$/g, "");
 if (!TOKEN && !DRY) {
@@ -88,7 +105,7 @@ const known = new Set(companies.map((c) => c.name.toLowerCase().replace(/[^a-z0-
 
 console.log(
   MODE === "discover"
-    ? `discovery pass: in-house authors anywhere in NCR, window: last ${SINCE}`
+    ? `discovery pass: ${NCR_QUERIES.length} city queries${NARROW_AUTHORS ? ", in-house authors only" : ""}, window: last ${SINCE}`
     : `${names.length} mapped companies (startup-tier, hiring), window: last ${SINCE}`,
 );
 
@@ -98,7 +115,7 @@ if (DRY) {
   // have no hiring post in any given week.
   // In map mode each company name is a query that can come back empty; in
   // discovery mode there are only the three city queries.
-  const queries = MODE === "discover" ? 3 : names.length;
+  const queries = MODE === "discover" ? NCR_QUERIES.length : names.length;
   const floor = queries * 0.001;
   console.log(`\nposts cost $0.002 each; a query with no results still costs $0.001`);
   console.log(`queries this run: ${queries}`);
@@ -172,7 +189,7 @@ for (const [i, batch] of batches.entries()) {
     searchQueries: NCR_QUERIES,
     ...(MODE === "discover"
       ? {
-          authorKeywords: IN_HOUSE_KEYWORDS,
+          ...(NARROW_AUTHORS ? { authorKeywords: IN_HOUSE_KEYWORDS } : {}),
           ...(INDUSTRIES.length ? { authorsIndustryId: INDUSTRIES } : {}),
         }
       : { authorsCompanies: batch }),
