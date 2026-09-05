@@ -205,6 +205,29 @@ for (const r of adzuna) {
  */
 const withoutRoleKey = (u = "") => u.split("#")[0];
 
+/**
+ * When a hiring post was written, decoded from its own URL.
+ *
+ * A LinkedIn activity id is snowflake-shaped: the top 41 bits are milliseconds
+ * since the epoch, so the post's creation time is sitting inside every
+ * permalink. It resolves for 340 of 342 posts, costs nothing, and needs no
+ * network call.
+ *
+ * It is preferred over the date the fetcher stored because that field has been
+ * unreliable in exactly the way this replaces: when the actor nested its
+ * timestamp, every post silently fell back to the day we happened to fetch it.
+ * Checked against the pool, the id disagrees with the stored value by as much
+ * as five days — and the id is the one that cannot be wrong, because the post
+ * could not exist before its own identifier.
+ */
+const postDate = (url = "") => {
+  const m = url.match(/activity-(\d+)/);
+  if (!m) return undefined;
+  const d = new Date(Number(BigInt(m[1]) >> 22n));
+  const y = d.getUTCFullYear();
+  return y >= 2024 && y <= 2030 ? d.toISOString().slice(0, 10) : undefined;
+};
+
 let hrMatched = 0;
 for (const r of hrPosts) {
   if (!r.title) continue; // a post with no parseable role is not a listing
@@ -214,9 +237,9 @@ for (const r of hrPosts) {
     url: withoutRoleKey(r.postUrl) || r.applyUrl,
     location: r.location ?? "Delhi NCR",
     posted: "",
-    // The post's own timestamp when the actor gave one, else when we first
-    // pulled it — never simply "today".
-    postedAt: dateFor(r.postUrl, r.postedAt),
+    // The permalink's own timestamp first, then whatever the fetcher stored,
+    // then when we first saw it — never simply "today".
+    postedAt: dateFor(r.postUrl, postDate(r.postUrl) ?? r.postedAt),
     salary: r.salary,
     applyUrl: r.applyUrl,
     applyEmail: r.email,
@@ -252,6 +275,29 @@ for (const r of submitted) {
   }
 }
 
+/**
+ * Internshala's posting date, which it hides in plain sight.
+ *
+ * The listing carries no date field, so these roles were falling through to
+ * "first seen today" — 375 of them, all wearing the same date, which is what
+ * made a week-old board look like it was published this morning.
+ *
+ * The detail URL ends in the posting's Unix timestamp:
+ *
+ *   .../telecalling-internship-in-delhi-at-krishvanta-digi-private-limited1788019662
+ *
+ * It resolves for all 375, and the dates it gives span a month rather than
+ * landing on today. Range-checked so a URL that happens to end in ten digits
+ * for another reason cannot stamp a role with 1970 or 2087.
+ */
+const internshalaDate = (url = "") => {
+  const m = url.match(/(\d{10})$/);
+  if (!m) return undefined;
+  const d = new Date(Number(m[1]) * 1000);
+  const y = d.getUTCFullYear();
+  return y >= 2024 && y <= 2030 ? d.toISOString().slice(0, 10) : undefined;
+};
+
 let internshalaMatched = 0;
 for (const r of internshala) {
   const role = {
@@ -259,7 +305,7 @@ for (const r of internshala) {
     url: r.url,
     location: r.location ?? "Delhi NCR",
     posted: r.posted ?? "",
-    postedAt: dateFor(r.url, undefined),
+    postedAt: dateFor(r.url, internshalaDate(r.url)),
     salary: r.stipend,
     type: r.kind === "internship" ? "Internship" : "Full-time",
     source: "internshala",
