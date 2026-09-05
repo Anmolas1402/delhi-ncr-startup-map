@@ -42,7 +42,7 @@ export default async function CoffeePage() {
       </p>
       <p className="mt-3 leading-relaxed text-neutral-600">
         It is not free for me, though. The scraper alone runs about{" "}
-        <span className="font-medium text-neutral-900">₹50 a day</span>, which is a genuinely
+        <span className="font-medium text-neutral-900">₹100 a day</span>, which is a genuinely
         annoying amount to be paying so that strangers can find work — and yes, that is more than
         the cold coffee. So if this board put a job in front of you that you would never have
         found by scrolling, this is the tip jar. No login, no subscription, no email begging you

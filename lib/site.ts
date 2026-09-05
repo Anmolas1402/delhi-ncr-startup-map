@@ -61,7 +61,7 @@ export const SITE = {
     {
       amount: 59,
       label: "One cold coffee",
-      note: "Standard cold coffee, no ice cream. Covers roughly one day of a robot reading LinkedIn so you don't have to. Thank you.",
+      note: "Standard cold coffee, no ice cream. Buys half a day of a robot reading LinkedIn so you don't have to. Thank you, genuinely.",
     },
     {
       amount: 129,
@@ -71,7 +71,7 @@ export const SITE = {
     {
       amount: 299,
       label: "A round for the whole floor",
-      note: "This is more than the site costs to run for a week and I am absolutely not arguing. If you ever want a job posting looked at by a human, that human is now me.",
+      note: "Three whole days of this thing staying alive, paid for by one person who did not have to. If you ever want a job posting looked at by a human, that human is now me.",
     },
   ],
 } as const;
