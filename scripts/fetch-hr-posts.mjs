@@ -274,7 +274,27 @@ function companyFromHeadline(headline = "") {
  * honest answer — inventing a name from a keyword-wall headline would put a
  * company on the map that never said it was hiring.
  */
-function employerOf(headline, parsed) {
+/**
+ * LinkedIn builds a post's URL from whoever posted it:
+ *
+ *   /posts/bharat-batuk-private-limited_hiring-activity-7501952326493143040-VN1L
+ *   /posts/ayush-saxena-8947771a7_were-hiring-activity-...
+ *
+ * When a company page posts, that slug is the company — and a company page is
+ * exactly the author whose headline field comes back empty, so it is the one
+ * case with no other signal. Personal profiles are excluded by their trailing
+ * id hash, which company slugs do not carry.
+ */
+function companyFromPostUrl(url = "") {
+  const slug = url.match(/\/posts\/([^_?/]+)_/)?.[1];
+  if (!slug) return "";
+  if (/-[0-9a-f]{6,}$/i.test(slug) || /\d{4,}$/.test(slug)) return ""; // a person
+  const words = slug.split("-").filter((w) => !/^(pvt|private|limited|ltd|inc|llp)$/i.test(w));
+  if (!words.length || words.length > 5) return "";
+  return words.map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join(" ");
+}
+
+function employerOf(headline, parsed, postUrl = "") {
   const fromHeadline = companyFromHeadline(headline);
   if (fromHeadline) return fromHeadline;
 
@@ -283,6 +303,9 @@ function employerOf(headline, parsed) {
     const name = nameFromDomain(domain);
     if (name) return name;
   }
+
+  const fromUrl = companyFromPostUrl(postUrl);
+  if (fromUrl) return fromUrl;
 
   if (parsed.applyUrl && !NOT_AN_EMPLOYER_HOST.test(parsed.applyUrl)) {
     try {
@@ -298,6 +321,16 @@ function employerOf(headline, parsed) {
 const outDirEarly = join(root, "scripts/raw/posts");
 mkdirSync(outDirEarly, { recursive: true });
 
+/**
+ * The actor returns the author either flattened ("author.name") or nested
+ * ({author: {name}}), and which one varies between runs. Reading only the flat
+ * key silently produced a diagnostic log with no authors at all — and, worse,
+ * verdicts computed from an empty headline, so the agency check never fired.
+ * One accessor, used everywhere.
+ */
+const authorName = (p) => p["author.name"] ?? p.author?.name ?? "";
+const authorHeadline = (p) => p["author.info"] ?? p.author?.info ?? "";
+
 /** Stable per-role suffix for the pool key. */
 const slugRole = (t) => t.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 40);
 
@@ -306,7 +339,7 @@ const reasons = {};
 const kept = [];
 for (const p of items) {
   const text = p.content ?? p.text ?? "";
-  const author = p["author.info"] ?? p.author?.info ?? "";
+  const author = authorHeadline(p);
   const verdict = screenHrPost(text, author, "");
   if (!verdict.keep) {
     reasons[verdict.reason] = (reasons[verdict.reason] ?? 0) + 1;
@@ -314,8 +347,8 @@ for (const p of items) {
   }
   const base = {
     ...verdict.parsed,
-    company: employerOf(author, verdict.parsed),
-    author: p["author.name"] ?? p.author?.name ?? "",
+    company: employerOf(author, verdict.parsed, p.linkedinUrl ?? p.url ?? ""),
+    author: authorName(p),
     postUrl: p.linkedinUrl ?? p.url,
     postedAt: p["postedAt.timestamp"]
       ? new Date(p["postedAt.timestamp"]).toISOString().slice(0, 10)
@@ -343,11 +376,11 @@ writeFileSync(
   JSON.stringify(
     items.map((p) => {
       const text = p.content ?? p.text ?? "";
-      const v = screenHrPost(text, p["author.info"] ?? "", "");
+      const v = screenHrPost(text, authorHeadline(p), "");
       return {
         postUrl: p.linkedinUrl ?? p.url,
-        author: p["author.name"] ?? "",
-        headline: (p["author.info"] ?? "").slice(0, 90),
+        author: authorName(p),
+        headline: authorHeadline(p).slice(0, 90),
         verdict: v.keep ? "kept" : v.reason,
         text: text.replace(/\s+/g, " ").slice(0, 180),
       };
