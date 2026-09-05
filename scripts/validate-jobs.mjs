@@ -67,6 +67,26 @@ const CLOSED =
  */
 const LIVE_SCHEMA = /"JobPosting"/;
 
+/**
+ * The real posting date, which LinkedIn has been publishing all along.
+ *
+ * Every date on this board was an inference before this: LinkedIn's listing
+ * feed gives a relative string ("2 weeks ago") frozen at scrape time, and two
+ * rounds of fixes here were about stopping that string being re-read against
+ * the wrong day. All of it was working around a number the job page states
+ * outright in its JobPosting schema — and this script already downloads that
+ * page to check whether the role is open, so the date costs nothing.
+ *
+ * Measured on one row: the pool had inferred 2026-08-22, the page said
+ * 2026-08-18. Four days, on a board that sells freshness and offers a
+ * three-day filter.
+ *
+ * validThrough is the same gift: an expiry the employer set, rather than our
+ * blanket 45 days.
+ */
+const DATE_POSTED = /"datePosted"\s*:\s*"(\d{4}-\d{2}-\d{2})/;
+const VALID_THROUGH = /"validThrough"\s*:\s*"(\d{4}-\d{2}-\d{2})/;
+
 const check = async (url) => {
   for (let i = 0; i < 2; i++) {
     try {
@@ -78,27 +98,35 @@ const check = async (url) => {
             "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
         },
       });
-      if (r.status === 404 || r.status === 410) return "gone";
+      if (r.status === 404 || r.status === 410) return { status: "gone" };
       if (r.status === 429 || r.status >= 500) {
         await new Promise((res) => setTimeout(res, 2000 * (i + 1)));
         continue;
       }
-      if (!r.ok) return "unknown";
+      if (!r.ok) return { status: "unknown" };
       const html = await r.text();
-      if (CLOSED.test(html)) return "closed";
-      return LIVE_SCHEMA.test(html) ? "open" : "closed";
+      if (CLOSED.test(html)) return { status: "closed" };
+      if (!LIVE_SCHEMA.test(html)) return { status: "closed" };
+
+      const postedAt = html.match(DATE_POSTED)?.[1];
+      const validThrough = html.match(VALID_THROUGH)?.[1];
+      // An expiry the employer set beats our blanket 45 days.
+      if (validThrough && validThrough < new Date().toISOString().slice(0, 10))
+        return { status: "closed", postedAt };
+      return { status: "open", postedAt, validThrough };
     } catch {
       await new Promise((res) => setTimeout(res, 1000 * (i + 1)));
     }
   }
   // A network failure is not evidence a role is gone — keep it.
-  return "unknown";
+  return { status: "unknown" };
 };
 
 async function pool_(items, n, fn, onTick) {
   const out = [];
   let i = 0;
-  const guard = (p, ms) => Promise.race([p, new Promise((r) => setTimeout(() => r("unknown"), ms))]);
+  const guard = (p, ms) =>
+    Promise.race([p, new Promise((r) => setTimeout(() => r({ status: "unknown" }), ms))]);
   await Promise.all(
     Array.from({ length: n }, async () => {
       while (i < items.length) {
@@ -181,16 +209,26 @@ const results = await pool_(toCheck, 10, (j) => check(j.jobUrl), () => {
 
 const tally = { open: 0, closed: 0, gone: 0, unknown: 0 };
 const now = new Date().toISOString();
+let corrected = 0;
 toCheck.forEach((j, i) => {
-  const status = results[i] ?? "unknown";
+  const { status = "unknown", postedAt } = results[i] ?? {};
   tally[status]++;
   if (status === "closed" || status === "gone") j._drop = status;
+
+  // The page's own date replaces whatever we inferred. This is the only place
+  // in the pipeline that knows the truth rather than a guess.
+  if (postedAt && postedAt !== j.postedAt) {
+    j.postedAt = postedAt;
+    corrected++;
+  }
+
   // Only a definitive answer counts as "checked", so a rate-limited role gets
   // retried on the next run instead of waiting for its turn to come round again.
   if (status !== "unknown") j.checkedAt = now;
 });
 
 console.log(`\nverified: ${JSON.stringify(tally)}`);
+if (corrected) console.log(`corrected the posting date on ${corrected} rows`);
 
 const live = pool.filter((j) => !j._drop).map(({ _drop, ...rest }) => rest);
 const kept = live.length;
