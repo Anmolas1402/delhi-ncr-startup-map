@@ -15,64 +15,6 @@
       "source": "careers"
     }
   ],
-  "trackier": [
-    {
-      "title": "Business Development Representative",
-      "url": "https://apply.workable.com/j/BA207AF9EF",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Customer Success- (B.tech)",
-      "url": "https://apply.workable.com/j/AD67C75DC1",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Graphic Design Intern",
-      "url": "https://apply.workable.com/j/E39824ABBB",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Performance Marketing Lead (Growth & Operations) - B.Tech",
-      "url": "https://apply.workable.com/j/6D6218644C",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Business Development Representative",
-      "url": "https://apply.workable.com/j/C26324D236",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Software Development Engineer -3",
-      "url": "https://apply.workable.com/j/6802996BCB",
-      "location": "Noida, India",
-      "source": "careers"
-    }
-  ],
-  "map": [
-    {
-      "title": "AEM - UI EDS - Consultant",
-      "url": "https://job-boards.greenhouse.io/map/jobs/8706872002",
-      "location": "New Delhi, India",
-      "source": "careers"
-    },
-    {
-      "title": "Lead QA Engineer",
-      "url": "https://job-boards.greenhouse.io/map/jobs/8441199002",
-      "location": "New Delhi, Delhi, India",
-      "source": "careers"
-    },
-    {
-      "title": "Senior QA Engineer (automation) Contractor",
-      "url": "https://job-boards.greenhouse.io/map/jobs/8630694002",
-      "location": "New Delhi, India",
-      "source": "careers"
-    }
-  ],
   "paypay-india": [
     {
       "title": "01.Backend Engineer",
@@ -141,6 +83,64 @@
       "source": "careers"
     }
   ],
+  "trackier": [
+    {
+      "title": "Business Development Representative",
+      "url": "https://apply.workable.com/j/BA207AF9EF",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Customer Success- (B.tech)",
+      "url": "https://apply.workable.com/j/AD67C75DC1",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Graphic Design Intern",
+      "url": "https://apply.workable.com/j/E39824ABBB",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Performance Marketing Lead (Growth & Operations) - B.Tech",
+      "url": "https://apply.workable.com/j/6D6218644C",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Business Development Representative",
+      "url": "https://apply.workable.com/j/C26324D236",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Software Development Engineer -3",
+      "url": "https://apply.workable.com/j/6802996BCB",
+      "location": "Noida, India",
+      "source": "careers"
+    }
+  ],
+  "map": [
+    {
+      "title": "AEM - UI EDS - Consultant",
+      "url": "https://job-boards.greenhouse.io/map/jobs/8706872002",
+      "location": "New Delhi, India",
+      "source": "careers"
+    },
+    {
+      "title": "Lead QA Engineer",
+      "url": "https://job-boards.greenhouse.io/map/jobs/8441199002",
+      "location": "New Delhi, Delhi, India",
+      "source": "careers"
+    },
+    {
+      "title": "Senior QA Engineer (automation) Contractor",
+      "url": "https://job-boards.greenhouse.io/map/jobs/8630694002",
+      "location": "New Delhi, India",
+      "source": "careers"
+    }
+  ],
   "ontic": [
     {
       "title": "Staff Engineer - UI",
@@ -158,74 +158,6 @@
       "title": "Senior Software Engineer - UI",
       "url": "https://jobs.ashbyhq.com/Ontic/800142fe-93e2-42fd-9af4-0084ea813a41",
       "location": "Noida, India",
-      "source": "careers"
-    }
-  ],
-  "alphasense": [
-    {
-      "title": "Client Due Dilligence Analyst (DDQ)",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8658276002",
-      "location": "Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Cloud Support Engineer",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8556014002",
-      "location": "Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Compliance Analyst",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8630664002",
-      "location": "Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Compliance Analyst, Expert Network",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8693025002",
-      "location": "Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Content Analyst",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8025882002",
-      "location": "Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Engineer II - Information Engineer",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8576243002",
-      "location": "Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Join AlphaSense India Talent Community",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/7119398002",
-      "location": "Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Product Manager I",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8598289002",
-      "location": "Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Security Automation Engineer",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8644546002",
-      "location": "Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Enterprise Security Architect",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8634070002",
-      "location": "Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Staff Site Reliability Engineer",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8358708002",
-      "location": "Delhi",
       "source": "careers"
     }
   ],
@@ -297,6 +229,74 @@
       "source": "careers"
     }
   ],
+  "alphasense": [
+    {
+      "title": "Client Due Dilligence Analyst (DDQ)",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8658276002",
+      "location": "Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Cloud Support Engineer",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8556014002",
+      "location": "Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Compliance Analyst",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8630664002",
+      "location": "Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Compliance Analyst, Expert Network",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8693025002",
+      "location": "Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Content Analyst",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8025882002",
+      "location": "Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Engineer II - Information Engineer",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8576243002",
+      "location": "Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Join AlphaSense India Talent Community",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/7119398002",
+      "location": "Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Product Manager I",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8598289002",
+      "location": "Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Security Automation Engineer",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8644546002",
+      "location": "Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Enterprise Security Architect",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8634070002",
+      "location": "Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Staff Site Reliability Engineer",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8358708002",
+      "location": "Delhi",
+      "source": "careers"
+    }
+  ],
   "wizikey": [
     {
       "title": "Senior Manager – Media Sales & Advertising Sales (7-12 yrs)",
@@ -307,6 +307,20 @@
     {
       "title": "Sales Manager – Media Sales & Advertising Sales( 4-8 yrs)",
       "url": "https://careers.smartrecruiters.com/Wizikey/744000147203109",
+      "location": "Gurugram, in",
+      "source": "careers"
+    }
+  ],
+  "cint": [
+    {
+      "title": "Analyst, Trust & Safety Operations",
+      "url": "https://careers.smartrecruiters.com/Cint/744000145311199",
+      "location": "Gurugram, in",
+      "source": "careers"
+    },
+    {
+      "title": "Survey Programming Consultant, Project Success",
+      "url": "https://careers.smartrecruiters.com/Cint/744000143154619",
       "location": "Gurugram, in",
       "source": "careers"
     }
@@ -328,28 +342,6 @@
       "title": "Senior Full Stack AI Engineer (Remote, Contractual) [AS282]",
       "url": "https://jobs.lever.co/smart-working-solutions/3d0520d2-ddf4-4943-aeb5-91bb13059449",
       "location": "Delhi",
-      "source": "careers"
-    }
-  ],
-  "kc-overseas": [
-    {
-      "title": "Associate/Senior Associate - Sales (Delhi)",
-      "url": "https://kcoverseaseducation.recruitee.com/o/associatesenior-associate-sales-delhi",
-      "location": "Delhi, Delhi, India",
-      "source": "careers"
-    }
-  ],
-  "cint": [
-    {
-      "title": "Analyst, Trust & Safety Operations",
-      "url": "https://careers.smartrecruiters.com/Cint/744000145311199",
-      "location": "Gurugram, in",
-      "source": "careers"
-    },
-    {
-      "title": "Survey Programming Consultant, Project Success",
-      "url": "https://careers.smartrecruiters.com/Cint/744000143154619",
-      "location": "Gurugram, in",
       "source": "careers"
     }
   ],

@@ -1,11 +1,18 @@
 {
   "invest-india": {
-    "amount": "$250 Mn",
-    "title": "KRAFTON To Invest $250 Mn In Indian AI &#038; Deeptech Startups",
-    "url": "https://inc42.com/buzz/krafton-to-invest-250-mn-in-indian-ai-deeptech-startups/",
-    "date": "Fri, 04 Sep 2026 19:45:47 +0000",
+    "amount": "₹70,000 Cr",
+    "title": "TCS HyperVault To Invest ₹70,000 Cr To Set Up AI Data Centre in Hyderabad",
+    "url": "https://inc42.com/buzz/tcs-hypervault-to-invest-%e2%82%b970000-cr-to-set-up-ai-data-centre-in-hyderabad/",
+    "date": "Sat, 05 Sep 2026 16:16:45 +0000",
     "source": "Inc42",
     "history": [
+      {
+        "amount": "$250 Mn",
+        "title": "KRAFTON To Invest $250 Mn In Indian AI &#038; Deeptech Startups",
+        "url": "https://inc42.com/buzz/krafton-to-invest-250-mn-in-indian-ai-deeptech-startups/",
+        "date": "Fri, 04 Sep 2026 19:45:47 +0000",
+        "source": "Inc42"
+      },
       {
         "amount": "$550 Mn",
         "title": "Accel Closes Ninth India Fund With $550 Mn Corpus To Invest In AI, Deeptech",
@@ -40,22 +47,31 @@
         "url": "https://inc42.com/buzz/delhi-government-plans-to-invest-%e2%82%b915000-cr-to-fuel-electric-mobility/",
         "date": "2026-06-29",
         "source": "Inc42"
-      },
+      }
+    ]
+  },
+  "rentomojo": {
+    "round": "IPO",
+    "title": "Rentomojo IPO: Early investors set for up to 152X returns through OFS",
+    "url": "https://entrackr.com/news-analysis/rentomojo-ipo-early-investors-set-for-up-to-152x-returns-through-ofs-12495490",
+    "date": "Sat, 05 Sep 2026 13:33:50 +0530",
+    "source": "Entrackr",
+    "history": [
       {
-        "amount": "$30 Bn",
-        "title": "AirTrunk To Invest $30 Bn In India To Set Up 5 GW Data Centre",
-        "url": "https://inc42.com/buzz/airtrunk-to-invest-30-bn-in-india-to-set-up-5-gw-data-centre/",
-        "date": "2026-06-05",
-        "source": "Inc42"
+        "amount": "₹150 Cr",
+        "title": "Rentomojo Files Drhp to Raise rs 150 cr Via Fresh Issue",
+        "url": "https://entrackr.com/news/rentomojo-files-drhp-to-raise-rs-150-cr-via-fresh-issue-11429333",
+        "date": "2026-03-28",
+        "source": "Entrackr"
       }
     ]
   },
   "ultrahuman": {
     "amount": "$70 Mn",
-    "title": "Ultrahuman Bags $70 Mn To Build An Integrated Healthtech Platform",
-    "url": "https://inc42.com/buzz/ultrahuman-bags-70-mn-to-build-an-integrated-healthtech-platform/",
-    "date": "Thu, 03 Sep 2026 18:00:17 +0000",
-    "source": "Inc42",
+    "title": "Ultrahuman raises $70 Mn from Qualcomm, Alpha Wave, Nexus and others",
+    "url": "https://entrackr.com/news/ultrahuman-raises-70-mn-from-qualcomm-alpha-wave-nexus-and-others-12489004",
+    "date": "Thu, 03 Sep 2026 23:29:37 +0530",
+    "source": "Entrackr",
     "history": [
       {
         "amount": "$60 Mn",
@@ -679,6 +695,22 @@
       }
     ]
   },
+  "exponent-energy": {
+    "round": "Series B",
+    "title": "Exponent Energy Raises 200 cr in Series b2 Round Led by 360 One Asset And Tdk Ventures",
+    "url": "https://entrackr.com/news/exponent-energy-raises-200-cr-in-series-b2-round-led-by-360-one-asset-and-tdk-ventures-12020238",
+    "date": "2026-06-10",
+    "source": "Entrackr",
+    "history": [
+      {
+        "round": "Series B",
+        "title": "Exclusive Exponent Energy Raising 20 mn in an Extended Series b",
+        "url": "https://entrackr.com/exclusive/exclusive-exponent-energy-raising-20-mn-in-an-extended-series-b-11250585",
+        "date": "2026-03-21",
+        "source": "Entrackr"
+      }
+    ]
+  },
   "the-wedding-company": {
     "round": "Seed",
     "title": "The Wedding Company Raises 275 mn in Seed Round",
@@ -1192,14 +1224,6 @@
         "source": "Entrackr"
       }
     ]
-  },
-  "rentomojo": {
-    "amount": "₹150 Cr",
-    "title": "Rentomojo Files Drhp to Raise rs 150 cr Via Fresh Issue",
-    "url": "https://entrackr.com/news/rentomojo-files-drhp-to-raise-rs-150-cr-via-fresh-issue-11429333",
-    "date": "2026-03-28",
-    "source": "Entrackr",
-    "history": []
   },
   "euler-motors": {
     "round": "Series E",
