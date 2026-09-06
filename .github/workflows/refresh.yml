@@ -13,10 +13,18 @@ name: Refresh data
 
 on:
   schedule:
-    # 07:30 IST. The refresh takes 15-20 minutes, so the digest that runs at
-    # the end of it lands in inboxes around 8am, which is the time that was
-    # promised on the signup form.
-    - cron: "0 2 * * *"
+    # 06:07 IST, not 07:30, and deliberately not on the hour.
+    #
+    # GitHub's scheduled runs are best-effort and queue behind everyone else's.
+    # "0 2" is a round time on a popular hour, and it showed: one morning this
+    # fired 4h51m late, the next it had not fired at all three hours in — on
+    # the day the site was being shared, with the board still on yesterday's
+    # data and the 8am digest unsent.
+    #
+    # An odd minute avoids the crowd, and starting 90 minutes early means an
+    # hour of queueing still lands the rebuild before the 07:30 the site
+    # promises. GitHub's own guidance is not to schedule on the hour.
+    - cron: "37 0 * * *"
   workflow_dispatch:
     inputs:
       days:
