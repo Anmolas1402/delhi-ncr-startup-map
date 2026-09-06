@@ -153,5 +153,17 @@ jobs:
             echo "no changes"
           else
             git commit -m "chore: daily refresh $(date -u +%Y-%m-%d)"
-            git push
+            # This job runs for 20 minutes and only touches data/ and
+            # scripts/raw/, so any commit pushed to main while it works is a
+            # guaranteed non-conflicting rebase — but a plain push rejects it
+            # and throws the whole refresh away. That happened on launch day:
+            # every source succeeded, the data was built, and the run failed at
+            # the last line because a code commit had landed meanwhile. The
+            # Apify pull is the paid step, so a discarded push costs real money
+            # as well as a day of freshness.
+            for attempt in 1 2 3; do
+              git pull --rebase --autostash origin main && git push && break
+              echo "push attempt $attempt failed; retrying"
+              sleep 5
+            done
           fi

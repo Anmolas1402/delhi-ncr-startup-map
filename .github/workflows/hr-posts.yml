@@ -89,5 +89,11 @@ jobs:
             echo "no new posts"
           else
             git commit -m "chore: hiring posts $(date -u +%Y-%m-%d)"
-            git push
+            # Same reason as the daily refresh: a code commit landing while
+            # this runs would otherwise reject the push and discard a paid run.
+            for attempt in 1 2 3; do
+              git pull --rebase --autostash origin main && git push && break
+              echo "push attempt $attempt failed; retrying"
+              sleep 5
+            done
           fi
