@@ -301,38 +301,28 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
   const hiringCount = useMemo(() => companies.filter((c) => c.hiring).length, [companies]);
 
   /**
-   * How many roles arrived in the newest batch, and whether that batch is
-   * today's.
+   * How many roles arrived in the newest batch.
    *
-   * The first version compared postedAt against the reader's clock. Both are
-   * UTC, so they agree — until 05:30 IST, when the UTC date rolls over while
-   * the morning refresh has not run yet (07:30 IST). For those two hours the
-   * count is zero and the chip silently disappears, every single day.
+   * Counted by when a role reached the board, not by its posting date, and the
+   * difference is not small. The morning pull covers the previous 24 hours, so
+   * most of what lands was advertised yesterday — a run that added 694 roles
+   * reported 57, because only the handful posted after midnight UTC carried
+   * today's date. The chip was telling visitors the board barely moves.
    *
-   * Counting the newest date *present in the data* instead can never be zero,
-   * and the label follows the truth: "today" while it is today, and something
-   * honest when the last refresh was not today.
+   * Reading the newest date present in the data rather than comparing against
+   * a clock also means it can never come back zero, which is what happened
+   * every night between the UTC rollover and the morning refresh.
    */
   const fresh = useMemo(() => {
     let newest = "";
-    for (const j of jobs) if (j.postedAt && j.postedAt > newest) newest = j.postedAt;
+    for (const j of jobs) if (j.firstSeen && j.firstSeen > newest) newest = j.firstSeen;
     if (!newest) return { count: 0, isToday: false };
     return {
-      count: jobs.filter((j) => j.postedAt === newest).length,
+      count: jobs.filter((j) => j.firstSeen === newest).length,
       isToday: newest === istToday(now),
     };
   }, [jobs, now]);
 
-  /**
-   * Counted strictly, because it is a claim on the homepage.
-   *
-   * The obvious version — everything the classifier files as level "Intern" —
-   * also sweeps in trainee, apprentice and campus roles. Those are real
-   * fresher openings and they belong under the Intern *filter*, but calling
-   * 48 of them "internships" on the front page would be stretching a word to
-   * make a number bigger. This counts only what the title or the source
-   * actually calls an internship.
-   */
   const internCount = useMemo(
     () =>
       jobs.filter(

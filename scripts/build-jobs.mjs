@@ -117,13 +117,33 @@ const firstSeen = existsSync(seenPath) ? JSON.parse(readFileSync(seenPath, "utf8
 const todayStamp = new Date().toISOString().slice(0, 10);
 const seenToday = new Set();
 
-/** The source's own date if it has one, else the day we first saw the role. */
-const dateFor = (url, sourceDate) => {
-  if (sourceDate) return sourceDate;
+/**
+ * When we first saw a role, recorded for every source rather than only the
+ * dateless ones.
+ *
+ * postedAt answers "when was this advertised". This answers "when did it show
+ * up here", and they are different by design: the morning pull covers the last
+ * 24 hours, so most of what arrives was posted yesterday. Counting the board's
+ * freshness by postedAt made a run that added 694 roles report 57.
+ */
+/**
+ * The `hint` is the source's own posting date, and it exists to stop the very
+ * first run of this code claiming the entire board arrived today. A role
+ * advertised three days ago was on the board three days ago; recording it now
+ * for the first time does not make it new. So a role already older than today
+ * is dated from when it was posted, and only something posted today can
+ * legitimately be first seen today.
+ *
+ * After that first run the stored value wins and this never applies again.
+ */
+const seenOn = (url, hint) => {
   if (!url) return todayStamp;
   seenToday.add(url);
-  return (firstSeen[url] ??= todayStamp);
+  return (firstSeen[url] ??= hint && hint < todayStamp ? hint : todayStamp);
 };
+
+/** The source's own date if it has one, else the day we first saw the role. */
+const dateFor = (url, sourceDate) => sourceDate || seenOn(url, sourceDate);
 
 const index = {};
 let matched = 0;
@@ -137,6 +157,12 @@ for (const j of jobs) {
     location: (j.location || "").replace(/, India$/, ""),
     posted: j.postedTime || "",
     postedAt: j.postedAt ?? postedDate(j.postedTime),
+    // Both are computed upstream and were being dropped here, which is how a
+    // pipeline ends up knowing things its own pages cannot say. firstSeen is
+    // when the role reached this board — the number a returning visitor
+    // actually wants. checkedAt is when we last confirmed it was still open.
+    firstSeen: j.firstSeen ?? seenOn(j.jobUrl, j.postedAt),
+    checkedAt: j.checkedAt,
     type: j.contractType && j.contractType !== "Not Applicable" ? j.contractType : undefined,
     level: j.experienceLevel && j.experienceLevel !== "Not Applicable" ? j.experienceLevel : undefined,
     source: "linkedin",
@@ -151,7 +177,7 @@ for (const [slug, list] of Object.entries(atsJobs)) {
   fromCareers += list.length;
   // Career-page roles carry no date, so they age from when we first saw them.
   index[slug] = [
-    ...list.map((j) => ({ ...j, posted: "", postedAt: dateFor(j.url, undefined) })),
+    ...list.map((j) => ({ ...j, posted: "", postedAt: dateFor(j.url, undefined), firstSeen: seenOn(j.url, undefined) })),
     ...(index[slug] ?? []),
   ];
 }
@@ -171,6 +197,7 @@ for (const r of adzuna) {
     location: (r.location ?? "").replace(/, (Haryana|Uttar Pradesh|Delhi|India)$/, "") || "Delhi NCR",
     posted: "",
     postedAt: r.postedAt,
+    firstSeen: seenOn(r.url, r.postedAt),
     salary: r.salary,
     type: r.contract === "full_time" ? "Full-time" : r.contract === "part_time" ? "Part-time" : undefined,
     source: "adzuna",
@@ -240,6 +267,7 @@ for (const r of hrPosts) {
     // The permalink's own timestamp first, then whatever the fetcher stored,
     // then when we first saw it — never simply "today".
     postedAt: dateFor(r.postUrl, postDate(r.postUrl) ?? r.postedAt),
+    firstSeen: seenOn(r.postUrl, postDate(r.postUrl)),
     salary: r.salary,
     applyUrl: r.applyUrl,
     applyEmail: r.email,
@@ -306,6 +334,7 @@ for (const r of internshala) {
     location: r.location ?? "Delhi NCR",
     posted: r.posted ?? "",
     postedAt: dateFor(r.url, internshalaDate(r.url)),
+    firstSeen: seenOn(r.url, internshalaDate(r.url)),
     salary: r.stipend,
     type: r.kind === "internship" ? "Internship" : "Full-time",
     source: "internshala",

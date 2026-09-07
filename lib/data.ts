@@ -26,6 +26,9 @@ export type Job = {
   postedAt?: string;
   /** When we last confirmed this role was still open. */
   checkedAt?: string;
+  /** When this role first reached the board (YYYY-MM-DD). Not the same as
+   *  postedAt: a role posted yesterday evening arrives this morning. */
+  firstSeen?: string;
   /** Where the listing came from. */
   source?: "careers" | "linkedin" | "internshala" | "adzuna" | "linkedin-post" | "submitted";
   /** Stipend or salary as written by the source, e.g. "₹ 12,000 /month". */

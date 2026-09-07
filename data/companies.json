@@ -17105,7 +17105,7 @@
     "lng": 77.33291135564909,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 3,
     "domain": "hirealpha.co.in",
     "founded": 2023,
     "teamSize": "11-50",
@@ -25886,8 +25886,9 @@
     "founded": 2014,
     "teamSize": "5000+",
     "tier": "startup",
-    "hiring": false,
-    "careersUrl": "https://nobroker.in/careers"
+    "hiring": true,
+    "careersUrl": "https://nobroker.in/careers",
+    "openJobs": 7
   },
   {
     "slug": "noesis",
@@ -26819,7 +26820,7 @@
     "lng": 77.06014528688195,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "oncarecancer.com",
     "founded": 2023,
     "teamSize": "51-200"
@@ -40344,7 +40345,7 @@
     "lng": 77.18863455614907,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "uprio.com",
     "teamSize": "201-500"
   },
