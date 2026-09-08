@@ -7,13 +7,6 @@
     "source": "Inc42",
     "history": [
       {
-        "amount": "$250 Mn",
-        "title": "KRAFTON To Invest $250 Mn In Indian AI &#038; Deeptech Startups",
-        "url": "https://inc42.com/buzz/krafton-to-invest-250-mn-in-indian-ai-deeptech-startups/",
-        "date": "Fri, 04 Sep 2026 19:45:47 +0000",
-        "source": "Inc42"
-      },
-      {
         "amount": "$550 Mn",
         "title": "Accel Closes Ninth India Fund With $550 Mn Corpus To Invest In AI, Deeptech",
         "url": "https://inc42.com/buzz/accel-closes-ninth-india-fund-with-550-mn-corpus-to-invest-in-ai-deeptech/",
@@ -46,6 +39,13 @@
         "title": "Delhi Government Plans To Invest ₹15,000 Cr To Fuel Electric Mobility",
         "url": "https://inc42.com/buzz/delhi-government-plans-to-invest-%e2%82%b915000-cr-to-fuel-electric-mobility/",
         "date": "2026-06-29",
+        "source": "Inc42"
+      },
+      {
+        "amount": "$30 Bn",
+        "title": "AirTrunk To Invest $30 Bn In India To Set Up 5 GW Data Centre",
+        "url": "https://inc42.com/buzz/airtrunk-to-invest-30-bn-in-india-to-set-up-5-gw-data-centre/",
+        "date": "2026-06-05",
         "source": "Inc42"
       }
     ]
@@ -1152,6 +1152,15 @@
       }
     ]
   },
+  "aliste-technologies": {
+    "amount": "₹30 Cr",
+    "round": "Pre Series A",
+    "title": "Aliste Technologies Raises rs 30 cr in Pre Series a Led by Big Global Jsc",
+    "url": "https://entrackr.com/snippets/aliste-technologies-raises-rs-30-cr-in-pre-series-a-led-by-big-global-jsc-11730913",
+    "date": "2026-04-16",
+    "source": "Entrackr",
+    "history": []
+  },
   "gobblecube": {
     "round": "Series A",
     "title": "Gobblecube Raises 15 mn in Series a Round Led by Susquehanna",
@@ -1482,6 +1491,45 @@
     "date": "2025-12-18",
     "source": "Entrackr",
     "history": []
+  },
+  "tagbin": {
+    "round": "IPO",
+    "title": "Tagbin Raises 10 mn Eyes Ipo by 2027",
+    "url": "https://entrackr.com/snippets/tagbin-raises-10-mn-eyes-ipo-by-2027-10917895",
+    "date": "2025-12-17",
+    "source": "Entrackr",
+    "history": []
+  },
+  "furlenco": {
+    "amount": "₹125 Cr",
+    "title": "Furlenco Raises rs 125 cr From Sheela Foam And Others",
+    "url": "https://entrackr.com/news/furlenco-raises-rs-125-cr-from-sheela-foam-and-others-10867252",
+    "date": "2025-12-03",
+    "source": "Entrackr",
+    "history": [
+      {
+        "amount": "₹130 Cr",
+        "title": "Furlenco Turns Around in Fy25 Posts Profit After rs 130 cr Loss Revenue Surges 65",
+        "url": "https://entrackr.com/fintrackr/furlenco-turns-around-in-fy25-posts-profit-after-rs-130-cr-loss-revenue-surges-65-10586639",
+        "date": "2025-10-23",
+        "source": "Entrackr"
+      },
+      {
+        "amount": "$7 Mn",
+        "round": "Debt",
+        "title": "Exclusive: Furlenco Raises $7 Mn Debt From Northern Arc, CredAvenue",
+        "url": "https://inc42.com/buzz/exclusive-furlenco-raises-7-mn-debt-from-northern-arc-credavenue/",
+        "date": "2025-03-07",
+        "source": "Inc42"
+      },
+      {
+        "round": "Debt",
+        "title": "Furlenco Raises 10 mn in Debt",
+        "url": "https://entrackr.com/2022/02/furlenco-raises-10-mn-in-debt/",
+        "date": "2022-02-23",
+        "source": "Entrackr"
+      }
+    ]
   },
   "dealshare": {
     "amount": "₹2157 Cr",
@@ -2155,6 +2203,23 @@
       }
     ]
   },
+  "store-my-goods": {
+    "amount": "₹4 Cr",
+    "title": "Store my Goods Raises rs 4 cr Led by Jiif",
+    "url": "https://entrackr.com/snippets/store-my-goods-raises-rs-4-cr-led-by-jiif-9036056",
+    "date": "2025-05-05",
+    "source": "Entrackr",
+    "history": []
+  },
+  "gostops": {
+    "amount": "₹35 Cr",
+    "round": "Series A",
+    "title": "Gostops Bags rs 35 cr in Series a Round Led by Blume Ventures",
+    "url": "https://entrackr.com/snippets/gostops-bags-rs-35-cr-in-series-a-round-led-by-blume-ventures-8841407",
+    "date": "2025-03-11",
+    "source": "Entrackr",
+    "history": []
+  },
   "nuuk": {
     "round": "Series A",
     "title": "Nuuk Raises 5 mn in Series a Round Led by Vertex Ventures",
@@ -2522,6 +2587,14 @@
       }
     ]
   },
+  "moove": {
+    "round": "Debt",
+    "title": "Moove Raises 10 mn in Debt Round From Stride Ventures",
+    "url": "https://entrackr.com/2024/02/moove-raises-10-mn-in-debt-round-from-stride-ventures/",
+    "date": "2024-02-14",
+    "source": "Entrackr",
+    "history": []
+  },
   "xpressbees": {
     "round": "Series G",
     "title": "Decoding Xpressbees 80 mn Series g Round Esops Buyback And More",
@@ -2783,6 +2856,14 @@
     "title": "Filo Raises 23 mn in Series a Led by Anthos Capital",
     "url": "https://entrackr.com/2022/03/filo-raises-23-mn-in-series-a-led-by-anthos-capital/",
     "date": "2022-03-03",
+    "source": "Entrackr",
+    "history": []
+  },
+  "shipsy": {
+    "round": "Series B",
+    "title": "Shipsy Raises 25 mn in Series b",
+    "url": "https://entrackr.com/2022/02/shipsy-raises-25-mn-in-series-b/",
+    "date": "2022-02-23",
     "source": "Entrackr",
     "history": []
   },
