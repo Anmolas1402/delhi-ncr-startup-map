@@ -1,62 +1,19 @@
 {
-  "invest-india": {
-    "amount": "₹70,000 Cr",
-    "title": "TCS HyperVault To Invest ₹70,000 Cr To Set Up AI Data Centre in Hyderabad",
-    "url": "https://inc42.com/buzz/tcs-hypervault-to-invest-%e2%82%b970000-cr-to-set-up-ai-data-centre-in-hyderabad/",
-    "date": "Sat, 05 Sep 2026 16:16:45 +0000",
+  "rentomojo": {
+    "amount": "₹376 Cr",
+    "round": "IPO",
+    "title": "IPO-Bound RentoMojo Nets ₹376 Cr From Anchor Investors",
+    "url": "https://inc42.com/buzz/ipo-bound-rentomojo-nets-%e2%82%b9376-cr-from-anchor-investors/",
+    "date": "Tue, 08 Sep 2026 17:56:43 +0000",
     "source": "Inc42",
     "history": [
       {
-        "amount": "$550 Mn",
-        "title": "Accel Closes Ninth India Fund With $550 Mn Corpus To Invest In AI, Deeptech",
-        "url": "https://inc42.com/buzz/accel-closes-ninth-india-fund-with-550-mn-corpus-to-invest-in-ai-deeptech/",
-        "date": "2026-08-12",
-        "source": "Inc42"
-      },
-      {
-        "amount": "$250 Mn",
-        "title": "Semiconductor Major Marvell To Invest $250 Mn in India, Double Headcount",
-        "url": "https://inc42.com/buzz/semiconductor-major-marvell-to-invest-250-mn-in-india-double-headcount/",
-        "date": "2026-07-29",
-        "source": "Inc42"
-      },
-      {
-        "amount": "₹65 Cr",
-        "title": "IndiaMART To Invest ₹65 Cr More In Fleetx, Raise Stake To 25.8%",
-        "url": "https://inc42.com/buzz/indiamart-to-invest-%e2%82%b965-cr-more-in-fleetx-raise-stake-to-25-8/",
-        "date": "2026-07-27",
-        "source": "Inc42"
-      },
-      {
-        "amount": "₹100 Cr",
-        "title": "Paytm Drops Bonus Share Plan to Invest rs 100 cr in Paytm Money",
-        "url": "https://entrackr.com/news/paytm-drops-bonus-share-plan-to-invest-rs-100-cr-in-paytm-money-12183396",
-        "date": "2026-07-21",
+        "round": "IPO",
+        "title": "Rentomojo IPO: Early investors set for up to 152X returns through OFS",
+        "url": "https://entrackr.com/news-analysis/rentomojo-ipo-early-investors-set-for-up-to-152x-returns-through-ofs-12495490",
+        "date": "Sat, 05 Sep 2026 13:33:50 +0530",
         "source": "Entrackr"
       },
-      {
-        "amount": "₹15,000 Cr",
-        "title": "Delhi Government Plans To Invest ₹15,000 Cr To Fuel Electric Mobility",
-        "url": "https://inc42.com/buzz/delhi-government-plans-to-invest-%e2%82%b915000-cr-to-fuel-electric-mobility/",
-        "date": "2026-06-29",
-        "source": "Inc42"
-      },
-      {
-        "amount": "$30 Bn",
-        "title": "AirTrunk To Invest $30 Bn In India To Set Up 5 GW Data Centre",
-        "url": "https://inc42.com/buzz/airtrunk-to-invest-30-bn-in-india-to-set-up-5-gw-data-centre/",
-        "date": "2026-06-05",
-        "source": "Inc42"
-      }
-    ]
-  },
-  "rentomojo": {
-    "round": "IPO",
-    "title": "Rentomojo IPO: Early investors set for up to 152X returns through OFS",
-    "url": "https://entrackr.com/news-analysis/rentomojo-ipo-early-investors-set-for-up-to-152x-returns-through-ofs-12495490",
-    "date": "Sat, 05 Sep 2026 13:33:50 +0530",
-    "source": "Entrackr",
-    "history": [
       {
         "amount": "₹150 Cr",
         "title": "Rentomojo Files Drhp to Raise rs 150 cr Via Fresh Issue",
@@ -73,13 +30,6 @@
     "date": "Thu, 03 Sep 2026 23:29:37 +0530",
     "source": "Entrackr",
     "history": [
-      {
-        "amount": "$60 Mn",
-        "title": "Exclusive: Qualcomm Ventures to lead $60 Mn round for Ultrahuman",
-        "url": "https://entrackr.com/exclusive/exclusive-qualcomm-ventures-to-lead-60-mn-round-for-ultrahuman-12480150",
-        "date": "Tue, 01 Sep 2026 16:02:46 +0530",
-        "source": "Entrackr"
-      },
       {
         "amount": "₹100 Cr",
         "round": "Debt",
@@ -229,6 +179,57 @@
         "title": "Shiprocket To Raise INR 219 Cr From KDT Ventures, Others",
         "url": "https://inc42.com/buzz/shiprocket-to-raise-inr-219-cr-from-kdt-ventures-others/",
         "date": "2024-12-28",
+        "source": "Inc42"
+      }
+    ]
+  },
+  "invest-india": {
+    "amount": "$550 Mn",
+    "title": "Accel Closes Ninth India Fund With $550 Mn Corpus To Invest In AI, Deeptech",
+    "url": "https://inc42.com/buzz/accel-closes-ninth-india-fund-with-550-mn-corpus-to-invest-in-ai-deeptech/",
+    "date": "2026-08-12",
+    "source": "Inc42",
+    "history": [
+      {
+        "amount": "$250 Mn",
+        "title": "Semiconductor Major Marvell To Invest $250 Mn in India, Double Headcount",
+        "url": "https://inc42.com/buzz/semiconductor-major-marvell-to-invest-250-mn-in-india-double-headcount/",
+        "date": "2026-07-29",
+        "source": "Inc42"
+      },
+      {
+        "amount": "₹65 Cr",
+        "title": "IndiaMART To Invest ₹65 Cr More In Fleetx, Raise Stake To 25.8%",
+        "url": "https://inc42.com/buzz/indiamart-to-invest-%e2%82%b965-cr-more-in-fleetx-raise-stake-to-25-8/",
+        "date": "2026-07-27",
+        "source": "Inc42"
+      },
+      {
+        "amount": "₹100 Cr",
+        "title": "Paytm Drops Bonus Share Plan to Invest rs 100 cr in Paytm Money",
+        "url": "https://entrackr.com/news/paytm-drops-bonus-share-plan-to-invest-rs-100-cr-in-paytm-money-12183396",
+        "date": "2026-07-21",
+        "source": "Entrackr"
+      },
+      {
+        "amount": "₹15,000 Cr",
+        "title": "Delhi Government Plans To Invest ₹15,000 Cr To Fuel Electric Mobility",
+        "url": "https://inc42.com/buzz/delhi-government-plans-to-invest-%e2%82%b915000-cr-to-fuel-electric-mobility/",
+        "date": "2026-06-29",
+        "source": "Inc42"
+      },
+      {
+        "amount": "$30 Bn",
+        "title": "AirTrunk To Invest $30 Bn In India To Set Up 5 GW Data Centre",
+        "url": "https://inc42.com/buzz/airtrunk-to-invest-30-bn-in-india-to-set-up-5-gw-data-centre/",
+        "date": "2026-06-05",
+        "source": "Inc42"
+      },
+      {
+        "amount": "$20 Mn",
+        "title": "Cars24 To Invest $20 Mn In Early Stage AI Startups",
+        "url": "https://inc42.com/buzz/cars24-to-invest-20-mn-in-early-stage-ai-startups/",
+        "date": "2026-06-01",
         "source": "Inc42"
       }
     ]
@@ -868,29 +869,6 @@
       }
     ]
   },
-  "fraganote": {
-    "round": "Series A",
-    "title": "v3 Ventures Leads 3 mn Series a Round in Perfumery Brand Fraganote",
-    "url": "https://entrackr.com/snippets/v3-ventures-leads-3-mn-series-a-round-in-perfumery-brand-fraganote-11905033",
-    "date": "2026-06-03",
-    "source": "Entrackr",
-    "history": [
-      {
-        "amount": "$3 Mn",
-        "title": "Exclusive: D2C Perfume Brand Fraganote Raises $3 Mn To Expand Product Portfolio",
-        "url": "https://inc42.com/buzz/exclusive-d2c-perfume-brand-fraganote-raises-3-mn-to-expand-product-portfolio/",
-        "date": "2026-06-03",
-        "source": "Inc42"
-      },
-      {
-        "round": "Pre Series A",
-        "title": "Fraganote Raises 1 mn in Pre Series a Round Led by Rukam Capital",
-        "url": "https://entrackr.com/snippets/fraganote-raises-1-mn-in-pre-series-a-round-led-by-rukam-capital-9627733",
-        "date": "2025-08-05",
-        "source": "Entrackr"
-      }
-    ]
-  },
   "rapido": {
     "round": "Bridge",
     "title": "Westbridge And Prosus Own 56 Stake in Rapido After Latest 240 mn Funding Round",
@@ -991,14 +969,6 @@
         "source": "Entrackr"
       }
     ]
-  },
-  "fairdealmarket": {
-    "amount": "$15 Mn",
-    "title": "Fairdeal.Market Bags $15 Mn To Scale Its B2B Quick Commerce Platform",
-    "url": "https://inc42.com/buzz/fairdeal-market-bags-15-mn-to-scale-its-b2b-quick-commerce-platform/",
-    "date": "2026-05-26",
-    "source": "Inc42",
-    "history": []
   },
   "country-delight": {
     "round": "Debt",
@@ -1421,6 +1391,15 @@
         "source": "Entrackr"
       }
     ]
+  },
+  "wanderon": {
+    "amount": "₹54 Cr",
+    "round": "Series A",
+    "title": "Travel Brand Wanderon Bags rs 54 cr in Series a From Dsg And Caaf",
+    "url": "https://entrackr.com/snippets/travel-brand-wanderon-bags-rs-54-cr-in-series-a-from-dsg-and-caaf-11014847",
+    "date": "2026-01-20",
+    "source": "Entrackr",
+    "history": []
   },
   "shadowfax": {
     "amount": "₹850 Cr",

@@ -13,6 +13,12 @@
       "url": "https://job-boards.greenhouse.io/theknotworldwide/jobs/5406517008",
       "location": "Gurugram, Haryana, India",
       "source": "careers"
+    },
+    {
+      "title": "Customer Support with experience in Graphic Design",
+      "url": "https://job-boards.greenhouse.io/theknotworldwide/jobs/5366593008",
+      "location": "Gurugram, Haryana, India",
+      "source": "careers"
     }
   ],
   "map": [
@@ -123,12 +129,6 @@
       "source": "careers"
     },
     {
-      "title": "Senior Business Development Representative",
-      "url": "https://apply.workable.com/j/C26324D236",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
       "title": "Software Development Engineer -3",
       "url": "https://apply.workable.com/j/6802996BCB",
       "location": "Noida, India",
@@ -158,6 +158,14 @@
       "title": "Senior Software Engineer - UI",
       "url": "https://jobs.ashbyhq.com/Ontic/800142fe-93e2-42fd-9af4-0084ea813a41",
       "location": "Noida, India",
+      "source": "careers"
+    }
+  ],
+  "smart-working": [
+    {
+      "title": "Lead PHP/Symfony Engineer (Remote, Full-Time) - [HR191]",
+      "url": "https://jobs.lever.co/smart-working-solutions/eb63f1a9-443b-48a4-88ec-99c8516a8c06",
+      "location": "Noida",
       "source": "careers"
     }
   ],
@@ -205,12 +213,6 @@
       "source": "careers"
     },
     {
-      "title": "Product Manager I",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8598289002",
-      "location": "Delhi",
-      "source": "careers"
-    },
-    {
       "title": "Security Automation Engineer",
       "url": "https://job-boards.greenhouse.io/alphasense/jobs/8644546002",
       "location": "Delhi",
@@ -226,6 +228,20 @@
       "title": "Staff Site Reliability Engineer",
       "url": "https://job-boards.greenhouse.io/alphasense/jobs/8358708002",
       "location": "Delhi",
+      "source": "careers"
+    }
+  ],
+  "wizikey": [
+    {
+      "title": "Senior Manager – Media Sales & Advertising Sales (7-12 yrs)",
+      "url": "https://careers.smartrecruiters.com/Wizikey/744000147203339",
+      "location": "Gurugram, in",
+      "source": "careers"
+    },
+    {
+      "title": "Sales Manager – Media Sales & Advertising Sales( 4-8 yrs)",
+      "url": "https://careers.smartrecruiters.com/Wizikey/744000147203109",
+      "location": "Gurugram, in",
       "source": "careers"
     }
   ],
@@ -297,25 +313,49 @@
       "source": "careers"
     }
   ],
-  "wizikey": [
+  "cint": [
     {
-      "title": "Senior Manager – Media Sales & Advertising Sales (7-12 yrs)",
-      "url": "https://careers.smartrecruiters.com/Wizikey/744000147203339",
-      "location": "Gurugram, in",
-      "source": "careers"
-    },
-    {
-      "title": "Sales Manager – Media Sales & Advertising Sales( 4-8 yrs)",
-      "url": "https://careers.smartrecruiters.com/Wizikey/744000147203109",
+      "title": "Survey Programming Consultant",
+      "url": "https://careers.smartrecruiters.com/Cint/744000148325771",
       "location": "Gurugram, in",
       "source": "careers"
     }
   ],
-  "cint": [
+  "shield-ai": [
     {
-      "title": "Survey Programming Consultant, Project Success",
-      "url": "https://careers.smartrecruiters.com/Cint/744000143154619",
-      "location": "Gurugram, in",
+      "title": "Chief of Staff, AI Hive (R5599)",
+      "url": "https://jobs.lever.co/shieldai/a0e81787-f1f0-4bd0-be97-49039b3bed07",
+      "location": "New Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Software Engineer, Autonomy Applications Engineering",
+      "url": "https://jobs.lever.co/shieldai/c223a9c5-e3b3-4da1-b523-1b1045bdf296",
+      "location": "New Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Staff BD Account Executive - Autonomy Specialist - India",
+      "url": "https://jobs.lever.co/shieldai/ab1475b5-70fd-411a-990b-ddbb72324929",
+      "location": "New Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Staff Engineer, Software Autonomy (R5125)",
+      "url": "https://jobs.lever.co/shieldai/0a4c3e5c-3b63-4f16-a483-3a8247f78228",
+      "location": "New Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Simulation Specialist, India",
+      "url": "https://jobs.lever.co/shieldai/dc5f3c97-0b1f-4fc7-bd7e-b4a8504486b5",
+      "location": "New Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Staff Software Engineer, Autonomy Applications Engineering",
+      "url": "https://jobs.lever.co/shieldai/20ba2fbb-f9b3-4408-ac5c-7809a8446ea3",
+      "location": "New Delhi",
       "source": "careers"
     }
   ],
@@ -323,6 +363,12 @@
     {
       "title": "Associate Project Manager- Gen AI Operations",
       "url": "https://jobs.lever.co/weloglobal/b1e0450f-3f8e-4c0d-8db5-f2e40278f8fa",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Associate Technical Publication Engineer",
+      "url": "https://jobs.lever.co/weloglobal/7903f79a-fe0f-46e3-ac8b-83b607574453",
       "location": "Gurgaon, India",
       "source": "careers"
     },
@@ -342,52 +388,6 @@
       "title": "Senior Project Manager - Generative AI Data Operations",
       "url": "https://jobs.lever.co/weloglobal/38fe5666-344b-4917-bdfa-88a0bfcc4bf4",
       "location": "Gurgaon, India",
-      "source": "careers"
-    }
-  ],
-  "smart-working": [
-    {
-      "title": "Lead PHP/Symfony Engineer (Remote, Full-Time) - [HR191]",
-      "url": "https://jobs.lever.co/smart-working-solutions/eb63f1a9-443b-48a4-88ec-99c8516a8c06",
-      "location": "Noida",
-      "source": "careers"
-    },
-    {
-      "title": "QA Automation Engineer (Remote, Full-Time) [HR189]",
-      "url": "https://jobs.lever.co/smart-working-solutions/884b0cac-2ff6-4161-bacc-0cb94e98013c",
-      "location": "Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Full Stack AI Engineer (Remote, Contractual) [AS282]",
-      "url": "https://jobs.lever.co/smart-working-solutions/3d0520d2-ddf4-4943-aeb5-91bb13059449",
-      "location": "Delhi",
-      "source": "careers"
-    }
-  ],
-  "shield-ai": [
-    {
-      "title": "Chief of Staff, AI Hive (R5599)",
-      "url": "https://jobs.lever.co/shieldai/a0e81787-f1f0-4bd0-be97-49039b3bed07",
-      "location": "New Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Software Engineer, Autonomy Applications Engineering",
-      "url": "https://jobs.lever.co/shieldai/c223a9c5-e3b3-4da1-b523-1b1045bdf296",
-      "location": "New Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Staff Engineer, Software Autonomy (R5125)",
-      "url": "https://jobs.lever.co/shieldai/0a4c3e5c-3b63-4f16-a483-3a8247f78228",
-      "location": "New Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Staff Software Engineer, Autonomy Applications Engineering",
-      "url": "https://jobs.lever.co/shieldai/20ba2fbb-f9b3-4408-ac5c-7809a8446ea3",
-      "location": "New Delhi",
       "source": "careers"
     }
   ]
