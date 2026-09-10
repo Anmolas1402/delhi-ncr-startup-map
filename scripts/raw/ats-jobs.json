@@ -19,25 +19,89 @@
       "url": "https://job-boards.greenhouse.io/theknotworldwide/jobs/5366593008",
       "location": "Gurugram, Haryana, India",
       "source": "careers"
+    },
+    {
+      "title": "US Couples Support (Customer)",
+      "url": "https://job-boards.greenhouse.io/theknotworldwide/jobs/5395115008",
+      "location": "Gurugram, Haryana, India",
+      "source": "careers"
     }
   ],
-  "map": [
+  "trackier": [
     {
-      "title": "AEM - UI EDS - Consultant",
-      "url": "https://job-boards.greenhouse.io/map/jobs/8706872002",
-      "location": "New Delhi, India",
+      "title": "Business Development Representative",
+      "url": "https://apply.workable.com/j/BA207AF9EF",
+      "location": "Noida, India",
       "source": "careers"
     },
     {
-      "title": "Lead QA Engineer",
-      "url": "https://job-boards.greenhouse.io/map/jobs/8441199002",
-      "location": "New Delhi, Delhi, India",
+      "title": "Content Intern",
+      "url": "https://apply.workable.com/j/3491801CB7",
+      "location": "Noida, India",
       "source": "careers"
     },
     {
-      "title": "Senior QA Engineer (automation) Contractor",
-      "url": "https://job-boards.greenhouse.io/map/jobs/8630694002",
-      "location": "New Delhi, India",
+      "title": "Customer Success- (B.tech)",
+      "url": "https://apply.workable.com/j/AD67C75DC1",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Performance Marketing Lead (Growth & Operations) - B.Tech",
+      "url": "https://apply.workable.com/j/6D6218644C",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "SEO Intern",
+      "url": "https://apply.workable.com/j/BB8C93FE7B",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Software Development Engineer -3",
+      "url": "https://apply.workable.com/j/6802996BCB",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Software Development Engineer Test- II (QA Engineer)",
+      "url": "https://apply.workable.com/j/2A784D40D7",
+      "location": "Noida, India",
+      "source": "careers"
+    }
+  ],
+  "athena-education": [
+    {
+      "title": "Associate/ Associate Manager - Writing",
+      "url": "https://jobs.lever.co/athena-education/8f9cb4b5-155f-4eae-8f77-ef801a4110da",
+      "location": "Gurugram",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Associate / Associate Manager - Business Development and Partnerships",
+      "url": "https://jobs.lever.co/athena-education/b86a5a14-dec8-4ec1-8e41-3ef3cb460382",
+      "location": "Gurugram",
+      "source": "careers"
+    },
+    {
+      "title": "Team Lead- Education Consulting",
+      "url": "https://jobs.lever.co/athena-education/b5ea3779-6195-429b-9f31-7736d9d122e2",
+      "location": "Gurugram",
+      "source": "careers"
+    },
+    {
+      "title": "Technical Director- Writing",
+      "url": "https://jobs.lever.co/athena-education/4b1432e7-7ed4-4502-9441-506861d6ebe9",
+      "location": "Gurugram",
+      "source": "careers"
+    }
+  ],
+  "smart-working": [
+    {
+      "title": "Lead PHP/Symfony Engineer (Remote, Full-Time) - [HR191]",
+      "url": "https://jobs.lever.co/smart-working-solutions/eb63f1a9-443b-48a4-88ec-99c8516a8c06",
+      "location": "Noida",
       "source": "careers"
     }
   ],
@@ -109,35 +173,23 @@
       "source": "careers"
     }
   ],
-  "trackier": [
+  "map": [
     {
-      "title": "Business Development Representative",
-      "url": "https://apply.workable.com/j/BA207AF9EF",
-      "location": "Noida, India",
+      "title": "AEM - UI EDS - Consultant",
+      "url": "https://job-boards.greenhouse.io/map/jobs/8706872002",
+      "location": "New Delhi, India",
       "source": "careers"
     },
     {
-      "title": "Customer Success- (B.tech)",
-      "url": "https://apply.workable.com/j/AD67C75DC1",
-      "location": "Noida, India",
+      "title": "Lead QA Engineer",
+      "url": "https://job-boards.greenhouse.io/map/jobs/8441199002",
+      "location": "New Delhi, Delhi, India",
       "source": "careers"
     },
     {
-      "title": "Performance Marketing Lead (Growth & Operations) - B.Tech",
-      "url": "https://apply.workable.com/j/6D6218644C",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Software Development Engineer -3",
-      "url": "https://apply.workable.com/j/6802996BCB",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Software Development Engineer Test- II (QA Engineer)",
-      "url": "https://apply.workable.com/j/2A784D40D7",
-      "location": "Noida, India",
+      "title": "Senior QA Engineer (automation) Contractor",
+      "url": "https://job-boards.greenhouse.io/map/jobs/8630694002",
+      "location": "New Delhi, India",
       "source": "careers"
     }
   ],
@@ -161,11 +213,43 @@
       "source": "careers"
     }
   ],
-  "smart-working": [
+  "primevigilance": [
     {
-      "title": "Lead PHP/Symfony Engineer (Remote, Full-Time) - [HR191]",
-      "url": "https://jobs.lever.co/smart-working-solutions/eb63f1a9-443b-48a4-88ec-99c8516a8c06",
-      "location": "Noida",
+      "title": "Senior Consultant - Validation (Pharmacovigilance projects)",
+      "url": "https://careers.smartrecruiters.com/Ergomed/744000148268111",
+      "location": "Noida, in",
+      "source": "careers"
+    },
+    {
+      "title": "Project Manager ( Pharmacovigilance )",
+      "url": "https://careers.smartrecruiters.com/Ergomed/744000147204704",
+      "location": "Noida, in",
+      "source": "careers"
+    },
+    {
+      "title": "Finance Project Coordinator",
+      "url": "https://careers.smartrecruiters.com/Ergomed/744000147199784",
+      "location": "Noida, in",
+      "source": "careers"
+    }
+  ],
+  "wizikey": [
+    {
+      "title": "Sales Manager – B2B SaaS",
+      "url": "https://careers.smartrecruiters.com/Wizikey/744000148672349",
+      "location": "Gurugram, in",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Manager – Media Sales & Advertising Sales (7-12 yrs)",
+      "url": "https://careers.smartrecruiters.com/Wizikey/744000147203339",
+      "location": "Gurugram, in",
+      "source": "careers"
+    },
+    {
+      "title": "Sales Manager – Media Sales & Advertising Sales( 4-8 yrs)",
+      "url": "https://careers.smartrecruiters.com/Wizikey/744000147203109",
+      "location": "Gurugram, in",
       "source": "careers"
     }
   ],
@@ -231,17 +315,35 @@
       "source": "careers"
     }
   ],
-  "wizikey": [
+  "welocalize": [
     {
-      "title": "Senior Manager – Media Sales & Advertising Sales (7-12 yrs)",
-      "url": "https://careers.smartrecruiters.com/Wizikey/744000147203339",
-      "location": "Gurugram, in",
+      "title": "Associate Project Manager- Gen AI Operations",
+      "url": "https://jobs.lever.co/weloglobal/b1e0450f-3f8e-4c0d-8db5-f2e40278f8fa",
+      "location": "Gurgaon, India",
       "source": "careers"
     },
     {
-      "title": "Sales Manager – Media Sales & Advertising Sales( 4-8 yrs)",
-      "url": "https://careers.smartrecruiters.com/Wizikey/744000147203109",
-      "location": "Gurugram, in",
+      "title": "Associate Technical Publication Engineer",
+      "url": "https://jobs.lever.co/weloglobal/7903f79a-fe0f-46e3-ac8b-83b607574453",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Hindi Linguist",
+      "url": "https://jobs.lever.co/weloglobal/b1209960-15d0-4bca-883f-0304548215c0",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "IT Support Engineer",
+      "url": "https://jobs.lever.co/weloglobal/952e6188-856a-490a-bf4d-d7e2b0ff484f",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Project Manager - Generative AI Data Operations",
+      "url": "https://jobs.lever.co/weloglobal/38fe5666-344b-4917-bdfa-88a0bfcc4bf4",
+      "location": "Gurgaon, India",
       "source": "careers"
     }
   ],
@@ -315,6 +417,12 @@
   ],
   "cint": [
     {
+      "title": "Scrum Master / Delivery Coach",
+      "url": "https://careers.smartrecruiters.com/Cint/744000148535525",
+      "location": "Gurugram, in",
+      "source": "careers"
+    },
+    {
       "title": "Survey Programming Consultant",
       "url": "https://careers.smartrecruiters.com/Cint/744000148325771",
       "location": "Gurugram, in",
@@ -356,38 +464,6 @@
       "title": "Staff Software Engineer, Autonomy Applications Engineering",
       "url": "https://jobs.lever.co/shieldai/20ba2fbb-f9b3-4408-ac5c-7809a8446ea3",
       "location": "New Delhi",
-      "source": "careers"
-    }
-  ],
-  "welocalize": [
-    {
-      "title": "Associate Project Manager- Gen AI Operations",
-      "url": "https://jobs.lever.co/weloglobal/b1e0450f-3f8e-4c0d-8db5-f2e40278f8fa",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Associate Technical Publication Engineer",
-      "url": "https://jobs.lever.co/weloglobal/7903f79a-fe0f-46e3-ac8b-83b607574453",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Hindi Linguist",
-      "url": "https://jobs.lever.co/weloglobal/b1209960-15d0-4bca-883f-0304548215c0",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "IT Support Engineer",
-      "url": "https://jobs.lever.co/weloglobal/952e6188-856a-490a-bf4d-d7e2b0ff484f",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Project Manager - Generative AI Data Operations",
-      "url": "https://jobs.lever.co/weloglobal/38fe5666-344b-4917-bdfa-88a0bfcc4bf4",
-      "location": "Gurgaon, India",
       "source": "careers"
     }
   ]

@@ -2,10 +2,10 @@
   "rentomojo": {
     "amount": "₹376 Cr",
     "round": "IPO",
-    "title": "IPO-Bound RentoMojo Nets ₹376 Cr From Anchor Investors",
-    "url": "https://inc42.com/buzz/ipo-bound-rentomojo-nets-%e2%82%b9376-cr-from-anchor-investors/",
-    "date": "Tue, 08 Sep 2026 17:56:43 +0000",
-    "source": "Inc42",
+    "title": "Rentomojo raises Rs 376 Cr from anchor investors ahead of IPO",
+    "url": "https://entrackr.com/news/rentomojo-raises-rs-376-cr-from-anchor-investors-ahead-of-ipo-12509513",
+    "date": "Wed, 09 Sep 2026 11:35:58 +0530",
+    "source": "Entrackr",
     "history": [
       {
         "round": "IPO",
@@ -642,6 +642,38 @@
       }
     ]
   },
+  "rusk-media": {
+    "amount": "₹100 Cr",
+    "round": "Pre Series C",
+    "title": "Rusk Media Raises rs 100 cr in Pre Series c Round Led by Nazara Technologies",
+    "url": "https://entrackr.com/news/rusk-media-raises-rs-100-cr-in-pre-series-c-round-led-by-nazara-technologies-12050381",
+    "date": "2026-06-18",
+    "source": "Entrackr",
+    "history": [
+      {
+        "amount": "₹100 Cr",
+        "title": "Digital Entertainment Startup Rusk Media Secures ₹100 Cr",
+        "url": "https://inc42.com/buzz/digital-entertainment-startup-rusk-media-secures-%e2%82%b9100-cr/",
+        "date": "2026-06-18",
+        "source": "Inc42"
+      },
+      {
+        "amount": "₹103 Cr",
+        "round": "Series B",
+        "title": "Rusk Media Raises rs 103 cr in Series b Round",
+        "url": "https://entrackr.com/news/rusk-media-raises-rs-103-cr-in-series-b-round-10544942",
+        "date": "2025-10-09",
+        "source": "Entrackr"
+      },
+      {
+        "round": "Series B",
+        "title": "Exclusive Rusk Media to Raise 85 mn in Series b",
+        "url": "https://entrackr.com/exclusive/exclusive-rusk-media-to-raise-85-mn-in-series-b-8838537",
+        "date": "2025-03-10",
+        "source": "Entrackr"
+      }
+    ]
+  },
   "vetic": {
     "amount": "$40 Mn",
     "title": "Petcare Startup Vetic Secures $40 Mn To Scale Clinic Network",
@@ -1179,6 +1211,36 @@
     "source": "Entrackr",
     "history": []
   },
+  "pluckk": {
+    "amount": "₹100 Cr",
+    "title": "Pluckk Raises rs 100 cr From Euro Gulf Investment",
+    "url": "https://entrackr.com/news/pluckk-raises-rs-100-cr-from-euro-gulf-investment-11703844",
+    "date": "2026-04-09",
+    "source": "Entrackr",
+    "history": [
+      {
+        "amount": "₹100 Cr",
+        "title": "Exclusive Pluckk Set to Raise rs 100 cr From Euro Gulf Investment",
+        "url": "https://entrackr.com/exclusive/exclusive-pluckk-set-to-raise-rs-100-cr-from-euro-gulf-investment-11147572",
+        "date": "2026-02-23",
+        "source": "Entrackr"
+      },
+      {
+        "round": "Series A",
+        "title": "Exclusive Kareena Kapoor Backed Pluckk to Raise 10 mn in Series a",
+        "url": "https://entrackr.com/exclusive/exclusive-kareena-kapoor-backed-pluckk-to-raise-10-mn-in-series-a-8898308",
+        "date": "2025-03-28",
+        "source": "Entrackr"
+      },
+      {
+        "round": "Seed",
+        "title": "Pluckk Raises 5 mn in Seed Round",
+        "url": "https://entrackr.com/2022/01/pluckk-raises-5-mn-in-seed-round/",
+        "date": "2022-01-19",
+        "source": "Entrackr"
+      }
+    ]
+  },
   "ecoil": {
     "round": "Series A",
     "title": "Ecoil Raises 25 mn in Series a Led by Fundalogical Ventures",
@@ -1350,6 +1412,22 @@
     "date": "2026-02-23",
     "source": "Entrackr",
     "history": []
+  },
+  "ukhi": {
+    "round": "Seed",
+    "title": "Ukhi Raises Seed Round Led by Venture Catalysts",
+    "url": "https://entrackr.com/snippets/ukhi-raises-seed-round-led-by-venture-catalysts-11099922",
+    "date": "2026-02-12",
+    "source": "Entrackr",
+    "history": [
+      {
+        "round": "Pre Seed",
+        "title": "Biomaterials Startup Ukhi Raises 12 mn in Pre Seed Round",
+        "url": "https://entrackr.com/snippets/biomaterials-startup-ukhi-raises-12-mn-in-pre-seed-round-7607031",
+        "date": "2024-11-25",
+        "source": "Entrackr"
+      }
+    ]
   },
   "elevate-now": {
     "amount": "₹18 Cr",
@@ -2350,6 +2428,14 @@
         "source": "Entrackr"
       }
     ]
+  },
+  "brainsightai": {
+    "amount": "$5 Mn",
+    "title": "BrainSightAI Bags $5 Mn Led By IAN Alpha Fund",
+    "url": "https://inc42.com/buzz/brainsightai-bags-5-mn-led-by-ian-alpha-fund/",
+    "date": "2025-01-08",
+    "source": "Inc42",
+    "history": []
   },
   "pristyn-care": {
     "amount": "$100 Mn",
