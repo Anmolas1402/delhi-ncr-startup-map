@@ -27,6 +27,32 @@
       "source": "careers"
     }
   ],
+  "athena-education": [
+    {
+      "title": "Associate/ Associate Manager - Writing",
+      "url": "https://jobs.lever.co/athena-education/8f9cb4b5-155f-4eae-8f77-ef801a4110da",
+      "location": "Gurugram",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Associate / Associate Manager - Business Development and Partnerships",
+      "url": "https://jobs.lever.co/athena-education/b86a5a14-dec8-4ec1-8e41-3ef3cb460382",
+      "location": "Gurugram",
+      "source": "careers"
+    },
+    {
+      "title": "Team Lead- Education Consulting",
+      "url": "https://jobs.lever.co/athena-education/b5ea3779-6195-429b-9f31-7736d9d122e2",
+      "location": "Gurugram",
+      "source": "careers"
+    },
+    {
+      "title": "Technical Director- Writing",
+      "url": "https://jobs.lever.co/athena-education/4b1432e7-7ed4-4502-9441-506861d6ebe9",
+      "location": "Gurugram",
+      "source": "careers"
+    }
+  ],
   "trackier": [
     {
       "title": "Business Development Representative",
@@ -68,40 +94,6 @@
       "title": "Software Development Engineer Test- II (QA Engineer)",
       "url": "https://apply.workable.com/j/2A784D40D7",
       "location": "Noida, India",
-      "source": "careers"
-    }
-  ],
-  "athena-education": [
-    {
-      "title": "Associate/ Associate Manager - Writing",
-      "url": "https://jobs.lever.co/athena-education/8f9cb4b5-155f-4eae-8f77-ef801a4110da",
-      "location": "Gurugram",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Associate / Associate Manager - Business Development and Partnerships",
-      "url": "https://jobs.lever.co/athena-education/b86a5a14-dec8-4ec1-8e41-3ef3cb460382",
-      "location": "Gurugram",
-      "source": "careers"
-    },
-    {
-      "title": "Team Lead- Education Consulting",
-      "url": "https://jobs.lever.co/athena-education/b5ea3779-6195-429b-9f31-7736d9d122e2",
-      "location": "Gurugram",
-      "source": "careers"
-    },
-    {
-      "title": "Technical Director- Writing",
-      "url": "https://jobs.lever.co/athena-education/4b1432e7-7ed4-4502-9441-506861d6ebe9",
-      "location": "Gurugram",
-      "source": "careers"
-    }
-  ],
-  "smart-working": [
-    {
-      "title": "Lead PHP/Symfony Engineer (Remote, Full-Time) - [HR191]",
-      "url": "https://jobs.lever.co/smart-working-solutions/eb63f1a9-443b-48a4-88ec-99c8516a8c06",
-      "location": "Noida",
       "source": "careers"
     }
   ],
@@ -213,16 +205,18 @@
       "source": "careers"
     }
   ],
+  "smart-working": [
+    {
+      "title": "Lead PHP/Symfony Engineer (Remote, Full-Time) - [HR191]",
+      "url": "https://jobs.lever.co/smart-working-solutions/eb63f1a9-443b-48a4-88ec-99c8516a8c06",
+      "location": "Noida",
+      "source": "careers"
+    }
+  ],
   "primevigilance": [
     {
       "title": "Senior Consultant - Validation (Pharmacovigilance projects)",
       "url": "https://careers.smartrecruiters.com/Ergomed/744000148268111",
-      "location": "Noida, in",
-      "source": "careers"
-    },
-    {
-      "title": "Project Manager ( Pharmacovigilance )",
-      "url": "https://careers.smartrecruiters.com/Ergomed/744000147204704",
       "location": "Noida, in",
       "source": "careers"
     },
@@ -254,12 +248,6 @@
     }
   ],
   "alphasense": [
-    {
-      "title": "Client Due Dilligence Analyst (DDQ)",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8658276002",
-      "location": "Delhi",
-      "source": "careers"
-    },
     {
       "title": "Cloud Support Engineer",
       "url": "https://job-boards.greenhouse.io/alphasense/jobs/8556014002",
@@ -315,35 +303,47 @@
       "source": "careers"
     }
   ],
-  "welocalize": [
+  "shield-ai": [
     {
-      "title": "Associate Project Manager- Gen AI Operations",
-      "url": "https://jobs.lever.co/weloglobal/b1e0450f-3f8e-4c0d-8db5-f2e40278f8fa",
-      "location": "Gurgaon, India",
+      "title": "Chief of Staff, AI Hive (R5599)",
+      "url": "https://jobs.lever.co/shieldai/a0e81787-f1f0-4bd0-be97-49039b3bed07",
+      "location": "New Delhi",
       "source": "careers"
     },
     {
-      "title": "Associate Technical Publication Engineer",
-      "url": "https://jobs.lever.co/weloglobal/7903f79a-fe0f-46e3-ac8b-83b607574453",
-      "location": "Gurgaon, India",
+      "title": "Field Marketing Manager, India",
+      "url": "https://jobs.lever.co/shieldai/28136dd4-edd8-4da6-a6a1-7ce139654c96",
+      "location": "New Delhi",
       "source": "careers"
     },
     {
-      "title": "Hindi Linguist",
-      "url": "https://jobs.lever.co/weloglobal/b1209960-15d0-4bca-883f-0304548215c0",
-      "location": "Gurgaon, India",
+      "title": "Senior Software Engineer, Autonomy Applications Engineering",
+      "url": "https://jobs.lever.co/shieldai/c223a9c5-e3b3-4da1-b523-1b1045bdf296",
+      "location": "New Delhi",
       "source": "careers"
     },
     {
-      "title": "IT Support Engineer",
-      "url": "https://jobs.lever.co/weloglobal/952e6188-856a-490a-bf4d-d7e2b0ff484f",
-      "location": "Gurgaon, India",
+      "title": "Senior Staff BD Account Executive - Autonomy Specialist - India",
+      "url": "https://jobs.lever.co/shieldai/ab1475b5-70fd-411a-990b-ddbb72324929",
+      "location": "New Delhi",
       "source": "careers"
     },
     {
-      "title": "Senior Project Manager - Generative AI Data Operations",
-      "url": "https://jobs.lever.co/weloglobal/38fe5666-344b-4917-bdfa-88a0bfcc4bf4",
-      "location": "Gurgaon, India",
+      "title": "Senior Staff Engineer, Software Autonomy (R5125)",
+      "url": "https://jobs.lever.co/shieldai/0a4c3e5c-3b63-4f16-a483-3a8247f78228",
+      "location": "New Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Simulation Specialist, India",
+      "url": "https://jobs.lever.co/shieldai/dc5f3c97-0b1f-4fc7-bd7e-b4a8504486b5",
+      "location": "New Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Staff Software Engineer, Autonomy Applications Engineering",
+      "url": "https://jobs.lever.co/shieldai/20ba2fbb-f9b3-4408-ac5c-7809a8446ea3",
+      "location": "New Delhi",
       "source": "careers"
     }
   ],
@@ -429,41 +429,61 @@
       "source": "careers"
     }
   ],
-  "shield-ai": [
+  "arket": [
     {
-      "title": "Chief of Staff, AI Hive (R5599)",
-      "url": "https://jobs.lever.co/shieldai/a0e81787-f1f0-4bd0-be97-49039b3bed07",
-      "location": "New Delhi",
+      "title": "Sales Advisor",
+      "url": "https://careers.smartrecruiters.com/HMGroup/744000148765518",
+      "location": "Faridabad, in",
       "source": "careers"
     },
     {
-      "title": "Senior Software Engineer, Autonomy Applications Engineering",
-      "url": "https://jobs.lever.co/shieldai/c223a9c5-e3b3-4da1-b523-1b1045bdf296",
-      "location": "New Delhi",
+      "title": "Sales Advisor",
+      "url": "https://careers.smartrecruiters.com/HMGroup/744000148762349",
+      "location": "Gurgaon, in",
       "source": "careers"
     },
     {
-      "title": "Senior Staff BD Account Executive - Autonomy Specialist - India",
-      "url": "https://jobs.lever.co/shieldai/ab1475b5-70fd-411a-990b-ddbb72324929",
-      "location": "New Delhi",
+      "title": "Sales Advisor-Part Time",
+      "url": "https://careers.smartrecruiters.com/HMGroup/744000148762119",
+      "location": "Noida, in",
       "source": "careers"
     },
     {
-      "title": "Senior Staff Engineer, Software Autonomy (R5125)",
-      "url": "https://jobs.lever.co/shieldai/0a4c3e5c-3b63-4f16-a483-3a8247f78228",
-      "location": "New Delhi",
+      "title": "Sales Advisor-Part Time",
+      "url": "https://careers.smartrecruiters.com/HMGroup/744000148760527",
+      "location": "Gurgaon, in",
+      "source": "careers"
+    }
+  ],
+  "welocalize": [
+    {
+      "title": "Associate Project Manager- Gen AI Operations",
+      "url": "https://jobs.lever.co/weloglobal/b1e0450f-3f8e-4c0d-8db5-f2e40278f8fa",
+      "location": "Gurgaon, India",
       "source": "careers"
     },
     {
-      "title": "Simulation Specialist, India",
-      "url": "https://jobs.lever.co/shieldai/dc5f3c97-0b1f-4fc7-bd7e-b4a8504486b5",
-      "location": "New Delhi",
+      "title": "Associate Technical Publication Engineer",
+      "url": "https://jobs.lever.co/weloglobal/7903f79a-fe0f-46e3-ac8b-83b607574453",
+      "location": "Gurgaon, India",
       "source": "careers"
     },
     {
-      "title": "Staff Software Engineer, Autonomy Applications Engineering",
-      "url": "https://jobs.lever.co/shieldai/20ba2fbb-f9b3-4408-ac5c-7809a8446ea3",
-      "location": "New Delhi",
+      "title": "Hindi Linguist",
+      "url": "https://jobs.lever.co/weloglobal/b1209960-15d0-4bca-883f-0304548215c0",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "IT Support Engineer",
+      "url": "https://jobs.lever.co/weloglobal/952e6188-856a-490a-bf4d-d7e2b0ff484f",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Project Manager - Generative AI Data Operations",
+      "url": "https://jobs.lever.co/weloglobal/38fe5666-344b-4917-bdfa-88a0bfcc4bf4",
+      "location": "Gurgaon, India",
       "source": "careers"
     }
   ]

@@ -23,30 +23,6 @@
       }
     ]
   },
-  "ultrahuman": {
-    "amount": "$70 Mn",
-    "title": "Ultrahuman raises $70 Mn from Qualcomm, Alpha Wave, Nexus and others",
-    "url": "https://entrackr.com/news/ultrahuman-raises-70-mn-from-qualcomm-alpha-wave-nexus-and-others-12489004",
-    "date": "Thu, 03 Sep 2026 23:29:37 +0530",
-    "source": "Entrackr",
-    "history": [
-      {
-        "amount": "₹100 Cr",
-        "round": "Debt",
-        "title": "Ultrahuman Raises rs 100 cr in Debt From Alteria Capital",
-        "url": "https://entrackr.com/news/ultrahuman-raises-rs-100-cr-in-debt-from-alteria-capital-10798549",
-        "date": "2025-11-21",
-        "source": "Entrackr"
-      },
-      {
-        "round": "Series B",
-        "title": "Ultrahuman Raises 35 mn in Series b Round",
-        "url": "https://entrackr.com/2024/03/ultrahuman-raises-35-mn-in-series-b-round/",
-        "date": "2024-03-20",
-        "source": "Entrackr"
-      }
-    ]
-  },
   "hero-motocorp": {
     "amount": "₹1758 Cr",
     "title": "Hero Motocorp to Raise Stake in Ather Energy to 328 With rs 1758 cr Investment",
@@ -1379,6 +1355,23 @@
     "source": "Entrackr",
     "history": []
   },
+  "freed": {
+    "amount": "₹60 Cr",
+    "round": "Debt",
+    "title": "Aavishkaar Capital Leads rs 60 cr Round in Debt Relief Platform Freed",
+    "url": "https://entrackr.com/snippets/aavishkaar-capital-leads-rs-60-cr-round-in-debt-relief-platform-freed-11158185",
+    "date": "2026-02-26",
+    "source": "Entrackr",
+    "history": [
+      {
+        "round": "Debt",
+        "title": "Debt Relief Platform Freed Raises 7 5 mn in Series a",
+        "url": "https://entrackr.com/2024/03/debt-relief-platform-freed-raises-7-5-mn-in-series-a/",
+        "date": "2024-03-14",
+        "source": "Entrackr"
+      }
+    ]
+  },
   "wishlink": {
     "round": "Series B",
     "title": "Wishlink Raises 175 mn in Series b Round Led by Vertex Ventures",
@@ -1615,6 +1608,23 @@
         "title": "Dealshare Tops up Series e Round With 45 mn From Adia",
         "url": "https://entrackr.com/2022/02/dealshare-tops-up-series-e-round-with-45-mn-from-adia/",
         "date": "2022-02-17",
+        "source": "Entrackr"
+      }
+    ]
+  },
+  "ultrahuman": {
+    "amount": "₹100 Cr",
+    "round": "Debt",
+    "title": "Ultrahuman Raises rs 100 cr in Debt From Alteria Capital",
+    "url": "https://entrackr.com/news/ultrahuman-raises-rs-100-cr-in-debt-from-alteria-capital-10798549",
+    "date": "2025-11-21",
+    "source": "Entrackr",
+    "history": [
+      {
+        "round": "Series B",
+        "title": "Ultrahuman Raises 35 mn in Series b Round",
+        "url": "https://entrackr.com/2024/03/ultrahuman-raises-35-mn-in-series-b-round/",
+        "date": "2024-03-20",
         "source": "Entrackr"
       }
     ]
@@ -2020,6 +2030,15 @@
       }
     ]
   },
+  "cureous": {
+    "amount": "₹166 Cr",
+    "round": "Seed",
+    "title": "Cureous Labs Raises rs 166 cr in Seed Round",
+    "url": "https://entrackr.com/snippets/cureous-labs-raises-rs-166-cr-in-seed-round-9655177",
+    "date": "2025-08-13",
+    "source": "Entrackr",
+    "history": []
+  },
   "holiday-tribe": {
     "amount": "₹25 Cr",
     "round": "Pre Series A",
@@ -2267,6 +2286,22 @@
     "date": "2025-05-05",
     "source": "Entrackr",
     "history": []
+  },
+  "primebook": {
+    "round": "Pre Series A",
+    "title": "Android Laptop Brand Primebook Raises 2 mn in Pre Series a",
+    "url": "https://entrackr.com/snippets/android-laptop-brand-primebook-raises-2-mn-in-pre-series-a-9013913",
+    "date": "2025-04-29",
+    "source": "Entrackr",
+    "history": [
+      {
+        "amount": "$2 Mn",
+        "title": "Laptop Maker Primebook Bags $2 Mn From Inflection Point Ventures, Others",
+        "url": "https://inc42.com/buzz/laptop-maker-primebook-bags-2-mn-from-inflection-point-ventures-others/",
+        "date": "2025-04-29",
+        "source": "Inc42"
+      }
+    ]
   },
   "gostops": {
     "amount": "₹35 Cr",
@@ -2628,6 +2663,14 @@
     "source": "Entrackr",
     "history": []
   },
+  "nected": {
+    "round": "Seed",
+    "title": "Nected Bags Seed Funding To Help Businesses Streamline Backend Driven Tech Processes",
+    "url": "https://inc42.com/buzz/nected-bags-seed-funding-to-help-businesses-streamline-backend-driven-tech-processes/",
+    "date": "2024-07-31",
+    "source": "Inc42",
+    "history": []
+  },
   "uber-india": {
     "amount": "$11 Mn",
     "title": "Ola, Uber Rival Namma Yatri Bags $11 Mn From Blume, Google",
@@ -2851,14 +2894,6 @@
         "source": "Entrackr"
       }
     ]
-  },
-  "gokwik": {
-    "round": "Series B",
-    "title": "Sequoia Backed Gokwik Raises 35 mn in Series b Round",
-    "url": "https://entrackr.com/2022/05/sequoia-backed-gokwik-raises-35-mn-in-series-b-round/",
-    "date": "2022-05-11",
-    "source": "Entrackr",
-    "history": []
   },
   "elevation-capital": {
     "round": "Series A",
