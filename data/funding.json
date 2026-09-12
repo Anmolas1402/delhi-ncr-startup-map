@@ -8,13 +8,6 @@
     "source": "Entrackr",
     "history": [
       {
-        "round": "IPO",
-        "title": "Rentomojo IPO: Early investors set for up to 152X returns through OFS",
-        "url": "https://entrackr.com/news-analysis/rentomojo-ipo-early-investors-set-for-up-to-152x-returns-through-ofs-12495490",
-        "date": "Sat, 05 Sep 2026 13:33:50 +0530",
-        "source": "Entrackr"
-      },
-      {
         "amount": "₹150 Cr",
         "title": "Rentomojo Files Drhp to Raise rs 150 cr Via Fresh Issue",
         "url": "https://entrackr.com/news/rentomojo-files-drhp-to-raise-rs-150-cr-via-fresh-issue-11429333",
@@ -736,6 +729,14 @@
       }
     ]
   },
+  "mygate": {
+    "amount": "₹225 Cr",
+    "title": "Mygate Secures rs 225 cr From Dharana Capital",
+    "url": "https://entrackr.com/news/mygate-secures-rs-225-cr-from-dharana-capital-12020130",
+    "date": "2026-06-10",
+    "source": "Entrackr",
+    "history": []
+  },
   "the-wedding-company": {
     "round": "Seed",
     "title": "The Wedding Company Raises 275 mn in Seed Round",
@@ -874,6 +875,29 @@
         "url": "https://inc42.com/buzz/microsoft-plans-3-bn-investment-in-india-to-expand-ai-cloud-infra/",
         "date": "2025-01-07",
         "source": "Inc42"
+      }
+    ]
+  },
+  "fraganote": {
+    "round": "Series A",
+    "title": "v3 Ventures Leads 3 mn Series a Round in Perfumery Brand Fraganote",
+    "url": "https://entrackr.com/snippets/v3-ventures-leads-3-mn-series-a-round-in-perfumery-brand-fraganote-11905033",
+    "date": "2026-06-03",
+    "source": "Entrackr",
+    "history": [
+      {
+        "amount": "$3 Mn",
+        "title": "Exclusive: D2C Perfume Brand Fraganote Raises $3 Mn To Expand Product Portfolio",
+        "url": "https://inc42.com/buzz/exclusive-d2c-perfume-brand-fraganote-raises-3-mn-to-expand-product-portfolio/",
+        "date": "2026-06-03",
+        "source": "Inc42"
+      },
+      {
+        "round": "Pre Series A",
+        "title": "Fraganote Raises 1 mn in Pre Series a Round Led by Rukam Capital",
+        "url": "https://entrackr.com/snippets/fraganote-raises-1-mn-in-pre-series-a-round-led-by-rukam-capital-9627733",
+        "date": "2025-08-05",
+        "source": "Entrackr"
       }
     ]
   },
@@ -2095,6 +2119,14 @@
       }
     ]
   },
+  "circle": {
+    "amount": "₹100 Cr",
+    "title": "Oyos Ritesh Agarwal Invests in Culture Circle at Over rs 100 cr Valuation",
+    "url": "https://entrackr.com/snippets/oyos-ritesh-agarwal-invests-in-culture-circle-at-over-rs-100-cr-valuation-9503107",
+    "date": "2025-07-16",
+    "source": "Entrackr",
+    "history": []
+  },
   "fractal-analytics": {
     "amount": "$170 Mn",
     "title": "Fractal Analytics Bags $170 Mn Via Secondary Sale At $2.4 Bn Valuation",
@@ -2302,6 +2334,14 @@
         "source": "Inc42"
       }
     ]
+  },
+  "tonbo-imaging": {
+    "round": "IPO",
+    "title": "Tonbo Imaging Raises 21 mn in Pre Ipo Round",
+    "url": "https://entrackr.com/snippets/tonbo-imaging-raises-21-mn-in-pre-ipo-round-8921571",
+    "date": "2025-04-03",
+    "source": "Entrackr",
+    "history": []
   },
   "gostops": {
     "amount": "₹35 Cr",
@@ -2524,6 +2564,22 @@
         "url": "https://entrackr.com/2022/08/decoding-google-backed-progcaps-series-c-round-and-cap-table/",
         "date": "2022-08-02",
         "source": "Entrackr"
+      }
+    ]
+  },
+  "neysa": {
+    "round": "Series A",
+    "title": "Generative ai Startup Neysa Raises 30 mn in Series a",
+    "url": "https://entrackr.com/news/generative-ai-startup-neysa-raises-30-mn-in-series-a-7345708",
+    "date": "2024-10-22",
+    "source": "Entrackr",
+    "history": [
+      {
+        "amount": "$30 Mn",
+        "title": "Neysa Bags $30 Mn To Fuel Its GenAI Adoption",
+        "url": "https://inc42.com/buzz/neysa-bags-30-mn-to-fuel-its-genai-adoption/",
+        "date": "2024-10-22",
+        "source": "Inc42"
       }
     ]
   },

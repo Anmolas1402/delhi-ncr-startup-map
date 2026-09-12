@@ -14062,5 +14062,875 @@
     "domain": "oasystspl.com",
     "ats": null,
     "careers": null
+  },
+  {
+    "slug": "bawa-polymers",
+    "domain": "bawapolymers.com",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "candor-capital",
+    "domain": "candorcapital.in",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "celeros-flow-technology",
+    "domain": "celerosft.com",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "abstriq",
+    "domain": "abstriq.com",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "betterdrones",
+    "domain": "betterdrones.in",
+    "ats": null,
+    "careers": "https://betterdrones.in/careers"
+  },
+  {
+    "slug": "cartrends",
+    "domain": "cartrends.in",
+    "ats": null,
+    "careers": "https://cartrends.in/pages/careers"
+  },
+  {
+    "slug": "7p-digital",
+    "domain": "7p-digital.com",
+    "ats": null,
+    "careers": "https://7p-digital.com/career"
+  },
+  {
+    "slug": "brick-brown",
+    "domain": "brickbrown.com",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "amenify",
+    "domain": "amenify.com",
+    "ats": null,
+    "careers": "https://amenify.com/careers"
+  },
+  {
+    "slug": "cadworks",
+    "domain": "cadworksindia.com",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "backpackclan",
+    "domain": "backpackclan.com",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "alpha-revival-protocol",
+    "domain": "alpharevivalprotocol.com",
+    "ats": null,
+    "careers": "https://alpharevivalprotocol.com/careers"
+  },
+  {
+    "slug": "cengage",
+    "domain": "cengagegroup.com",
+    "ats": null,
+    "careers": "https://www.cengagegroup.com/careers/"
+  },
+  {
+    "slug": "allterdiapers",
+    "domain": "letsallter.com",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "bics",
+    "domain": "bics.com",
+    "ats": null,
+    "careers": "https://jobs.proximus.com/be/en/proximus-global"
+  },
+  {
+    "slug": "capture-a-trip",
+    "domain": "captureatrip.com",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "dataxing",
+    "domain": "dataxing.com",
+    "ats": null,
+    "careers": "https://www.dataxing.com/careers"
+  },
+  {
+    "slug": "credflow",
+    "domain": "credflow.in",
+    "ats": null,
+    "careers": "https://credflow.in/careers"
+  },
+  {
+    "slug": "craft-and-glory",
+    "domain": "craftandglory.in",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "edgecore-networks-corporation",
+    "domain": "edge-core.com",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "cleantech-solar",
+    "domain": "cleantechsolar.com",
+    "ats": null,
+    "careers": "https://cleantechsolar.com/careers"
+  },
+  {
+    "slug": "dresma",
+    "domain": "dresma.com",
+    "ats": null,
+    "careers": "https://dresma.com/career"
+  },
+  {
+    "slug": "appsquadz",
+    "domain": "appsquadz.com",
+    "ats": null,
+    "careers": "https://appsquadz.com/careers"
+  },
+  {
+    "slug": "blanchard-research-and-training-india",
+    "domain": "blanchardinternational.co.in",
+    "ats": {
+      "provider": "keka",
+      "slug": "byld"
+    },
+    "careers": "https://blanchardinternational.co.in/career/"
+  },
+  {
+    "slug": "dropdash",
+    "domain": "app.dropdash.co",
+    "ats": null,
+    "careers": "https://app.dropdash.co/careers"
+  },
+  {
+    "slug": "cureous",
+    "domain": "cureous.in",
+    "ats": null,
+    "careers": "https://il.linkedin.com/company/wix-com?trk=public_jobs_topcard_logo"
+  },
+  {
+    "slug": "ail-developer",
+    "domain": "aildeveloper.com",
+    "ats": null,
+    "careers": "https://aildeveloper.com/career/"
+  },
+  {
+    "slug": "cv-infotech-cyber-vision-infotech-pvt-ltd",
+    "domain": "cvinfotech.com",
+    "ats": null,
+    "careers": "https://cvinfotech.com/career/"
+  },
+  {
+    "slug": "ddreg-pharma-pvt-ltd",
+    "domain": "ddregpharma.com",
+    "ats": null,
+    "careers": "https://ddregpharma.com/career-opportunities"
+  },
+  {
+    "slug": "cielo-e-commerce-private-limited",
+    "domain": "cieloecommerce.com",
+    "ats": null,
+    "careers": "https://cieloecommerce.com/careers"
+  },
+  {
+    "slug": "covertiger",
+    "domain": "covertiger.com",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "devnagri-ai",
+    "domain": "devnagri.com",
+    "ats": null,
+    "careers": "https://devnagri.com/careers/"
+  },
+  {
+    "slug": "fortinet",
+    "domain": "fortinet.com",
+    "ats": null,
+    "careers": "https://fortinet.com/corporate/careers"
+  },
+  {
+    "slug": "eice-technology",
+    "domain": "eicetechnology.com",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "first-adviser",
+    "domain": "firstadviser.co",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "hupo",
+    "domain": "hupo.co",
+    "ats": null,
+    "careers": "https://hupo.co/careers"
+  },
+  {
+    "slug": "issc",
+    "domain": "issc.co.in",
+    "ats": null,
+    "careers": "https://issc.co.in/careers"
+  },
+  {
+    "slug": "chintan-research-foundation-crf",
+    "domain": "crfindia.org",
+    "ats": null,
+    "careers": "https://crfindia.org/careers"
+  },
+  {
+    "slug": "digiiq-it-solution-private-limited",
+    "domain": "digiiq.com",
+    "ats": null,
+    "careers": "https://digiiq.com/career"
+  },
+  {
+    "slug": "byld-group",
+    "domain": "byldgroup.com",
+    "ats": null,
+    "careers": "https://byldgroup.com/careers/"
+  },
+  {
+    "slug": "fuzo",
+    "domain": "FUZO.in",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "highway-delite",
+    "domain": "highwaydelite.com",
+    "ats": null,
+    "careers": "https://highwaydelite.com/careers"
+  },
+  {
+    "slug": "freed",
+    "domain": "freed.care",
+    "ats": null,
+    "careers": "https://freed.care/career"
+  },
+  {
+    "slug": "dramantram",
+    "domain": "dramantram.com",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "footprints-preschool-and-daycare",
+    "domain": "footprintseducation.in",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "itv-network",
+    "domain": "itvnetwork.com",
+    "ats": null,
+    "careers": "https://itvnetwork.com/careers"
+  },
+  {
+    "slug": "hyosung-t-and-d-india-private-limited",
+    "domain": "hyosungtndindia.in",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "freight-tiger",
+    "domain": "freighttiger.com",
+    "ats": null,
+    "careers": "https://freighttiger.com/careers"
+  },
+  {
+    "slug": "greytoyellow",
+    "domain": "greytoyellow.com",
+    "ats": null,
+    "careers": "https://greytoyellow.com/careers/"
+  },
+  {
+    "slug": "goflopipe",
+    "domain": "goflo.in",
+    "ats": null,
+    "careers": "https://goflo.in/career/"
+  },
+  {
+    "slug": "embee-software",
+    "domain": "embee.co.in",
+    "ats": {
+      "provider": "darwinbox",
+      "slug": "noventiq"
+    },
+    "careers": "https://embee.co.in/careers/"
+  },
+  {
+    "slug": "haddy-designs",
+    "domain": "haddygroup.com",
+    "ats": null,
+    "careers": "https://haddygroup.com/careers"
+  },
+  {
+    "slug": "intellectual-capital-hr-consulting-pvt-ltd",
+    "domain": "intellectualcapital.co.in",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "kamal-associates",
+    "domain": "kamalhousing.com",
+    "ats": null,
+    "careers": "https://kamalhousing.com/career"
+  },
+  {
+    "slug": "abhay-health",
+    "domain": "abhayhealth.com",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "ips-integrated-project-services",
+    "domain": "ipsdb.com",
+    "ats": null,
+    "careers": "https://ipsdb.com/careers"
+  },
+  {
+    "slug": "kimirica",
+    "domain": "kimirica.shop",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "netclan-inc",
+    "domain": "netclan.com",
+    "ats": null,
+    "careers": "https://netclan.com/careers"
+  },
+  {
+    "slug": "jagran-new-media",
+    "domain": "jnm.digital",
+    "ats": null,
+    "careers": "https://jnm.digital/career"
+  },
+  {
+    "slug": "mavenir",
+    "domain": "mavenir.com",
+    "ats": null,
+    "careers": "https://www.mavenir.com/about/careers/"
+  },
+  {
+    "slug": "justhr",
+    "domain": "justhr.in",
+    "ats": null,
+    "careers": "https://justhr.in/careers/"
+  },
+  {
+    "slug": "nected",
+    "domain": "nected.ai",
+    "ats": null,
+    "careers": "https://nected.ai/careers"
+  },
+  {
+    "slug": "nextdimension-ai",
+    "domain": "nextdim.io",
+    "ats": null,
+    "careers": "https://www.linkedin.com/company/nextdim-ai/jobs"
+  },
+  {
+    "slug": "karl-storz",
+    "domain": "karlstorz.com",
+    "ats": null,
+    "careers": "https://career.karlstorz.com/"
+  },
+  {
+    "slug": "iidc-architects",
+    "domain": "iidcarchitects.com",
+    "ats": null,
+    "careers": "https://iidcarchitects.com/careers/"
+  },
+  {
+    "slug": "neurealm",
+    "domain": "neurealm.com",
+    "ats": null,
+    "careers": "https://www.neurealm.com/about-us/life-at-neurealm/"
+  },
+  {
+    "slug": "ksr-brothers",
+    "domain": "ksrbrothers.com",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "mangalam-placement-pvt-ltd",
+    "domain": "mangalamjobs.com",
+    "ats": null,
+    "careers": "https://www.mangalamjobs.com/wp-content/themes/monomyth-enterprise/assets/images/apple-icon-touch.png"
+  },
+  {
+    "slug": "meridian",
+    "domain": "meridianco.in",
+    "ats": null,
+    "careers": "https://www.meridianco.in/careers/"
+  },
+  {
+    "slug": "pawfect-foods",
+    "domain": "pawfectfoods.co.uk",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "markek",
+    "domain": "markekcertifications.com",
+    "ats": null,
+    "careers": "https://markekcertifications.com/career/"
+  },
+  {
+    "slug": "oaknorth",
+    "domain": "oaknorth.co.uk",
+    "ats": null,
+    "careers": "https://oaknorth.co.uk/about/careers/"
+  },
+  {
+    "slug": "mployeeme",
+    "domain": "mployee.me",
+    "ats": null,
+    "careers": "https://mployee.me/resume-scanner-for-jobs"
+  },
+  {
+    "slug": "mg-group-of-industries",
+    "domain": "mgpolyplast.com",
+    "ats": null,
+    "careers": "https://mgpolyplast.com/careers"
+  },
+  {
+    "slug": "pregrad",
+    "domain": "pregrad.in",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "preppright",
+    "domain": "preppright.com",
+    "ats": null,
+    "careers": "https://preppright.com/careers"
+  },
+  {
+    "slug": "manikaran-power-limited",
+    "domain": "manikaranpowerltd.in",
+    "ats": null,
+    "careers": "https://manikaranpowerltd.in/careers/"
+  },
+  {
+    "slug": "novel-patterns",
+    "domain": "novelpatterns.ai",
+    "ats": null,
+    "careers": "https://novelpatterns.ai/assets/index-CXYFUozM-np20260713-careers.css"
+  },
+  {
+    "slug": "okk-digital",
+    "domain": "okkdigital.com",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "onendf",
+    "domain": "onendf.com",
+    "ats": null,
+    "careers": "https://onendf.com/careers"
+  },
+  {
+    "slug": "outcast",
+    "domain": "outcasts.in",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "pashupatastra-solutions",
+    "domain": "pashupatastras.com",
+    "ats": null,
+    "careers": "https://pashupatastras.com/careers"
+  },
+  {
+    "slug": "rajput-security-and-investigation-services-pvt-ltd",
+    "domain": "rajputsecurity.com",
+    "ats": null,
+    "careers": "https://rajputsecurity.com/careers"
+  },
+  {
+    "slug": "purple-brick-digital",
+    "domain": "linktr.ee",
+    "ats": null,
+    "careers": "https://linktr.ee/s/about/careers"
+  },
+  {
+    "slug": "nexedge-capital",
+    "domain": "nexedge.capital",
+    "ats": null,
+    "careers": "https://nexedge.capital/careers/"
+  },
+  {
+    "slug": "qlik",
+    "domain": "qlik.com",
+    "ats": null,
+    "careers": "https://qlik.com/us/company/careers"
+  },
+  {
+    "slug": "lars-medicare-pvt-ltd",
+    "domain": "larsmedicare.com",
+    "ats": null,
+    "careers": "https://www.larsmedicare.com/careers/"
+  },
+  {
+    "slug": "phoenix-contact-i-pvt-ltd",
+    "domain": "phoenixcontact.co.in",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "playall-sports",
+    "domain": "playall.in",
+    "ats": null,
+    "careers": "https://playall.in/careers"
+  },
+  {
+    "slug": "riya-the-travel-expert",
+    "domain": "riyagroup.travel",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "ornaz",
+    "domain": "ornaz.com",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "redbrix-infratech",
+    "domain": "redbrixinfratech.com",
+    "ats": null,
+    "careers": "https://redbrixinfratech.com/career"
+  },
+  {
+    "slug": "pranjal-projects",
+    "domain": "pranjalprojects.net",
+    "ats": null,
+    "careers": "https://pranjalprojects.net/career/"
+  },
+  {
+    "slug": "primebook",
+    "domain": "primebook.in",
+    "ats": null,
+    "careers": "https://www.financialexpress.com/jobs-career/education-prime-book-to-close-fy24-on-the-back-of-net-revenue-of-rs-36-crore-with-net-profit-of-rs-4-crorenbspnbsp-3362420/"
+  },
+  {
+    "slug": "saxo-group-india",
+    "domain": "home.saxo",
+    "ats": null,
+    "careers": "https://home.saxo/about-us/careers"
+  },
+  {
+    "slug": "propsalt-landbase",
+    "domain": "propsaltlandbase.com",
+    "ats": null,
+    "careers": "https://propsaltlandbase.com/jobs"
+  },
+  {
+    "slug": "risebird",
+    "domain": "risebird.io",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "presto-stantest-pvt-ltd",
+    "domain": "prestogroup.com",
+    "ats": null,
+    "careers": "https://prestogroup.com/careers/"
+  },
+  {
+    "slug": "medscoders-llc",
+    "domain": "MEDSCoders.com",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "steelbuild-infra-projects-limited",
+    "domain": "steelbuildinfra.com",
+    "ats": null,
+    "careers": "https://steelbuildinfra.com/careers"
+  },
+  {
+    "slug": "stefanini-north-america-and-apac",
+    "domain": "stefanini.com",
+    "ats": null,
+    "careers": "https://stefanini.com/en/careers-v2/"
+  },
+  {
+    "slug": "route-mobile-limited",
+    "domain": "routemobile.com",
+    "ats": null,
+    "careers": "https://jobs.proximus.com/be/en/proximus-global"
+  },
+  {
+    "slug": "spectal",
+    "domain": "instagram.com",
+    "ats": null,
+    "careers": "https://instagram.com/careers"
+  },
+  {
+    "slug": "skmc-global",
+    "domain": "skmcglobal.com",
+    "ats": null,
+    "careers": "https://www.skmcglobal.com/career"
+  },
+  {
+    "slug": "rns-technology-services",
+    "domain": "rnstechnology.com",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "softage-information-technology-limited",
+    "domain": "softage.ai",
+    "ats": null,
+    "careers": "https://softage.ai/careers"
+  },
+  {
+    "slug": "supreme-scs-pvt-ltd",
+    "domain": "23north.in",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "trigent-software-professional-services",
+    "domain": "trigent.com",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "shapercult",
+    "domain": "shapercult.com",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "social-sculpt",
+    "domain": "thesocialsculpt.in",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "ua-consultants",
+    "domain": "uaconsultants.org",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "varaha-heritage",
+    "domain": "varahaworld.com",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "uti-mutual-fund",
+    "domain": "utimf.com",
+    "ats": null,
+    "careers": "https://utimf.com/careers"
+  },
+  {
+    "slug": "vma-architects",
+    "domain": "vmaarchitects.com",
+    "ats": null,
+    "careers": "https://vmaarchitects.com/careers"
+  },
+  {
+    "slug": "sackberry",
+    "domain": "Sackberry.com",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "tirth",
+    "domain": "tirth.com",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "nextgen-global-services-pvt-ltd",
+    "domain": "nextgenglobalservices.com",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "stockdaddy",
+    "domain": "stockdaddy.in",
+    "ats": null,
+    "careers": "https://stockdaddy.in/careers"
+  },
+  {
+    "slug": "sharpassets-consultancy",
+    "domain": "sharpassets.in",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "the-catalysts-group",
+    "domain": "thecatalystsgroup.com",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "veeva-systems",
+    "domain": "veeva.com",
+    "ats": null,
+    "careers": "https://careers.veeva.com/"
+  },
+  {
+    "slug": "vigyapan-mart",
+    "domain": "vigyapanmart.com",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "williams-sonoma-inc",
+    "domain": "williams-sonomainc.com",
+    "ats": null,
+    "careers": "http://www.williams-sonomainc.com/careers/jobs/"
+  },
+  {
+    "slug": "teknikoz",
+    "domain": "teknikoz.com",
+    "ats": null,
+    "careers": "https://teknikoz.com/jobs"
+  },
+  {
+    "slug": "transcend-infosystems-pvt-ltd",
+    "domain": "tipl.in",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "studycaller",
+    "domain": "studycaller.com",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "setmywed-check-reviews-and-vendors-photos-1-wedding-planning-portal",
+    "domain": "setmywed.com",
+    "ats": null,
+    "careers": "https://setmywed.com/careers"
+  },
+  {
+    "slug": "yogi-arts-design-school",
+    "domain": "teamyogiarts.com",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "whizco-creative-tech-and-influencer-marketing",
+    "domain": "whizco.in",
+    "ats": null,
+    "careers": "https://whizco.in/careers"
+  },
+  {
+    "slug": "whats-up-wellness",
+    "domain": "whatsupwellness.in",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "win-home-inspection",
+    "domain": "wini.com",
+    "ats": null,
+    "careers": "https://wini.com/careers"
+  },
+  {
+    "slug": "wishluck",
+    "domain": "wishluck.in",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "wishmakers",
+    "domain": "wishmakers.in",
+    "ats": null,
+    "careers": "https://wishmakers.in/index.php/career/"
+  },
+  {
+    "slug": "wyrd-media-labs",
+    "domain": "coldos.justgotwyrd.com",
+    "ats": null,
+    "careers": "https://coldos.justgotwyrd.com/careers"
+  },
+  {
+    "slug": "worldquant",
+    "domain": "worldquant.com",
+    "ats": null,
+    "careers": "https://www.worldquant.com/careers/"
+  },
+  {
+    "slug": "welspun-world",
+    "domain": "welspun.com",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "vouchagram-india-pvt-ltd",
+    "domain": "gyftr.com",
+    "ats": null,
+    "careers": "https://gyftr.com/careers"
+  },
+  {
+    "slug": "xcelore",
+    "domain": "xcelore.com",
+    "ats": null,
+    "careers": "https://xcelore.com/careers/"
+  },
+  {
+    "slug": "seth-m-r-jaipuria-schools",
+    "domain": "jaipuriaschools.ac.in",
+    "ats": null,
+    "careers": "https://www.jaipuriaschools.ac.in/careers/"
+  },
+  {
+    "slug": "translite-formwork-and-scaffolding",
+    "domain": "translitescaffolding.com",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "integrated-wireless-solutions",
+    "domain": "iwsindia.com",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "meenaar-global-consultants-llp",
+    "domain": "mgcllp.in",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "scm-champs-inc",
+    "domain": "scmchamps.com",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "sentiss-pharma-pvt-ltd",
+    "domain": "sentisspharma.com",
+    "ats": null,
+    "careers": null
   }
 ]
