@@ -267,7 +267,8 @@
     "openJobs": 1,
     "domain": "ajmohan.com",
     "founded": 1980,
-    "teamSize": "51-200"
+    "teamSize": "51-200",
+    "careersUrl": "https://ajmohan.com/career/"
   },
   {
     "slug": "a-lign",
@@ -900,7 +901,7 @@
     "lng": 77.0879407318849,
     "approx": true,
     "hiring": true,
-    "openJobs": 68,
+    "openJobs": 65,
     "domain": "accenture.com",
     "teamSize": "1001-5000",
     "careersUrl": "https://accenture.com/us-en/careers"
@@ -1237,7 +1238,7 @@
     "lng": 77.2140622017227,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 3,
     "domain": "acumen.education",
     "founded": 2008,
     "teamSize": "201-500",
@@ -1479,7 +1480,7 @@
     "lng": 77.19940172968424,
     "approx": true,
     "hiring": true,
-    "openJobs": 8,
+    "openJobs": 6,
     "domain": "adityabirlahealth.com",
     "founded": 2015,
     "teamSize": "5000+"
@@ -2186,7 +2187,8 @@
     "openJobs": 1,
     "domain": "afstandedu.com",
     "founded": 2020,
-    "teamSize": "11-50"
+    "teamSize": "11-50",
+    "careersUrl": "https://afstandedu.com/careers"
   },
   {
     "slug": "afterconcept",
@@ -2942,7 +2944,8 @@
     "hiring": true,
     "openJobs": 1,
     "domain": "aitworldwide.com",
-    "teamSize": "1001-5000"
+    "teamSize": "1001-5000",
+    "careersUrl": "https://www.aitworldwide.com/careers/"
   },
   {
     "slug": "akamai-technologies",
@@ -3509,7 +3512,8 @@
     "openJobs": 1,
     "domain": "alphahealingcenter.in",
     "founded": 2016,
-    "teamSize": "11-50"
+    "teamSize": "11-50",
+    "careersUrl": "https://alphahealingcenter.in/career-opportunities/"
   },
   {
     "slug": "alpha-revival-protocol",
@@ -4625,7 +4629,8 @@
     "openJobs": 1,
     "domain": "anytimefitness.in",
     "founded": 2002,
-    "teamSize": "1001-5000"
+    "teamSize": "1001-5000",
+    "careersUrl": "https://anytimefitness.in/career"
   },
   {
     "slug": "anzo-controls",
@@ -5184,7 +5189,7 @@
     "tier": "startup",
     "hiring": true,
     "careersUrl": "https://www.aristocrat.com/life-at-aristocrat/",
-    "openJobs": 14
+    "openJobs": 15
   },
   {
     "slug": "arket",
@@ -5325,7 +5330,8 @@
     "openJobs": 1,
     "domain": "arramton.com",
     "founded": 2022,
-    "teamSize": "11-50"
+    "teamSize": "11-50",
+    "careersUrl": "https://arramton.com/career"
   },
   {
     "slug": "articore-group",
@@ -5636,7 +5642,8 @@
     "hiring": true,
     "openJobs": 2,
     "domain": "assaabloy.com",
-    "teamSize": "5000+"
+    "teamSize": "5000+",
+    "careersUrl": "https://www.assaabloy.com/career/en/open-positions"
   },
   {
     "slug": "assessprep",
@@ -5944,7 +5951,7 @@
     "lng": 77.19747260018272,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 1,
     "domain": "athenainfonomics.com",
     "founded": 2010,
     "teamSize": "51-200",
@@ -7127,7 +7134,7 @@
     "lng": 77.3383763598103,
     "approx": true,
     "hiring": true,
-    "openJobs": 5,
+    "openJobs": 6,
     "domain": "bdo.in",
     "teamSize": "5000+",
     "careersUrl": "https://bdo.in/en-gb/careers"
@@ -7786,7 +7793,8 @@
     "openJobs": 2,
     "domain": "bhumientech.com",
     "founded": 2009,
-    "teamSize": "11-50"
+    "teamSize": "11-50",
+    "careersUrl": "https://bhumientech.com/careers"
   },
   {
     "slug": "bhyve-ai",
@@ -7899,7 +7907,7 @@
     "lng": 77.38649119865285,
     "approx": true,
     "hiring": true,
-    "openJobs": 4,
+    "openJobs": 5,
     "domain": "biglanguage.com",
     "founded": 2019,
     "teamSize": "501-1000",
@@ -8360,7 +8368,7 @@
     "lng": 77.23086138761272,
     "approx": true,
     "hiring": true,
-    "openJobs": 9,
+    "openJobs": 10,
     "domain": "bitwarden.com",
     "founded": 2015,
     "teamSize": "201-500",
@@ -8480,7 +8488,7 @@
     "lng": 77.10697765576424,
     "approx": true,
     "hiring": true,
-    "openJobs": 3,
+    "openJobs": 4,
     "domain": "blackbox.com",
     "founded": 1976,
     "teamSize": "5000+",
@@ -9126,7 +9134,8 @@
     "openJobs": 5,
     "domain": "bottechus.com",
     "founded": 2019,
-    "teamSize": "11-50"
+    "teamSize": "11-50",
+    "careersUrl": "https://bottechus.com/jobs.html"
   },
   {
     "slug": "botanix-nature-resort",
@@ -9585,7 +9594,8 @@
     "openJobs": 1,
     "domain": "bridgewaypower.in",
     "founded": 1997,
-    "teamSize": "11-50"
+    "teamSize": "11-50",
+    "careersUrl": "https://bridgewaypower.in/careers"
   },
   {
     "slug": "brightrays",
@@ -9922,7 +9932,8 @@
     "openJobs": 1,
     "domain": "buopso.com",
     "founded": 2020,
-    "teamSize": "11-50"
+    "teamSize": "11-50",
+    "careersUrl": "https://www.buopso.com/careers"
   },
   {
     "slug": "burger-singh",
@@ -9969,7 +9980,8 @@
     "openJobs": 1,
     "domain": "burohappold.com",
     "founded": 1976,
-    "teamSize": "1001-5000"
+    "teamSize": "1001-5000",
+    "careersUrl": "https://www.burohappold.com/careers/"
   },
   {
     "slug": "buyucoin",
@@ -12375,7 +12387,8 @@
     "openJobs": 1,
     "domain": "cnear.in",
     "founded": 2021,
-    "teamSize": "51-200"
+    "teamSize": "51-200",
+    "careersUrl": "https://cnear.in/career"
   },
   {
     "slug": "codalien-technologies",
@@ -12566,7 +12579,8 @@
     "openJobs": 1,
     "domain": "cvadm.com",
     "founded": 2019,
-    "teamSize": "501-1000"
+    "teamSize": "501-1000",
+    "careersUrl": "https://cvadm.com/images/static/career_karma.png"
   },
   {
     "slug": "collegebatchcom",
@@ -12864,7 +12878,7 @@
     "lng": 77.23014258597135,
     "approx": true,
     "hiring": true,
-    "openJobs": 3,
+    "openJobs": 4,
     "domain": "connectsystem.in",
     "founded": 2011,
     "teamSize": "11-50",
@@ -13084,7 +13098,7 @@
     "lng": 77.18474740084548,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 3,
     "domain": "controlrisks.com",
     "founded": 1975,
     "teamSize": "1001-5000"
@@ -14611,7 +14625,7 @@
     "lng": 77.19256135937523,
     "approx": true,
     "hiring": true,
-    "openJobs": 3,
+    "openJobs": 4,
     "domain": "dsucceedlearners.com",
     "founded": 2022,
     "teamSize": "11-50",
@@ -14873,7 +14887,8 @@
     "openJobs": 1,
     "domain": "dandelion-civilization.com",
     "founded": 2024,
-    "teamSize": "11-50"
+    "teamSize": "11-50",
+    "careersUrl": "https://dandelion-civilization.com/careers"
   },
   {
     "slug": "dapplogix-software-pvt-ltd",
@@ -16298,7 +16313,8 @@
     "openJobs": 2,
     "domain": "dignifyd.io",
     "founded": 2018,
-    "teamSize": "11-50"
+    "teamSize": "11-50",
+    "careersUrl": "https://dignifyd.io/careers"
   },
   {
     "slug": "diligence-certifications",
@@ -16386,8 +16402,7 @@
     "lat": 28.436064664089358,
     "lng": 77.07662359284963,
     "approx": true,
-    "hiring": true,
-    "openJobs": 1,
+    "hiring": false,
     "domain": "disha.health",
     "founded": 2025,
     "teamSize": "11-50"
@@ -16428,7 +16443,8 @@
     "hiring": true,
     "openJobs": 1,
     "domain": "divinespace.co.in",
-    "teamSize": "1-10"
+    "teamSize": "1-10",
+    "careersUrl": "https://divinespace.co.in/careers"
   },
   {
     "slug": "dixon-technologies",
@@ -17864,7 +17880,8 @@
     "openJobs": 1,
     "domain": "eletsonline.com",
     "founded": 2003,
-    "teamSize": "201-500"
+    "teamSize": "201-500",
+    "careersUrl": "https://eletsonline.com/careers.php"
   },
   {
     "slug": "eleva8e-digital",
@@ -19614,7 +19631,8 @@
     "openJobs": 1,
     "domain": "expertadvisorz.com",
     "founded": 2015,
-    "teamSize": "11-50"
+    "teamSize": "11-50",
+    "careersUrl": "https://expertadvisorz.com/careers"
   },
   {
     "slug": "expert-global-consultants-private-limited",
@@ -21003,7 +21021,8 @@
     "openJobs": 1,
     "domain": "flytreat.com",
     "founded": 2021,
-    "teamSize": "11-50"
+    "teamSize": "11-50",
+    "careersUrl": "https://flytreat.com/work-with-us"
   },
   {
     "slug": "fnp",
@@ -21673,7 +21692,8 @@
     "openJobs": 2,
     "domain": "wfyi.ai",
     "founded": 2025,
-    "teamSize": "11-50"
+    "teamSize": "11-50",
+    "careersUrl": "https://wfyi.ai/careers"
   },
   {
     "slug": "fyntune-solution-private-limited",
@@ -22709,7 +22729,7 @@
     "tier": "startup",
     "hiring": true,
     "careersUrl": "https://google.com/careers",
-    "openJobs": 7
+    "openJobs": 8
   },
   {
     "slug": "google-operations-center",
@@ -22827,7 +22847,8 @@
     "openJobs": 1,
     "domain": "gracegreeninfra.com",
     "founded": 2020,
-    "teamSize": "11-50"
+    "teamSize": "11-50",
+    "careersUrl": "https://gracegreeninfra.com/careers"
   },
   {
     "slug": "grade-learner-academy",
@@ -22969,7 +22990,8 @@
     "openJobs": 2,
     "domain": "grandslamfitness.co.in",
     "founded": 1992,
-    "teamSize": "51-200"
+    "teamSize": "51-200",
+    "careersUrl": "https://grandslamfitness.co.in/careers"
   },
   {
     "slug": "grant-thornton-bharat-llp",
@@ -23016,7 +23038,7 @@
     "lng": 77.21639952829521,
     "approx": true,
     "hiring": true,
-    "openJobs": 9,
+    "openJobs": 8,
     "domain": "grapesworldwide.com",
     "founded": 2009,
     "teamSize": "201-500",
@@ -24401,7 +24423,8 @@
     "openJobs": 3,
     "domain": "hearclear.in",
     "founded": 2020,
-    "teamSize": "51-200"
+    "teamSize": "51-200",
+    "careersUrl": "https://hearclear.in/careers"
   },
   {
     "slug": "heifer-international",
@@ -24677,7 +24700,8 @@
     "openJobs": 1,
     "domain": "hidesign.com",
     "founded": 1978,
-    "teamSize": "501-1000"
+    "teamSize": "501-1000",
+    "careersUrl": "https://hidesign.com/pages/careers"
   },
   {
     "slug": "hiffin",
@@ -24935,7 +24959,8 @@
     "openJobs": 1,
     "domain": "hindustanwellness.com",
     "founded": 2014,
-    "teamSize": "501-1000"
+    "teamSize": "501-1000",
+    "careersUrl": "https://hindustanwellness.com/careers"
   },
   {
     "slug": "hirealpha",
@@ -25965,7 +25990,8 @@
     "hiring": true,
     "openJobs": 2,
     "domain": "ibvogt.com",
-    "teamSize": "501-1000"
+    "teamSize": "501-1000",
+    "careersUrl": "https://ibvogt.com/career"
   },
   {
     "slug": "ibis",
@@ -26885,7 +26911,8 @@
     "openJobs": 1,
     "domain": "in-country.com",
     "founded": 2016,
-    "teamSize": "51-200"
+    "teamSize": "51-200",
+    "careersUrl": "https://in-country.com/careers"
   },
   {
     "slug": "in2it-enterprise-business-services",
@@ -27136,7 +27163,8 @@
     "openJobs": 1,
     "domain": "indsource.net",
     "founded": 2002,
-    "teamSize": "11-50"
+    "teamSize": "11-50",
+    "careersUrl": "https://indsource.net/career.php"
   },
   {
     "slug": "indus-action",
@@ -27239,7 +27267,8 @@
     "openJobs": 2,
     "domain": "infinityassurance.com",
     "founded": 2014,
-    "teamSize": "11-50"
+    "teamSize": "11-50",
+    "careersUrl": "https://infinityassurance.com/career-page/"
   },
   {
     "slug": "infinity-education",
@@ -29857,7 +29886,8 @@
     "openJobs": 1,
     "domain": "jforh.com",
     "founded": 2025,
-    "teamSize": "11-50"
+    "teamSize": "11-50",
+    "careersUrl": "https://jforh.com/careers"
   },
   {
     "slug": "journey-routers",
@@ -30236,7 +30266,8 @@
     "hiring": true,
     "openJobs": 1,
     "domain": "jwmarriott.com",
-    "teamSize": "5000+"
+    "teamSize": "5000+",
+    "careersUrl": "http://www.careers.marriott.com/"
   },
   {
     "slug": "jyoti-hospital",
@@ -30895,7 +30926,8 @@
     "openJobs": 1,
     "domain": "kimayahimalayan.com",
     "founded": 2015,
-    "teamSize": "51-200"
+    "teamSize": "51-200",
+    "careersUrl": "https://www.kimayahimalayan.com/careers"
   },
   {
     "slug": "kimirica",
@@ -30961,7 +30993,8 @@
     "openJobs": 1,
     "domain": "keipl.co.in",
     "founded": 2018,
-    "teamSize": "51-200"
+    "teamSize": "51-200",
+    "careersUrl": "https://keipl.co.in/career"
   },
   {
     "slug": "kkr",
@@ -31227,7 +31260,8 @@
     "hiring": true,
     "openJobs": 1,
     "domain": "cakaka.co.in",
-    "teamSize": "11-50"
+    "teamSize": "11-50",
+    "careersUrl": "https://cakaka.co.in/career.php"
   },
   {
     "slug": "kovalus-separation-solutions",
@@ -32263,7 +32297,8 @@
     "openJobs": 1,
     "domain": "leopump.com",
     "founded": 1995,
-    "teamSize": "51-200"
+    "teamSize": "51-200",
+    "careersUrl": "https://leopump.com/careers"
   },
   {
     "slug": "lernx-support",
@@ -32740,7 +32775,7 @@
     "tier": "startup",
     "hiring": true,
     "careersUrl": "https://www.loomsolar.com/pages/careers",
-    "openJobs": 4
+    "openJobs": 7
   },
   {
     "slug": "lotus-petal-foundation",
@@ -32857,7 +32892,8 @@
     "hiring": true,
     "openJobs": 1,
     "domain": "lovegen.com",
-    "teamSize": "1-10"
+    "teamSize": "1-10",
+    "careersUrl": "https://lovegen.com/pages/careers"
   },
   {
     "slug": "lrqa",
@@ -33186,7 +33222,8 @@
     "openJobs": 1,
     "domain": "lyor.life",
     "founded": 2020,
-    "teamSize": "11-50"
+    "teamSize": "11-50",
+    "careersUrl": "https://lyor.life/careers"
   },
   {
     "slug": "m-o-l-e-d-r-o",
@@ -33286,7 +33323,8 @@
     "openJobs": 1,
     "domain": "madhuinstruments.com",
     "founded": 1989,
-    "teamSize": "51-200"
+    "teamSize": "51-200",
+    "careersUrl": "https://madhuinstruments.com/careers"
   },
   {
     "slug": "magicbricks",
@@ -34011,7 +34049,8 @@
     "hiring": true,
     "openJobs": 1,
     "domain": "masrollpro.com",
-    "teamSize": "11-50"
+    "teamSize": "11-50",
+    "careersUrl": "https://masrollpro.com/careers"
   },
   {
     "slug": "maspar-industries-pvt-ltd",
@@ -35107,7 +35146,8 @@
     "openJobs": 1,
     "domain": "miimansa.com",
     "founded": 2023,
-    "teamSize": "11-50"
+    "teamSize": "11-50",
+    "careersUrl": "https://miimansa.com/careers"
   },
   {
     "slug": "mikky-publication-services-private-limited",
@@ -35273,7 +35313,7 @@
     "lng": 77.21619720769311,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 1,
     "domain": "mindrift.ai",
     "teamSize": "1001-5000"
   },
@@ -35321,7 +35361,8 @@
     "openJobs": 1,
     "domain": "minilecgroup.com",
     "founded": 1965,
-    "teamSize": "201-500"
+    "teamSize": "201-500",
+    "careersUrl": "https://minilecgroup.com/career/"
   },
   {
     "slug": "minimal-tweaks",
@@ -35411,7 +35452,7 @@
     "lng": 77.08694265828565,
     "approx": true,
     "hiring": true,
-    "openJobs": 3,
+    "openJobs": 4,
     "domain": "miratechgroup.com",
     "founded": 1989,
     "teamSize": "1001-5000",
@@ -35691,7 +35732,8 @@
     "openJobs": 1,
     "domain": "moksha.in",
     "founded": 2012,
-    "teamSize": "201-500"
+    "teamSize": "201-500",
+    "careersUrl": "https://www.moksha.in/career-best-commercial-video-production-banaglore-mumbai-india/"
   },
   {
     "slug": "moneytree-realty",
@@ -36063,8 +36105,7 @@
     "lat": 28.59492957384125,
     "lng": 77.23489399365647,
     "approx": true,
-    "hiring": true,
-    "openJobs": 1,
+    "hiring": false,
     "domain": "muditam.com",
     "founded": 2020,
     "teamSize": "51-200"
@@ -36087,7 +36128,8 @@
     "openJobs": 1,
     "domain": "camukulgarg.com",
     "founded": 2013,
-    "teamSize": "11-50"
+    "teamSize": "11-50",
+    "careersUrl": "https://camukulgarg.com/careers"
   },
   {
     "slug": "m-llers-solutions",
@@ -36884,7 +36926,7 @@
     "lng": 77.1864225346215,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 1,
     "founded": 2004,
     "teamSize": "11-50"
   },
@@ -37266,7 +37308,8 @@
     "openJobs": 1,
     "domain": "nevcoengineers.com",
     "founded": 1994,
-    "teamSize": "51-200"
+    "teamSize": "51-200",
+    "careersUrl": "https://nevcoengineers.com/career"
   },
   {
     "slug": "new-delhi-medical-healthcare-academy",
@@ -37335,7 +37378,7 @@
     "founded": 1992,
     "teamSize": "5000+",
     "tier": "startup",
-    "openJobs": 3,
+    "openJobs": 4,
     "hiring": true
   },
   {
@@ -37576,7 +37619,8 @@
     "hiring": true,
     "openJobs": 1,
     "domain": "nextnation.co",
-    "teamSize": "51-200"
+    "teamSize": "51-200",
+    "careersUrl": "https://nextnation.co/careers"
   },
   {
     "slug": "nexus-infra-and-energy-pvt-ltd",
@@ -38198,7 +38242,8 @@
     "hiring": true,
     "openJobs": 2,
     "domain": "noventiqindia.com",
-    "teamSize": "201-500"
+    "teamSize": "201-500",
+    "careersUrl": "https://noventiq.darwinbox.com/ms/candidatev2/main/careers/home"
   },
   {
     "slug": "novus-hi-tech",
@@ -38246,7 +38291,7 @@
     "lng": 77.38217439411181,
     "approx": true,
     "hiring": true,
-    "openJobs": 3,
+    "openJobs": 2,
     "domain": "nowfloats.com",
     "founded": 2012,
     "teamSize": "201-500"
@@ -39620,7 +39665,7 @@
     "lng": 77.33186303758679,
     "approx": true,
     "hiring": true,
-    "openJobs": 3,
+    "openJobs": 4,
     "domain": "ontic.ai",
     "teamSize": "201-500",
     "careersUrl": "https://ontic.co/careers"
@@ -39845,7 +39890,8 @@
     "openJobs": 1,
     "domain": "opswat.com",
     "founded": 2002,
-    "teamSize": "1001-5000"
+    "teamSize": "1001-5000",
+    "careersUrl": "https://www.opswat.com/careers"
   },
   {
     "slug": "optiemus-electronics",
@@ -39960,7 +40006,7 @@
     "lng": 77.34295083757297,
     "approx": true,
     "hiring": true,
-    "openJobs": 29,
+    "openJobs": 28,
     "domain": "optum.in",
     "teamSize": "1001-5000"
   },
@@ -40468,7 +40514,8 @@
     "openJobs": 1,
     "domain": "linktr.ee",
     "founded": 2024,
-    "teamSize": "51-200"
+    "teamSize": "51-200",
+    "careersUrl": "https://linktr.ee/s/about/careers"
   },
   {
     "slug": "panscience-innovations-psi",
@@ -41426,7 +41473,8 @@
     "openJobs": 1,
     "domain": "pesinstallations.com",
     "founded": 1995,
-    "teamSize": "51-200"
+    "teamSize": "51-200",
+    "careersUrl": "https://pesinstallations.com/careers"
   },
   {
     "slug": "pfi-innovation-centre-india",
@@ -41666,7 +41714,8 @@
     "hiring": true,
     "openJobs": 1,
     "domain": "pineqlab.com",
-    "teamSize": "51-200"
+    "teamSize": "51-200",
+    "careersUrl": "https://pineqlab.com/careers/"
   },
   {
     "slug": "pineswift-technologies",
@@ -41826,7 +41875,8 @@
     "openJobs": 3,
     "domain": "pitneybowes.com",
     "founded": 1920,
-    "teamSize": "5000+"
+    "teamSize": "5000+",
+    "careersUrl": "https://pitneybowes.com/us/careers.html"
   },
   {
     "slug": "pivotroots",
@@ -41846,7 +41896,8 @@
     "openJobs": 1,
     "domain": "PivotRoots.com",
     "founded": 2016,
-    "teamSize": "201-500"
+    "teamSize": "201-500",
+    "careersUrl": "https://www.pivotroots.com/careers"
   },
   {
     "slug": "plan-india",
@@ -42279,7 +42330,8 @@
     "openJobs": 1,
     "domain": "prpundit.com",
     "founded": 1998,
-    "teamSize": "201-500"
+    "teamSize": "201-500",
+    "careersUrl": "https://prpundit.com/careers"
   },
   {
     "slug": "practice-by-numbers",
@@ -42930,7 +42982,8 @@
     "hiring": true,
     "openJobs": 3,
     "domain": "proho.in",
-    "teamSize": "11-50"
+    "teamSize": "11-50",
+    "careersUrl": "https://proho.in/careers"
   },
   {
     "slug": "proof-of-skill",
@@ -44122,7 +44175,7 @@
     "lng": 77.04044842021707,
     "approx": true,
     "hiring": true,
-    "openJobs": 3,
+    "openJobs": 4,
     "domain": "quickflo.ai",
     "founded": 2025,
     "teamSize": "11-50"
@@ -44549,7 +44602,7 @@
     "lng": 77.07670337591577,
     "approx": true,
     "hiring": true,
-    "openJobs": 11,
+    "openJobs": 10,
     "domain": "ramboll.com",
     "founded": 1945,
     "teamSize": "5000+",
@@ -44827,7 +44880,8 @@
     "hiring": true,
     "openJobs": 1,
     "domain": "raylifesciences.com",
-    "teamSize": "51-200"
+    "teamSize": "51-200",
+    "careersUrl": "https://raylifesciences.com/careers"
   },
   {
     "slug": "rayonix",
@@ -45409,7 +45463,8 @@
     "hiring": true,
     "openJobs": 1,
     "domain": "rehlko.com",
-    "teamSize": "1001-5000"
+    "teamSize": "1001-5000",
+    "careersUrl": "https://rehlko.com/careers"
   },
   {
     "slug": "reliance-brands-limited",
@@ -45526,7 +45581,7 @@
     "lng": 77.37175300851831,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "rentilium.ai",
     "founded": 2023,
     "teamSize": "11-50"
@@ -45615,7 +45670,7 @@
     "lng": 77.35445252596287,
     "approx": true,
     "hiring": true,
-    "openJobs": 5,
+    "openJobs": 6,
     "domain": "reproindialtd.com",
     "founded": 1990,
     "teamSize": "501-1000"
@@ -46218,8 +46273,7 @@
     "lat": 28.564725657410698,
     "lng": 77.32586789740235,
     "approx": true,
-    "hiring": true,
-    "openJobs": 1,
+    "hiring": false,
     "domain": "rmsi.com",
     "founded": 1992,
     "teamSize": "5000+",
@@ -46406,7 +46460,8 @@
     "openJobs": 2,
     "domain": "romsons.com",
     "founded": 1962,
-    "teamSize": "1001-5000"
+    "teamSize": "1001-5000",
+    "careersUrl": "https://romsons.com/career"
   },
   {
     "slug": "room-to-read",
@@ -46820,7 +46875,8 @@
     "openJobs": 1,
     "domain": "rswealth.in",
     "founded": 2013,
-    "teamSize": "11-50"
+    "teamSize": "11-50",
+    "careersUrl": "https://rswealth.in/careers"
   },
   {
     "slug": "rsm-us-llp",
@@ -46912,7 +46968,7 @@
     "lng": 77.17394577878927,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "ruheindia.com",
     "founded": 2020,
     "teamSize": "51-200",
@@ -48813,7 +48869,8 @@
     "openJobs": 1,
     "domain": "shikshanation.com",
     "founded": 2022,
-    "teamSize": "51-200"
+    "teamSize": "51-200",
+    "careersUrl": "https://shikshanation.com/careers"
   },
   {
     "slug": "shiprocket",
@@ -49220,7 +49277,8 @@
     "openJobs": 1,
     "domain": "sihamco.com",
     "founded": 2008,
-    "teamSize": "51-200"
+    "teamSize": "51-200",
+    "careersUrl": "https://sihamco.com/career/"
   },
   {
     "slug": "sikka-group",
@@ -50634,7 +50692,7 @@
     "lng": 77.05796334467071,
     "approx": true,
     "hiring": true,
-    "openJobs": 7,
+    "openJobs": 8,
     "domain": "soti.net",
     "founded": 1995,
     "teamSize": "1001-5000",
@@ -50808,7 +50866,8 @@
     "openJobs": 1,
     "domain": "sparrowshopfits.com",
     "founded": 2022,
-    "teamSize": "51-200"
+    "teamSize": "51-200",
+    "careersUrl": "https://sparrowshopfits.com/careers/"
   },
   {
     "slug": "spatro-pvt-ltd",
@@ -50884,7 +50943,8 @@
     "openJobs": 1,
     "domain": "spectov.com",
     "founded": 2021,
-    "teamSize": "11-50"
+    "teamSize": "11-50",
+    "careersUrl": "https://spectov.com/careers"
   },
   {
     "slug": "spectra-solar-power",
@@ -53424,7 +53484,7 @@
     "lng": 77.23301807468349,
     "approx": true,
     "hiring": true,
-    "openJobs": 8,
+    "openJobs": 10,
     "domain": "talentcorner.in",
     "founded": 2002,
     "teamSize": "1001-5000"
@@ -54060,7 +54120,7 @@
     "lng": 77.23181639214414,
     "approx": true,
     "hiring": true,
-    "openJobs": 4,
+    "openJobs": 3,
     "domain": "techdata.com",
     "teamSize": "501-1000"
   },
@@ -54509,7 +54569,8 @@
     "hiring": true,
     "openJobs": 1,
     "domain": "teltonika.lt",
-    "teamSize": "501-1000"
+    "teamSize": "501-1000",
+    "careersUrl": "https://www.teltonika-iot-group.com/career"
   },
   {
     "slug": "telus-digital-ai-data-solutions",
@@ -56385,7 +56446,8 @@
     "openJobs": 1,
     "domain": "transacnr.com",
     "founded": 2003,
-    "teamSize": "201-500"
+    "teamSize": "201-500",
+    "careersUrl": "mailto:careers@transacnr.com"
   },
   {
     "slug": "transaction-network-services-tns",
@@ -56994,7 +57056,8 @@
     "openJobs": 1,
     "domain": "tulipcreationsindia.com",
     "founded": 2000,
-    "teamSize": "51-200"
+    "teamSize": "51-200",
+    "careersUrl": "https://tulipcreationsindia.com/careers"
   },
   {
     "slug": "turing",
@@ -57016,7 +57079,7 @@
     "lng": 77.21973536669906,
     "approx": true,
     "hiring": true,
-    "openJobs": 4,
+    "openJobs": 3,
     "domain": "turing.com",
     "founded": 2018,
     "teamSize": "5000+",
@@ -58079,7 +58142,7 @@
     "lng": 77.05715164700015,
     "approx": true,
     "hiring": true,
-    "openJobs": 3,
+    "openJobs": 2,
     "domain": "unthinkable.co",
     "founded": 2012,
     "teamSize": "501-1000",
@@ -58452,7 +58515,7 @@
     "lng": 77.10434707285296,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 1,
     "domain": "vpower-logistics.com",
     "teamSize": "11-50",
     "careersUrl": "https://vpower-logistics.com/careers"
@@ -58930,7 +58993,7 @@
     "lng": 77.33398037248398,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 1,
     "domain": "vasundhraraj.com",
     "founded": 2024,
     "teamSize": "11-50"
@@ -59594,7 +59657,8 @@
     "hiring": true,
     "openJobs": 1,
     "domain": "vikashtechsolution.com",
-    "teamSize": "11-50"
+    "teamSize": "11-50",
+    "careersUrl": "https://vikashtechsolution.com/careers"
   },
   {
     "slug": "vin-industries",
@@ -60312,8 +60376,7 @@
     "lat": 28.46901014475156,
     "lng": 77.08968336266648,
     "approx": true,
-    "hiring": true,
-    "openJobs": 1,
+    "hiring": false,
     "teamSize": "51-200"
   },
   {
@@ -60499,7 +60562,8 @@
     "hiring": true,
     "openJobs": 1,
     "domain": "warriorswithoutcause.org",
-    "teamSize": "51-200"
+    "teamSize": "51-200",
+    "careersUrl": "https://warriorswithoutcause.org/careers"
   },
   {
     "slug": "watchguard-technologies",
@@ -62178,7 +62242,7 @@
     "lng": 77.3567964458591,
     "approx": true,
     "hiring": true,
-    "openJobs": 180,
+    "openJobs": 179,
     "domain": "wsp.com",
     "founded": 1959,
     "teamSize": "1001-5000"
@@ -62482,7 +62546,7 @@
     "lng": 77.20553599336505,
     "approx": true,
     "hiring": true,
-    "openJobs": 4,
+    "openJobs": 5,
     "domain": "xtremexmartialarts.com",
     "teamSize": "1-10"
   },
@@ -62686,7 +62750,8 @@
     "openJobs": 1,
     "domain": "yogacleanair.com",
     "founded": 2011,
-    "teamSize": "11-50"
+    "teamSize": "11-50",
+    "careersUrl": "https://yogacleanair.com/careers"
   },
   {
     "slug": "yogi-arts-design-school",
@@ -63149,7 +63214,7 @@
     "lng": 77.05537814714157,
     "approx": true,
     "hiring": true,
-    "openJobs": 6,
+    "openJobs": 7,
     "domain": "zensar.com",
     "founded": 2001,
     "teamSize": "5000+",
