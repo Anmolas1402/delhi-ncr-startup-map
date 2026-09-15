@@ -1,17 +1,17 @@
 {
-  "the-knot-worldwide": [
-    {
-      "title": "Account Executive, Core",
-      "url": "https://job-boards.greenhouse.io/theknotworldwide/jobs/5406517008",
-      "location": "Gurugram, Haryana, India",
-      "source": "careers"
-    }
-  ],
   "xebia-india": [
     {
       "title": "Senior Backend Lead",
       "url": "https://job-boards.greenhouse.io/xebiaapac/jobs/5591727004",
       "location": "Bangalore; Gurgaon",
+      "source": "careers"
+    }
+  ],
+  "the-knot-worldwide": [
+    {
+      "title": "Account Executive, Core",
+      "url": "https://job-boards.greenhouse.io/theknotworldwide/jobs/5406517008",
+      "location": "Gurugram, Haryana, India",
       "source": "careers"
     }
   ],
@@ -141,6 +141,40 @@
       "source": "careers"
     }
   ],
+  "ontic": [
+    {
+      "title": "Staff Engineer - UI",
+      "url": "https://jobs.ashbyhq.com/Ontic/e3c570d0-688d-4385-99fd-9f5fb6643e61",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Software Engineer",
+      "url": "https://jobs.ashbyhq.com/Ontic/0426253f-e03c-4d57-be4c-ea02fdab7097",
+      "location": "Noida / Pune",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Software Engineer - UI",
+      "url": "https://jobs.ashbyhq.com/Ontic/800142fe-93e2-42fd-9af4-0084ea813a41",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Manager, Product Design",
+      "url": "https://jobs.ashbyhq.com/Ontic/d47d7285-75bd-43cb-87e4-f06070249283",
+      "location": "Noida, India",
+      "source": "careers"
+    }
+  ],
+  "smart-working": [
+    {
+      "title": "Lead PHP/Symfony Engineer (Remote, Full-Time) - [HR191]",
+      "url": "https://jobs.lever.co/smart-working-solutions/eb63f1a9-443b-48a4-88ec-99c8516a8c06",
+      "location": "Noida",
+      "source": "careers"
+    }
+  ],
   "map": [
     {
       "title": "AEM - UI EDS - Consultant",
@@ -172,32 +206,6 @@
       "title": "Finance Project Coordinator",
       "url": "https://careers.smartrecruiters.com/Ergomed/744000147199784",
       "location": "Noida, in",
-      "source": "careers"
-    }
-  ],
-  "ontic": [
-    {
-      "title": "Staff Engineer - UI",
-      "url": "https://jobs.ashbyhq.com/Ontic/e3c570d0-688d-4385-99fd-9f5fb6643e61",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Software Engineer",
-      "url": "https://jobs.ashbyhq.com/Ontic/0426253f-e03c-4d57-be4c-ea02fdab7097",
-      "location": "Noida / Pune",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Software Engineer - UI",
-      "url": "https://jobs.ashbyhq.com/Ontic/800142fe-93e2-42fd-9af4-0084ea813a41",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Manager, Product Design",
-      "url": "https://jobs.ashbyhq.com/Ontic/d47d7285-75bd-43cb-87e4-f06070249283",
-      "location": "Noida, India",
       "source": "careers"
     }
   ],
@@ -359,39 +367,13 @@
       "source": "careers"
     }
   ],
-  "welocalize": [
-    {
-      "title": "Associate Project Manager- Gen AI Operations",
-      "url": "https://jobs.lever.co/weloglobal/b1e0450f-3f8e-4c0d-8db5-f2e40278f8fa",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Associate Technical Publication Engineer",
-      "url": "https://jobs.lever.co/weloglobal/7903f79a-fe0f-46e3-ac8b-83b607574453",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Hindi Linguist",
-      "url": "https://jobs.lever.co/weloglobal/b1209960-15d0-4bca-883f-0304548215c0",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "IT Support Engineer",
-      "url": "https://jobs.lever.co/weloglobal/952e6188-856a-490a-bf4d-d7e2b0ff484f",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Project Manager - Generative AI Data Operations",
-      "url": "https://jobs.lever.co/weloglobal/38fe5666-344b-4917-bdfa-88a0bfcc4bf4",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    }
-  ],
   "shield-ai": [
+    {
+      "title": "Autonomy Specialist, India (R6015)",
+      "url": "https://jobs.lever.co/shieldai/3964b72e-ae5a-4a9f-a197-1ef07854644d",
+      "location": "New Delhi",
+      "source": "careers"
+    },
     {
       "title": "Chief of Staff, AI Hive (R5599)",
       "url": "https://jobs.lever.co/shieldai/a0e81787-f1f0-4bd0-be97-49039b3bed07",
@@ -433,13 +415,43 @@
       "url": "https://jobs.lever.co/shieldai/20ba2fbb-f9b3-4408-ac5c-7809a8446ea3",
       "location": "New Delhi",
       "source": "careers"
+    },
+    {
+      "title": "Technical Program Manager",
+      "url": "https://jobs.lever.co/shieldai/b851f198-4599-488c-8366-ad4af0a18dd4",
+      "location": "New Delhi",
+      "source": "careers"
     }
   ],
-  "smart-working": [
+  "welocalize": [
     {
-      "title": "Lead PHP/Symfony Engineer (Remote, Full-Time) - [HR191]",
-      "url": "https://jobs.lever.co/smart-working-solutions/eb63f1a9-443b-48a4-88ec-99c8516a8c06",
-      "location": "Noida",
+      "title": "Associate Project Manager- Gen AI Operations",
+      "url": "https://jobs.lever.co/weloglobal/b1e0450f-3f8e-4c0d-8db5-f2e40278f8fa",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Associate Technical Publication Engineer",
+      "url": "https://jobs.lever.co/weloglobal/7903f79a-fe0f-46e3-ac8b-83b607574453",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Hindi Linguist",
+      "url": "https://jobs.lever.co/weloglobal/b1209960-15d0-4bca-883f-0304548215c0",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "IT Support Engineer",
+      "url": "https://jobs.lever.co/weloglobal/952e6188-856a-490a-bf4d-d7e2b0ff484f",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Project Manager - Generative AI Data Operations",
+      "url": "https://jobs.lever.co/weloglobal/38fe5666-344b-4917-bdfa-88a0bfcc4bf4",
+      "location": "Gurgaon, India",
       "source": "careers"
     }
   ]

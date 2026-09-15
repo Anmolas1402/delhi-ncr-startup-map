@@ -120,7 +120,7 @@
     "lng": 77.20229874185817,
     "approx": true,
     "hiring": true,
-    "openJobs": 10,
+    "openJobs": 11,
     "domain": "360digitalidea.com",
     "founded": 2017,
     "teamSize": "51-200"
@@ -901,7 +901,7 @@
     "lng": 77.0879407318849,
     "approx": true,
     "hiring": true,
-    "openJobs": 65,
+    "openJobs": 63,
     "domain": "accenture.com",
     "teamSize": "1001-5000",
     "careersUrl": "https://accenture.com/us-en/careers"
@@ -3790,7 +3790,7 @@
     "teamSize": "5000+",
     "tier": "startup",
     "hiring": true,
-    "openJobs": 7
+    "openJobs": 9
   },
   {
     "slug": "ambak",
@@ -4261,7 +4261,7 @@
     "lng": 77.09060585347198,
     "approx": true,
     "hiring": true,
-    "openJobs": 5,
+    "openJobs": 6,
     "domain": "anaptyss.com",
     "founded": 2021,
     "teamSize": "1001-5000",
@@ -5189,7 +5189,7 @@
     "tier": "startup",
     "hiring": true,
     "careersUrl": "https://www.aristocrat.com/life-at-aristocrat/",
-    "openJobs": 15
+    "openJobs": 16
   },
   {
     "slug": "arket",
@@ -5852,7 +5852,7 @@
     "lng": 77.34940486265553,
     "approx": true,
     "hiring": true,
-    "openJobs": 12,
+    "openJobs": 13,
     "domain": "astrotalk.com",
     "founded": 2017,
     "teamSize": "1001-5000",
@@ -7134,7 +7134,7 @@
     "lng": 77.3383763598103,
     "approx": true,
     "hiring": true,
-    "openJobs": 6,
+    "openJobs": 7,
     "domain": "bdo.in",
     "teamSize": "5000+",
     "careersUrl": "https://bdo.in/en-gb/careers"
@@ -7676,7 +7676,7 @@
     "lng": 77.36844459974263,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "bharatms.com",
     "founded": 2023,
     "teamSize": "11-50",
@@ -8299,7 +8299,7 @@
     "lng": 77.34736167595364,
     "approx": true,
     "hiring": true,
-    "openJobs": 52,
+    "openJobs": 53,
     "domain": "birlasoft.com",
     "teamSize": "5000+",
     "careersUrl": "https://birlasoft.com/careers"
@@ -12532,7 +12532,7 @@
     "lng": 77.35296035631626,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 3,
     "domain": "cognex.com",
     "founded": 1981,
     "teamSize": "1001-5000"
@@ -15995,7 +15995,7 @@
     "lng": 77.35071984059361,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 3,
     "domain": "digisidekick.com",
     "founded": 2021,
     "teamSize": "51-200",
@@ -24270,7 +24270,7 @@
     "founded": 1976,
     "teamSize": "5000+",
     "tier": "startup",
-    "openJobs": 58,
+    "openJobs": 59,
     "hiring": true,
     "careersUrl": "https://hcltech.com/career-shaper"
   },
@@ -24572,7 +24572,7 @@
     "lng": 77.23430346522721,
     "approx": true,
     "hiring": true,
-    "openJobs": 8,
+    "openJobs": 7,
     "domain": "herovired.com",
     "teamSize": "501-1000",
     "careersUrl": "https://herovired.com/careers"
@@ -25513,7 +25513,7 @@
     "lng": 77.1794775721983,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 3,
     "domain": "howell.in",
     "teamSize": "51-200",
     "careersUrl": "http://careers.howell.in/"
@@ -26862,7 +26862,7 @@
     "lng": 77.3737306821318,
     "approx": true,
     "hiring": true,
-    "openJobs": 5,
+    "openJobs": 6,
     "domain": "bit.ly",
     "founded": 2015,
     "teamSize": "11-50",
@@ -27550,7 +27550,7 @@
     "lng": 77.37180825194598,
     "approx": true,
     "hiring": true,
-    "openJobs": 4,
+    "openJobs": 5,
     "domain": "infoprolearning.com",
     "founded": 1994,
     "teamSize": "501-1000",
@@ -28298,7 +28298,7 @@
     "founded": 2016,
     "teamSize": "1001-5000",
     "tier": "startup",
-    "openJobs": 2,
+    "openJobs": 3,
     "hiring": true,
     "careersUrl": "https://careers.insurancedekho.com/"
   },
@@ -29076,7 +29076,7 @@
     "tier": "startup",
     "hiring": true,
     "careersUrl": "https://irissoftware.com/careers/",
-    "openJobs": 3
+    "openJobs": 5
   },
   {
     "slug": "isearch-solution-pvt-ltd",
@@ -33975,7 +33975,7 @@
     "lng": 77.23603914591614,
     "approx": true,
     "hiring": true,
-    "openJobs": 9,
+    "openJobs": 10,
     "domain": "marscosmetics.in",
     "founded": 2016,
     "teamSize": "201-500"
@@ -34669,8 +34669,7 @@
     "lat": 28.444847082187884,
     "lng": 77.05008926813076,
     "approx": true,
-    "hiring": true,
-    "openJobs": 1,
+    "hiring": false,
     "domain": "medorah.com",
     "founded": 2016,
     "teamSize": "51-200",
@@ -41945,7 +41944,7 @@
     "lng": 77.09963937411564,
     "approx": true,
     "hiring": true,
-    "openJobs": 16,
+    "openJobs": 15,
     "domain": "shorturl.at",
     "founded": 2017,
     "teamSize": "5000+"
@@ -44552,7 +44551,7 @@
     "lng": 77.24206974866559,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "rakshaksecuritas.com",
     "founded": 2002,
     "teamSize": "51-200"
@@ -44622,8 +44621,7 @@
     "lat": 28.436438988183493,
     "lng": 77.09286658072952,
     "approx": true,
-    "hiring": true,
-    "openJobs": 1,
+    "hiring": false,
     "domain": "rangmanchfarms.in",
     "founded": 2021,
     "teamSize": "11-50",
@@ -45416,7 +45414,7 @@
     "lng": 77.05752451984179,
     "approx": true,
     "hiring": true,
-    "openJobs": 11,
+    "openJobs": 12,
     "domain": "RegisterKaro.in",
     "teamSize": "201-500"
   },
@@ -45512,7 +45510,7 @@
     "lng": 77.19788153486614,
     "approx": true,
     "hiring": true,
-    "openJobs": 4,
+    "openJobs": 5,
     "domain": "relx.com",
     "teamSize": "1001-5000"
   },
@@ -45763,7 +45761,7 @@
     "lng": 77.18821018191973,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "restroworks.com",
     "founded": 2012,
     "teamSize": "51-200",
@@ -47377,7 +47375,7 @@
     "lng": 77.19722166202011,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 1,
     "domain": "salespartners.io",
     "teamSize": "501-1000",
     "careersUrl": "https://salespartners.io/careers/"
@@ -47716,8 +47714,7 @@
     "lat": 28.48462215189633,
     "lng": 77.09804875130925,
     "approx": true,
-    "hiring": true,
-    "openJobs": 1,
+    "hiring": false,
     "domain": "santabrowser.com",
     "founded": 2021,
     "teamSize": "11-50",
@@ -48840,7 +48837,7 @@
     "lng": 77.20177797374726,
     "approx": true,
     "hiring": true,
-    "openJobs": 7,
+    "openJobs": 9,
     "domain": "shield.ai",
     "founded": 2015,
     "teamSize": "1001-5000",
@@ -49184,7 +49181,7 @@
     "lng": 77.35446420562408,
     "approx": true,
     "hiring": true,
-    "openJobs": 4,
+    "openJobs": 3,
     "domain": "eda.sw.siemens.com",
     "teamSize": "5000+"
   },
@@ -51346,9 +51343,8 @@
     "founded": 2013,
     "teamSize": "5000+",
     "tier": "startup",
-    "hiring": true,
-    "careersUrl": "https://www.squareyards.com/career",
-    "openJobs": 1
+    "hiring": false,
+    "careersUrl": "https://www.squareyards.com/career"
   },
   {
     "slug": "srf-limited",
@@ -55917,7 +55913,7 @@
     "founded": 1999,
     "teamSize": "1001-5000",
     "tier": "startup",
-    "openJobs": 11,
+    "openJobs": 13,
     "hiring": true,
     "careersUrl": "https://timesinternet.in/careers"
   },
@@ -57197,7 +57193,7 @@
     "lng": 77.3348676288253,
     "approx": true,
     "hiring": true,
-    "openJobs": 9,
+    "openJobs": 11,
     "domain": "tvlmedia.in",
     "founded": 2020,
     "teamSize": "11-50"
@@ -57848,8 +57844,7 @@
     "lat": 28.47318755024517,
     "lng": 77.05599479219158,
     "approx": true,
-    "hiring": true,
-    "openJobs": 1,
+    "hiring": false,
     "domain": "uniqey.in",
     "founded": 2019,
     "teamSize": "51-200",
@@ -60222,7 +60217,7 @@
     "lng": 77.23289495804198,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "vortexstudios.in",
     "founded": 2020,
     "teamSize": "1-10"
@@ -61014,7 +61009,7 @@
     "lng": 77.0878324629434,
     "approx": true,
     "hiring": true,
-    "openJobs": 5,
+    "openJobs": 6,
     "domain": "welocalize.com",
     "teamSize": "5000+",
     "careersUrl": "https://jobs.lever.co/weloglobal?department=Welocalize"
