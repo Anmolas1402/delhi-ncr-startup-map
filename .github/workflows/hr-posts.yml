@@ -27,7 +27,7 @@ on:
     inputs:
       discoverBudget:
         description: "Max USD for the discovery pass (the one that finds new companies)"
-        default: "0.40"
+        default: "0.30"
       mapBudget:
         description: "Max USD for the mapped-companies pass — 0 to skip it"
         default: "0"
@@ -66,7 +66,7 @@ jobs:
         run: |
           npx tsx scripts/fetch-hr-posts.mjs \
             --mode=discover \
-            --budget=${{ github.event.inputs.discoverBudget || '0.40' }} \
+            --budget=${{ github.event.inputs.discoverBudget || '0.30' }} \
             --since=${{ github.event.inputs.since || 'week' }}
 
       # Opt-in. Cheap and precise, but it can only ever return companies the

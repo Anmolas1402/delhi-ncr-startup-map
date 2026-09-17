@@ -31,7 +31,15 @@ if (!TOKEN) {
 
 const arg = (k, d) => (process.argv.find((a) => a.startsWith(`--${k}=`)) || "").split("=")[1] ?? d;
 const days = Number(arg("days", 1));
-const budget = Number(arg("budget", 0.9));
+let budget = Number(arg("budget", 0.9));
+
+// Never spend past what the account has left this month, whatever the cap says.
+const { clampToAccount } = await import("./apify-budget.mjs");
+budget = await clampToAccount(TOKEN, budget, "linkedin");
+if (!budget) {
+  console.log("not enough Apify credit left this month — skipping the LinkedIn pull");
+  process.exit(0);
+}
 
 const ACTOR = "cheap_scraper~linkedin-job-scraper";
 const PERIOD = days <= 1 ? "r86400" : days <= 7 ? "r604800" : "r2592000";

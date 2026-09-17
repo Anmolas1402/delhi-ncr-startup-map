@@ -40,7 +40,7 @@ const { screenHrPost, rolesIn } = await import(join(root, "lib/hrpost.ts"));
 const arg = (k, d) => (process.argv.find((a) => a.startsWith(`--${k}=`)) || "").split("=")[1] ?? d;
 const DRY = process.argv.includes("--dry-run");
 const MAX_COMPANIES = Number(arg("companies", 200));
-const BUDGET = Number(arg("budget", 0.4));
+let BUDGET = Number(arg("budget", 0.4));
 const SINCE = arg("since", "week");
 const MODE = arg("mode", "discover"); // "discover" = the whole city, "map" = mapped companies only
 /** Each search page holds 100 posts. Page 1 only is how a post four hours old
@@ -178,6 +178,14 @@ const batches =
     : Array.from({ length: Math.ceil(names.length / COMPANIES_PER_RUN) }, (_, i) =>
         names.slice(i * COMPANIES_PER_RUN, (i + 1) * COMPANIES_PER_RUN),
       );
+
+// Same account-level ceiling as the LinkedIn pull; see apify-budget.mjs.
+const { clampToAccount } = await import("./apify-budget.mjs");
+BUDGET = await clampToAccount(TOKEN, BUDGET, "hiring posts");
+if (!BUDGET) {
+  console.log("not enough Apify credit left this month — skipping hiring posts");
+  process.exit(0);
+}
 
 const perRun = BUDGET / batches.length;
 console.log(`${batches.length} run(s), $${perRun.toFixed(3)} each\n`);

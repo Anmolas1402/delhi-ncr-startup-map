@@ -32,7 +32,7 @@ on:
         default: "1"
       budget:
         description: "Max USD to spend on the LinkedIn pull"
-        default: "0.90"
+        default: "0.80"
 
 concurrency:
   group: refresh
@@ -94,7 +94,7 @@ jobs:
         run: |
           node scripts/fetch-linkedin.mjs \
             --days=${{ github.event.inputs.days || '1' }} \
-            --budget=${{ github.event.inputs.budget || '0.90' }} \
+            --budget=${{ github.event.inputs.budget || '0.80' }} \
             || echo "LINKEDIN_FAILED=1" >> "$GITHUB_ENV"
 
       # 4. Rebuild everything the site reads.
