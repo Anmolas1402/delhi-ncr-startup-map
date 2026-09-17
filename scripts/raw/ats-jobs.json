@@ -1,4 +1,26 @@
 {
+  "athena-education": [
+    {
+      "title": "Associate/ Associate Manager - Writing",
+      "url": "https://jobs.lever.co/athena-education/8f9cb4b5-155f-4eae-8f77-ef801a4110da",
+      "location": "Gurugram",
+      "source": "careers"
+    },
+    {
+      "title": "Technical Director- Writing",
+      "url": "https://jobs.lever.co/athena-education/4b1432e7-7ed4-4502-9441-506861d6ebe9",
+      "location": "Gurugram",
+      "source": "careers"
+    }
+  ],
+  "xebia-india": [
+    {
+      "title": "Senior Backend Lead",
+      "url": "https://job-boards.greenhouse.io/xebiaapac/jobs/5591727004",
+      "location": "Bangalore; Gurgaon",
+      "source": "careers"
+    }
+  ],
   "the-knot-worldwide": [
     {
       "title": "Account Executive, Core",
@@ -13,55 +35,11 @@
       "source": "careers"
     }
   ],
-  "xebia-india": [
+  "primevigilance": [
     {
-      "title": "Senior Backend Lead",
-      "url": "https://job-boards.greenhouse.io/xebiaapac/jobs/5591727004",
-      "location": "Bangalore; Gurgaon",
-      "source": "careers"
-    }
-  ],
-  "trackier": [
-    {
-      "title": "Business Development Representative",
-      "url": "https://apply.workable.com/j/BA207AF9EF",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Content Intern - Hybrid",
-      "url": "https://apply.workable.com/j/3491801CB7",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Customer Success- (B.tech)",
-      "url": "https://apply.workable.com/j/AD67C75DC1",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Performance Marketing Lead (Growth & Operations) - B.Tech",
-      "url": "https://apply.workable.com/j/6D6218644C",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "SEO Intern - Hybrid",
-      "url": "https://apply.workable.com/j/BB8C93FE7B",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Software Development Engineer -3",
-      "url": "https://apply.workable.com/j/6802996BCB",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Software Development Engineer Test- II (QA Engineer)",
-      "url": "https://apply.workable.com/j/2A784D40D7",
-      "location": "Noida, India",
+      "title": "Finance Project Coordinator",
+      "url": "https://careers.smartrecruiters.com/Ergomed/744000147199784",
+      "location": "Noida, in",
       "source": "careers"
     }
   ],
@@ -133,6 +111,70 @@
       "source": "careers"
     }
   ],
+  "trackier": [
+    {
+      "title": "Business Development Representative",
+      "url": "https://apply.workable.com/j/BA207AF9EF",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Content Intern - Hybrid",
+      "url": "https://apply.workable.com/j/3491801CB7",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Customer Success- (B.tech)",
+      "url": "https://apply.workable.com/j/AD67C75DC1",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Performance Marketing Lead (Growth & Operations) - B.Tech",
+      "url": "https://apply.workable.com/j/6D6218644C",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "SEO Intern - Hybrid",
+      "url": "https://apply.workable.com/j/BB8C93FE7B",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Software Development Engineer -3",
+      "url": "https://apply.workable.com/j/6802996BCB",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Software Development Engineer Test- II (QA Engineer)",
+      "url": "https://apply.workable.com/j/2A784D40D7",
+      "location": "Noida, India",
+      "source": "careers"
+    }
+  ],
+  "map": [
+    {
+      "title": "AEM - UI EDS - Consultant",
+      "url": "https://job-boards.greenhouse.io/map/jobs/8706872002",
+      "location": "New Delhi, India",
+      "source": "careers"
+    },
+    {
+      "title": "Lead QA Engineer",
+      "url": "https://job-boards.greenhouse.io/map/jobs/8441199002",
+      "location": "New Delhi, Delhi, India",
+      "source": "careers"
+    },
+    {
+      "title": "Senior QA Engineer (automation) Contractor",
+      "url": "https://job-boards.greenhouse.io/map/jobs/8630694002",
+      "location": "New Delhi, India",
+      "source": "careers"
+    }
+  ],
   "ontic": [
     {
       "title": "Staff Engineer - UI",
@@ -159,133 +201,65 @@
       "source": "careers"
     }
   ],
-  "map": [
+  "shield-ai": [
     {
-      "title": "AEM - UI EDS - Consultant",
-      "url": "https://job-boards.greenhouse.io/map/jobs/8706872002",
-      "location": "New Delhi, India",
+      "title": "Chief of Staff, AI Hive (R5599)",
+      "url": "https://jobs.lever.co/shieldai/a0e81787-f1f0-4bd0-be97-49039b3bed07",
+      "location": "New Delhi",
       "source": "careers"
     },
     {
-      "title": "Lead QA Engineer",
-      "url": "https://job-boards.greenhouse.io/map/jobs/8441199002",
-      "location": "New Delhi, Delhi, India",
+      "title": "Field Marketing Manager, India",
+      "url": "https://jobs.lever.co/shieldai/28136dd4-edd8-4da6-a6a1-7ce139654c96",
+      "location": "New Delhi",
       "source": "careers"
     },
     {
-      "title": "Senior QA Engineer (automation) Contractor",
-      "url": "https://job-boards.greenhouse.io/map/jobs/8630694002",
-      "location": "New Delhi, India",
-      "source": "careers"
-    }
-  ],
-  "primevigilance": [
-    {
-      "title": "Finance Project Coordinator",
-      "url": "https://careers.smartrecruiters.com/Ergomed/744000147199784",
-      "location": "Noida, in",
-      "source": "careers"
-    }
-  ],
-  "wizikey": [
-    {
-      "title": "Sales Manager – B2B SaaS",
-      "url": "https://careers.smartrecruiters.com/Wizikey/744000148672349",
-      "location": "Gurugram, in",
+      "title": "Senior Proposal Manager",
+      "url": "https://jobs.lever.co/shieldai/8a7a6074-0334-4f08-a6d7-303580f5fb01",
+      "location": "New Delhi",
       "source": "careers"
     },
     {
-      "title": "Senior Manager – Media Sales & Advertising Sales (7-12 yrs)",
-      "url": "https://careers.smartrecruiters.com/Wizikey/744000147203339",
-      "location": "Gurugram, in",
+      "title": "Senior Software Engineer, Autonomy Applications Engineering",
+      "url": "https://jobs.lever.co/shieldai/c223a9c5-e3b3-4da1-b523-1b1045bdf296",
+      "location": "New Delhi",
       "source": "careers"
     },
     {
-      "title": "Sales Manager – Media Sales & Advertising Sales( 4-8 yrs)",
-      "url": "https://careers.smartrecruiters.com/Wizikey/744000147203109",
-      "location": "Gurugram, in",
-      "source": "careers"
-    }
-  ],
-  "athena-education": [
-    {
-      "title": "Associate/ Associate Manager - Writing",
-      "url": "https://jobs.lever.co/athena-education/8f9cb4b5-155f-4eae-8f77-ef801a4110da",
-      "location": "Gurugram",
+      "title": "Senior Staff BD Account Executive - Autonomy Specialist, India (R6015)",
+      "url": "https://jobs.lever.co/shieldai/3964b72e-ae5a-4a9f-a197-1ef07854644d",
+      "location": "New Delhi",
       "source": "careers"
     },
     {
-      "title": "Technical Director- Writing",
-      "url": "https://jobs.lever.co/athena-education/4b1432e7-7ed4-4502-9441-506861d6ebe9",
-      "location": "Gurugram",
-      "source": "careers"
-    }
-  ],
-  "interpath": [
-    {
-      "title": "AI - Centre of Excellence Lead, India",
-      "url": "https://apply.workable.com/j/06DB6B028D",
-      "location": "Gurugram, India",
+      "title": "Senior Staff Engineer, Software Autonomy (R5125)",
+      "url": "https://jobs.lever.co/shieldai/0a4c3e5c-3b63-4f16-a483-3a8247f78228",
+      "location": "New Delhi",
       "source": "careers"
     },
     {
-      "title": "Artificial Intelligence / Tech Engineer - Manager",
-      "url": "https://apply.workable.com/j/6F6D72E3B6",
-      "location": "Gurugram, India",
+      "title": "Simulation Specialist, India",
+      "url": "https://jobs.lever.co/shieldai/dc5f3c97-0b1f-4fc7-bd7e-b4a8504486b5",
+      "location": "New Delhi",
       "source": "careers"
     },
     {
-      "title": "Artificial Intelligence PMO Lead - Assistant Manager",
-      "url": "https://apply.workable.com/j/5C216A1B44",
-      "location": "Gurugram, India",
+      "title": "Staff Software Engineer, Autonomy Applications Engineering",
+      "url": "https://jobs.lever.co/shieldai/20ba2fbb-f9b3-4408-ac5c-7809a8446ea3",
+      "location": "New Delhi",
       "source": "careers"
     },
     {
-      "title": "Artificial Intelligence Support - Senior Associate",
-      "url": "https://apply.workable.com/j/3762060F64",
-      "location": "Gurugram, India",
+      "title": "Staff Systems Administrator (R4697)",
+      "url": "https://jobs.lever.co/shieldai/9cb8bd80-678d-439c-aa4f-abed77975d38",
+      "location": "New Delhi",
       "source": "careers"
     },
     {
-      "title": "Associate Director | Transaction Services | Financial Services",
-      "url": "https://apply.workable.com/j/B89D9B56F7",
-      "location": "Gurugram, India",
-      "source": "careers"
-    },
-    {
-      "title": "Data Engineer - Assistant Manager",
-      "url": "https://apply.workable.com/j/0D8A60AECB",
-      "location": "Gurugram, India",
-      "source": "careers"
-    },
-    {
-      "title": "Integrations - Assistant Manager",
-      "url": "https://apply.workable.com/j/EC62C1AE39",
-      "location": "Gurugram, India",
-      "source": "careers"
-    },
-    {
-      "title": "Procurement Consulting - Cost Engineering - Manager",
-      "url": "https://apply.workable.com/j/DD4CA43546",
-      "location": "Gurugram, India",
-      "source": "careers"
-    },
-    {
-      "title": "Senior .NET Developer",
-      "url": "https://apply.workable.com/j/E9EE99A7BE",
-      "location": "Gurugram, India",
-      "source": "careers"
-    },
-    {
-      "title": "Value Creation - Strategy - Associate Director",
-      "url": "https://apply.workable.com/j/CFEF194C8F",
-      "location": "Gurugram, India",
-      "source": "careers"
-    },
-    {
-      "title": "Value Creation | Data and Analytics | Assistant Manager",
-      "url": "https://apply.workable.com/j/3D19B5AC22",
-      "location": "Gurugram, India",
+      "title": "Technical Program Manager",
+      "url": "https://jobs.lever.co/shieldai/b851f198-4599-488c-8366-ad4af0a18dd4",
+      "location": "New Delhi",
       "source": "careers"
     }
   ],
@@ -345,81 +319,23 @@
       "source": "careers"
     }
   ],
-  "smart-working": [
+  "wizikey": [
     {
-      "title": "Lead PHP/Symfony Engineer (Remote, Full-Time) - [HR191]",
-      "url": "https://jobs.lever.co/smart-working-solutions/eb63f1a9-443b-48a4-88ec-99c8516a8c06",
-      "location": "Noida",
-      "source": "careers"
-    }
-  ],
-  "cint": [
-    {
-      "title": "Scrum Master / Delivery Coach",
-      "url": "https://careers.smartrecruiters.com/Cint/744000148535525",
+      "title": "Sales Manager – B2B SaaS",
+      "url": "https://careers.smartrecruiters.com/Wizikey/744000148672349",
       "location": "Gurugram, in",
       "source": "careers"
     },
     {
-      "title": "Survey Programming Consultant",
-      "url": "https://careers.smartrecruiters.com/Cint/744000148325771",
+      "title": "Senior Manager – Media Sales & Advertising Sales (7-12 yrs)",
+      "url": "https://careers.smartrecruiters.com/Wizikey/744000147203339",
       "location": "Gurugram, in",
       "source": "careers"
-    }
-  ],
-  "shield-ai": [
-    {
-      "title": "Chief of Staff, AI Hive (R5599)",
-      "url": "https://jobs.lever.co/shieldai/a0e81787-f1f0-4bd0-be97-49039b3bed07",
-      "location": "New Delhi",
-      "source": "careers"
     },
     {
-      "title": "Field Marketing Manager, India",
-      "url": "https://jobs.lever.co/shieldai/28136dd4-edd8-4da6-a6a1-7ce139654c96",
-      "location": "New Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Software Engineer, Autonomy Applications Engineering",
-      "url": "https://jobs.lever.co/shieldai/c223a9c5-e3b3-4da1-b523-1b1045bdf296",
-      "location": "New Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Staff BD Account Executive - Autonomy Specialist, India (R6015)",
-      "url": "https://jobs.lever.co/shieldai/3964b72e-ae5a-4a9f-a197-1ef07854644d",
-      "location": "New Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Staff Engineer, Software Autonomy (R5125)",
-      "url": "https://jobs.lever.co/shieldai/0a4c3e5c-3b63-4f16-a483-3a8247f78228",
-      "location": "New Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Simulation Specialist, India",
-      "url": "https://jobs.lever.co/shieldai/dc5f3c97-0b1f-4fc7-bd7e-b4a8504486b5",
-      "location": "New Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Staff Software Engineer, Autonomy Applications Engineering",
-      "url": "https://jobs.lever.co/shieldai/20ba2fbb-f9b3-4408-ac5c-7809a8446ea3",
-      "location": "New Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Staff Systems Administrator (R4697)",
-      "url": "https://jobs.lever.co/shieldai/9cb8bd80-678d-439c-aa4f-abed77975d38",
-      "location": "New Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Technical Program Manager",
-      "url": "https://jobs.lever.co/shieldai/b851f198-4599-488c-8366-ad4af0a18dd4",
-      "location": "New Delhi",
+      "title": "Sales Manager – Media Sales & Advertising Sales( 4-8 yrs)",
+      "url": "https://careers.smartrecruiters.com/Wizikey/744000147203109",
+      "location": "Gurugram, in",
       "source": "careers"
     }
   ],
@@ -452,6 +368,102 @@
       "title": "Senior Project Manager - Generative AI Data Operations",
       "url": "https://jobs.lever.co/weloglobal/38fe5666-344b-4917-bdfa-88a0bfcc4bf4",
       "location": "Gurgaon, India",
+      "source": "careers"
+    }
+  ],
+  "cint": [
+    {
+      "title": "Scrum Master / Delivery Coach",
+      "url": "https://careers.smartrecruiters.com/Cint/744000148535525",
+      "location": "Gurugram, in",
+      "source": "careers"
+    },
+    {
+      "title": "Survey Programming Consultant",
+      "url": "https://careers.smartrecruiters.com/Cint/744000148325771",
+      "location": "Gurugram, in",
+      "source": "careers"
+    }
+  ],
+  "interpath": [
+    {
+      "title": "AI - Centre of Excellence Lead, India",
+      "url": "https://apply.workable.com/j/06DB6B028D",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Artificial Intelligence PMO Lead - Assistant Manager",
+      "url": "https://apply.workable.com/j/5C216A1B44",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Artificial Intelligence Support - Senior Associate",
+      "url": "https://apply.workable.com/j/3762060F64",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Data Engineer - Assistant Manager",
+      "url": "https://apply.workable.com/j/0D8A60AECB",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Financial Due Diligence | TS | Financial Services | Associate Director",
+      "url": "https://apply.workable.com/j/B89D9B56F7",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Financial Due Diligence | TS | Manager",
+      "url": "https://apply.workable.com/j/D5B1FF4C82",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Financial Due Diligence | TS | Senior Associate",
+      "url": "https://apply.workable.com/j/4D1ECD3796",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Integrations - Assistant Manager",
+      "url": "https://apply.workable.com/j/EC62C1AE39",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Procurement Consulting - Cost Engineering - Manager",
+      "url": "https://apply.workable.com/j/DD4CA43546",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Senior .NET Developer",
+      "url": "https://apply.workable.com/j/E9EE99A7BE",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Value Creation - Strategy - Associate Director",
+      "url": "https://apply.workable.com/j/CFEF194C8F",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Value Creation | Data and Analytics | Assistant Manager",
+      "url": "https://apply.workable.com/j/3D19B5AC22",
+      "location": "Gurugram, India",
+      "source": "careers"
+    }
+  ],
+  "smart-working": [
+    {
+      "title": "Lead PHP/Symfony Engineer (Remote, Full-Time) - [HR191]",
+      "url": "https://jobs.lever.co/smart-working-solutions/eb63f1a9-443b-48a4-88ec-99c8516a8c06",
+      "location": "Noida",
       "source": "careers"
     }
   ]
