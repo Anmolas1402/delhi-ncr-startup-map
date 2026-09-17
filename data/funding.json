@@ -2046,6 +2046,23 @@
       }
     ]
   },
+  "unicommerce": {
+    "amount": "₹20 Cr",
+    "title": "Unicommerce To Raise INR 20 Cr From Parent AceVector",
+    "url": "https://inc42.com/buzz/unicommerce-to-raise-inr-20-cr-from-parent-acevector/",
+    "date": "2025-09-01",
+    "source": "Inc42",
+    "history": [
+      {
+        "amount": "₹276.5 Cr",
+        "round": "IPO",
+        "title": "Unicommerce Sets IPO Price Band At INR 102-108, Aims To Raise Over INR 276.5 Cr",
+        "url": "https://inc42.com/buzz/unicommerce-sets-ipo-price-band-at-inr-102-108-aims-to-raise-over-inr-276-5-cr/",
+        "date": "2024-08-01",
+        "source": "Inc42"
+      }
+    ]
+  },
   "vutto": {
     "round": "Series A",
     "title": "Used Two Wheeler Marketplace Vutto Raises 7 mn in Series a Round",
@@ -2741,6 +2758,22 @@
     "source": "Entrackr",
     "history": []
   },
+  "titan-capital": {
+    "amount": "₹200 Cr",
+    "title": "Titan Capital Winners Fund Raises Target Corpus of rs 200 cr",
+    "url": "https://entrackr.com/2024/08/titan-capital-winners-fund-raises-target-corpus-of-rs-200-cr/",
+    "date": "2024-08-21",
+    "source": "Entrackr",
+    "history": [
+      {
+        "round": "Pre Series A",
+        "title": "Titan Capital Backed Anveshan Raises 2 mn in Pre Series a",
+        "url": "https://entrackr.com/2022/09/titan-capital-backed-anveshan-raises-2-mn-in-pre-series-a/",
+        "date": "2022-09-08",
+        "source": "Entrackr"
+      }
+    ]
+  },
   "innoviti": {
     "round": "Series E",
     "title": "Payment Gateway And Pos Firm Innoviti Closes Series e Funding",
@@ -2794,6 +2827,23 @@
         "title": "Upgrad Raises rs 300 cr From Existing Backers",
         "url": "https://entrackr.com/2023/03/upgrad-raises-rs-300-cr-from-existing-backers/",
         "date": "2023-03-29",
+        "source": "Entrackr"
+      }
+    ]
+  },
+  "metalbook": {
+    "amount": "₹25 Cr",
+    "round": "Debt",
+    "title": "Metalbook Raises rs 25 cr Debt From Northern Arc",
+    "url": "https://entrackr.com/2024/04/metalbook-raises-rs-25-cr-debt-from-northern-arc/",
+    "date": "2024-04-03",
+    "source": "Entrackr",
+    "history": [
+      {
+        "round": "Series A",
+        "title": "Metalbook Raises 15 mn in Series a Round",
+        "url": "https://entrackr.com/2024/02/metalbook-raises-15-mn-in-series-a-round/",
+        "date": "2024-02-15",
         "source": "Entrackr"
       }
     ]

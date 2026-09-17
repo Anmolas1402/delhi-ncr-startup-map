@@ -8127,5 +8127,23 @@
     "location": "Faridabad, Delhi, Ghaziabad, Gurgaon, Noida",
     "url": "https://internshala.com/job/detail/business-associate-job-in-multiple-locations-at-mk-enterprises1789547254",
     "actively_hiring": true
+  },
+  {
+    "kind": "internship",
+    "title": "Digital Marketing",
+    "company": "Illumix Led Lightning Private Limited",
+    "location": "Delhi",
+    "stipend": "₹ 5,000 - 12,000 /month",
+    "duration": "6 Months",
+    "url": "https://internshala.com/internship/detail/digital-marketing-internship-in-delhi-at-illumix-led-lightning-private-limited1789621243",
+    "actively_hiring": true
+  },
+  {
+    "kind": "job",
+    "title": "Digital Marketing Executive",
+    "company": "RudrayaTalkss",
+    "location": "Noida",
+    "url": "https://internshala.com/job/detail/digital-marketing-executive-job-in-noida-at-rudrayatalkss1789556070",
+    "actively_hiring": false
   }
 ]
