@@ -1,10 +1,19 @@
 {
+  "factrika": {
+    "amount": "₹8.9 Cr",
+    "round": "Seed",
+    "title": "Info Edge leads Rs 8.9 Cr seed round in Factrika",
+    "url": "https://entrackr.com/snippets/info-edge-leads-rs-89-cr-seed-round-in-factrika-12544954",
+    "date": "Thu, 17 Sep 2026 16:46:56 +0530",
+    "source": "Entrackr",
+    "history": []
+  },
   "firi": {
     "amount": "$3 Mn",
-    "title": "Firi Bags $3 Mn To Expand Beauty Quick Commerce Platform",
-    "url": "https://inc42.com/buzz/firi-bags-3-mn-to-expand-beauty-quick-commerce-platform/",
-    "date": "Wed, 16 Sep 2026 05:16:08 +0000",
-    "source": "Inc42",
+    "title": "Beauty quick commerce startup Firi raises $3 Mn led by 360 ONE Asset",
+    "url": "https://entrackr.com/snippets/beauty-quick-commerce-startup-firi-raises-3-mn-led-by-360-one-asset-12538816",
+    "date": "Wed, 16 Sep 2026 09:41:15 +0530",
+    "source": "Entrackr",
     "history": []
   },
   "lenskart": {
@@ -57,23 +66,6 @@
         "url": "https://inc42.com/buzz/ipo-bound-lenskarts-peyush-bansal-to-acquire-2-stake-from-investors/",
         "date": "2025-07-05",
         "source": "Inc42"
-      }
-    ]
-  },
-  "rentomojo": {
-    "amount": "₹376 Cr",
-    "round": "IPO",
-    "title": "Rentomojo raises Rs 376 Cr from anchor investors ahead of IPO",
-    "url": "https://entrackr.com/news/rentomojo-raises-rs-376-cr-from-anchor-investors-ahead-of-ipo-12509513",
-    "date": "Wed, 09 Sep 2026 11:35:58 +0530",
-    "source": "Entrackr",
-    "history": [
-      {
-        "amount": "₹150 Cr",
-        "title": "Rentomojo Files Drhp to Raise rs 150 cr Via Fresh Issue",
-        "url": "https://entrackr.com/news/rentomojo-files-drhp-to-raise-rs-150-cr-via-fresh-issue-11429333",
-        "date": "2026-03-28",
-        "source": "Entrackr"
       }
     ]
   },
@@ -751,6 +743,37 @@
     "source": "Inc42",
     "history": []
   },
+  "troovy": {
+    "amount": "₹200 Cr",
+    "title": "Exclusive Snack Brand Troovy to Raise up to rs 200 cr Led by Adia",
+    "url": "https://entrackr.com/exclusive/exclusive-snack-brand-troovy-to-raise-up-to-rs-200-cr-led-by-adia-12042730",
+    "date": "2026-06-16",
+    "source": "Entrackr",
+    "history": [
+      {
+        "round": "Series A",
+        "title": "Snack Brand Troovy Raises 5 mn in Series a Led by Fireside And Sharrp Ventures",
+        "url": "https://entrackr.com/snippets/snack-brand-troovy-raises-5-mn-in-series-a-led-by-fireside-and-sharrp-ventures-11015748",
+        "date": "2026-01-20",
+        "source": "Entrackr"
+      },
+      {
+        "amount": "₹20 Cr",
+        "title": "D2C Brand Troovy Raises INR 20 Cr To Bolster Its Quick Commerce Play",
+        "url": "https://inc42.com/buzz/d2c-brand-troovy-raises-inr-20-cr-to-bolster-its-quick-commerce-play/",
+        "date": "2025-05-07",
+        "source": "Inc42"
+      },
+      {
+        "amount": "₹20 Cr",
+        "round": "Pre Series A",
+        "title": "Troovy Raises rs 20 cr in Pre Series a Round Led by Fireside Ventures",
+        "url": "https://entrackr.com/snippets/troovy-raises-rs-20-cr-in-pre-series-a-round-led-by-fireside-ventures-9039471",
+        "date": "2025-05-06",
+        "source": "Entrackr"
+      }
+    ]
+  },
   "razorpay": {
     "amount": "$600 Mn",
     "round": "IPO",
@@ -1329,6 +1352,14 @@
       }
     ]
   },
+  "rentomojo": {
+    "amount": "₹150 Cr",
+    "title": "Rentomojo Files Drhp to Raise rs 150 cr Via Fresh Issue",
+    "url": "https://entrackr.com/news/rentomojo-files-drhp-to-raise-rs-150-cr-via-fresh-issue-11429333",
+    "date": "2026-03-28",
+    "source": "Entrackr",
+    "history": []
+  },
   "euler-motors": {
     "round": "Series E",
     "title": "Euler Motors Raises 47 mn in Series e Round Led by Lightrock",
@@ -1474,6 +1505,14 @@
     "title": "Deeptech Iot Startup Datoms Raises rs 25 cr in Series a Led by Big Capital Jsc",
     "url": "https://entrackr.com/snippets/deeptech-iot-startup-datoms-raises-rs-25-cr-in-series-a-led-by-big-capital-jsc-11146538",
     "date": "2026-02-23",
+    "source": "Entrackr",
+    "history": []
+  },
+  "pluto": {
+    "round": "Seed",
+    "title": "Pluto Mobility Raises 2 mn in Seed Round",
+    "url": "https://entrackr.com/snippets/pluto-mobility-raises-2-mn-in-seed-round-11132728",
+    "date": "2026-02-19",
     "source": "Entrackr",
     "history": []
   },
@@ -2702,6 +2741,14 @@
       }
     ]
   },
+  "carefi": {
+    "round": "Debt",
+    "title": "Healthcare-Focussed Fintech Startup Care.fi Bags Debt Funding From Wint Wealth, Caspian Debt",
+    "url": "https://inc42.com/buzz/healthcare-focussed-fintech-startup-care-fi-bags-debt-funding-from-wint-wealth-caspian-debt/",
+    "date": "2024-09-26",
+    "source": "Inc42",
+    "history": []
+  },
   "homelane": {
     "amount": "₹225 Cr",
     "title": "Homelane to Acquire Designcafe Secure rs 225 cr Funding",
@@ -2933,6 +2980,14 @@
     "title": "Zyod Raises 3 5 mn in Seed Round Led by Lightspeed",
     "url": "https://entrackr.com/2023/04/zyod-raises-3-5-mn-in-seed-round-led-by-lightspeed/",
     "date": "2023-04-04",
+    "source": "Entrackr",
+    "history": []
+  },
+  "eazydiner": {
+    "amount": "₹40 Cr",
+    "title": "Eazydiner Raises rs 40 cr",
+    "url": "https://entrackr.com/2023/03/eazydiner-raises-rs-40-cr/",
+    "date": "2023-03-29",
     "source": "Entrackr",
     "history": []
   },
