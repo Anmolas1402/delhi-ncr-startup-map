@@ -69,6 +69,14 @@
       }
     ]
   },
+  "yuma-energy": {
+    "amount": "$35 Mn",
+    "title": "Yuma Energy Bags $35 Mn To Expand Its Battery Swapping Network",
+    "url": "https://inc42.com/buzz/yuma-energy-bags-35-mn-to-expand-its-battery-swapping-network/",
+    "date": "2026-09-01",
+    "source": "Inc42",
+    "history": []
+  },
   "yoga-clean-air": {
     "amount": "₹20 Cr",
     "round": "Series A",
@@ -703,6 +711,23 @@
       }
     ]
   },
+  "sambhav": {
+    "amount": "₹56 Cr",
+    "round": "Pre Series A",
+    "title": "Karo Sambhav Raises rs 56 cr in Pre Series a Round Led by Rainmatter",
+    "url": "https://entrackr.com/snippets/karo-sambhav-raises-rs-56-cr-in-pre-series-a-round-led-by-rainmatter-12050427",
+    "date": "2026-06-18",
+    "source": "Entrackr",
+    "history": [
+      {
+        "amount": "₹56 Cr",
+        "title": "Karo Sambhav Raises ₹56 Cr To Turn E-Waste Into Critical Raw Materials",
+        "url": "https://inc42.com/buzz/karo-sambhav-raises-%e2%82%b956-cr-to-turn-e-waste-into-critical-raw-materials/",
+        "date": "2026-06-18",
+        "source": "Inc42"
+      }
+    ]
+  },
   "rusk-media": {
     "amount": "₹100 Cr",
     "round": "Pre Series C",
@@ -1319,6 +1344,30 @@
     "source": "Entrackr",
     "history": []
   },
+  "palmonas": {
+    "round": "Series B",
+    "title": "Palmonas Raises 40 mn in Series b Led by Xponentia Capital Vertex Growth Fund",
+    "url": "https://entrackr.com/snippets/palmonas-raises-40-mn-in-series-b-led-by-xponentia-capital-vertex-growth-fund-11446027",
+    "date": "2026-04-02",
+    "source": "Entrackr",
+    "history": [
+      {
+        "amount": "₹200 Cr",
+        "title": "Exclusive Palmonas Set to Raise rs 200 cr at 4x Valuation Premium",
+        "url": "https://entrackr.com/exclusive/exclusive-palmonas-set-to-raise-rs-200-cr-at-4x-valuation-premium-11150058",
+        "date": "2026-02-24",
+        "source": "Entrackr"
+      },
+      {
+        "amount": "₹55 Cr",
+        "round": "Series A",
+        "title": "Palmonas Raises rs 55 cr in Series a Round Led by Vertex Ventures",
+        "url": "https://entrackr.com/snippets/palmonas-raises-rs-55-cr-in-series-a-round-led-by-vertex-ventures-9743288",
+        "date": "2025-08-25",
+        "source": "Entrackr"
+      }
+    ]
+  },
   "bachatt": {
     "round": "Series A",
     "title": "Wealthtech Startup Bachatt Raises 12 mn in Series a Led by Accel",
@@ -1444,6 +1493,29 @@
         "title": "Organic Farming Startup Humpy Farms Raises rs 5 cr",
         "url": "https://entrackr.com/2022/05/organic-farming-startup-humpy-farms-raises-rs-5-cr/",
         "date": "2022-05-10",
+        "source": "Entrackr"
+      }
+    ]
+  },
+  "basil": {
+    "round": "Pre Series A",
+    "title": "Basil Health Raises 15 mn in Pre Series a Round",
+    "url": "https://entrackr.com/snippets/basil-health-raises-15-mn-in-pre-series-a-round-11191786",
+    "date": "2026-03-10",
+    "source": "Entrackr",
+    "history": [
+      {
+        "round": "Pre Series A",
+        "title": "D2c Brand Basil Raises 2 mn in Pre Series a Led by Prime Venture Partners",
+        "url": "https://entrackr.com/snippets/d2c-brand-basil-raises-2-mn-in-pre-series-a-led-by-prime-venture-partners-11149862",
+        "date": "2026-02-24",
+        "source": "Entrackr"
+      },
+      {
+        "round": "Seed",
+        "title": "D2c Brand Basil Raises rs 3 6 cr in Seed Round",
+        "url": "https://entrackr.com/2024/02/d2c-brand-basil-raises-rs-3-6-cr-in-seed-round/",
+        "date": "2024-02-19",
         "source": "Entrackr"
       }
     ]
@@ -2222,6 +2294,23 @@
       }
     ]
   },
+  "hudle": {
+    "round": "Series A",
+    "title": "Hudle Raises 25 mn in Series a Round Led by Sky Impact Capital",
+    "url": "https://entrackr.com/snippets/hudle-raises-25-mn-in-series-a-round-led-by-sky-impact-capital-9518419",
+    "date": "2025-07-21",
+    "source": "Entrackr",
+    "history": [
+      {
+        "amount": "₹7 Cr",
+        "round": "Pre Series A",
+        "title": "Hudle Raises rs 7 cr in Pre Series a Round",
+        "url": "https://entrackr.com/2024/04/hudle-raises-rs-7-cr-in-pre-series-a-round/",
+        "date": "2024-04-04",
+        "source": "Entrackr"
+      }
+    ]
+  },
   "circle": {
     "amount": "₹100 Cr",
     "title": "Oyos Ritesh Agarwal Invests in Culture Circle at Over rs 100 cr Valuation",
@@ -2398,6 +2487,22 @@
       }
     ]
   },
+  "propelld": {
+    "round": "Bridge",
+    "title": "Exclusive Propelld to Raise 30 mn From Westbridge And Stellaris",
+    "url": "https://entrackr.com/exclusive/exclusive-propelld-to-raise-30-mn-from-westbridge-and-stellaris-9048514",
+    "date": "2025-05-08",
+    "source": "Entrackr",
+    "history": [
+      {
+        "round": "Debt",
+        "title": "Propelld Raises 25 mn Debt For Nbfc Arm Edgro",
+        "url": "https://entrackr.com/2024/05/propelld-raises-25-mn-debt-for-nbfc-arm-edgro/",
+        "date": "2024-05-17",
+        "source": "Entrackr"
+      }
+    ]
+  },
   "blusmart": {
     "amount": "$30 Mn",
     "title": "BluSmart Investors Planning $30 Mn Infusion To Revive The Startup: Report",
@@ -2437,6 +2542,14 @@
         "source": "Inc42"
       }
     ]
+  },
+  "savein": {
+    "amount": "₹37 Cr",
+    "title": "Healthcare Focused Fintech Startup Savein Raises rs 37 cr",
+    "url": "https://entrackr.com/snippets/healthcare-focused-fintech-startup-savein-raises-rs-37-cr-8992782",
+    "date": "2025-04-23",
+    "source": "Entrackr",
+    "history": []
   },
   "tonbo-imaging": {
     "round": "IPO",
@@ -2714,6 +2827,30 @@
         "title": "Robotics Company Greyorange Raises 135 mn in Series d",
         "url": "https://entrackr.com/2023/12/robotics-company-greyorange-raises-135-mn-in-series-d/",
         "date": "2023-12-21",
+        "source": "Entrackr"
+      }
+    ]
+  },
+  "nayan": {
+    "round": "Pre Series A",
+    "title": "ai Startup Nayan Tech Raises 2 mn in Pre Series a Round",
+    "url": "https://entrackr.com/2024/10/ai-startup-nayan-tech-raises-2-mn-in-pre-series-a-round/",
+    "date": "2024-10-07",
+    "source": "Entrackr",
+    "history": []
+  },
+  "basic-home-loan": {
+    "amount": "$10.6 Mn",
+    "title": "Mortgage Distribution Startup BASIC Home Loan Bags $10.6 Mn From BII, Others",
+    "url": "https://inc42.com/buzz/mortgage-distribution-startup-basic-home-loan-bags-10-6-mn-from-bii-others/",
+    "date": "2024-09-30",
+    "source": "Inc42",
+    "history": [
+      {
+        "round": "Pre Series B",
+        "title": "Basic Home Loan Raises 4 7 mn in Pre Series b Round",
+        "url": "https://entrackr.com/2023/06/basic-home-loan-raises-4-7-mn-in-pre-series-b-round/",
+        "date": "2023-06-14",
         "source": "Entrackr"
       }
     ]
