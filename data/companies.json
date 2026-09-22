@@ -1,5 +1,30 @@
 [
   {
+    "slug": "qonevo-synergy-global-private-limited",
+    "name": "(Qonevo) Synergy Global Private Limited",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "Qonevo Interactive Solutions We have wide range of make in india product like Smart Class, Interactive Flat Panels for…",
+    "sector": "SaaS",
+    "stage": "Unknown",
+    "tags": [
+      "Project Management",
+      "Implementation",
+      "Service Delivery",
+      "Operation Management"
+    ],
+    "area": "Noida",
+    "address": "Noida, Delhi NCR",
+    "lat": 28.554986173842302,
+    "lng": 77.37854951830386,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "qonevo.in",
+    "founded": 2021,
+    "teamSize": "11-50"
+  },
+  {
     "slug": "and-done",
     "name": "&Done",
     "type": "startup",
@@ -115,7 +140,7 @@
     "lng": 77.07741659947759,
     "approx": true,
     "hiring": true,
-    "openJobs": 7,
+    "openJobs": 6,
     "domain": "30sundays.club",
     "founded": 2024,
     "teamSize": "51-200"
@@ -195,6 +220,26 @@
     "founded": 1999,
     "teamSize": "201-500",
     "careersUrl": "https://3dengg.com/careers/"
+  },
+  {
+    "slug": "4th-quarter-technologies-pvt-ltd",
+    "name": "4th Quarter Technologies Pvt. Ltd.",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "Since 2015, 4qt.com has been developing Real Estate ERP Software Solution Services, custom software, web, database and…",
+    "sector": "SaaS",
+    "stage": "Unknown",
+    "tags": [],
+    "area": "Noida",
+    "address": "Noida, Delhi NCR",
+    "lat": 28.569316705369985,
+    "lng": 77.40684385483814,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "4qt.com",
+    "founded": 2015,
+    "teamSize": "51-200"
   },
   {
     "slug": "7p-digital",
@@ -335,6 +380,31 @@
     "founded": 2009,
     "teamSize": "501-1000",
     "careersUrl": "https://www.a-lign.com/careers"
+  },
+  {
+    "slug": "a-and-t-video-networks",
+    "name": "A&T Video Networks",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "A & T is a 20 year old R & D focused company headquartered out of Madurai with presence in 6 locations in India",
+    "sector": "SaaS",
+    "stage": "Unknown",
+    "tags": [
+      "Video Conferencing",
+      "Video Streaming",
+      "TeleMedicine",
+      "Tele Education"
+    ],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.573250886566743,
+    "lng": 77.19016468445949,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "atnetindia.net",
+    "founded": 1996,
+    "teamSize": "51-200"
   },
   {
     "slug": "a10-networks-inc",
@@ -981,7 +1051,7 @@
     "lng": 77.0879407318849,
     "approx": true,
     "hiring": true,
-    "openJobs": 85,
+    "openJobs": 84,
     "domain": "accenture.com",
     "teamSize": "1001-5000",
     "careersUrl": "https://accenture.com/us-en/careers"
@@ -1241,7 +1311,7 @@
     "lng": 77.06343142745175,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 3,
     "domain": "acquara.com",
     "founded": 2010,
     "teamSize": "51-200"
@@ -2191,6 +2261,31 @@
     "careersUrl": "https://www.aeris.com/careers/"
   },
   {
+    "slug": "aeroaids-corporation",
+    "name": "Aeroaids Corporation",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "Aeroaids is India’s foremost manufacturer of aerosol spray paints and specialized coatings",
+    "sector": "Deeptech",
+    "stage": "Unknown",
+    "tags": [
+      "Touch up spray paints",
+      "Auto care products",
+      "Car care products",
+      "White goods touch up"
+    ],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.590639233988494,
+    "lng": 77.24368227876529,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "com-paint.com",
+    "founded": 1987,
+    "teamSize": "51-200"
+  },
+  {
     "slug": "aerobay",
     "name": "AeroBay",
     "type": "startup",
@@ -2426,7 +2521,7 @@
     "lng": 77.2146222509787,
     "approx": true,
     "hiring": true,
-    "openJobs": 5,
+    "openJobs": 6,
     "domain": "aftershoot.com",
     "founded": 2020,
     "teamSize": "51-200",
@@ -2529,7 +2624,7 @@
     "lng": 77.19711814478991,
     "approx": true,
     "hiring": true,
-    "openJobs": 15,
+    "openJobs": 16,
     "domain": "agileengine.com",
     "founded": 2010,
     "teamSize": "501-1000"
@@ -2723,10 +2818,11 @@
     "lng": 77.07336111580621,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "amwl.in",
     "founded": 1945,
-    "teamSize": "201-500"
+    "teamSize": "201-500",
+    "careersUrl": "https://amwl.darwinbox.com/ms/candidate/careers"
   },
   {
     "slug": "agrim",
@@ -3028,7 +3124,7 @@
     "lng": 77.05165838439373,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 4,
     "domain": "airbrickinfra.com",
     "teamSize": "51-200",
     "careersUrl": "https://airbrickinfra.com/careers/"
@@ -3182,7 +3278,7 @@
     "lng": 77.06365309664282,
     "approx": true,
     "hiring": true,
-    "openJobs": 5,
+    "openJobs": 6,
     "domain": "careers.airtel.com",
     "teamSize": "1001-5000"
   },
@@ -3249,7 +3345,7 @@
     "lng": 77.08291184466212,
     "approx": true,
     "hiring": true,
-    "openJobs": 12,
+    "openJobs": 14,
     "domain": "aisensy.com",
     "founded": 2020,
     "teamSize": "51-200",
@@ -3406,7 +3502,7 @@
     "lng": 77.09838479035865,
     "approx": true,
     "hiring": true,
-    "openJobs": 3,
+    "openJobs": 4,
     "domain": "akmv.co.in",
     "founded": 2018,
     "teamSize": "11-50",
@@ -3658,7 +3754,7 @@
     "lng": 77.19571143581719,
     "approx": true,
     "hiring": true,
-    "openJobs": 32,
+    "openJobs": 33,
     "domain": "alignerr.com",
     "teamSize": "1001-5000",
     "careersUrl": "https://alignerr.com/en/jobs"
@@ -3699,7 +3795,8 @@
     "openJobs": 1,
     "domain": "aliqantechnologies.com",
     "founded": 2014,
-    "teamSize": "11-50"
+    "teamSize": "11-50",
+    "careersUrl": "https://aliqantechnologies.com/careers/"
   },
   {
     "slug": "aliste-technologies",
@@ -3813,7 +3910,7 @@
     "lng": 77.2181267106542,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "allen.ac.in",
     "teamSize": "5000+",
     "careersUrl": "https://www.allen.ac.in/apps/career/trainee/"
@@ -4222,13 +4319,13 @@
       "turnaround and restructuring",
       "tax advisory"
     ],
-    "area": "Delhi",
-    "address": "Delhi, Delhi NCR",
-    "lat": 28.58485030370656,
-    "lng": 77.23168459559517,
+    "area": "Gurugram",
+    "address": "Gurugram, Delhi NCR",
+    "lat": 28.46502021975595,
+    "lng": 77.09587404682973,
     "approx": true,
     "hiring": true,
-    "openJobs": 42,
+    "openJobs": 43,
     "domain": "alvarezandmarsal.com",
     "teamSize": "5000+"
   },
@@ -4343,7 +4440,7 @@
     "teamSize": "5000+",
     "tier": "startup",
     "hiring": true,
-    "openJobs": 13
+    "openJobs": 14
   },
   {
     "slug": "ambak",
@@ -4446,6 +4543,26 @@
     "careersUrl": "https://amenify.com/careers"
   },
   {
+    "slug": "american-business-solutions-inc",
+    "name": "American Business Solutions Inc.",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "American Business Solutions Inc (ABSI) is a software integration company",
+    "sector": "SaaS",
+    "stage": "Unknown",
+    "tags": [],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.600628130308316,
+    "lng": 77.1999599155914,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "absi-usa.com",
+    "founded": 1998,
+    "teamSize": "51-200"
+  },
+  {
     "slug": "american-express-india",
     "name": "American Express India",
     "type": "startup",
@@ -4479,13 +4596,13 @@
     "tags": [
       "Financial Planning and Investment Services"
     ],
-    "area": "Gurugram",
-    "address": "Gurugram, Delhi NCR",
-    "lat": 28.4568174317167,
-    "lng": 77.0412193980662,
+    "area": "Noida",
+    "address": "Noida, Delhi NCR",
+    "lat": 28.562207957944697,
+    "lng": 77.32897545821852,
     "approx": true,
     "hiring": true,
-    "openJobs": 18,
+    "openJobs": 20,
     "domain": "ameriprise.com",
     "founded": 1894,
     "teamSize": "5000+",
@@ -4529,7 +4646,7 @@
     "lng": 77.22155468398043,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "amitabhmalhotra.com",
     "founded": 2000,
     "teamSize": "11-50"
@@ -4554,7 +4671,7 @@
     "lng": 77.16812722435141,
     "approx": true,
     "hiring": true,
-    "openJobs": 4,
+    "openJobs": 6,
     "domain": "amitoje.com",
     "teamSize": "201-500",
     "careersUrl": "https://amitoje.com/careers-at-amitoje/"
@@ -4792,7 +4909,8 @@
     "openJobs": 1,
     "domain": "anagramco.in",
     "founded": 2021,
-    "teamSize": "11-50"
+    "teamSize": "11-50",
+    "careersUrl": "https://anagramco.in/careers"
   },
   {
     "slug": "anand-and-anand",
@@ -5027,7 +5145,7 @@
     "tier": "startup",
     "hiring": true,
     "careersUrl": "https://www.angelone.in/careers",
-    "openJobs": 2
+    "openJobs": 3
   },
   {
     "slug": "angelbot-ai",
@@ -5049,6 +5167,31 @@
     "founded": 2024,
     "teamSize": "11-50",
     "careersUrl": "https://angelbot.ai/careers/"
+  },
+  {
+    "slug": "ankur-lighting",
+    "name": "Ankur Lighting",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "Ankur Lighting, with a distinguished history spanning over 46 years, has emerged as a leader in the global lighting industry",
+    "sector": "Consumer",
+    "stage": "Unknown",
+    "tags": [
+      "Commercial Lighting",
+      "Residential Lighting",
+      "Project Lighting",
+      "Malls Lighting"
+    ],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.561475464693665,
+    "lng": 77.19722479930212,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "ankurlighting.com",
+    "founded": 1979,
+    "teamSize": "51-200"
   },
   {
     "slug": "ankura",
@@ -5147,7 +5290,7 @@
     "lng": 77.35828550743717,
     "approx": true,
     "hiring": true,
-    "openJobs": 5,
+    "openJobs": 3,
     "domain": "antino.com",
     "founded": 2018,
     "teamSize": "201-500",
@@ -5360,7 +5503,8 @@
     "openJobs": 5,
     "domain": "apeejay.edu",
     "founded": 1967,
-    "teamSize": "201-500"
+    "teamSize": "201-500",
+    "careersUrl": "https://apeejay.edu/careers"
   },
   {
     "slug": "apexanalytix",
@@ -5896,6 +6040,25 @@
     "teamSize": "51-200"
   },
   {
+    "slug": "arise-iip",
+    "name": "ARISE IIP",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "ARISE Integrated Industrial Platforms provides world-class ecosystems across Africa, contributing to the continent’s…",
+    "sector": "Deeptech",
+    "stage": "Unknown",
+    "tags": [],
+    "area": "Noida",
+    "address": "Noida, Delhi NCR",
+    "lat": 28.56746374495296,
+    "lng": 77.39760361083205,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 2,
+    "domain": "ariseiip.com",
+    "teamSize": "1001-5000"
+  },
+  {
     "slug": "arista-networks",
     "name": "Arista Networks",
     "type": "startup",
@@ -5967,7 +6130,8 @@
     "openJobs": 1,
     "domain": "arjo.com",
     "founded": 1957,
-    "teamSize": "1001-5000"
+    "teamSize": "1001-5000",
+    "careersUrl": "https://jobs.arjo.com/"
   },
   {
     "slug": "arket",
@@ -6151,7 +6315,7 @@
     "lng": 77.22641631415148,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "artisticbird.com",
     "founded": 2017,
     "teamSize": "11-50",
@@ -6194,7 +6358,8 @@
     "openJobs": 1,
     "domain": "artizent.com",
     "founded": 1996,
-    "teamSize": "1001-5000"
+    "teamSize": "1001-5000",
+    "careersUrl": "https://artizent.com/careers"
   },
   {
     "slug": "aryaag",
@@ -6529,7 +6694,7 @@
     "lng": 77.34223160068869,
     "approx": true,
     "hiring": true,
-    "openJobs": 14,
+    "openJobs": 15,
     "domain": "assistara.com",
     "teamSize": "11-50"
   },
@@ -6574,7 +6739,7 @@
     "lng": 77.03861268208585,
     "approx": true,
     "hiring": true,
-    "openJobs": 7,
+    "openJobs": 6,
     "domain": "assystem.com",
     "teamSize": "5000+",
     "careersUrl": "https://assystem.com/career"
@@ -6670,11 +6835,36 @@
     "lng": 77.34940486265553,
     "approx": true,
     "hiring": true,
-    "openJobs": 15,
+    "openJobs": 19,
     "domain": "astrotalk.com",
     "founded": 2017,
     "teamSize": "1001-5000",
     "careersUrl": "https://astrotalk.com/careers"
+  },
+  {
+    "slug": "astrotalk-store",
+    "name": "Astrotalk Store",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "Astrotalk Store is India’s most trusted destination for energized spiritual products bringing the power of astrology,…",
+    "sector": "Consumer",
+    "stage": "Unknown",
+    "tags": [
+      "Rudraksha",
+      "Gemstones",
+      "Customized Spiritual Jewellery",
+      "and Murtis"
+    ],
+    "area": "Gurugram",
+    "address": "Gurugram, Delhi NCR",
+    "lat": 28.446018436095784,
+    "lng": 77.05936028350413,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "astrotalk.store",
+    "founded": 2024,
+    "teamSize": "11-50"
   },
   {
     "slug": "astroyogi",
@@ -6717,7 +6907,7 @@
     "lng": 77.03442754523978,
     "approx": true,
     "hiring": true,
-    "openJobs": 6,
+    "openJobs": 7,
     "domain": "atain.com",
     "founded": 1998,
     "teamSize": "1001-5000",
@@ -6977,6 +7167,78 @@
     "hiring": true,
     "openJobs": 2,
     "domain": "atza.in",
+    "teamSize": "11-50"
+  },
+  {
+    "slug": "auramah-valley",
+    "name": "Auramah Valley",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "Auramah Valley is a 100-acre private estate in Naldehra, Shimla, designed as a sanctuary for those who seek a life of…",
+    "sector": "Consumer",
+    "stage": "Unknown",
+    "tags": [
+      "luxury township",
+      "Helicopter Club",
+      "State-of-Art Facilities",
+      "Wellness Spa"
+    ],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.587447203249724,
+    "lng": 77.20134188234785,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "auramahvalley.com",
+    "teamSize": "11-50"
+  },
+  {
+    "slug": "auriga-accounting-pvt-ltd",
+    "name": "AURIGA ACCOUNTING PVT LTD",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "Auriga Accounting stands as a leading professional services firm specializing in tax advisory, bookkeeping, financial…",
+    "sector": "Other",
+    "stage": "Unknown",
+    "tags": [
+      "Accounting",
+      "Company registration",
+      "msme",
+      "audit"
+    ],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.612673985004527,
+    "lng": 77.19867518404145,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "aurigaaccounting.in",
+    "founded": 2021,
+    "teamSize": "11-50"
+  },
+  {
+    "slug": "aurigans-india-private-limited",
+    "name": "AURIGANS INDIA PRIVATE LIMITED",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "Aurigans India is a growing Food & Beverage (F&B) company in India, specializing in gourmet retail and dining at…",
+    "sector": "D2C",
+    "stage": "Unknown",
+    "tags": [
+      "Luxury Travel Experience",
+      "Comfort",
+      "Taste",
+      "and Food and Beverage"
+    ],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.616725569943355,
+    "lng": 77.22546552889342,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
     "teamSize": "11-50"
   },
   {
@@ -7463,7 +7725,7 @@
     "lng": 77.08665051597043,
     "approx": true,
     "hiring": true,
-    "openJobs": 12,
+    "openJobs": 14,
     "domain": "axaxl.com",
     "teamSize": "5000+",
     "careersUrl": "https://axaxl.com/about-us/careers"
@@ -7862,8 +8124,7 @@
     "lat": 28.562727809932184,
     "lng": 77.1773824080861,
     "approx": true,
-    "hiring": true,
-    "openJobs": 1,
+    "hiring": false,
     "domain": "bahwancybertek.com",
     "founded": 1999,
     "teamSize": "1001-5000",
@@ -7908,11 +8169,35 @@
     "lat": 28.421159862830194,
     "lng": 77.0703247070923,
     "approx": true,
-    "hiring": true,
-    "openJobs": 3,
+    "hiring": false,
     "domain": "bairesdev.com",
     "founded": 2009,
     "teamSize": "1001-5000"
+  },
+  {
+    "slug": "bajaj-capital-ltd",
+    "name": "Bajaj Capital Ltd",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "For over six decades, Bajaj Capital has helped millions of Indians navigate life's most important financial decisions…",
+    "sector": "Fintech",
+    "stage": "Unknown",
+    "tags": [
+      "mutual funds",
+      "retirement planning",
+      "financial planning",
+      "insurance"
+    ],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.621397930742962,
+    "lng": 77.21137577309959,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "bajajcapital.com",
+    "founded": 1964,
+    "teamSize": "5000+"
   },
   {
     "slug": "baker-tilly-us",
@@ -8452,7 +8737,8 @@
     "openJobs": 1,
     "domain": "beacon.co.in",
     "founded": 2005,
-    "teamSize": "201-500"
+    "teamSize": "201-500",
+    "careersUrl": "https://beacon.co.in/career/"
   },
   {
     "slug": "beanly-coffee",
@@ -8499,6 +8785,26 @@
     "founded": 1985,
     "teamSize": "11-50",
     "careersUrl": "https://btipl.in/career/"
+  },
+  {
+    "slug": "beastlife",
+    "name": "BeastLife",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "Most people take supplements",
+    "sector": "Healthtech",
+    "stage": "Unknown",
+    "tags": [],
+    "area": "Gurugram",
+    "address": "Gurugram, Delhi NCR",
+    "lat": 28.49434386020411,
+    "lng": 77.07416227008476,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "beastlife.in",
+    "founded": 2024,
+    "teamSize": "51-200"
   },
   {
     "slug": "beatit-entertainment",
@@ -8618,6 +8924,31 @@
     "founded": 2023,
     "teamSize": "51-200",
     "careersUrl": "https://befisc.com/careers"
+  },
+  {
+    "slug": "being-ingenious-media-private-limited",
+    "name": "Being Ingenious Media Private Limited",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "“Being Ingenious Media Private Limited - is a team of creative individuals who collectively form a media agency which…",
+    "sector": "Consumer",
+    "stage": "Unknown",
+    "tags": [
+      "Performance Marketing",
+      "Lead Generation",
+      "Branding",
+      "Content Creation"
+    ],
+    "area": "Gurugram",
+    "address": "Gurugram, Delhi NCR",
+    "lat": 28.472076994101922,
+    "lng": 77.08656064995913,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "beingingenious.in",
+    "founded": 2019,
+    "teamSize": "11-50"
   },
   {
     "slug": "believers-destination",
@@ -8853,7 +9184,7 @@
     "lng": 77.22200293659814,
     "approx": true,
     "hiring": true,
-    "openJobs": 5,
+    "openJobs": 4,
     "domain": "bettercotton.org",
     "teamSize": "201-500"
   },
@@ -9084,8 +9415,9 @@
     "founded": 2018,
     "teamSize": "1001-5000",
     "tier": "startup",
-    "hiring": false,
-    "careersUrl": "https://bharatpe.com/career"
+    "hiring": true,
+    "careersUrl": "https://bharatpe.com/career",
+    "openJobs": 1
   },
   {
     "slug": "bharti-airtel",
@@ -9242,7 +9574,7 @@
     "lng": 77.38649119865285,
     "approx": true,
     "hiring": true,
-    "openJobs": 8,
+    "openJobs": 9,
     "domain": "biglanguage.com",
     "founded": 2019,
     "teamSize": "501-1000",
@@ -9308,7 +9640,7 @@
     "lng": 77.36145326559644,
     "approx": true,
     "hiring": true,
-    "openJobs": 6,
+    "openJobs": 7,
     "domain": "biggbell.com",
     "founded": 2020,
     "teamSize": "11-50",
@@ -9750,7 +10082,7 @@
     "lng": 77.34736167595364,
     "approx": true,
     "hiring": true,
-    "openJobs": 54,
+    "openJobs": 56,
     "domain": "birlasoft.com",
     "teamSize": "5000+",
     "careersUrl": "https://birlasoft.com/careers"
@@ -10057,7 +10389,7 @@
     "lng": 77.21016112213502,
     "approx": true,
     "hiring": true,
-    "openJobs": 3,
+    "openJobs": 4,
     "domain": "bloomai.co",
     "founded": 2021,
     "teamSize": "11-50"
@@ -10082,6 +10414,31 @@
     "teamSize": "1-10"
   },
   {
+    "slug": "bloomsbury-publishing-india",
+    "name": "Bloomsbury Publishing India",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "Bloomsbury India upholds Bloomsbury’s tradition of publishing books of the highest quality in fiction, non-fiction,…",
+    "sector": "Other",
+    "stage": "Unknown",
+    "tags": [
+      "Academic and Professional Publishing",
+      "Fiction and Non-fiction",
+      "Education",
+      "Children's Books"
+    ],
+    "area": "Noida",
+    "address": "Noida, Delhi NCR",
+    "lat": 28.573479916865555,
+    "lng": 77.37124010023945,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "bloomsbury.com",
+    "founded": 2012,
+    "teamSize": "51-200"
+  },
+  {
     "slug": "bloop",
     "name": "BLOOP",
     "type": "startup",
@@ -10100,6 +10457,26 @@
     "domain": "bloopads.com",
     "founded": 2022,
     "teamSize": "11-50"
+  },
+  {
+    "slug": "blu-parrot",
+    "name": "Blu Parrot",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "With State-of-the-art Data Science solutions, Artificial Intelligence, Machine learning algorithms, Advanced Predictive…",
+    "sector": "SaaS",
+    "stage": "Unknown",
+    "tags": [],
+    "area": "Gurugram",
+    "address": "Gurugram, Delhi NCR",
+    "lat": 28.44011239287684,
+    "lng": 77.0806178933687,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "bluparrot.in",
+    "founded": 2022,
+    "teamSize": "51-200"
   },
   {
     "slug": "blue-dart",
@@ -10170,7 +10547,7 @@
     "lng": 77.36052383224556,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 1,
     "domain": "bluelupin.com",
     "founded": 2013,
     "teamSize": "11-50",
@@ -10421,7 +10798,7 @@
     "lng": 77.32426405990799,
     "approx": true,
     "hiring": true,
-    "openJobs": 10,
+    "openJobs": 12,
     "domain": "bold.com",
     "founded": 2005,
     "teamSize": "1001-5000",
@@ -10506,13 +10883,13 @@
       "Retailer",
       "and E-commerce"
     ],
-    "area": "Delhi",
-    "address": "Delhi, Delhi NCR",
-    "lat": 28.62481991327642,
-    "lng": 77.2139865046897,
+    "area": "Noida",
+    "address": "Noida, Delhi NCR",
+    "lat": 28.610380355553804,
+    "lng": 77.36593201607658,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "bonjourretail.com",
     "founded": 1988,
     "teamSize": "201-500"
@@ -10590,6 +10967,28 @@
     "founded": 2017,
     "teamSize": "11-50",
     "careersUrl": "https://boolment.com/career"
+  },
+  {
+    "slug": "boon",
+    "name": "Boon",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "boon is setting a new daily standard for water",
+    "sector": "Deeptech",
+    "stage": "Unknown",
+    "tags": [
+      "Food & Beverages and wateratm"
+    ],
+    "area": "Gurugram",
+    "address": "Gurugram, Delhi NCR",
+    "lat": 28.435860758503576,
+    "lng": 77.04007608436179,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "helloboon.com",
+    "founded": 2015,
+    "teamSize": "51-200"
   },
   {
     "slug": "bordoisila-power-and-infra-pvt-ltd",
@@ -10748,7 +11147,8 @@
     "hiring": true,
     "openJobs": 1,
     "domain": "boundaryless.com",
-    "teamSize": "51-200"
+    "teamSize": "51-200",
+    "careersUrl": "https://www.boundaryless.com/jobs/"
   },
   {
     "slug": "bounteous",
@@ -11258,6 +11658,31 @@
     "careersUrl": "https://bridgewaypower.in/careers"
   },
   {
+    "slug": "bright-digi-gold",
+    "name": "Bright DiGi Gold",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "Bright Digi Gold | Secure, Smart, Safe | Digital Gold and Silver Savings ✨Save in Gold & Silver, Anytime, Anywhere!",
+    "sector": "Fintech",
+    "stage": "Unknown",
+    "tags": [
+      "Pure Gold",
+      "Quick Delivery",
+      "Security",
+      "Technology"
+    ],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.556227841295698,
+    "lng": 77.23564152873122,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "brightdigigold.com",
+    "founded": 2021,
+    "teamSize": "11-50"
+  },
+  {
     "slug": "bright-hospitality-private-limited",
     "name": "Bright Hospitality Private Limited",
     "type": "startup",
@@ -11280,7 +11705,8 @@
     "openJobs": 1,
     "domain": "brighthospitality.in",
     "founded": 2007,
-    "teamSize": "51-200"
+    "teamSize": "51-200",
+    "careersUrl": "https://brighthospitality.in/careers"
   },
   {
     "slug": "brightrays",
@@ -11344,6 +11770,31 @@
     "hiring": true,
     "openJobs": 1,
     "teamSize": "201-500"
+  },
+  {
+    "slug": "bringon-digital-india-pvt-ltd",
+    "name": "BringOn Digital India Pvt. Ltd.",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "Welcome to BringOn, a full-service digital marketing agency that helps businesses grow and thrive online",
+    "sector": "Consumer",
+    "stage": "Unknown",
+    "tags": [
+      "Digital Marketing",
+      "PPC",
+      "Performance Marketing",
+      "SEO"
+    ],
+    "area": "Noida",
+    "address": "Noida, Delhi NCR",
+    "lat": 28.59269571974565,
+    "lng": 77.34178935686563,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "bringon.in",
+    "founded": 2018,
+    "teamSize": "11-50"
   },
   {
     "slug": "brio-technologies",
@@ -11464,7 +11915,7 @@
     "lng": 77.04646494758795,
     "approx": true,
     "hiring": true,
-    "openJobs": 3,
+    "openJobs": 2,
     "domain": "shop.broadwaylive.in",
     "teamSize": "201-500"
   },
@@ -11534,7 +11985,7 @@
     "lng": 77.32962558707617,
     "approx": true,
     "hiring": true,
-    "openJobs": 4,
+    "openJobs": 6,
     "domain": "buffalosoldiersdigital.com",
     "founded": 2017,
     "teamSize": "51-200",
@@ -12117,7 +12568,7 @@
     "lng": 77.35126345399212,
     "approx": true,
     "hiring": true,
-    "openJobs": 17,
+    "openJobs": 19,
     "domain": "cadence.com",
     "teamSize": "5000+"
   },
@@ -12212,6 +12663,26 @@
     "teamSize": "11-50"
   },
   {
+    "slug": "cambridge-montessori-preschool-and-daycare",
+    "name": "Cambridge Montessori Preschool and Daycare",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "Welcome to Cambridge Montessori Pre School Cambridge Montessori Pre School creates a healthy & happy environment for…",
+    "sector": "Edtech",
+    "stage": "Unknown",
+    "tags": [],
+    "area": "Noida",
+    "address": "Noida, Delhi NCR",
+    "lat": 28.573686247644424,
+    "lng": 77.35175581358754,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "cambridgemontessoriglobal.org",
+    "founded": 2017,
+    "teamSize": "51-200"
+  },
+  {
     "slug": "cambridge-university-press-and-assessment",
     "name": "Cambridge University Press & Assessment",
     "type": "startup",
@@ -12230,7 +12701,8 @@
     "lat": 28.572267212875435,
     "lng": 77.2308931937777,
     "approx": true,
-    "hiring": false,
+    "hiring": true,
+    "openJobs": 1,
     "domain": "cambridge.org",
     "teamSize": "5000+"
   },
@@ -12387,6 +12859,25 @@
     "teamSize": "51-200"
   },
   {
+    "slug": "canpr",
+    "name": "CanPR",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "CanPR is an all-in-one mobile application that helps users from the very beginning of their immigration process",
+    "sector": "Consumer",
+    "stage": "Unknown",
+    "tags": [],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.551842591318273,
+    "lng": 77.24229875731406,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "founded": 2018,
+    "teamSize": "11-50"
+  },
+  {
     "slug": "canvendor",
     "name": "Canvendor",
     "type": "startup",
@@ -12459,6 +12950,28 @@
     "domain": "capabiliq.com",
     "teamSize": "11-50",
     "careersUrl": "https://capabiliq.com/careers"
+  },
+  {
+    "slug": "caper-travel-india-and-the-globe",
+    "name": "Caper Travel - India & The Globe",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "An eight times National Tourism award-winning company, ‘Caper Travel’ is India's leading Destination Management…",
+    "sector": "Healthtech",
+    "stage": "Unknown",
+    "tags": [
+      "Inbound Travel Agency and India Tour Operator"
+    ],
+    "area": "Gurugram",
+    "address": "Gurugram, Delhi NCR",
+    "lat": 28.48076338124106,
+    "lng": 77.07437682213803,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "capertravelindia.com",
+    "founded": 1998,
+    "teamSize": "51-200"
   },
   {
     "slug": "capgemini-invent",
@@ -12658,7 +13171,8 @@
     "hiring": true,
     "openJobs": 21,
     "domain": "careerbloc.com",
-    "teamSize": "11-50"
+    "teamSize": "11-50",
+    "careersUrl": "https://careerbloc.com/"
   },
   {
     "slug": "careers360",
@@ -12675,7 +13189,7 @@
     "lng": 77.08922852476258,
     "approx": true,
     "hiring": true,
-    "openJobs": 5,
+    "openJobs": 4,
     "domain": "careers360.com",
     "founded": 2008,
     "teamSize": "501-1000",
@@ -12747,7 +13261,7 @@
     "lng": 77.22765245832719,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 1,
     "domain": "carpl.ai",
     "founded": 2018,
     "teamSize": "51-200",
@@ -12892,7 +13406,8 @@
     "openJobs": 1,
     "domain": "cashify.in",
     "founded": 2009,
-    "teamSize": "1001-5000"
+    "teamSize": "1001-5000",
+    "careersUrl": "https://cashify.in/career"
   },
   {
     "slug": "cashkarocom",
@@ -12969,6 +13484,25 @@
     "openJobs": 2,
     "domain": "cavitak.com",
     "founded": 1987,
+    "teamSize": "201-500"
+  },
+  {
+    "slug": "cbs-publishers-and-distributors-pvt-ltd",
+    "name": "CBS Publishers & Distributors Pvt Ltd",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "CBS Publishers & Distributors Pvt",
+    "sector": "Other",
+    "stage": "Unknown",
+    "tags": [],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.599377480440914,
+    "lng": 77.17606567994882,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "cbspd.com",
     "teamSize": "201-500"
   },
   {
@@ -13197,13 +13731,13 @@
     "sector": "Other",
     "stage": "Unknown",
     "tags": [],
-    "area": "Gurugram",
-    "address": "Gurugram, Delhi NCR",
+    "area": "Ghaziabad",
+    "address": "Ghaziabad, Delhi NCR",
     "lat": 28.436426088557795,
     "lng": 77.10187079522707,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 3,
     "domain": "ceratizit.com",
     "teamSize": "201-500",
     "careersUrl": "https://ceratizit.com/int/en/careers.html"
@@ -13316,7 +13850,7 @@
     "lng": 77.08451114522893,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "chaahathomesinfratech.com",
     "founded": 2007,
     "teamSize": "51-200"
@@ -13727,7 +14261,7 @@
     "lng": 77.05514531161147,
     "approx": true,
     "hiring": true,
-    "openJobs": 4,
+    "openJobs": 5,
     "domain": "ciena.com",
     "founded": 1992,
     "teamSize": "5000+"
@@ -13751,8 +14285,7 @@
     "lat": 28.550585952022864,
     "lng": 77.17732119413382,
     "approx": true,
-    "hiring": true,
-    "openJobs": 1,
+    "hiring": false,
     "domain": "cimmyt.org",
     "founded": 1943,
     "teamSize": "1001-5000",
@@ -14117,7 +14650,7 @@
     "lng": 77.34301675516036,
     "approx": true,
     "hiring": true,
-    "openJobs": 10,
+    "openJobs": 13,
     "domain": "clarivate.com",
     "teamSize": "5000+",
     "careersUrl": "https://careers.clarivate.com/"
@@ -14359,7 +14892,7 @@
     "lng": 77.36323134945849,
     "approx": true,
     "hiring": true,
-    "openJobs": 3,
+    "openJobs": 1,
     "domain": "cloudconverge.io",
     "teamSize": "11-50",
     "careersUrl": "https://www.cloudconverge.io/careers/"
@@ -14413,7 +14946,8 @@
     "openJobs": 1,
     "domain": "cloudninecare.com",
     "founded": 2007,
-    "teamSize": "1001-5000"
+    "teamSize": "1001-5000",
+    "careersUrl": "https://cloudninecare.com/career"
   },
   {
     "slug": "cloudologic",
@@ -14538,7 +15072,8 @@
     "openJobs": 3,
     "domain": "cloutflow.com",
     "founded": 2021,
-    "teamSize": "51-200"
+    "teamSize": "51-200",
+    "careersUrl": "https://cloutflow.com/careers"
   },
   {
     "slug": "clovia",
@@ -14682,7 +15217,8 @@
     "openJobs": 1,
     "domain": "codashs.com",
     "founded": 2021,
-    "teamSize": "11-50"
+    "teamSize": "11-50",
+    "careersUrl": "https://codashs.com/careers/"
   },
   {
     "slug": "code-to-couture",
@@ -14773,7 +15309,7 @@
     "lng": 77.09641799734982,
     "approx": true,
     "hiring": true,
-    "openJobs": 9,
+    "openJobs": 11,
     "domain": "cogculture.agency",
     "founded": 2012,
     "teamSize": "51-200",
@@ -15141,7 +15677,7 @@
     "lng": 77.32608981054868,
     "approx": true,
     "hiring": true,
-    "openJobs": 3,
+    "openJobs": 2,
     "domain": "execthread.com",
     "teamSize": "1001-5000",
     "careersUrl": "https://execthread.com/careers"
@@ -15264,7 +15800,7 @@
     "lng": 77.07666295700986,
     "approx": true,
     "hiring": true,
-    "openJobs": 12,
+    "openJobs": 13,
     "domain": "cclgroup.com",
     "founded": 2003,
     "teamSize": "1001-5000",
@@ -15547,7 +16083,8 @@
     "openJobs": 1,
     "domain": "convrse.ai",
     "founded": 2018,
-    "teamSize": "51-200"
+    "teamSize": "51-200",
+    "careersUrl": "https://convrse.ai/careers"
   },
   {
     "slug": "coopersurgical",
@@ -15635,7 +16172,8 @@
     "hiring": true,
     "openJobs": 1,
     "domain": "coplay.in",
-    "teamSize": "51-200"
+    "teamSize": "51-200",
+    "careersUrl": "https://coplay.in/careers"
   },
   {
     "slug": "corefit-plus",
@@ -15720,7 +16258,8 @@
     "openJobs": 1,
     "domain": "thecorporatedge.com",
     "founded": 2012,
-    "teamSize": "51-200"
+    "teamSize": "51-200",
+    "careersUrl": "https://thecorporatedge.com/careers"
   },
   {
     "slug": "corpseed",
@@ -16389,7 +16928,7 @@
     "lng": 77.17263969357228,
     "approx": true,
     "hiring": true,
-    "openJobs": 3,
+    "openJobs": 4,
     "domain": "crepdogcrew.com",
     "founded": 2019,
     "teamSize": "51-200",
@@ -16756,7 +17295,7 @@
     "lng": 77.05024017984624,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "cscglobal.com",
     "teamSize": "5000+",
     "careersUrl": "https://cscglobal.com/service/careers/"
@@ -17052,13 +17591,13 @@
     "sector": "Consumer",
     "stage": "Unknown",
     "tags": [],
-    "area": "Noida",
-    "address": "Noida, Delhi NCR",
-    "lat": 28.531197765228804,
-    "lng": 77.33411863452231,
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.545637322951418,
+    "lng": 77.18217312313543,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 3,
     "domain": "curiousmedia.in",
     "founded": 2022,
     "teamSize": "11-50"
@@ -17204,6 +17743,31 @@
     "careersUrl": "https://cybersquare.org/careers"
   },
   {
+    "slug": "cybercube-services",
+    "name": "CyberCube Services",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "CyberCube offers comprehensive cybersecurity solutions and services, which include providing consulting support for…",
+    "sector": "SaaS",
+    "stage": "Unknown",
+    "tags": [
+      "PCI DSS Certification",
+      "ISO27001",
+      "HIPAA",
+      "GDPR"
+    ],
+    "area": "Gurugram",
+    "address": "Gurugram, Delhi NCR",
+    "lat": 28.418784242565042,
+    "lng": 77.0709265266955,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "cybercube.co.in",
+    "founded": 2018,
+    "teamSize": "51-200"
+  },
+  {
     "slug": "cyberyami",
     "name": "Cyberyami",
     "type": "startup",
@@ -17246,7 +17810,8 @@
     "openJobs": 1,
     "domain": "cyboardschool.com",
     "founded": 2021,
-    "teamSize": "51-200"
+    "teamSize": "51-200",
+    "careersUrl": "https://cyboardschool.com/transferable-jobs/"
   },
   {
     "slug": "cyfuture",
@@ -17268,7 +17833,7 @@
     "lng": 77.38121509191514,
     "approx": true,
     "hiring": true,
-    "openJobs": 15,
+    "openJobs": 16,
     "domain": "cyfuture.com",
     "founded": 2001,
     "teamSize": "1001-5000",
@@ -17429,7 +17994,7 @@
     "lng": 77.11086085240315,
     "approx": true,
     "hiring": true,
-    "openJobs": 19,
+    "openJobs": 20,
     "domain": "deshawindia.com",
     "founded": 1996,
     "teamSize": "1001-5000",
@@ -17972,7 +18537,7 @@
     "lng": 77.10839514716193,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "datumtg.com",
     "founded": 2001,
     "teamSize": "51-200",
@@ -17998,7 +18563,7 @@
     "lng": 77.21153078175702,
     "approx": true,
     "hiring": true,
-    "openJobs": 5,
+    "openJobs": 4,
     "domain": "dawndigitalindia.com",
     "founded": 2001,
     "teamSize": "201-500"
@@ -18099,7 +18664,8 @@
     "openJobs": 1,
     "domain": "dbotrealty.com",
     "founded": 2023,
-    "teamSize": "51-200"
+    "teamSize": "51-200",
+    "careersUrl": "https://dbotrealty.com/careers"
   },
   {
     "slug": "dcgpaccom",
@@ -18264,6 +18830,25 @@
     "hiring": false
   },
   {
+    "slug": "deccan-ai",
+    "name": "Deccan AI",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "Build Super Accurate AI with us",
+    "sector": "SaaS",
+    "stage": "Unknown",
+    "tags": [],
+    "area": "Gurugram",
+    "address": "Gurugram, Delhi NCR",
+    "lat": 28.48297568599699,
+    "lng": 77.09538049544182,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "deccan.ai",
+    "teamSize": "501-1000"
+  },
+  {
     "slug": "decibel-media-house",
     "name": "Decibel Media House",
     "type": "startup",
@@ -18312,6 +18897,31 @@
     "founded": 2021,
     "teamSize": "51-200",
     "careersUrl": "https://deckmount.in/careers"
+  },
+  {
+    "slug": "deckor",
+    "name": "Deckor",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "We began as a bunch of techies, architects, and serial entrepreneurs trying to make interior design and furnishing a mass market",
+    "sector": "Other",
+    "stage": "Unknown",
+    "tags": [
+      "Design",
+      "3D Visualisation",
+      "Archviz",
+      "and Business Process Outsourcing"
+    ],
+    "area": "Gurugram",
+    "address": "Gurugram, Delhi NCR",
+    "lat": 28.44219950445917,
+    "lng": 77.04334847706771,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "deckor.co",
+    "founded": 2017,
+    "teamSize": "11-50"
   },
   {
     "slug": "decoracion-digital-marketing-services",
@@ -18544,7 +19154,7 @@
     "lng": 77.19767109636523,
     "approx": true,
     "hiring": true,
-    "openJobs": 5,
+    "openJobs": 8,
     "domain": "dentalkart.com",
     "founded": 2016,
     "teamSize": "201-500",
@@ -18592,7 +19202,8 @@
     "lat": 28.474616006713887,
     "lng": 77.09250276082105,
     "approx": true,
-    "hiring": false,
+    "hiring": true,
+    "openJobs": 1,
     "domain": "bit.ly",
     "teamSize": "5000+",
     "careersUrl": "https://bitly.com/pages/careers"
@@ -18766,6 +19377,27 @@
     "teamSize": "11-50"
   },
   {
+    "slug": "devere-group",
+    "name": "deVere Group",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "As one of the world’s leading financial advisory organisations, deVere Group prides itself on providing high-class,…",
+    "sector": "Other",
+    "stage": "Unknown",
+    "tags": [
+      "‏Savings Plans، Pension & Retirement Planning، Lump Sum and Offshore Investment، QROPS، QNUPS، EURBS، Life Insurance، Wills، Foreign Exchange، Mortgages، International Healthcare، Fund Platform، و Online Trading‏"
+    ],
+    "area": "Gurugram",
+    "address": "Gurugram, Delhi NCR",
+    "lat": 28.43043100945095,
+    "lng": 77.11078635304614,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "deVere-group.com",
+    "teamSize": "1001-5000"
+  },
+  {
     "slug": "devinsights",
     "name": "DevInsights",
     "type": "startup",
@@ -18813,7 +19445,8 @@
     "openJobs": 1,
     "domain": "devloit.com",
     "founded": 2023,
-    "teamSize": "11-50"
+    "teamSize": "11-50",
+    "careersUrl": "https://devloit.com/career"
   },
   {
     "slug": "devnagri-ai",
@@ -18874,7 +19507,7 @@
     "lng": 77.22469747824871,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 1,
     "domain": "dextres.com",
     "founded": 2021,
     "teamSize": "11-50",
@@ -19019,7 +19652,7 @@
     "lng": 77.07131262216618,
     "approx": true,
     "hiring": true,
-    "openJobs": 5,
+    "openJobs": 6,
     "domain": "diageoindia.com",
     "founded": 1826,
     "teamSize": "1001-5000",
@@ -19206,7 +19839,7 @@
     "lng": 77.0793094124555,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "digisoftnexus.com",
     "founded": 2023,
     "teamSize": "11-50"
@@ -19307,6 +19940,25 @@
     "careersUrl": "https://digitaldoctorclinic.com/careers"
   },
   {
+    "slug": "digital-guruji",
+    "name": "Digital Guruji",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "Providing best digital marketing solutions for exponential growth of brands",
+    "sector": "Consumer",
+    "stage": "Unknown",
+    "tags": [],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.568456843437097,
+    "lng": 77.24469602415624,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 4,
+    "domain": "digitalguruji.buzz",
+    "teamSize": "11-50"
+  },
+  {
     "slug": "digital-verse",
     "name": "Digital Verse",
     "type": "startup",
@@ -19402,6 +20054,30 @@
     "founded": 2021,
     "teamSize": "11-50",
     "careersUrl": "https://www.digitrixsoft.com/career/"
+  },
+  {
+    "slug": "digizene",
+    "name": "DigiZene",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "Build the world’s first AI Growth + Trust Infrastructure Platform for businesses",
+    "sector": "SaaS",
+    "stage": "Unknown",
+    "tags": [
+      "Artificial Intelligence",
+      "Growth",
+      "marketing",
+      "chatbot"
+    ],
+    "area": "Noida",
+    "address": "Noida, Delhi NCR",
+    "lat": 28.57051899770495,
+    "lng": 77.37231534583877,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "digizenehq.com",
+    "teamSize": "11-50"
   },
   {
     "slug": "dignifyd",
@@ -19813,7 +20489,7 @@
     "lng": 77.37767757734554,
     "approx": true,
     "hiring": true,
-    "openJobs": 3,
+    "openJobs": 4,
     "domain": "dooritt.com",
     "teamSize": "11-50",
     "careersUrl": "https://dooritt.com/careers"
@@ -19907,7 +20583,7 @@
     "lng": 77.11999054100599,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 3,
     "domain": "drmorepenhome.com",
     "teamSize": "11-50"
   },
@@ -20040,7 +20716,7 @@
     "lng": 77.08210015070183,
     "approx": true,
     "hiring": true,
-    "openJobs": 4,
+    "openJobs": 5,
     "domain": "driffle.com",
     "founded": 2022,
     "teamSize": "51-200"
@@ -20275,7 +20951,7 @@
     "lng": 77.0904045530678,
     "approx": true,
     "hiring": true,
-    "openJobs": 9,
+    "openJobs": 10,
     "domain": "dunnhumby.com",
     "founded": 1989,
     "teamSize": "1001-5000",
@@ -20449,7 +21125,7 @@
     "lng": 77.08144637552807,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "dzylo.ai",
     "founded": 2020,
     "teamSize": "11-50",
@@ -20527,6 +21203,26 @@
     "tier": "startup",
     "hiring": false,
     "careersUrl": "https://www.easemytrip.com/career.html"
+  },
+  {
+    "slug": "easpire-technolabs-inc",
+    "name": "eAspire Technolabs Inc.",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "eAspire Technolabs: Innovating Tomorrow, Today eAspire Technolabs, popularly known as eAspire, is a turnkey technology…",
+    "sector": "SaaS",
+    "stage": "Unknown",
+    "tags": [],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.599655235939508,
+    "lng": 77.22135216879558,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "easpiretech.com",
+    "founded": 2023,
+    "teamSize": "11-50"
   },
   {
     "slug": "eastern-electrolyser-ltd",
@@ -20644,7 +21340,7 @@
     "lng": 77.40509469538526,
     "approx": true,
     "hiring": true,
-    "openJobs": 12,
+    "openJobs": 13,
     "domain": "ebizondigital.com",
     "founded": 2007,
     "teamSize": "201-500",
@@ -20815,7 +21511,7 @@
     "lng": 77.06802397441167,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "edinburghs.org",
     "teamSize": "11-50"
   },
@@ -20915,7 +21611,7 @@
     "lng": 77.07201349664102,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "edubridgeindia.com",
     "founded": 2009,
     "teamSize": "501-1000",
@@ -21242,7 +21938,7 @@
     "lng": 77.21484175558022,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 3,
     "domain": "ekloudservices.com",
     "founded": 2022,
     "teamSize": "51-200"
@@ -21470,7 +22166,7 @@
     "lng": 77.08920783282012,
     "approx": true,
     "hiring": true,
-    "openJobs": 5,
+    "openJobs": 6,
     "domain": "elevenxcapital.com",
     "teamSize": "11-50",
     "careersUrl": "https://elevenxcapital.com/careers"
@@ -21896,7 +22592,8 @@
     "openJobs": 1,
     "domain": "enablero.com",
     "founded": 2023,
-    "teamSize": "11-50"
+    "teamSize": "11-50",
+    "careersUrl": "https://enablero.com/careers"
   },
   {
     "slug": "encardio-rite",
@@ -22089,6 +22786,31 @@
     "careersUrl": "https://enki.studio/careers/"
   },
   {
+    "slug": "ennoble-ip-eip",
+    "name": "Ennoble IP (EIP)",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "Welcome to Ennoble IP 🏆An award-winning techno legal KPO and Intellectual Property (IP) platform🏆 that allows…",
+    "sector": "Other",
+    "stage": "Unknown",
+    "tags": [
+      "IP/Patent Corporate and customized training Programs",
+      "Patents",
+      "Trademark",
+      "IPR cell & Business incubation center"
+    ],
+    "area": "Noida",
+    "address": "Noida, Delhi NCR",
+    "lat": 28.59611271459686,
+    "lng": 77.34491403125439,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "ennobleip.com",
+    "founded": 2012,
+    "teamSize": "51-200"
+  },
+  {
     "slug": "ensto",
     "name": "Ensto",
     "type": "startup",
@@ -22257,6 +22979,50 @@
     "teamSize": "51-200"
   },
   {
+    "slug": "epack-prefab-technologies-limited",
+    "name": "EPACK PREFAB Technologies Limited",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "EPACK PREFAB is one of India’s leading Pre-Engineered Building (PEB), Insulated Sandwich Panel and Modular…",
+    "sector": "Other",
+    "stage": "Unknown",
+    "tags": [
+      "Pre Engineered Building",
+      "Prefabricated Structures",
+      "Light Gauge Steel Framing Solutions",
+      "PUF Panel"
+    ],
+    "area": "Noida",
+    "address": "Noida, Delhi NCR",
+    "lat": 28.561307722818594,
+    "lng": 77.37518893985266,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "epack.in",
+    "teamSize": "501-1000"
+  },
+  {
+    "slug": "epicreation-events-and-design-pvt-ltd",
+    "name": "EpiCreation Events And Design Pvt. Ltd.",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "EpiCreation Events and Design Pvt",
+    "sector": "Other",
+    "stage": "Unknown",
+    "tags": [],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.592669203258783,
+    "lng": 77.2292286189323,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "epicreationevents.com",
+    "founded": 2021,
+    "teamSize": "11-50"
+  },
+  {
     "slug": "epigamia",
     "name": "Epigamia",
     "type": "startup",
@@ -22301,6 +23067,30 @@
     "careersUrl": "https://eqaim.com/career"
   },
   {
+    "slug": "equentis",
+    "name": "equentis",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "We are a SEBI-registered investment advisory, focused on helping you build wealth in the stock market over the long term",
+    "sector": "Fintech",
+    "stage": "Unknown",
+    "tags": [
+      "Robo Advisory",
+      "Long term wealth creation in Equities",
+      "and 5 in 5 strategy"
+    ],
+    "area": "Noida",
+    "address": "Noida, Delhi NCR",
+    "lat": 28.571746901278907,
+    "lng": 77.32286061236736,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "equentis.com",
+    "founded": 2015,
+    "teamSize": "501-1000"
+  },
+  {
     "slug": "ercs-private-limited",
     "name": "ERCS PRIVATE LIMITED",
     "type": "startup",
@@ -22334,13 +23124,13 @@
     "sector": "Consumer",
     "stage": "Unknown",
     "tags": [],
-    "area": "Noida",
-    "address": "Noida, Delhi NCR",
-    "lat": 28.557076981649047,
-    "lng": 77.34466539450568,
+    "area": "Faridabad",
+    "address": "Faridabad, Delhi NCR",
+    "lat": 28.420075541223518,
+    "lng": 77.29332565904471,
     "approx": true,
     "hiring": true,
-    "openJobs": 4,
+    "openJobs": 6,
     "domain": "erekrut.com",
     "founded": 2019,
     "teamSize": "501-1000",
@@ -22868,7 +23658,7 @@
     "lng": 77.3343913795927,
     "approx": true,
     "hiring": true,
-    "openJobs": 4,
+    "openJobs": 2,
     "domain": "euphoricthought.com",
     "founded": 2018,
     "teamSize": "51-200",
@@ -22919,7 +23709,7 @@
     "lng": 77.03702171125784,
     "approx": true,
     "hiring": true,
-    "openJobs": 25,
+    "openJobs": 27,
     "domain": "evalueserve.com",
     "founded": 2000,
     "teamSize": "5000+",
@@ -22947,6 +23737,51 @@
     "tier": "startup",
     "hiring": false,
     "careersUrl": "https://careers.even.in/"
+  },
+  {
+    "slug": "eventory",
+    "name": "Eventory",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "Welcome to Eventory: Simplifying Event Planning, One Celebration at a Time At Eventory, we understand the significance…",
+    "sector": "Consumer",
+    "stage": "Unknown",
+    "tags": [],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.57383232898327,
+    "lng": 77.1822926563384,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "eventory.in",
+    "founded": 2024,
+    "teamSize": "11-50"
+  },
+  {
+    "slug": "eventus-security",
+    "name": "Eventus Security",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "Eventus Security is a globally trusted Managed Security Services Provider (MSSP), delivering AI-driven,…",
+    "sector": "SaaS",
+    "stage": "Unknown",
+    "tags": [
+      "Cybersecurity",
+      "Red Teaming",
+      "Application Security",
+      "Penetration Testing"
+    ],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.588966189771305,
+    "lng": 77.20217558069226,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "eventussecurity.com",
+    "founded": 2017,
+    "teamSize": "201-500"
   },
   {
     "slug": "evepaper",
@@ -23019,7 +23854,7 @@
     "lng": 77.19883070727433,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "evespacegroup.com",
     "founded": 2024,
     "teamSize": "11-50"
@@ -23141,6 +23976,26 @@
     "careersUrl": "https://www.excelgens.com/careers/"
   },
   {
+    "slug": "excelsior-group",
+    "name": "Excelsior Group",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "At Excelsior we are a performance-driven consumer brand builder",
+    "sector": "Deeptech",
+    "stage": "Unknown",
+    "tags": [],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.5683579476833,
+    "lng": 77.22230125496063,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "excelsior.global",
+    "founded": 2015,
+    "teamSize": "11-50"
+  },
+  {
     "slug": "excitel-broadband",
     "name": "Excitel Broadband",
     "type": "startup",
@@ -23155,7 +24010,7 @@
     "lng": 77.07785618717776,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "excitel.com",
     "founded": 2015,
     "teamSize": "1001-5000",
@@ -23689,7 +24544,8 @@
     "openJobs": 1,
     "domain": "ez.works",
     "founded": 2017,
-    "teamSize": "501-1000"
+    "teamSize": "501-1000",
+    "careersUrl": "https://ez.works/join-us"
   },
   {
     "slug": "ezewok",
@@ -23924,7 +24780,7 @@
     "lng": 77.03995782598051,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 1,
     "domain": "farsighttechnologies.com",
     "founded": 2017,
     "teamSize": "51-200",
@@ -24116,7 +24972,7 @@
     "lng": 77.10640541422607,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 3,
     "domain": "careers.fedex.com",
     "teamSize": "5000+",
     "careersUrl": "https://careers.fedex.com/"
@@ -24156,7 +25012,7 @@
     "lng": 77.2056230468869,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 1,
     "domain": "myfemily.com",
     "founded": 2016,
     "teamSize": "51-200"
@@ -24402,6 +25258,31 @@
     "founded": 2010,
     "teamSize": "201-500",
     "careersUrl": "https://findoc.com/careers"
+  },
+  {
+    "slug": "finlender",
+    "name": "FinLender",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "FinLender Capital is an institutional Capital Partner focused on Structured finance, Private Credit, Special…",
+    "sector": "Fintech",
+    "stage": "Unknown",
+    "tags": [
+      "Project Fiance",
+      "Corporate Fiance",
+      "Debt Capital",
+      "Investment Banking"
+    ],
+    "area": "Noida",
+    "address": "Noida, Delhi NCR",
+    "lat": 28.53232031153284,
+    "lng": 77.37587860092503,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 2,
+    "domain": "finlender.com",
+    "founded": 2016,
+    "teamSize": "1-10"
   },
   {
     "slug": "firi",
@@ -24691,7 +25572,7 @@
     "lng": 77.23005814480557,
     "approx": true,
     "hiring": true,
-    "openJobs": 6,
+    "openJobs": 7,
     "domain": "flexingit.com",
     "founded": 2014,
     "teamSize": "51-200",
@@ -24904,13 +25785,13 @@
       "Europa",
       "Italia"
     ],
-    "area": "Gurugram",
-    "address": "Gurugram, Delhi NCR",
-    "lat": 28.440697207952763,
-    "lng": 77.08673039168661,
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.560527291903373,
+    "lng": 77.22254094045205,
     "approx": true,
     "hiring": true,
-    "openJobs": 5,
+    "openJobs": 6,
     "domain": "global.flixbus.com",
     "founded": 2011,
     "teamSize": "1001-5000",
@@ -25103,7 +25984,7 @@
     "lng": 77.08074265557948,
     "approx": true,
     "hiring": true,
-    "openJobs": 9,
+    "openJobs": 11,
     "domain": "fnz.com",
     "teamSize": "5000+",
     "careersUrl": "https://fnz.com/static/css/careersCta/careersCta.css?ts=2026-09-01T14:10:07Z"
@@ -25589,7 +26470,7 @@
     "lng": 77.05830872557044,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "freighttiger.com",
     "founded": 2014,
     "teamSize": "201-500",
@@ -25689,6 +26570,26 @@
     "founded": 1987,
     "teamSize": "11-50",
     "careersUrl": "https://frontiergroup.co.in/careers/"
+  },
+  {
+    "slug": "fts-by-sharmilee",
+    "name": "FTS by Sharmilee",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "FTS by Sharmilee is a luxury brand delivering state of the art solutions for your furniture and interiors",
+    "sector": "Other",
+    "stage": "Unknown",
+    "tags": [],
+    "area": "Gurugram",
+    "address": "Gurugram, Delhi NCR",
+    "lat": 28.478262450941976,
+    "lng": 77.07205161248662,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "ftsbysharmilee.com",
+    "founded": 2011,
+    "teamSize": "11-50"
   },
   {
     "slug": "fume-coworking",
@@ -26733,7 +27634,7 @@
     "founded": 2000,
     "teamSize": "5000+",
     "tier": "startup",
-    "openJobs": 27,
+    "openJobs": 29,
     "hiring": true,
     "careersUrl": "https://www.globallogic.com/careers/"
   },
@@ -26782,7 +27683,7 @@
     "lng": 77.2056837254484,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "glocotgroup.com",
     "founded": 1993,
     "teamSize": "11-50"
@@ -27125,13 +28026,13 @@
     "sector": "Consumer",
     "stage": "Unknown",
     "tags": [],
-    "area": "Gurugram",
-    "address": "Gurugram, Delhi NCR",
-    "lat": 28.457763842913227,
-    "lng": 77.08891072901562,
+    "area": "Noida",
+    "address": "Noida, Delhi NCR",
+    "lat": 28.563154369141223,
+    "lng": 77.37666678916794,
     "approx": true,
     "hiring": true,
-    "openJobs": 13,
+    "openJobs": 14,
     "domain": "goodspace.ai",
     "founded": 2022,
     "teamSize": "51-200",
@@ -27159,7 +28060,7 @@
     "tier": "startup",
     "hiring": true,
     "careersUrl": "https://google.com/careers",
-    "openJobs": 9
+    "openJobs": 10
   },
   {
     "slug": "google-operations-center",
@@ -27280,7 +28181,7 @@
     "lng": 77.09732536361561,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 1,
     "domain": "gpcmedical.com",
     "teamSize": "51-200"
   },
@@ -27391,7 +28292,7 @@
     "lng": 77.3869703569917,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 3,
     "domain": "gramik.in",
     "founded": 2021,
     "teamSize": "51-200",
@@ -27492,7 +28393,7 @@
     "lng": 77.08058897952978,
     "approx": true,
     "hiring": true,
-    "openJobs": 9,
+    "openJobs": 10,
     "domain": "grapesworldwide.com",
     "founded": 2009,
     "teamSize": "201-500",
@@ -27761,6 +28662,31 @@
     "hiring": false,
     "founded": 2025,
     "teamSize": "11-50"
+  },
+  {
+    "slug": "greenhonchos",
+    "name": "GreenHonchos",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "GreenHonchos is a leading digital commerce growth partner helping modern retail brands make commerce make sense - so…",
+    "sector": "Other",
+    "stage": "Unknown",
+    "tags": [
+      "Technology",
+      "eCommerce",
+      "Consulting",
+      "SEO"
+    ],
+    "area": "Noida",
+    "address": "Noida, Delhi NCR",
+    "lat": 28.558351898099875,
+    "lng": 77.3333330388029,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "greenhonchos.com",
+    "founded": 2012,
+    "teamSize": "51-200"
   },
   {
     "slug": "greenpista",
@@ -28090,6 +29016,25 @@
     "teamSize": "11-50"
   },
   {
+    "slug": "growthally-advisors-private-limited",
+    "name": "GrowthAlly Advisors Private Limited",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "Strategic Financial Advisors | 15+ Years of Expertise | 3000+ Corporates Empowered At Growthally, we don’t just offer…",
+    "sector": "Fintech",
+    "stage": "Unknown",
+    "tags": [],
+    "area": "Gurugram",
+    "address": "Gurugram, Delhi NCR",
+    "lat": 28.446072833899503,
+    "lng": 77.05577702499214,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "growthally.org",
+    "teamSize": "51-200"
+  },
+  {
     "slug": "growthed",
     "name": "GrowthEd",
     "type": "startup",
@@ -28184,6 +29129,31 @@
     "domain": "growthz.ai",
     "founded": 2024,
     "teamSize": "11-50"
+  },
+  {
+    "slug": "groz-tools",
+    "name": "GROZ TOOLS",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "Starting with the manufacturing of bicycle parts for the international market, we have expanded our product portfolio…",
+    "sector": "Deeptech",
+    "stage": "Unknown",
+    "tags": [
+      "Automotive Tools",
+      "Construction",
+      "Mining",
+      "Industrial & Machinery"
+    ],
+    "area": "Gurugram",
+    "address": "Gurugram, Delhi NCR",
+    "lat": 28.468163318653993,
+    "lng": 77.08222527727118,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "groz-tools.com",
+    "founded": 1976,
+    "teamSize": "501-1000"
   },
   {
     "slug": "grun-power",
@@ -28479,7 +29449,7 @@
     "lng": 77.3343831635665,
     "approx": true,
     "hiring": true,
-    "openJobs": 5,
+    "openJobs": 6,
     "domain": "hack2skill.com",
     "teamSize": "51-200",
     "careersUrl": "https://hack2skill.com/career"
@@ -28595,7 +29565,7 @@
     "lng": 77.05622332774453,
     "approx": true,
     "hiring": true,
-    "openJobs": 5,
+    "openJobs": 6,
     "domain": "haleon.com",
     "founded": 2022,
     "teamSize": "5000+",
@@ -28619,7 +29589,8 @@
     "openJobs": 1,
     "domain": "hangingpanda.com",
     "founded": 2018,
-    "teamSize": "51-200"
+    "teamSize": "51-200",
+    "careersUrl": "https://hangingpanda.com/career"
   },
   {
     "slug": "hansa-research-group",
@@ -28854,9 +29825,10 @@
     "lng": 77.07974938732005,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "in.havas.com",
-    "teamSize": "11-50"
+    "teamSize": "11-50",
+    "careersUrl": "https://in.havas.com/careers/"
   },
   {
     "slug": "havells-india",
@@ -29013,7 +29985,7 @@
     "founded": 1976,
     "teamSize": "5000+",
     "tier": "startup",
-    "openJobs": 76,
+    "openJobs": 79,
     "hiring": true,
     "careersUrl": "https://hcltech.com/career-shaper"
   },
@@ -29441,7 +30413,7 @@
     "lng": 77.32750630125885,
     "approx": true,
     "hiring": true,
-    "openJobs": 4,
+    "openJobs": 5,
     "domain": "hicglobalsolutions.com",
     "teamSize": "201-500",
     "careersUrl": "https://hicglobalsolutions.com/career"
@@ -29629,7 +30601,7 @@
     "lng": 77.105557448178,
     "approx": true,
     "hiring": true,
-    "openJobs": 3,
+    "openJobs": 5,
     "domain": "hillintl.com",
     "founded": 1976,
     "teamSize": "5000+",
@@ -30073,6 +31045,30 @@
     "teamSize": "11-50"
   },
   {
+    "slug": "hollister-incorporated",
+    "name": "Hollister Incorporated",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "Hollister Incorporated is an independent, employee-owned company that develops, manufactures, and markets healthcare…",
+    "sector": "Healthtech",
+    "stage": "Unknown",
+    "tags": [
+      "Ostomy Care",
+      "Continence Care",
+      "and Critical Care"
+    ],
+    "area": "Gurugram",
+    "address": "Gurugram, Delhi NCR",
+    "lat": 28.471838981702124,
+    "lng": 77.0805658651088,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 5,
+    "domain": "hollister.com",
+    "founded": 1921,
+    "teamSize": "1001-5000"
+  },
+  {
     "slug": "home-square",
     "name": "Home Square",
     "type": "startup",
@@ -30240,6 +31236,26 @@
     "hiring": false
   },
   {
+    "slug": "hopcharge",
+    "name": "Hopcharge",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "Helping build EV ecosystem by providing the world’s first Grid-Free Energy subscription for electric vehicles!",
+    "sector": "Consumer",
+    "stage": "Unknown",
+    "tags": [],
+    "area": "Gurugram",
+    "address": "Gurugram, Delhi NCR",
+    "lat": 28.449377720968105,
+    "lng": 77.08610229277501,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "hopcharge.com",
+    "founded": 2020,
+    "teamSize": "51-200"
+  },
+  {
     "slug": "horizon-industries-international-limited",
     "name": "Horizon Industries International Limited",
     "type": "startup",
@@ -30383,6 +31399,26 @@
     "careersUrl": "https://houseeazy.com/career"
   },
   {
+    "slug": "housr",
+    "name": "Housr",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "Housr is India’s premier destination for luxury co-living and serviced apartments, offering fully managed,…",
+    "sector": "Healthtech",
+    "stage": "Unknown",
+    "tags": [],
+    "area": "Gurugram",
+    "address": "Gurugram, Delhi NCR",
+    "lat": 28.48827347787432,
+    "lng": 77.06347274843021,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 2,
+    "domain": "housr.in",
+    "founded": 2018,
+    "teamSize": "201-500"
+  },
+  {
     "slug": "howden-re",
     "name": "Howden Re",
     "type": "startup",
@@ -30450,7 +31486,8 @@
     "hiring": true,
     "openJobs": 1,
     "domain": "hpceng.in",
-    "teamSize": "11-50"
+    "teamSize": "11-50",
+    "careersUrl": "https://hpceng.in/careers"
   },
   {
     "slug": "hpe-aruba-networking",
@@ -30485,13 +31522,13 @@
     "sector": "SaaS",
     "stage": "Unknown",
     "tags": [],
-    "area": "Noida",
-    "address": "Noida, Delhi NCR",
-    "lat": 28.583437036302335,
-    "lng": 77.32826553623607,
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.59787659402495,
+    "lng": 77.17632002484919,
     "approx": true,
     "hiring": true,
-    "openJobs": 3,
+    "openJobs": 4,
     "teamSize": "51-200"
   },
   {
@@ -30663,6 +31700,31 @@
     "teamSize": "11-50"
   },
   {
+    "slug": "humour-me",
+    "name": "Humour Me",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "Advertising 2.0 The age of conventional advertising is gradually coming to an end",
+    "sector": "Consumer",
+    "stage": "Unknown",
+    "tags": [
+      "Branded Entertainment",
+      "Music Production",
+      "Production Services",
+      "Content Creation"
+    ],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.565893677522656,
+    "lng": 77.21478077045428,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 4,
+    "domain": "humourme.in",
+    "founded": 2012,
+    "teamSize": "11-50"
+  },
+  {
     "slug": "hunarintern",
     "name": "HunarIntern",
     "type": "startup",
@@ -30762,7 +31824,7 @@
     "lng": 77.10271895385085,
     "approx": true,
     "hiring": true,
-    "openJobs": 6,
+    "openJobs": 7,
     "domain": "regency.hyatt.com",
     "teamSize": "5000+",
     "careersUrl": "https://regency.hyatt.com/careers"
@@ -30855,7 +31917,7 @@
     "lng": 77.03888415748922,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 3,
     "domain": "hypronline.com",
     "founded": 2017,
     "teamSize": "11-50",
@@ -30910,6 +31972,31 @@
     "domain": "imdsign.com",
     "founded": 1979,
     "teamSize": "11-50"
+  },
+  {
+    "slug": "ia-meetings",
+    "name": "IA-Meetings",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "IA Meetings, an event management company is a team of committed, innovative, customer focused and experienced professionals ",
+    "sector": "Other",
+    "stage": "Unknown",
+    "tags": [
+      "Professional Conference Organising",
+      "Budgeting",
+      "Design and Implementation",
+      "Marketing"
+    ],
+    "area": "Gurugram",
+    "address": "Gurugram, Delhi NCR",
+    "lat": 28.49916778801943,
+    "lng": 77.05687947168794,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "ia-meetings.com",
+    "founded": 2000,
+    "teamSize": "51-200"
   },
   {
     "slug": "iasc-sector-skill-council-ssc",
@@ -31093,7 +32180,7 @@
     "lng": 77.23216452566817,
     "approx": true,
     "hiring": true,
-    "openJobs": 3,
+    "openJobs": 4,
     "domain": "icf.com",
     "founded": 1969,
     "teamSize": "5000+",
@@ -31377,7 +32464,7 @@
     "lng": 77.2354634003952,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "idigitalpreneur.com",
     "founded": 2020,
     "teamSize": "5000+"
@@ -31425,7 +32512,8 @@
     "openJobs": 1,
     "domain": "idiotic.media",
     "founded": 2018,
-    "teamSize": "51-200"
+    "teamSize": "51-200",
+    "careersUrl": "https://idiotic.media/careers/"
   },
   {
     "slug": "idom-consulting-engineering-architecture",
@@ -31522,7 +32610,7 @@
     "lng": 77.22497295350358,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "ifciltd.com",
     "teamSize": "201-500"
   },
@@ -31546,7 +32634,7 @@
     "lng": 77.09833266342012,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "iff.com",
     "teamSize": "5000+"
   },
@@ -31609,7 +32697,7 @@
     "lng": 77.11988102169488,
     "approx": true,
     "hiring": true,
-    "openJobs": 14,
+    "openJobs": 15,
     "domain": "ihgplc.com",
     "teamSize": "5000+",
     "careersUrl": "http://careers.ihg.com/"
@@ -31714,6 +32802,56 @@
     "domain": "iitjobs.com",
     "founded": 2006,
     "teamSize": "201-500"
+  },
+  {
+    "slug": "ileseum-clubs",
+    "name": "Ileseum Clubs",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "India’s Leading Sports & Leisure Club Management Company",
+    "sector": "Other",
+    "stage": "Unknown",
+    "tags": [
+      "Sports and Fitness Clubs",
+      "International Academy Brands",
+      "Mix Use and Multi Use Amenities and Sports Infrastructure",
+      "ROI on Sports Clubs"
+    ],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.553820748972807,
+    "lng": 77.22112233163101,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "ileseum.club",
+    "founded": 2021,
+    "teamSize": "51-200"
+  },
+  {
+    "slug": "ilex-softhub-pvt-ltd",
+    "name": "Ilex Softhub Pvt Ltd",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "Ilex Softhub Pvt ltd is an independent software development company that specializes in the systems analysis, design…",
+    "sector": "SaaS",
+    "stage": "Unknown",
+    "tags": [
+      "mobile app development",
+      "web design",
+      "e governance",
+      "software consultancy"
+    ],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.590902458500096,
+    "lng": 77.24017743785272,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "isofthub.com",
+    "founded": 2011,
+    "teamSize": "1-10"
   },
   {
     "slug": "illumina",
@@ -31960,13 +33098,13 @@
       "Data Analytics",
       "Big Data Analytics"
     ],
-    "area": "Gurugram",
-    "address": "Gurugram, Delhi NCR",
-    "lat": 28.484063552710758,
-    "lng": 77.06441090998409,
+    "area": "Noida",
+    "address": "Noida, Delhi NCR",
+    "lat": 28.589454078938754,
+    "lng": 77.35216697013641,
     "approx": true,
     "hiring": true,
-    "openJobs": 4,
+    "openJobs": 5,
     "domain": "impetus.ai",
     "founded": 1996,
     "teamSize": "1001-5000"
@@ -31996,6 +33134,26 @@
     "founded": 2015,
     "teamSize": "11-50",
     "careersUrl": "https://bitly.com/pages/careers"
+  },
+  {
+    "slug": "impronics-technologies",
+    "name": "Impronics Technologies",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "At Impronics Technologies, we are a forward-thinking team of innovators, strategists, and technologists committed to…",
+    "sector": "SaaS",
+    "stage": "Unknown",
+    "tags": [],
+    "area": "Gurugram",
+    "address": "Gurugram, Delhi NCR",
+    "lat": 28.43256070776973,
+    "lng": 77.07675974135825,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "impronics.com",
+    "founded": 2020,
+    "teamSize": "51-200"
   },
   {
     "slug": "imr-soft-llc",
@@ -32179,7 +33337,7 @@
     "lng": 77.04504591970509,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "incedoinc.com",
     "founded": 2012,
     "teamSize": "1001-5000",
@@ -32388,6 +33546,25 @@
     "tier": "startup",
     "openJobs": 4,
     "hiring": true
+  },
+  {
+    "slug": "indo-european",
+    "name": "Indo European",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "Indo European — hiring in Delhi NCR",
+    "sector": "Edtech",
+    "stage": "Unknown",
+    "tags": [],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.590014980306314,
+    "lng": 77.22034477424691,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 2,
+    "domain": "indoeuropean.in",
+    "teamSize": "51-200"
   },
   {
     "slug": "indsource-international",
@@ -32733,6 +33910,31 @@
     "careersUrl": "https://infocost.net/career.html"
   },
   {
+    "slug": "infocus-technologies-pvt-ltd",
+    "name": "Infocus Technologies Pvt ltd",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "Infocus Technologies Pvt Ltd is a Kolkata based SAP, ERP & Cloud consulting company",
+    "sector": "SaaS",
+    "stage": "Unknown",
+    "tags": [
+      "SAP Consulting",
+      "SAP training",
+      "SAP Services",
+      "SAP enduser"
+    ],
+    "area": "Gurugram",
+    "address": "Gurugram, Delhi NCR",
+    "lat": 28.49769385389635,
+    "lng": 77.08896285645007,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "infocusin.com",
+    "founded": 2007,
+    "teamSize": "201-500"
+  },
+  {
     "slug": "infogain",
     "name": "Infogain",
     "type": "startup",
@@ -32875,7 +34077,7 @@
     "lng": 77.37180825194598,
     "approx": true,
     "hiring": true,
-    "openJobs": 5,
+    "openJobs": 6,
     "domain": "infoprolearning.com",
     "founded": 1994,
     "teamSize": "501-1000",
@@ -32927,6 +34129,31 @@
     "openJobs": 1,
     "domain": "infosecventures.com",
     "teamSize": "51-200"
+  },
+  {
+    "slug": "infra360",
+    "name": "Infra360",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "🔥 Cloud Excellence 🔁 Business Resilience 🔓 Do you want to unlock up to a 40% reduction in cloud costs, 99.99% SLA to…",
+    "sector": "SaaS",
+    "stage": "Unknown",
+    "tags": [
+      "DevOps",
+      "AWS",
+      "GCP",
+      "Azure"
+    ],
+    "area": "Gurugram",
+    "address": "Gurugram, Delhi NCR",
+    "lat": 28.452528217391947,
+    "lng": 77.09220031521045,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "infra360.io",
+    "founded": 2022,
+    "teamSize": "11-50"
   },
   {
     "slug": "infrabyte-technology",
@@ -33074,6 +34301,31 @@
     "careersUrl": "https://job-boards.greenhouse.io/inizio/jobs/5283960"
   },
   {
+    "slug": "inkarp",
+    "name": "Inkarp",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "🔬 “Empowering Scientific Innovation with Trusted Laboratory Solutions — Since 1985.” At Inkarp Instruments Pvt",
+    "sector": "Healthtech",
+    "stage": "Unknown",
+    "tags": [
+      "chemistry",
+      "pharmaceuticals",
+      "biotechnology",
+      "nanotechnology"
+    ],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.57781763724252,
+    "lng": 77.19329921614609,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "inkarp.co.in",
+    "founded": 1985,
+    "teamSize": "201-500"
+  },
+  {
     "slug": "inmorphis",
     "name": "inMorphis",
     "type": "startup",
@@ -33176,6 +34428,31 @@
     "careersUrl": "https://innodatacareers.com/"
   },
   {
+    "slug": "innofarmsai",
+    "name": "INNOFarms.AI",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "INNOFarms.AI — The Intelligence Layer for the Global Food System",
+    "sector": "Consumer",
+    "stage": "Unknown",
+    "tags": [
+      "AI-AgriTech Platform",
+      "AI & Machine Learning",
+      "Computer Vision & IOT",
+      "Data Science for AgTech"
+    ],
+    "area": "Gurugram",
+    "address": "Gurugram, Delhi NCR",
+    "lat": 28.46997433414509,
+    "lng": 77.0898735802651,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "INNOFarms.AI",
+    "founded": 2024,
+    "teamSize": "11-50"
+  },
+  {
     "slug": "innov-arch",
     "name": "Innov Arch",
     "type": "startup",
@@ -33215,7 +34492,7 @@
     "lng": 77.07531568986221,
     "approx": true,
     "hiring": true,
-    "openJobs": 21,
+    "openJobs": 24,
     "domain": "innovaesi.com",
     "founded": 2001,
     "teamSize": "51-200",
@@ -33412,11 +34689,32 @@
     "lng": 77.0641730422462,
     "approx": true,
     "hiring": true,
-    "openJobs": 10,
+    "openJobs": 11,
     "domain": "inovalon.com",
     "founded": 1998,
     "teamSize": "1001-5000",
     "careersUrl": "https://www.inovalon.com/careers/"
+  },
+  {
+    "slug": "inovance",
+    "name": "Inovance",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "At Inovance, we believe technology should increase productivity while supporting a more sustainable future for people…",
+    "sector": "Other",
+    "stage": "Unknown",
+    "tags": [
+      "Industrial Automation、CNC Controls、Multi Axes Servos、Motion Controller、Robotic Solutions、Elevator Solutions、PLC & HMI、Electric Vehicle Inverters、MV Drives、AC Drives、Industrie 4.0、Robots和Industrial Solutions"
+    ],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.59421568320301,
+    "lng": 77.22882760746916,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "inovance.com",
+    "teamSize": "501-1000"
   },
   {
     "slug": "inrext-private-limited",
@@ -33461,7 +34759,7 @@
     "founded": 2013,
     "teamSize": "201-500",
     "tier": "startup",
-    "openJobs": 5,
+    "openJobs": 6,
     "hiring": true
   },
   {
@@ -33561,6 +34859,31 @@
     "founded": 2019,
     "teamSize": "11-50",
     "careersUrl": "https://www.insights-alchemy.com/career"
+  },
+  {
+    "slug": "inspirisys-solutions-limited-a-cac-holdings-group-company",
+    "name": "Inspirisys Solutions Limited (a CAC Holdings Group Company)",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "Inspirisys enables enterprises to transform their businesses for the ever-changing digital world",
+    "sector": "SaaS",
+    "stage": "Unknown",
+    "tags": [
+      "Enterprise Security",
+      "IT Infrastructure Solutions",
+      "Data Center",
+      "Network Solutions"
+    ],
+    "area": "Gurugram",
+    "address": "Gurugram, Delhi NCR",
+    "lat": 28.440322136622896,
+    "lng": 77.06443235446139,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "inspirisys.com",
+    "founded": 1995,
+    "teamSize": "1001-5000"
   },
   {
     "slug": "instaastro",
@@ -34211,7 +35534,7 @@
     "lng": 77.18999302593934,
     "approx": true,
     "hiring": true,
-    "openJobs": 3,
+    "openJobs": 4,
     "domain": "intuitive.com",
     "founded": 1995,
     "teamSize": "5000+",
@@ -34258,7 +35581,7 @@
     "lng": 77.24825231884468,
     "approx": true,
     "hiring": true,
-    "openJobs": 6,
+    "openJobs": 7,
     "domain": "investindia.gov.in",
     "founded": 2009,
     "teamSize": "201-500",
@@ -34549,6 +35872,24 @@
     "careersUrl": "https://iratechnologies.com/careers"
   },
   {
+    "slug": "irama-studio",
+    "name": "Irama Studio",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "Irama Studio — hiring in Delhi NCR",
+    "sector": "Other",
+    "stage": "Unknown",
+    "tags": [],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.590642519688647,
+    "lng": 77.20290160274966,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "teamSize": "11-50"
+  },
+  {
     "slug": "irc-engineering-services-i-pvt-ltd",
     "name": "IRC ENGINEERING SERVICES (I) PVT. LTD.",
     "type": "startup",
@@ -34721,7 +36062,7 @@
     "lng": 77.22070060316418,
     "approx": true,
     "hiring": true,
-    "openJobs": 3,
+    "openJobs": 4,
     "domain": "ispeedtolead.com",
     "founded": 2021,
     "teamSize": "11-50",
@@ -34814,10 +36155,49 @@
     "lng": 77.31811743991032,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 1,
     "domain": "istofurniture.com",
     "teamSize": "11-50",
     "careersUrl": "https://istofurniture.com/jobs"
+  },
+  {
+    "slug": "it-opendoors-llc",
+    "name": "IT OPENDOORS LLC",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "We will continue to deliver our services to the high standards you would on us",
+    "sector": "SaaS",
+    "stage": "Unknown",
+    "tags": [],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.613318333317263,
+    "lng": 77.22242125601151,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "itopendoors.com",
+    "teamSize": "11-50"
+  },
+  {
+    "slug": "itch",
+    "name": "itch",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "It all began with an itch",
+    "sector": "Consumer",
+    "stage": "Unknown",
+    "tags": [],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.543414858627937,
+    "lng": 77.21028119904187,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "itch.agency",
+    "founded": 2024,
+    "teamSize": "11-50"
   },
   {
     "slug": "itg-telematics-pvt-ltd-g-trac",
@@ -35145,8 +36525,7 @@
     "lat": 28.571016423890917,
     "lng": 77.35196195384654,
     "approx": true,
-    "hiring": true,
-    "openJobs": 1,
+    "hiring": false,
     "domain": "jainam.in",
     "founded": 2004,
     "teamSize": "51-200"
@@ -35195,7 +36574,7 @@
     "lng": 77.20605548514727,
     "approx": true,
     "hiring": true,
-    "openJobs": 5,
+    "openJobs": 4,
     "domain": "jajabor.io",
     "teamSize": "51-200",
     "careersUrl": "https://jajabor.io/careers"
@@ -35220,7 +36599,7 @@
     "lng": 77.32649207056669,
     "approx": true,
     "hiring": true,
-    "openJobs": 12,
+    "openJobs": 13,
     "domain": "jakson.com",
     "teamSize": "1001-5000",
     "careersUrl": "https://www.jakson.com/careers/"
@@ -35250,6 +36629,24 @@
     "founded": 1993,
     "teamSize": "201-500",
     "careersUrl": "https://www.jamboreeindia.com/career-counseling"
+  },
+  {
+    "slug": "jammin-digital",
+    "name": "Jammin Digital",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "We are a generation of people (of all races, castes and sex) who scroll through social media for about 20 hours a day",
+    "sector": "Consumer",
+    "stage": "Unknown",
+    "tags": [],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.609742341209863,
+    "lng": 77.2357866153039,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "teamSize": "11-50"
   },
   {
     "slug": "jan-sahas-foundation",
@@ -35765,7 +37162,7 @@
     "lng": 77.40548634722548,
     "approx": true,
     "hiring": true,
-    "openJobs": 3,
+    "openJobs": 4,
     "domain": "joyz.ai",
     "founded": 2025,
     "teamSize": "11-50"
@@ -36105,7 +37502,7 @@
     "lng": 77.18709945731344,
     "approx": true,
     "hiring": true,
-    "openJobs": 3,
+    "openJobs": 4,
     "domain": "jwmarriott.com",
     "teamSize": "5000+",
     "careersUrl": "http://www.careers.marriott.com/"
@@ -36181,6 +37578,31 @@
     "founded": 2013,
     "teamSize": "11-50",
     "careersUrl": "https://k3-innovations.com/careers"
+  },
+  {
+    "slug": "kairo5-marcom-pvt-ltd",
+    "name": "Kairo5 Marcom Pvt Ltd.",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "Kairo5 Marcom is a digital agency working towards the betterment of your brands and make it a synonym to the respective industry",
+    "sector": "Consumer",
+    "stage": "Unknown",
+    "tags": [
+      "Search Engine Marketing",
+      "Video Content",
+      "Web Design",
+      "Web Development"
+    ],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.586066006241136,
+    "lng": 77.19450255253759,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "kairosmarcom.com",
+    "founded": 2015,
+    "teamSize": "11-50"
   },
   {
     "slug": "kajaria-ceramics-limited",
@@ -36792,8 +38214,7 @@
     "lat": 28.547236227023806,
     "lng": 77.37776702083215,
     "approx": true,
-    "hiring": true,
-    "openJobs": 1,
+    "hiring": false,
     "domain": "kidbea.com",
     "founded": 2021,
     "teamSize": "51-200"
@@ -36961,7 +38382,7 @@
     "lng": 77.04783493117364,
     "approx": true,
     "hiring": true,
-    "openJobs": 11,
+    "openJobs": 12,
     "domain": "kkr.com",
     "teamSize": "5000+",
     "careersUrl": "https://kkr.com/careers"
@@ -37041,7 +38462,8 @@
     "openJobs": 1,
     "domain": "knowyourcareers.com",
     "founded": 2023,
-    "teamSize": "11-50"
+    "teamSize": "11-50",
+    "careersUrl": "https://knowyourcareers.com/"
   },
   {
     "slug": "knowdis-ai",
@@ -37567,7 +38989,7 @@
     "lng": 77.38604418505595,
     "approx": true,
     "hiring": true,
-    "openJobs": 12,
+    "openJobs": 14,
     "domain": "kyndryl.com",
     "founded": 2021,
     "teamSize": "5000+",
@@ -37782,13 +39204,13 @@
     "sector": "Other",
     "stage": "Unknown",
     "tags": [],
-    "area": "Delhi",
-    "address": "Delhi, Delhi NCR",
-    "lat": 28.605623309544402,
-    "lng": 77.23628462924368,
+    "area": "Gurugram",
+    "address": "Gurugram, Delhi NCR",
+    "lat": 28.485793225593792,
+    "lng": 77.10047408047825,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "teamSize": "11-50"
   },
   {
@@ -38203,6 +39625,30 @@
     "teamSize": "11-50"
   },
   {
+    "slug": "leaf-studios",
+    "name": "Leaf Studios",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "Leaf Studios was born out of love for an immersive music experience",
+    "sector": "Deeptech",
+    "stage": "Unknown",
+    "tags": [
+      "Wireless",
+      "Bluetooth",
+      "Audio",
+      "Consumer Electronics"
+    ],
+    "area": "Noida",
+    "address": "Noida, Delhi NCR",
+    "lat": 28.54245923561554,
+    "lng": 77.35085970483652,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 5,
+    "domain": "leafstudios.in",
+    "teamSize": "11-50"
+  },
+  {
     "slug": "leapwork",
     "name": "Leapwork",
     "type": "startup",
@@ -38242,13 +39688,13 @@
       "Value Customer",
       "Diversified employees"
     ],
-    "area": "Gurugram",
-    "address": "Gurugram, Delhi NCR",
-    "lat": 28.463264011408917,
-    "lng": 77.09242690688517,
+    "area": "Noida",
+    "address": "Noida, Delhi NCR",
+    "lat": 28.568654537636913,
+    "lng": 77.38018296703748,
     "approx": true,
     "hiring": true,
-    "openJobs": 16,
+    "openJobs": 17,
     "domain": "learningroutes.in",
     "founded": 2016,
     "teamSize": "201-500"
@@ -38268,7 +39714,7 @@
     "lng": 77.38021534208619,
     "approx": true,
     "hiring": true,
-    "openJobs": 6,
+    "openJobs": 7,
     "domain": "learningshala.com",
     "founded": 2017,
     "teamSize": "51-200",
@@ -38343,7 +39789,7 @@
     "lng": 77.05481983916833,
     "approx": true,
     "hiring": true,
-    "openJobs": 7,
+    "openJobs": 6,
     "domain": "leegality.com",
     "founded": 2016,
     "teamSize": "201-500",
@@ -38611,6 +40057,26 @@
     "careersUrl": "https://leopump.com/careers"
   },
   {
+    "slug": "lets-build-brands",
+    "name": "Let's Build Brands",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "LET’S BUILD BRANDS is a media and advertising consultation company offering marketing and media consultation &…",
+    "sector": "Consumer",
+    "stage": "Unknown",
+    "tags": [],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.5689935881327,
+    "lng": 77.25286325038185,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "letsbuildbrands.com",
+    "founded": 2019,
+    "teamSize": "11-50"
+  },
+  {
     "slug": "level-ai",
     "name": "Level AI",
     "type": "startup",
@@ -38655,6 +40121,31 @@
     "domain": "lexisnexis.com",
     "founded": 1970,
     "teamSize": "5000+"
+  },
+  {
+    "slug": "licious",
+    "name": "Licious",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "Licious began in 2015 when Abhay Hanjura and Vivek Gupta set out to transform a $55Bn category that was largely…",
+    "sector": "D2C",
+    "stage": "Unknown",
+    "tags": [
+      "Fresh Meat delivered at your door step.",
+      "seafood",
+      "chicken",
+      "lamb"
+    ],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.55399491243806,
+    "lng": 77.24432241368854,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "licious.in",
+    "founded": 2015,
+    "teamSize": "1001-5000"
   },
   {
     "slug": "light-up-beauty",
@@ -39134,6 +40625,25 @@
     "careersUrl": "https://lonza.com/careers"
   },
   {
+    "slug": "lonza-capsugel",
+    "name": "Lonza Capsugel",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "Lonza’s Capsules & Health Ingredients (CHI) business is the trusted business partner in innovative capsules, dosage…",
+    "sector": "Healthtech",
+    "stage": "Unknown",
+    "tags": [],
+    "area": "Gurugram",
+    "address": "Gurugram, Delhi NCR",
+    "lat": 28.439901717651225,
+    "lng": 77.04223763747191,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "capsugel.com",
+    "teamSize": "201-500"
+  },
+  {
     "slug": "loom-solar",
     "name": "Loom Solar",
     "type": "startup",
@@ -39177,11 +40687,31 @@
     "lng": 77.04391378731064,
     "approx": true,
     "hiring": true,
-    "openJobs": 6,
+    "openJobs": 7,
     "domain": "loopwork.co",
     "founded": 2021,
     "teamSize": "51-200",
     "careersUrl": "https://www.linkedin.com/company/loop-subscriptions/jobs/"
+  },
+  {
+    "slug": "loopclosersai",
+    "name": "LoopClosers.ai",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "At LoopClosers.ai, we believe that marketing isn’t about buzzwords - it’s about measurable growth",
+    "sector": "Consumer",
+    "stage": "Unknown",
+    "tags": [],
+    "area": "Gurugram",
+    "address": "Gurugram, Delhi NCR",
+    "lat": 28.461090376582437,
+    "lng": 77.10213284273318,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "loopclosers.ai",
+    "founded": 2024,
+    "teamSize": "11-50"
   },
   {
     "slug": "lord-krishna-handicraft-exports",
@@ -39345,7 +40875,7 @@
     "lng": 77.04934779281395,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "lrenergy.in",
     "founded": 2016,
     "teamSize": "51-200",
@@ -39442,6 +40972,31 @@
     "careersUrl": "https://www.lucygroup.com/careers/"
   },
   {
+    "slug": "lume",
+    "name": "Lume",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "Lume, a name inspired by \"illuminate\" reflects our belief in lighting the way for brands to find clarity, voice, and presence",
+    "sector": "Consumer",
+    "stage": "Unknown",
+    "tags": [
+      "Marketing Automation",
+      "Social Media Management",
+      "Search Optimization Services",
+      "Marketing-as-a-Service (MaaS)"
+    ],
+    "area": "Noida",
+    "address": "Noida, Delhi NCR",
+    "lat": 28.558816949496066,
+    "lng": 77.37344303523888,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 3,
+    "domain": "lumeishere.com",
+    "founded": 2015,
+    "teamSize": "51-200"
+  },
+  {
     "slug": "lumen-technologies-india",
     "name": "Lumen Technologies India",
     "type": "startup",
@@ -39455,7 +41010,8 @@
     "lat": 28.54489219740048,
     "lng": 77.40037031817927,
     "approx": true,
-    "hiring": false,
+    "hiring": true,
+    "openJobs": 1,
     "domain": "jobs.lumen.com",
     "teamSize": "201-500",
     "careersUrl": "https://jobs.lumen.com/global/en/"
@@ -39592,13 +41148,13 @@
       "Testing",
       "Software Quality Assurance"
     ],
-    "area": "Noida",
-    "address": "Noida, Delhi NCR",
-    "lat": 28.547846022778618,
-    "lng": 77.3992510841975,
+    "area": "Gurugram",
+    "address": "Gurugram, Delhi NCR",
+    "lat": 28.44245549655062,
+    "lng": 77.11149502404518,
     "approx": true,
     "hiring": true,
-    "openJobs": 10,
+    "openJobs": 12,
     "domain": "luxoft.com",
     "teamSize": "5000+",
     "careersUrl": "https://career.luxoft.com/"
@@ -39735,7 +41291,7 @@
     "lng": 77.22321205334883,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "lyor.life",
     "founded": 2020,
     "teamSize": "11-50",
@@ -39817,6 +41373,30 @@
     "founded": 2019,
     "teamSize": "11-50",
     "careersUrl": "https://mymoledro.com/pages/career-opportunities"
+  },
+  {
+    "slug": "m3m-india-private-limited",
+    "name": "M3M India Private Limited",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "M3M India, established in 2010, is one of the fastest-growing real estate developers in the country",
+    "sector": "Consumer",
+    "stage": "Unknown",
+    "tags": [
+      "Premium Real Estate projects",
+      "Luxury Residential projects",
+      "Retail & Commercial hubs",
+      "and Designer residential housings"
+    ],
+    "area": "Gurugram",
+    "address": "Gurugram, Delhi NCR",
+    "lat": 28.485245023988806,
+    "lng": 77.07830350929983,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "m3mindia.com",
+    "teamSize": "1001-5000"
   },
   {
     "slug": "macdermid-alpha-electronics-solutions",
@@ -40401,7 +41981,8 @@
     "openJobs": 1,
     "domain": "manufacanalytics.com",
     "founded": 2020,
-    "teamSize": "11-50"
+    "teamSize": "11-50",
+    "careersUrl": "https://manufacanalytics.com/careers"
   },
   {
     "slug": "manufapp",
@@ -40428,6 +42009,31 @@
     "founded": 2020,
     "teamSize": "11-50",
     "careersUrl": "https://manufapp.com/careers/"
+  },
+  {
+    "slug": "manupatra",
+    "name": "Manupatra",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "For over 26 years, Manupatra has been shaping the future of legal technology",
+    "sector": "Consumer",
+    "stage": "Unknown",
+    "tags": [
+      "Online Legal & business policy database",
+      "AI based search",
+      "analytics & visualization platform",
+      "Law Practice Management Platform"
+    ],
+    "area": "Noida",
+    "address": "Noida, Delhi NCR",
+    "lat": 28.558427192329887,
+    "lng": 77.34141817292948,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "manupatra.com",
+    "founded": 2000,
+    "teamSize": "201-500"
   },
   {
     "slug": "map",
@@ -40845,6 +42451,31 @@
     "careersUrl": "https://masrahfilms.com/careers"
   },
   {
+    "slug": "mass-n-void-design-consultants-apg",
+    "name": "Mass N Void Design Consultants (APG)",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "Mass N Void Design Consultants is a highly specialized infrastructure consulting services firm with projects PAN-India",
+    "sector": "Other",
+    "stage": "Unknown",
+    "tags": [
+      "Architecture",
+      "Engineering",
+      "Project Management Consultancy",
+      "Planning"
+    ],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.561454711035218,
+    "lng": 77.18967144633788,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "massnvoid.in",
+    "founded": 1997,
+    "teamSize": "51-200"
+  },
+  {
     "slug": "mass-tech-controls-private-limited",
     "name": "MASS-TECH CONTROLS PRIVATE LIMITED",
     "type": "startup",
@@ -41213,7 +42844,7 @@
     "lng": 77.23786143445538,
     "approx": true,
     "hiring": true,
-    "openJobs": 3,
+    "openJobs": 4,
     "domain": "mclinestudios.com",
     "teamSize": "51-200",
     "careersUrl": "https://mclinestudios.com/careers/"
@@ -41289,7 +42920,7 @@
     "lng": 77.19264154415765,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 3,
     "domain": "me100.in",
     "founded": 2025,
     "teamSize": "11-50"
@@ -41342,6 +42973,26 @@
     "hiring": true,
     "careersUrl": "https://www.medanta.org/careers",
     "openJobs": 6
+  },
+  {
+    "slug": "medecroai",
+    "name": "Medecro.ai",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "We are a pioneering healthtech organisation dedicated to revolutionizing the healthcare landscape",
+    "sector": "Consumer",
+    "stage": "Unknown",
+    "tags": [],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.57248941460268,
+    "lng": 77.1804494715762,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "medecro.ai",
+    "founded": 2024,
+    "teamSize": "11-50"
   },
   {
     "slug": "mediagraphicspr",
@@ -41718,7 +43369,8 @@
     "hiring": true,
     "openJobs": 1,
     "domain": "merabiznet.in",
-    "teamSize": "11-50"
+    "teamSize": "11-50",
+    "careersUrl": "https://merabiznet.in/careers"
   },
   {
     "slug": "mercados-energy-markets-india",
@@ -41933,7 +43585,7 @@
     "lng": 77.08744968451354,
     "approx": true,
     "hiring": true,
-    "openJobs": 5,
+    "openJobs": 7,
     "domain": "metaguise.com",
     "teamSize": "51-200"
   },
@@ -42336,7 +43988,7 @@
     "lng": 77.23461871065236,
     "approx": true,
     "hiring": true,
-    "openJobs": 3,
+    "openJobs": 4,
     "domain": "bit.ly",
     "founded": 2016,
     "teamSize": "51-200",
@@ -42427,8 +44079,7 @@
     "lat": 28.446989860912886,
     "lng": 77.09940736139612,
     "approx": true,
-    "hiring": true,
-    "openJobs": 1,
+    "hiring": false,
     "domain": "minimaltweaks.com",
     "founded": 2020,
     "teamSize": "11-50"
@@ -42544,6 +44195,25 @@
     "hiring": true,
     "openJobs": 1,
     "domain": "mcgc.com",
+    "teamSize": "1001-5000"
+  },
+  {
+    "slug": "mks-inc",
+    "name": "MKS Inc.",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "MKS enables technologies that transform our world",
+    "sector": "Deeptech",
+    "stage": "Unknown",
+    "tags": [],
+    "area": "Gurugram",
+    "address": "Gurugram, Delhi NCR",
+    "lat": 28.4696191521869,
+    "lng": 77.08316007338013,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 4,
+    "domain": "mks.com",
     "teamSize": "1001-5000"
   },
   {
@@ -42775,7 +44445,7 @@
     "lng": 77.05258567531067,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "moksha.in",
     "founded": 2012,
     "teamSize": "201-500",
@@ -42929,7 +44599,7 @@
     "lng": 77.39075703027966,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 3,
     "domain": "monotype.com",
     "founded": 1887,
     "teamSize": "1001-5000",
@@ -42999,6 +44669,26 @@
     "careersUrl": "https://morningstar.com/careers"
   },
   {
+    "slug": "morpho-dimensions",
+    "name": "Morpho Dimensions",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "Morpho Dimensions, venture by Morphogenesis, specializes in designing and building office spaces that seamlessly blend…",
+    "sector": "Other",
+    "stage": "Unknown",
+    "tags": [],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.551076828582215,
+    "lng": 77.21505903298552,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 4,
+    "domain": "morphodimensions.com",
+    "teamSize": "51-200",
+    "careersUrl": "https://morphodimensions.com/careers"
+  },
+  {
     "slug": "morphogenesis",
     "name": "Morphogenesis",
     "type": "startup",
@@ -43018,7 +44708,7 @@
     "lng": 77.1768422806558,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 3,
     "domain": "morphogenesis.org",
     "founded": 1996,
     "teamSize": "201-500"
@@ -43346,8 +45036,7 @@
     "lat": 28.596124366261847,
     "lng": 77.22737442587447,
     "approx": true,
-    "hiring": true,
-    "openJobs": 1,
+    "hiring": false,
     "domain": "Mullerssolutions.com",
     "teamSize": "11-50",
     "careersUrl": "https://Mullerssolutions.com/careers"
@@ -43511,6 +45200,31 @@
     "teamSize": "201-500",
     "tier": "startup",
     "hiring": false
+  },
+  {
+    "slug": "my-coffee-co",
+    "name": "My Coffee Co.",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "At My Coffee Co., we believe that every cup tells a story – of connection, inspiration, and the perfect start to your day",
+    "sector": "D2C",
+    "stage": "Unknown",
+    "tags": [
+      "Corporate Coffee Culture",
+      "Innovative Grab-and-Go Concepts",
+      "Affordable Premium Experiences",
+      "Redefining corporate mornings with wholesome grab-and-go solutions."
+    ],
+    "area": "Gurugram",
+    "address": "Gurugram, Delhi NCR",
+    "lat": 28.43817094388662,
+    "lng": 77.05916802273785,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "mycoffeeco.com",
+    "founded": 2024,
+    "teamSize": "11-50"
   },
   {
     "slug": "my-realestate-services-mre-llp",
@@ -44289,7 +46003,8 @@
     "openJobs": 1,
     "domain": "neat.no",
     "founded": 2019,
-    "teamSize": "501-1000"
+    "teamSize": "501-1000",
+    "careersUrl": "https://careers.neat.no/"
   },
   {
     "slug": "nected",
@@ -44591,7 +46306,7 @@
     "lng": 77.05246157570528,
     "approx": true,
     "hiring": true,
-    "openJobs": 15,
+    "openJobs": 14,
     "domain": "netomi.com",
     "founded": 2016,
     "teamSize": "201-500",
@@ -44857,6 +46572,27 @@
     "tier": "startup",
     "openJobs": 4,
     "hiring": true
+  },
+  {
+    "slug": "newmark",
+    "name": "Newmark",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "Commercial Real Estate Advisors company",
+    "sector": "Consumer",
+    "stage": "Unknown",
+    "tags": [
+      "Commercial Real Estate Advisors"
+    ],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.609957857108824,
+    "lng": 77.18982860120259,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "nmrk.re",
+    "teamSize": "5000+"
   },
   {
     "slug": "newsgram",
@@ -45343,7 +47079,7 @@
     "lng": 77.21370123177266,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 3,
     "domain": "nikahforever.com",
     "founded": 2018,
     "teamSize": "51-200",
@@ -45385,7 +47121,7 @@
     "lng": 77.10648319592693,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 3,
     "domain": "nimitai.com",
     "founded": 2025,
     "teamSize": "11-50"
@@ -45702,8 +47438,7 @@
     "lat": 28.565849488388693,
     "lng": 77.2101470448853,
     "approx": true,
-    "hiring": true,
-    "openJobs": 1,
+    "hiring": false,
     "domain": "nomio.in",
     "founded": 2025,
     "teamSize": "11-50",
@@ -46116,7 +47851,7 @@
     "founded": 1986,
     "teamSize": "1001-5000",
     "tier": "startup",
-    "openJobs": 1,
+    "openJobs": 2,
     "hiring": true,
     "careersUrl": "https://www.nucleussoftware.com/careers/"
   },
@@ -46211,7 +47946,7 @@
     "lng": 77.04383805142155,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "nurturinggreen.in",
     "founded": 2009,
     "teamSize": "51-200",
@@ -46677,6 +48412,31 @@
     "careersUrl": "https://odmegroup.org/life-at-odm-egroup/"
   },
   {
+    "slug": "odn-digital-services",
+    "name": "ODN Digital Services",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "ODN creates high-impact, tech-driven 'Digital Content' that redefines digital commerce",
+    "sector": "Consumer",
+    "stage": "Unknown",
+    "tags": [
+      "Cataloging",
+      "E-commerce shoots",
+      "Content Creation",
+      "Photoshoots"
+    ],
+    "area": "Gurugram",
+    "address": "Gurugram, Delhi NCR",
+    "lat": 28.436615984123566,
+    "lng": 77.10304841528132,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 2,
+    "domain": "odndigital.com",
+    "founded": 2015,
+    "teamSize": "51-200"
+  },
+  {
     "slug": "ofactor-communication-llp",
     "name": "OFactor Communication LLP",
     "type": "startup",
@@ -46765,7 +48525,7 @@
     "lng": 77.05781006079118,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 3,
     "domain": "thehappyhour.in",
     "founded": 2023,
     "teamSize": "11-50"
@@ -46785,7 +48545,7 @@
     "lng": 77.18464889459023,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "ohiapp.com",
     "teamSize": "11-50"
   },
@@ -47285,7 +49045,7 @@
     "lng": 77.17329151658257,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 3,
     "domain": "onendf.com",
     "founded": 2021,
     "teamSize": "201-500",
@@ -47311,10 +49071,35 @@
     "lng": 77.33796105593456,
     "approx": true,
     "hiring": true,
-    "openJobs": 7,
+    "openJobs": 6,
     "domain": "onespan.com",
     "teamSize": "501-1000",
     "careersUrl": "https://onespan.com/about/careers"
+  },
+  {
+    "slug": "onething-design",
+    "name": "Onething Design",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "We are Onething, an award-winning UI UX design agency, creating immersive experiences to shape tomorrow's digital, today",
+    "sector": "Other",
+    "stage": "Unknown",
+    "tags": [
+      "Design Thinking",
+      "UX Design",
+      "Usability Analysis",
+      "Design Review"
+    ],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.569907001075226,
+    "lng": 77.18305905427717,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "onething.design",
+    "founded": 2015,
+    "teamSize": "51-200"
   },
   {
     "slug": "onextel",
@@ -47444,6 +49229,25 @@
     "domain": "ontic.ai",
     "teamSize": "201-500",
     "careersUrl": "https://ontic.co/careers"
+  },
+  {
+    "slug": "opella",
+    "name": "Opella",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "Opella is the self-care challenger with the purest and third-largest portfolio in the Over-The-Counter (OTC) &…",
+    "sector": "Healthtech",
+    "stage": "Unknown",
+    "tags": [],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.57082965369122,
+    "lng": 77.24146339339606,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 2,
+    "domain": "opella.com",
+    "teamSize": "5000+"
   },
   {
     "slug": "open-systems",
@@ -47782,7 +49586,7 @@
     "lng": 77.05519477742065,
     "approx": true,
     "hiring": true,
-    "openJobs": 32,
+    "openJobs": 34,
     "domain": "optum.in",
     "teamSize": "1001-5000"
   },
@@ -47870,8 +49674,7 @@
     "lat": 28.47797441415115,
     "lng": 77.06412153728543,
     "approx": true,
-    "hiring": true,
-    "openJobs": 1,
+    "hiring": false,
     "domain": "orientecosystems.com",
     "teamSize": "51-200",
     "careersUrl": "https://orientecosystems.com/career"
@@ -48294,6 +50097,26 @@
     "careersUrl": "https://www.pagetraffic.com/career.php"
   },
   {
+    "slug": "painflame-clinic",
+    "name": "Painflame Clinic",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "Painflame Healthcare — Redefining Pain Management in India At Painflame, we believe lasting relief should never come at…",
+    "sector": "Other",
+    "stage": "Unknown",
+    "tags": [],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.54235057553349,
+    "lng": 77.22473050740047,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "painflame.com",
+    "founded": 2011,
+    "teamSize": "51-200"
+  },
+  {
     "slug": "paisabazaar",
     "name": "Paisabazaar",
     "type": "startup",
@@ -48508,7 +50331,7 @@
     "lng": 77.04814496254495,
     "approx": true,
     "hiring": true,
-    "openJobs": 5,
+    "openJobs": 6,
     "domain": "partech.com",
     "teamSize": "1001-5000",
     "careersUrl": "https://partech.com/careers-living-our-values/"
@@ -48746,7 +50569,7 @@
     "tier": "startup",
     "hiring": true,
     "careersUrl": "https://paytm.com/careers/",
-    "openJobs": 6
+    "openJobs": 8
   },
   {
     "slug": "paytm-payment-gateway",
@@ -48763,7 +50586,7 @@
     "lng": 77.372342417021,
     "approx": true,
     "hiring": true,
-    "openJobs": 3,
+    "openJobs": 4,
     "domain": "paytmpayments.com",
     "teamSize": "51-200",
     "careersUrl": "https://paytmpayments.com/careers"
@@ -48835,10 +50658,10 @@
     "lng": 77.32757407310915,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "peakpals.in",
     "founded": 2020,
-    "teamSize": "11-50"
+    "teamSize": "1-10"
   },
   {
     "slug": "pearson",
@@ -48929,6 +50752,26 @@
     "domain": "peerlessimmigration.com",
     "founded": 2019,
     "teamSize": "11-50"
+  },
+  {
+    "slug": "pegasus",
+    "name": "Pegasus",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "A Children's Wellbeing Company with a mission to create a world where children grow Curious, Connected & Screen-Free",
+    "sector": "Other",
+    "stage": "Unknown",
+    "tags": [],
+    "area": "Noida",
+    "address": "Noida, Delhi NCR",
+    "lat": 28.554024960737845,
+    "lng": 77.3189154139993,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 2,
+    "domain": "pegasusforkids.com",
+    "founded": 2008,
+    "teamSize": "51-200"
   },
   {
     "slug": "pehchaan-the-street-school-hr-internship",
@@ -49598,7 +51441,7 @@
     "lng": 77.06814856174987,
     "approx": true,
     "hiring": true,
-    "openJobs": 6,
+    "openJobs": 5,
     "domain": "pidge.in",
     "founded": 2019,
     "teamSize": "51-200"
@@ -49626,7 +51469,8 @@
     "openJobs": 1,
     "domain": "pieinfosystems.com",
     "founded": 2014,
-    "teamSize": "11-50"
+    "teamSize": "11-50",
+    "careersUrl": "https://pieinfosystems.com/careers"
   },
   {
     "slug": "pie-matrix",
@@ -49662,7 +51506,7 @@
     "lng": 77.10871546360063,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "pierag.com",
     "teamSize": "51-200",
     "careersUrl": "https://pierag.com/careers"
@@ -49726,7 +51570,7 @@
     "lng": 77.09697173302045,
     "approx": true,
     "hiring": true,
-    "openJobs": 8,
+    "openJobs": 4,
     "domain": "pineswift.com",
     "teamSize": "51-200"
   },
@@ -50084,7 +51928,8 @@
     "hiring": true,
     "openJobs": 1,
     "domain": "psidispo.com",
-    "teamSize": "51-200"
+    "teamSize": "51-200",
+    "careersUrl": "https://psidispo.com/career/"
   },
   {
     "slug": "plastics-for-change",
@@ -50200,7 +52045,7 @@
     "lng": 77.09668279038566,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "pluang.onelink.me",
     "founded": 2019,
     "teamSize": "201-500"
@@ -50341,6 +52186,30 @@
     "domain": "popbrain.ai",
     "teamSize": "11-50",
     "careersUrl": "https://popbrain.ai/careers"
+  },
+  {
+    "slug": "porche",
+    "name": "PORCHE",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "Porche is the only German-style brewery in Gurgaon, offering freshly brewed craft beers inspired by traditional German…",
+    "sector": "Other",
+    "stage": "Unknown",
+    "tags": [
+      "Brewery",
+      "cocktails",
+      "and elevated Global Multi cuisines"
+    ],
+    "area": "Gurugram",
+    "address": "Gurugram, Delhi NCR",
+    "lat": 28.419104606902785,
+    "lng": 77.08989756693619,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "porche.co.in",
+    "founded": 2024,
+    "teamSize": "11-50"
   },
   {
     "slug": "portage-point-partners",
@@ -51027,7 +52896,7 @@
     "lng": 77.17390169591485,
     "approx": true,
     "hiring": true,
-    "openJobs": 3,
+    "openJobs": 4,
     "domain": "primebook.in",
     "founded": 2018,
     "teamSize": "51-200",
@@ -51408,10 +53277,10 @@
       "Godrej Properties",
       "Eldeco Group"
     ],
-    "area": "Noida",
-    "address": "Noida, Delhi NCR",
-    "lat": 28.58099257609266,
-    "lng": 77.32695086724202,
+    "area": "Ghaziabad",
+    "address": "Ghaziabad, Delhi NCR",
+    "lat": 28.475602049864666,
+    "lng": 77.0391948070897,
     "approx": true,
     "hiring": true,
     "openJobs": 11,
@@ -51771,7 +53640,7 @@
     "founded": 1990,
     "teamSize": "5000+",
     "tier": "startup",
-    "openJobs": 11,
+    "openJobs": 12,
     "hiring": true,
     "careersUrl": "https://careers.publicissapient.com/"
   },
@@ -51929,7 +53798,7 @@
     "lng": 77.09760870488456,
     "approx": true,
     "hiring": true,
-    "openJobs": 5,
+    "openJobs": 6,
     "founded": 2025,
     "teamSize": "11-50"
   },
@@ -52098,7 +53967,7 @@
     "lng": 77.05580864740044,
     "approx": true,
     "hiring": true,
-    "openJobs": 21,
+    "openJobs": 22,
     "domain": "jobs-ta.pwc.com",
     "teamSize": "5000+",
     "careersUrl": "https://cdn.phenompeople.com/CareerConnectResources/common/js/globalplatform/1781270809227_globalstyles.css"
@@ -52344,7 +54213,7 @@
     "lng": 77.3730935944421,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "qloron.com",
     "founded": 2019,
     "teamSize": "51-200",
@@ -53119,7 +54988,7 @@
     "lng": 77.07670337591577,
     "approx": true,
     "hiring": true,
-    "openJobs": 13,
+    "openJobs": 16,
     "domain": "ramboll.com",
     "founded": 1945,
     "teamSize": "5000+",
@@ -53556,7 +55425,7 @@
     "lng": 77.22317017802754,
     "approx": true,
     "hiring": true,
-    "openJobs": 3,
+    "openJobs": 4,
     "domain": "rclashers.com",
     "founded": 2020,
     "teamSize": "11-50"
@@ -54255,7 +56124,7 @@
     "tier": "startup",
     "hiring": true,
     "careersUrl": "https://careers.renew.com/",
-    "openJobs": 10
+    "openJobs": 11
   },
   {
     "slug": "renovision-automation-services-pvtltd",
@@ -54455,7 +56324,7 @@
     "lng": 77.34994389429063,
     "approx": true,
     "hiring": true,
-    "openJobs": 9,
+    "openJobs": 10,
     "domain": "republicworld.com",
     "teamSize": "1001-5000",
     "careersUrl": "https://republicworld.com/business/sp-500-falls-04-as-surprise-162000-jobs-added-in-august-fuels-fed-rate-hike-bets-to-60-ahead-of-september-16-meeting-2026-09-04-136319"
@@ -54667,7 +56536,7 @@
     "lng": 77.07829976405378,
     "approx": true,
     "hiring": true,
-    "openJobs": 3,
+    "openJobs": 2,
     "domain": "rhimagnesita.com",
     "teamSize": "5000+"
   },
@@ -55103,7 +56972,8 @@
     "openJobs": 1,
     "domain": "roadcast.in",
     "founded": 2015,
-    "teamSize": "51-200"
+    "teamSize": "51-200",
+    "careersUrl": "https://roadcast.in/careers"
   },
   {
     "slug": "roar-education",
@@ -55181,6 +57051,53 @@
     "founded": 2024,
     "teamSize": "11-50",
     "careersUrl": "https://rocketfrog.ai/careers/"
+  },
+  {
+    "slug": "rodec-pharma-limited",
+    "name": "Rodec Pharma Limited",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "Rodec Pharma Limited is among India’s top 20 veterinary pharmaceutical companies",
+    "sector": "Healthtech",
+    "stage": "Unknown",
+    "tags": [
+      "Veterinary Pharmaceuticals"
+    ],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.580321998691424,
+    "lng": 77.22829992053026,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "rodec.in",
+    "founded": 1997,
+    "teamSize": "51-200"
+  },
+  {
+    "slug": "rohde-and-schwarz",
+    "name": "Rohde & Schwarz",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "Rohde & Schwarz is a global technology group striving for a safer and connected world",
+    "sector": "Other",
+    "stage": "Unknown",
+    "tags": [
+      "Test and measurement",
+      "Broadcasting and studio technology",
+      "Secure communications",
+      "Monitoring and Network Testing"
+    ],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.573397290358223,
+    "lng": 77.1920520266133,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "rohde-schwarz.com",
+    "founded": 1933,
+    "teamSize": "5000+"
   },
   {
     "slug": "rohin-infotech-pvt-ltd",
@@ -55702,7 +57619,7 @@
     "lng": 77.10721667732338,
     "approx": true,
     "hiring": true,
-    "openJobs": 7,
+    "openJobs": 8,
     "domain": "rrayze.com",
     "founded": 1983,
     "teamSize": "11-50",
@@ -55780,6 +57697,56 @@
     "founded": 1926,
     "teamSize": "5000+",
     "careersUrl": "https://rsmus.com/careers.html"
+  },
+  {
+    "slug": "rsquaresoft-technologies",
+    "name": "RSquareSoft Technologies",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "Software product and IT services company, a dynamic venture dedicated to delivering cutting-edge solutions tailored to…",
+    "sector": "Consumer",
+    "stage": "Unknown",
+    "tags": [
+      "Product Development",
+      "Database Migration",
+      "Technical Innovation",
+      "Cloud Services"
+    ],
+    "area": "Gurugram",
+    "address": "Gurugram, Delhi NCR",
+    "lat": 28.440519527671487,
+    "lng": 77.08142498531423,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "rsquaresoft.com",
+    "founded": 2024,
+    "teamSize": "51-200"
+  },
+  {
+    "slug": "ruder-finn",
+    "name": "Ruder Finn",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "Ruder Finn is one of the world’s largest global independent integrated marketing and communications agencies, leading…",
+    "sector": "Other",
+    "stage": "Unknown",
+    "tags": [
+      "PR",
+      "Marketing",
+      "Communications",
+      "Media Relations"
+    ],
+    "area": "Gurugram",
+    "address": "Gurugram, Delhi NCR",
+    "lat": 28.45262232355863,
+    "lng": 77.0614785868341,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 3,
+    "domain": "ruderfinn.com",
+    "founded": 1948,
+    "teamSize": "501-1000"
   },
   {
     "slug": "rudraksh-fab-private-limited",
@@ -55889,7 +57856,7 @@
     "lng": 77.2445074483282,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 3,
     "domain": "runmapglobal.com",
     "founded": 2009,
     "teamSize": "11-50",
@@ -55979,7 +57946,7 @@
     "lng": 77.1826384620514,
     "approx": true,
     "hiring": true,
-    "openJobs": 3,
+    "openJobs": 4,
     "domain": "rws.com",
     "teamSize": "5000+",
     "careersUrl": "https://rws.com/about/careers/"
@@ -57062,7 +59029,7 @@
     "lng": 77.21103193430228,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 3,
     "domain": "savvytree.in",
     "founded": 2020,
     "teamSize": "11-50"
@@ -57087,7 +59054,7 @@
     "lng": 77.0518445848389,
     "approx": true,
     "hiring": true,
-    "openJobs": 6,
+    "openJobs": 7,
     "domain": "home.saxo",
     "teamSize": "1001-5000",
     "careersUrl": "https://home.saxo/about-us/careers"
@@ -57539,6 +59506,26 @@
     "careersUrl": "https://www.linkedin.com/company/seclogic/jobs/"
   },
   {
+    "slug": "secninjaz-technologies-llp",
+    "name": "SecNinjaz Technologies LLP",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "SecNinjaz Technologies LLP is a New Delhi–headquartered AI-augmented cybersecurity and technology firm delivering…",
+    "sector": "Consumer",
+    "stage": "Unknown",
+    "tags": [],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.561704632947272,
+    "lng": 77.21179347104518,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 5,
+    "domain": "secninjaz.com",
+    "founded": 2016,
+    "teamSize": "51-200"
+  },
+  {
     "slug": "seeaash",
     "name": "seeaash",
     "type": "startup",
@@ -57654,7 +59641,7 @@
     "lng": 77.05440904099683,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "sentisspharma.com",
     "founded": 1990,
     "teamSize": "501-1000"
@@ -57699,7 +59686,8 @@
     "lat": 28.55698043440249,
     "lng": 77.38867915147055,
     "approx": true,
-    "hiring": false,
+    "hiring": true,
+    "openJobs": 1,
     "domain": "serekoshop.com",
     "teamSize": "11-50"
   },
@@ -57752,7 +59740,8 @@
     "openJobs": 4,
     "domain": "servicemaxindia.com",
     "founded": 2001,
-    "teamSize": "11-50"
+    "teamSize": "11-50",
+    "careersUrl": "http://www.servicemaxindia.com/careers/"
   },
   {
     "slug": "seth-m-r-jaipuria-schools",
@@ -58055,6 +60044,30 @@
     "careersUrl": "https://www.shethepeople.tv/film-theatre/my-brilliant-career-netflix-chinese-australians-12257481"
   },
   {
+    "slug": "shi-solutions-india-pvt-ltd",
+    "name": "SHI Solutions India Pvt. Ltd.",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "SHI is a global technology solutions provider delivering tailored software, hardware, and IT services to corporate,…",
+    "sector": "SaaS",
+    "stage": "Unknown",
+    "tags": [
+      "Information Security",
+      "IdM/SSO",
+      "HPC",
+      "Storage"
+    ],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.56696952011568,
+    "lng": 77.18516790021233,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "locuz.com",
+    "teamSize": "501-1000"
+  },
+  {
     "slug": "shield-ai",
     "name": "Shield AI",
     "type": "startup",
@@ -58246,7 +60259,8 @@
     "openJobs": 1,
     "domain": "shoghicom.com",
     "founded": 1998,
-    "teamSize": "11-50"
+    "teamSize": "11-50",
+    "careersUrl": "https://shoghicom.com/careers"
   },
   {
     "slug": "shopclues",
@@ -58270,6 +60284,30 @@
     "tier": "startup",
     "hiring": false,
     "careersUrl": "https://shopclues.com/careers"
+  },
+  {
+    "slug": "shoppers-stop",
+    "name": "Shoppers Stop",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "Shoppers Stop is one of the pioneers of modern retailing in India",
+    "sector": "Consumer",
+    "stage": "Unknown",
+    "tags": [
+      "Retail",
+      "Hypermarkets",
+      "Department Stores",
+      "Bookstore"
+    ],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.555930966130546,
+    "lng": 77.22179905181328,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "shoppersstop.com",
+    "teamSize": "5000+"
   },
   {
     "slug": "shree-sai-t-a-weavinghands-rugs-pvt-ltd",
@@ -58659,7 +60697,7 @@
     "slug": "sikka-group",
     "name": "Sikka Group",
     "type": "startup",
-    "tier": "company",
+    "tier": "startup",
     "tagline": "Sikka Group is a diversified and multilocational organization with a strong presence across North India",
     "sector": "Consumer",
     "stage": "Unknown",
@@ -58670,10 +60708,9 @@
     "lng": 77.3872233514898,
     "approx": true,
     "hiring": true,
-    "openJobs": 6,
+    "openJobs": 7,
     "domain": "sikka.in",
-    "founded": 1969,
-    "teamSize": "11-50",
+    "teamSize": "51-200",
     "careersUrl": "https://sikka.in/careers/"
   },
   {
@@ -58794,7 +60831,7 @@
     "tier": "startup",
     "hiring": true,
     "careersUrl": "https://sirion.ai/careers",
-    "openJobs": 3
+    "openJobs": 4
   },
   {
     "slug": "sisgain",
@@ -58816,7 +60853,7 @@
     "lng": 77.37915868227545,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "sisgain.com",
     "founded": 2009,
     "teamSize": "51-200"
@@ -58867,7 +60904,7 @@
     "lng": 77.20063576891414,
     "approx": true,
     "hiring": true,
-    "openJobs": 28,
+    "openJobs": 32,
     "domain": "sita.aero",
     "teamSize": "5000+",
     "careersUrl": "https://careers.sita.aero/"
@@ -59135,7 +61172,7 @@
     "lng": 77.11088244693852,
     "approx": true,
     "hiring": true,
-    "openJobs": 5,
+    "openJobs": 6,
     "domain": "skilllabs.net",
     "founded": 2016,
     "teamSize": "51-200"
@@ -59333,13 +61370,13 @@
     "tags": [
       "Software Development  Custom Software Solutions  Product Engineering  End-to-End Software Delivery  Scalable Application Development  Cloud-Native Development  Web Application Development  Backend & API Development  Frontend Engineering  Full-Stack Development  Technology Consulting  Digital Product Development  System Architecture & Design  Platform Engineering  Agile Software Delivery  DevOps & CI/CD Enablement  Quality Engineering & Automation  Data-Driven Applications  Secure & Compliant Software Systems  Long-Term Technology Partnerships"
     ],
-    "area": "Delhi",
-    "address": "Delhi, Delhi NCR",
-    "lat": 28.576720079837912,
-    "lng": 77.24279846549895,
+    "area": "Gurugram",
+    "address": "Gurugram, Delhi NCR",
+    "lat": 28.456889995887302,
+    "lng": 77.10698791673352,
     "approx": true,
     "hiring": true,
-    "openJobs": 9,
+    "openJobs": 10,
     "domain": "smartworking.io",
     "teamSize": "501-1000",
     "careersUrl": "https://jobs.lever.co/smart-working-solutions"
@@ -59604,7 +61641,8 @@
     "hiring": true,
     "openJobs": 1,
     "domain": "careers.snap.com",
-    "teamSize": "5000+"
+    "teamSize": "5000+",
+    "careersUrl": "https://careers.snap.com/"
   },
   {
     "slug": "snapdeal",
@@ -59796,7 +61834,7 @@
     "lng": 77.24212449032701,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "socialbird.in",
     "founded": 2020,
     "teamSize": "11-50"
@@ -59892,7 +61930,8 @@
     "lat": 28.47182081531585,
     "lng": 77.07870048283336,
     "approx": true,
-    "hiring": false,
+    "hiring": true,
+    "openJobs": 1,
     "domain": "socioimpulse.com",
     "founded": 2025,
     "teamSize": "11-50"
@@ -60157,7 +62196,8 @@
     "lat": 28.454686762845174,
     "lng": 77.06142801844129,
     "approx": true,
-    "hiring": false,
+    "hiring": true,
+    "openJobs": 1,
     "domain": "solarsquare.link",
     "teamSize": "1001-5000",
     "careersUrl": "https://solarsquare.link/jobs"
@@ -60255,7 +62295,7 @@
     "lng": 77.10132541377537,
     "approx": true,
     "hiring": true,
-    "openJobs": 9,
+    "openJobs": 8,
     "domain": "songdew.com",
     "teamSize": "51-200",
     "careersUrl": "https://songdew.com/careers"
@@ -60379,7 +62419,8 @@
     "openJobs": 3,
     "domain": "sourcebae.com",
     "founded": 2022,
-    "teamSize": "51-200"
+    "teamSize": "51-200",
+    "careersUrl": "https://sourcebae.com/dashboard/jobs"
   },
   {
     "slug": "sourcefuse",
@@ -60788,8 +62829,7 @@
     "lat": 28.55666728587036,
     "lng": 77.2013907597198,
     "approx": true,
-    "hiring": true,
-    "openJobs": 1,
+    "hiring": false,
     "domain": "speechify.com",
     "founded": 2017,
     "teamSize": "201-500",
@@ -61035,7 +63075,7 @@
     "lng": 77.06921654511177,
     "approx": true,
     "hiring": true,
-    "openJobs": 10,
+    "openJobs": 11,
     "domain": "sprinklr.com",
     "founded": 2009,
     "teamSize": "5000+",
@@ -61360,7 +63400,7 @@
     "lng": 77.24381146409301,
     "approx": true,
     "hiring": true,
-    "openJobs": 7,
+    "openJobs": 8,
     "domain": "stregis.com",
     "teamSize": "1001-5000",
     "careersUrl": "http://www.careers.marriott.com/st-regis-careers/"
@@ -61598,6 +63638,30 @@
     "careersUrl": "https://startupstairs.in/careers"
   },
   {
+    "slug": "startupflora",
+    "name": "StartupFlora",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "StartupFlora is a dedicated online platform to help entrepreneurs start and grow their businesses",
+    "sector": "Other",
+    "stage": "Unknown",
+    "tags": [
+      "GST",
+      "Compliance",
+      "Income Tax",
+      "Startup India Registration"
+    ],
+    "area": "Gurugram",
+    "address": "Gurugram, Delhi NCR",
+    "lat": 28.448419183396897,
+    "lng": 77.06829782442948,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "startupflora.com",
+    "teamSize": "51-200"
+  },
+  {
     "slug": "startupnewsfyi",
     "name": "StartupNews.fyi",
     "type": "startup",
@@ -61707,13 +63771,13 @@
       "CRM for Vacation Rentals",
       "Hotel operations"
     ],
-    "area": "Gurugram",
-    "address": "Gurugram, Delhi NCR",
-    "lat": 28.466700339650806,
-    "lng": 77.06363576407111,
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.586530423601417,
+    "lng": 77.19944631283654,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "stayvista.com",
     "founded": 2015,
     "teamSize": "501-1000",
@@ -61822,7 +63886,7 @@
     "lng": 77.10780156840134,
     "approx": true,
     "hiring": true,
-    "openJobs": 3,
+    "openJobs": 2,
     "domain": "steerlean.com",
     "founded": 2016,
     "teamSize": "11-50",
@@ -61843,7 +63907,7 @@
     "lng": 77.37819969234529,
     "approx": true,
     "hiring": true,
-    "openJobs": 12,
+    "openJobs": 13,
     "domain": "stefanini.com",
     "teamSize": "1001-5000",
     "careersUrl": "https://stefanini.com/en/careers-v2/"
@@ -61893,7 +63957,7 @@
     "lng": 77.08528923696703,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "thestempedia.com",
     "founded": 2017,
     "teamSize": "51-200"
@@ -62148,7 +64212,7 @@
     "lng": 77.11395952528267,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 3,
     "domain": "stoxx.com",
     "teamSize": "201-500",
     "careersUrl": "https://issgovernance.wd1.myworkdayjobs.com/en-US/ISScareers/jobs?q=stoxx%20dax"
@@ -62317,8 +64381,7 @@
     "lat": 28.47462622377543,
     "lng": 77.05423194261294,
     "approx": true,
-    "hiring": true,
-    "openJobs": 1,
+    "hiring": false,
     "domain": "studyark.in",
     "founded": 2012,
     "teamSize": "11-50"
@@ -62601,7 +64664,8 @@
     "openJobs": 1,
     "domain": "sunking.com",
     "founded": 2009,
-    "teamSize": "1001-5000"
+    "teamSize": "1001-5000",
+    "careersUrl": "https://sunking.com/work-with-us/"
   },
   {
     "slug": "sundream-group",
@@ -62818,7 +64882,7 @@
     "lng": 77.220054281106,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "supermicro.com",
     "founded": 1993,
     "teamSize": "5000+"
@@ -63193,7 +65257,7 @@
     "lng": 77.04184555786924,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "synechron.com",
     "teamSize": "5000+",
     "careersUrl": "https://synechron.com/en/careers"
@@ -63235,6 +65299,56 @@
     "openJobs": 2,
     "domain": "syncomcorp.net",
     "founded": 2008,
+    "teamSize": "51-200"
+  },
+  {
+    "slug": "syniverse",
+    "name": "Syniverse",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "Syniverse is the world’s most connected company, revolutionizing how businesses connect, engage, and exchange with…",
+    "sector": "SaaS",
+    "stage": "Unknown",
+    "tags": [
+      "5G",
+      "4G",
+      "LTE",
+      "IoT"
+    ],
+    "area": "Gurugram",
+    "address": "Gurugram, Delhi NCR",
+    "lat": 28.457189577603955,
+    "lng": 77.09043982147931,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "syniverse.com",
+    "founded": 1987,
+    "teamSize": "1001-5000"
+  },
+  {
+    "slug": "synqwork",
+    "name": "Synq.Work",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "Synq.Work is an enterprise-focused managed workspace solutions platform delivering customized, scalable office…",
+    "sector": "Consumer",
+    "stage": "Unknown",
+    "tags": [
+      "Managed Office Spaces",
+      "GCC Provider",
+      "Commercial Real Estate",
+      "and Build To Suit Office Space"
+    ],
+    "area": "Gurugram",
+    "address": "Gurugram, Delhi NCR",
+    "lat": 28.474367378182894,
+    "lng": 77.08554900565193,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "synqwork.com",
+    "founded": 2018,
     "teamSize": "51-200"
   },
   {
@@ -63363,7 +65477,7 @@
     "lng": 77.07459122369106,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 3,
     "domain": "taglobalgroup.com",
     "founded": 2006,
     "teamSize": "51-200",
@@ -63520,7 +65634,7 @@
     "lng": 77.08024627475994,
     "approx": true,
     "hiring": true,
-    "openJobs": 3,
+    "openJobs": 4,
     "domain": "tajrelocations.com",
     "teamSize": "11-50",
     "careersUrl": "https://tajrelocations.com/careers"
@@ -63589,7 +65703,7 @@
     "lng": 77.23301807468349,
     "approx": true,
     "hiring": true,
-    "openJobs": 11,
+    "openJobs": 12,
     "domain": "talentcorner.in",
     "founded": 2002,
     "teamSize": "1001-5000"
@@ -63614,7 +65728,7 @@
     "lng": 77.37083877270614,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 3,
     "domain": "talent-destination.com",
     "founded": 2023,
     "teamSize": "11-50",
@@ -63640,7 +65754,7 @@
     "lng": 77.17720588565606,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 3,
     "domain": "talentintegrators.com",
     "founded": 2018,
     "teamSize": "11-50"
@@ -63665,7 +65779,7 @@
     "lng": 77.07769042438089,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "talentxo.com",
     "founded": 2015,
     "teamSize": "201-500",
@@ -63832,7 +65946,7 @@
     "lng": 77.09613914128114,
     "approx": true,
     "hiring": true,
-    "openJobs": 3,
+    "openJobs": 4,
     "domain": "tartanhq.com",
     "founded": 2021,
     "teamSize": "51-200"
@@ -63899,7 +66013,7 @@
     "lng": 77.39809912970462,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "tataaig.com",
     "founded": 2000,
     "teamSize": "5000+",
@@ -64574,6 +66688,31 @@
     "careersUrl": "https://ten.com/en/careers"
   },
   {
+    "slug": "techno-comp-computer-services-pvt-ltd",
+    "name": "Techno-Comp Computer Services Pvt. Ltd.",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "Techno-Comp Computer Services Private Limited® was started in 1993 and is a recognized leader in IT systems integration…",
+    "sector": "SaaS",
+    "stage": "Unknown",
+    "tags": [
+      "Staffing",
+      "Recruiting",
+      "Quality Assurance Services",
+      "Digital Services"
+    ],
+    "area": "Gurugram",
+    "address": "Gurugram, Delhi NCR",
+    "lat": 28.451149199465874,
+    "lng": 77.06256740921158,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "tccomputerservices.com",
+    "founded": 1993,
+    "teamSize": "51-200"
+  },
+  {
     "slug": "technogen-india-pvt-ltd",
     "name": "Technogen India Pvt. Ltd.",
     "type": "startup",
@@ -64730,6 +66869,31 @@
     "founded": 2001,
     "teamSize": "201-500",
     "careersUrl": "https://tectura.com/about/career"
+  },
+  {
+    "slug": "tekmentors",
+    "name": "TEKMentors",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "TEKMentors is a technology consulting and training organization operating within the areas of Engineering excellence,…",
+    "sector": "SaaS",
+    "stage": "Unknown",
+    "tags": [
+      "DevOps",
+      "Agile",
+      "Quality Engineering",
+      "Full Stack"
+    ],
+    "area": "Gurugram",
+    "address": "Gurugram, Delhi NCR",
+    "lat": 28.453391302186542,
+    "lng": 77.06273930475155,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "tekmentors.com",
+    "founded": 2017,
+    "teamSize": "1-10"
   },
   {
     "slug": "teknics-india-infotech",
@@ -65211,11 +67375,36 @@
     "lng": 77.2338498623967,
     "approx": true,
     "hiring": true,
-    "openJobs": 3,
+    "openJobs": 4,
     "domain": "theconvergencefoundation.org",
     "founded": 2021,
     "teamSize": "51-200",
     "careersUrl": "https://api.theconvergencefoundation.org/uploads/medias/1780378373721-aindia-has-grown-at-6.5-for-over-30-years-but-we-haven&#x27;t-created-enough-jobsa_compressed.pdf"
+  },
+  {
+    "slug": "the-crayons-network",
+    "name": "The Crayons Network",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "Since our inception, we have had a voracious appetite to communicate exceptionally",
+    "sector": "Consumer",
+    "stage": "Unknown",
+    "tags": [
+      "Advertising",
+      "Film Production",
+      "Media Buying",
+      "Direct Marketing"
+    ],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.590674534357536,
+    "lng": 77.19904560937296,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "thecrayonsnetwork.com",
+    "founded": 1986,
+    "teamSize": "201-500"
   },
   {
     "slug": "the-design-cart",
@@ -65479,7 +67668,7 @@
     "lng": 77.20923034923774,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "founded": 2020,
     "teamSize": "11-50"
   },
@@ -65492,13 +67681,13 @@
     "sector": "Edtech",
     "stage": "Unknown",
     "tags": [],
-    "area": "Noida",
-    "address": "Noida, Delhi NCR",
-    "lat": 28.54200743837521,
-    "lng": 77.32179142658458,
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.556446996097826,
+    "lng": 77.1698459151977,
     "approx": true,
     "hiring": true,
-    "openJobs": 12,
+    "openJobs": 14,
     "domain": "thelearningcompany.net",
     "teamSize": "51-200"
   },
@@ -65522,7 +67711,7 @@
     "lng": 77.22700411831822,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "theleatherlaundry.com",
     "founded": 2015,
     "teamSize": "11-50"
@@ -65847,7 +68036,7 @@
     "lng": 77.20652900894,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "founded": 2023,
     "teamSize": "11-50"
   },
@@ -66037,7 +68226,8 @@
     "openJobs": 1,
     "domain": "thiess.com",
     "founded": 1934,
-    "teamSize": "5000+"
+    "teamSize": "5000+",
+    "careersUrl": "https://thiess.com/careers"
   },
   {
     "slug": "think-exam-a-ginger-webs-company",
@@ -66301,7 +68491,7 @@
     "lng": 77.23582939327406,
     "approx": true,
     "hiring": true,
-    "openJobs": 5,
+    "openJobs": 6,
     "domain": "tide.co",
     "founded": 2015,
     "teamSize": "1001-5000",
@@ -66353,7 +68543,7 @@
     "founded": 1999,
     "teamSize": "1001-5000",
     "tier": "startup",
-    "openJobs": 17,
+    "openJobs": 20,
     "hiring": true,
     "careersUrl": "https://timesinternet.in/careers"
   },
@@ -66895,7 +69085,7 @@
     "lng": 77.17983001265958,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "traincapetech.in",
     "teamSize": "11-50"
   },
@@ -66996,7 +69186,7 @@
     "lng": 77.38356970111482,
     "approx": true,
     "hiring": true,
-    "openJobs": 5,
+    "openJobs": 6,
     "domain": "tnsi.com",
     "founded": 1990,
     "teamSize": "1001-5000",
@@ -67076,6 +69266,31 @@
     "domain": "translitescaffolding.com",
     "founded": 2010,
     "teamSize": "11-50"
+  },
+  {
+    "slug": "transmission",
+    "name": "Transmission",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "We deliver full-service B2B marketing solutions for world-class customer experiences – with an eye always toward the future",
+    "sector": "Consumer",
+    "stage": "Unknown",
+    "tags": [
+      "Media Planning & Buying",
+      "Content Marketing",
+      "Digital Media & Marketing",
+      "Technology Industry Specialists"
+    ],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.59404750432859,
+    "lng": 77.21024866115445,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "transmissionagency.com",
+    "founded": 2013,
+    "teamSize": "201-500"
   },
   {
     "slug": "transsion",
@@ -67498,6 +69713,50 @@
     "careersUrl": "https://trintech.com/culture-and-careers/"
   },
   {
+    "slug": "trip-to-temples",
+    "name": "Trip To Temples",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "Pilgrimage With Pleasure !!",
+    "sector": "Consumer",
+    "stage": "Unknown",
+    "tags": [
+      "Kailash Mansarovar Yatra",
+      "Adi Kailash Yatra",
+      "Nepal Tour",
+      "and Char Dham Yatra"
+    ],
+    "area": "Noida",
+    "address": "Noida, Delhi NCR",
+    "lat": 28.602154028159397,
+    "lng": 77.3383166573833,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "triptotemples.com",
+    "founded": 2016,
+    "teamSize": "51-200"
+  },
+  {
+    "slug": "tripare-ai",
+    "name": "Tripare AI",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "About Us Tripare.ai (Redefining business travel) is an AI-powered B2B platform redefining business travel management",
+    "sector": "Consumer",
+    "stage": "Unknown",
+    "tags": [],
+    "area": "Gurugram",
+    "address": "Gurugram, Delhi NCR",
+    "lat": 28.442074095756848,
+    "lng": 77.08969075788256,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "tripare.ai",
+    "teamSize": "11-50"
+  },
+  {
     "slug": "tripplanners",
     "name": "Tripplanners",
     "type": "startup",
@@ -67676,7 +69935,7 @@
     "lng": 77.07168424204183,
     "approx": true,
     "hiring": true,
-    "openJobs": 7,
+    "openJobs": 8,
     "teamSize": "51-200"
   },
   {
@@ -67771,6 +70030,31 @@
     "domain": "trzy.in",
     "founded": 2008,
     "teamSize": "11-50"
+  },
+  {
+    "slug": "tsp-the-silicon-partners-inc",
+    "name": "TSP - The Silicon Partners Inc",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "At TSP, we help organizations connect everything, from talent to technology, so they can achieve anything",
+    "sector": "SaaS",
+    "stage": "Unknown",
+    "tags": [
+      "SAP",
+      "Staffing",
+      "Projects",
+      "Offshore"
+    ],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.614377122221384,
+    "lng": 77.18355634404354,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "thesiliconpartners.com",
+    "founded": 2016,
+    "teamSize": "501-1000"
   },
   {
     "slug": "tulio",
@@ -67907,8 +70191,7 @@
     "lat": 28.462971173409155,
     "lng": 77.09734742801605,
     "approx": true,
-    "hiring": true,
-    "openJobs": 1,
+    "hiring": false,
     "domain": "tutedude.com",
     "founded": 2020,
     "teamSize": "501-1000",
@@ -68832,7 +71115,7 @@
     "lng": 77.07928757918953,
     "approx": true,
     "hiring": true,
-    "openJobs": 23,
+    "openJobs": 25,
     "domain": "careers.united.com",
     "teamSize": "11-50",
     "careersUrl": "https://careers.united.com/careers"
@@ -69179,7 +71462,7 @@
     "lng": 77.32883781158378,
     "approx": true,
     "hiring": true,
-    "openJobs": 6,
+    "openJobs": 9,
     "domain": "uplers.com",
     "founded": 2021,
     "teamSize": "1001-5000",
@@ -69253,7 +71536,8 @@
     "openJobs": 1,
     "domain": "upschol.com",
     "founded": 2023,
-    "teamSize": "11-50"
+    "teamSize": "11-50",
+    "careersUrl": "https://upschol.com/careers"
   },
   {
     "slug": "upsell-ecommerce",
@@ -69671,7 +71955,7 @@
     "lng": 77.18866594911384,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "value360india.com",
     "founded": 2007,
     "teamSize": "201-500",
@@ -69765,7 +72049,7 @@
     "lng": 77.08397350765884,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "vaidam.com",
     "founded": 2016,
     "teamSize": "51-200",
@@ -69791,7 +72075,7 @@
     "lng": 77.34224510072123,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 3,
     "domain": "valiancesolutions.com",
     "founded": 2018,
     "teamSize": "51-200",
@@ -69875,6 +72159,31 @@
     "careersUrl": "https://valueonshore.com/life-at-valueonshore/"
   },
   {
+    "slug": "valuesec",
+    "name": "ValueSec",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "ValueSec is a Consulting & Services firm which specializes in Cyber Strategy primarily focused on Offensive Security,…",
+    "sector": "SaaS",
+    "stage": "Unknown",
+    "tags": [
+      "Cyber Security",
+      "IT Security",
+      "IT Infrastruture",
+      "Offensive Cyber Security"
+    ],
+    "area": "Noida",
+    "address": "Noida, Delhi NCR",
+    "lat": 28.544061483766964,
+    "lng": 77.34707055260172,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "valuesectech.com",
+    "founded": 2022,
+    "teamSize": "11-50"
+  },
+  {
     "slug": "valvoline-global-operations",
     "name": "Valvoline Global Operations",
     "type": "startup",
@@ -69938,6 +72247,25 @@
     "teamSize": "11-50"
   },
   {
+    "slug": "vansaar-45",
+    "name": "Vansaar 45+",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "Throughout the years we have diligently looked for ayurvedic products that were built on the concepts of superior…",
+    "sector": "Healthtech",
+    "stage": "Unknown",
+    "tags": [],
+    "area": "Gurugram",
+    "address": "Gurugram, Delhi NCR",
+    "lat": 28.449094467542267,
+    "lng": 77.1187945813971,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "vansaar.com",
+    "teamSize": "11-50"
+  },
+  {
     "slug": "vantive",
     "name": "Vantive",
     "type": "startup",
@@ -69952,7 +72280,7 @@
     "lng": 77.1108045840058,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 3,
     "domain": "vantive.com",
     "teamSize": "5000+",
     "careersUrl": "https://vantive.com/careers"
@@ -70237,7 +72565,7 @@
     "lng": 77.18747177440456,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 3,
     "domain": "vcareinfotech.com",
     "founded": 2016,
     "teamSize": "11-50",
@@ -70263,7 +72591,7 @@
     "lng": 77.08650293201808,
     "approx": true,
     "hiring": true,
-    "openJobs": 3,
+    "openJobs": 4,
     "domain": "vcommission.com",
     "founded": 2008,
     "teamSize": "201-500",
@@ -70626,6 +72954,31 @@
     "domain": "verolite.in",
     "founded": 2025,
     "teamSize": "1-10"
+  },
+  {
+    "slug": "verona-matchmaking",
+    "name": "Verona Matchmaking",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "When looking for a life partner, why should you settle for anything but the best?",
+    "sector": "Consumer",
+    "stage": "Unknown",
+    "tags": [
+      "matchmaking",
+      "marriages",
+      "compatibility",
+      "matrimony"
+    ],
+    "area": "Gurugram",
+    "address": "Gurugram, Delhi NCR",
+    "lat": 28.45578513637218,
+    "lng": 77.05761253457469,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "verona.club",
+    "founded": 2023,
+    "teamSize": "51-200"
   },
   {
     "slug": "versa-hospitality",
@@ -71366,6 +73719,26 @@
     "careersUrl": "https://visionet.com/careers"
   },
   {
+    "slug": "visionspring-foundation",
+    "name": "VisionSpring Foundation",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "VisionSpring Foundation is a social enterprise working to improve lives through clear vision",
+    "sector": "Other",
+    "stage": "Unknown",
+    "tags": [],
+    "area": "Noida",
+    "address": "Noida, Delhi NCR",
+    "lat": 28.58687073654992,
+    "lng": 77.37051485223068,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 2,
+    "domain": "visionspringfoundation.org",
+    "founded": 2001,
+    "teamSize": "51-200"
+  },
+  {
     "slug": "visionsure",
     "name": "VisionSure",
     "type": "startup",
@@ -71675,7 +74048,7 @@
     "lng": 77.22360370380424,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "gyftr.com",
     "founded": 2012,
     "teamSize": "201-500",
@@ -71881,6 +74254,30 @@
     "hiring": true,
     "openJobs": 4,
     "domain": "vuducom.com",
+    "teamSize": "11-50"
+  },
+  {
+    "slug": "vulcan-consulting-engineers",
+    "name": "Vulcan Consulting Engineers",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "Vulcan Consulting Engineers (VCE) is incepted to provide turnkey structural engineering solutions that facilitate…",
+    "sector": "Other",
+    "stage": "Unknown",
+    "tags": [
+      "Cement Plants",
+      "Thermal Power Plants; Industrial",
+      "Institutional",
+      "Infrastructure"
+    ],
+    "area": "Noida",
+    "address": "Noida, Delhi NCR",
+    "lat": 28.56200282965204,
+    "lng": 77.34195476137648,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 2,
+    "domain": "thevulcanengineering.com",
     "teamSize": "11-50"
   },
   {
@@ -72759,7 +75156,7 @@
     "lng": 77.06817094120893,
     "approx": true,
     "hiring": true,
-    "openJobs": 3,
+    "openJobs": 4,
     "domain": "westin.com",
     "teamSize": "5000+",
     "careersUrl": "https://westin.com/careers"
@@ -73014,6 +75411,31 @@
     "openJobs": 1,
     "domain": "whywastewednesdays.com",
     "founded": 2021,
+    "teamSize": "11-50"
+  },
+  {
+    "slug": "wider-world-immigration",
+    "name": "Wider World Immigration",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "Wider World Immigration is recognized as one of the best immigration and visa consultants in Delhi, dedicated to…",
+    "sector": "Consumer",
+    "stage": "Unknown",
+    "tags": [
+      "Canada immigration",
+      "Australia Immigration",
+      "visa and immigration services",
+      "Germany immigration"
+    ],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.587347999538803,
+    "lng": 77.20000836414454,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "widerworld.in",
+    "founded": 2019,
     "teamSize": "11-50"
   },
   {
@@ -73934,7 +76356,7 @@
     "lng": 77.21388576199236,
     "approx": true,
     "hiring": true,
-    "openJobs": 4,
+    "openJobs": 5,
     "domain": "worxwide.com",
     "founded": 2014,
     "teamSize": "11-50"
@@ -74004,7 +76426,8 @@
     "openJobs": 1,
     "domain": "wowpe.in",
     "founded": 2023,
-    "teamSize": "11-50"
+    "teamSize": "11-50",
+    "careersUrl": "https://wowpe.in/careers"
   },
   {
     "slug": "wpp-enterprise-solutions",
@@ -74045,7 +76468,7 @@
     "lng": 77.04985048240069,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "wppproduction.com",
     "founded": 2008,
     "teamSize": "201-500",
@@ -74090,7 +76513,7 @@
     "lng": 77.3567964458591,
     "approx": true,
     "hiring": true,
-    "openJobs": 213,
+    "openJobs": 219,
     "domain": "wsp.com",
     "founded": 1959,
     "teamSize": "1001-5000"
@@ -74146,6 +76569,26 @@
     "founded": 2001,
     "teamSize": "501-1000",
     "careersUrl": "https://wtvision.com/careers"
+  },
+  {
+    "slug": "w-rfel",
+    "name": "Würfel",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "Wurfel Kuche is the result of extensive research and development in the world of Kitchens and Wardrobes and our sole…",
+    "sector": "Consumer",
+    "stage": "Unknown",
+    "tags": [],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.583137274908818,
+    "lng": 77.19390246791706,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 1,
+    "domain": "wurfel.in",
+    "founded": 2015,
+    "teamSize": "201-500"
   },
   {
     "slug": "wwf-india",
@@ -74425,6 +76868,31 @@
     "careersUrl": "https://www.xclpl.com/careers/"
   },
   {
+    "slug": "xtranet-technologies-limited",
+    "name": "XtraNet Technologies Limited",
+    "type": "startup",
+    "tier": "company",
+    "tagline": "XtraNet Technologies Ltd.: The Global Leader in IT Solutions XtraNet Technologies (Previously known as “XtraNet Technologies Pvt",
+    "sector": "SaaS",
+    "stage": "Unknown",
+    "tags": [
+      "ERP",
+      "Enterprise Consulting",
+      "IT Infrastructure",
+      "System Integration"
+    ],
+    "area": "Delhi",
+    "address": "Delhi, Delhi NCR",
+    "lat": 28.574218685554985,
+    "lng": 77.18158926653162,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 6,
+    "domain": "xtranetindia.com",
+    "founded": 2002,
+    "teamSize": "201-500"
+  },
+  {
     "slug": "xtremex",
     "name": "Xtremex",
     "type": "startup",
@@ -74527,7 +76995,7 @@
     "lng": 77.26942450799042,
     "approx": true,
     "hiring": true,
-    "openJobs": 3,
+    "openJobs": 5,
     "domain": "ymsl.in",
     "founded": 2002,
     "teamSize": "1001-5000"
@@ -74619,7 +77087,7 @@
     "lng": 77.39155184023595,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 3,
     "founded": 2016,
     "teamSize": "1001-5000"
   },
@@ -75302,7 +77770,8 @@
     "openJobs": 1,
     "domain": "zenocloud.io",
     "founded": 2009,
-    "teamSize": "11-50"
+    "teamSize": "11-50",
+    "careersUrl": "https://zenocloud.io/careers/"
   },
   {
     "slug": "zensar-technologies",
@@ -75324,7 +77793,7 @@
     "lng": 77.34313420729389,
     "approx": true,
     "hiring": true,
-    "openJobs": 9,
+    "openJobs": 12,
     "domain": "zensar.com",
     "founded": 2001,
     "teamSize": "5000+",
@@ -75350,7 +77819,7 @@
     "lng": 77.23887206482492,
     "approx": true,
     "hiring": true,
-    "openJobs": 5,
+    "openJobs": 6,
     "domain": "zettamine.com",
     "founded": 2018,
     "teamSize": "51-200"
@@ -75400,7 +77869,7 @@
     "lng": 77.18805936592115,
     "approx": true,
     "hiring": true,
-    "openJobs": 6,
+    "openJobs": 7,
     "domain": "forms.gle",
     "founded": 2016,
     "teamSize": "201-500",
@@ -75501,7 +77970,7 @@
     "lng": 77.06609019040417,
     "approx": true,
     "hiring": true,
-    "openJobs": 8,
+    "openJobs": 7,
     "domain": "zippee.delivery",
     "founded": 2021,
     "teamSize": "201-500",
@@ -75716,6 +78185,26 @@
     "founded": 2024,
     "teamSize": "11-50",
     "careersUrl": "https://zooplive.com/careers"
+  },
+  {
+    "slug": "zopper",
+    "name": "Zopper",
+    "type": "startup",
+    "tier": "startup",
+    "tagline": "Looking to provide insurance solutions for your business or for your customers?",
+    "sector": "Fintech",
+    "stage": "Unknown",
+    "tags": [],
+    "area": "Noida",
+    "address": "Noida, Delhi NCR",
+    "lat": 28.565998934561875,
+    "lng": 77.3242241094424,
+    "approx": true,
+    "hiring": true,
+    "openJobs": 3,
+    "domain": "zopper.com",
+    "founded": 2011,
+    "teamSize": "501-1000"
   },
   {
     "slug": "zorba-ai",

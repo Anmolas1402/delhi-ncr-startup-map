@@ -37,6 +37,14 @@
       "source": "careers"
     }
   ],
+  "xebia-india": [
+    {
+      "title": "Senior Backend Lead",
+      "url": "https://job-boards.greenhouse.io/xebiaapac/jobs/5591727004",
+      "location": "Bangalore; Gurgaon",
+      "source": "careers"
+    }
+  ],
   "the-knot-worldwide": [
     {
       "title": "Account Executive, Core",
@@ -48,14 +56,6 @@
       "title": "Sales Associate, Venue",
       "url": "https://job-boards.greenhouse.io/theknotworldwide/jobs/5404653008",
       "location": "Gurugram, Haryana, India",
-      "source": "careers"
-    }
-  ],
-  "xebia-india": [
-    {
-      "title": "Senior Backend Lead",
-      "url": "https://job-boards.greenhouse.io/xebiaapac/jobs/5591727004",
-      "location": "Bangalore; Gurgaon",
       "source": "careers"
     }
   ],
@@ -197,6 +197,20 @@
       "source": "careers"
     }
   ],
+  "athena-education": [
+    {
+      "title": "Associate/ Associate Manager - Writing",
+      "url": "https://jobs.lever.co/athena-education/8f9cb4b5-155f-4eae-8f77-ef801a4110da",
+      "location": "Gurugram",
+      "source": "careers"
+    },
+    {
+      "title": "Technical Director- Writing",
+      "url": "https://jobs.lever.co/athena-education/4b1432e7-7ed4-4502-9441-506861d6ebe9",
+      "location": "Gurugram",
+      "source": "careers"
+    }
+  ],
   "map": [
     {
       "title": "AEM - UI EDS - Consultant",
@@ -225,67 +239,23 @@
       "source": "careers"
     }
   ],
-  "athena-education": [
+  "wizikey": [
     {
-      "title": "Associate/ Associate Manager - Writing",
-      "url": "https://jobs.lever.co/athena-education/8f9cb4b5-155f-4eae-8f77-ef801a4110da",
-      "location": "Gurugram",
+      "title": "Sales Executive - B2B SaaS",
+      "url": "https://careers.smartrecruiters.com/Wizikey/744000150346079",
+      "location": "Gurugram, in",
       "source": "careers"
     },
     {
-      "title": "Technical Director- Writing",
-      "url": "https://jobs.lever.co/athena-education/4b1432e7-7ed4-4502-9441-506861d6ebe9",
-      "location": "Gurugram",
-      "source": "careers"
-    }
-  ],
-  "alphasense": [
-    {
-      "title": "Compliance Analyst",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8630664002",
-      "location": "Delhi",
+      "title": "Sales Manager – B2B SaaS",
+      "url": "https://careers.smartrecruiters.com/Wizikey/744000148672349",
+      "location": "Gurugram, in",
       "source": "careers"
     },
     {
-      "title": "Compliance Analyst, Expert Network",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8693025002",
-      "location": "Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Content Analyst",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8025882002",
-      "location": "Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Engineer II - Information Engineer",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8576243002",
-      "location": "Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Join AlphaSense India Talent Community",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/7119398002",
-      "location": "Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Security Automation Engineer",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8644546002",
-      "location": "Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Enterprise Security Architect",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8634070002",
-      "location": "Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Staff Site Reliability Engineer",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8358708002",
-      "location": "Delhi",
+      "title": "Sales Manager – Media Sales & Advertising Sales( 4-8 yrs)",
+      "url": "https://careers.smartrecruiters.com/Wizikey/744000147203109",
+      "location": "Gurugram, in",
       "source": "careers"
     }
   ],
@@ -369,23 +339,53 @@
       "source": "careers"
     }
   ],
-  "wizikey": [
+  "alphasense": [
     {
-      "title": "Sales Executive - B2B SaaS",
-      "url": "https://careers.smartrecruiters.com/Wizikey/744000150346079",
-      "location": "Gurugram, in",
+      "title": "Compliance Analyst",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8630664002",
+      "location": "Delhi",
       "source": "careers"
     },
     {
-      "title": "Sales Manager – B2B SaaS",
-      "url": "https://careers.smartrecruiters.com/Wizikey/744000148672349",
-      "location": "Gurugram, in",
+      "title": "Compliance Analyst, Expert Network",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8693025002",
+      "location": "Delhi",
       "source": "careers"
     },
     {
-      "title": "Sales Manager – Media Sales & Advertising Sales( 4-8 yrs)",
-      "url": "https://careers.smartrecruiters.com/Wizikey/744000147203109",
-      "location": "Gurugram, in",
+      "title": "Content Analyst",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8025882002",
+      "location": "Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Engineer II - Information Engineer",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8576243002",
+      "location": "Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Join AlphaSense India Talent Community",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/7119398002",
+      "location": "Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Security Automation Engineer",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8644546002",
+      "location": "Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Enterprise Security Architect",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8634070002",
+      "location": "Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Staff Site Reliability Engineer",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8358708002",
+      "location": "Delhi",
       "source": "careers"
     }
   ],
@@ -400,8 +400,8 @@
   "cint": [
     {
       "title": "Manager, Salesforce Administration",
-      "url": "https://careers.smartrecruiters.com/Cint/744000150418969",
-      "location": "Gurugram, in",
+      "url": "https://careers.smartrecruiters.com/Cint/744000150647650",
+      "location": "Gurgaon, in",
       "source": "careers"
     },
     {
