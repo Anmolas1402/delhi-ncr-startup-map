@@ -16,59 +16,6 @@
     "source": "Entrackr",
     "history": []
   },
-  "lenskart": {
-    "amount": "₹8 Cr",
-    "title": "Lenskart increases stake in AjnaLens parent to 9% with Rs 8 Cr investment",
-    "url": "https://entrackr.com/snippets/lenskart-increases-stake-in-ajnalens-parent-to-9-with-rs-8-cr-investment-12531197",
-    "date": "Mon, 14 Sep 2026 15:11:56 +0530",
-    "source": "Entrackr",
-    "history": [
-      {
-        "amount": "$28 Mn",
-        "title": "Stake Sale At Lenskart, Ethereal Bags $28 Mn &#038; More",
-        "url": "https://inc42.com/buzz/stake-sale-at-lenskart-ethereal-bags-28-mn-more/",
-        "date": "2026-06-12",
-        "source": "Inc42"
-      },
-      {
-        "amount": "₹3268 Cr",
-        "title": "Lenskart Raises rs 3268 cr From Anchor Investors",
-        "url": "https://entrackr.com/news/lenskart-raises-rs-3268-cr-from-anchor-investors-10608740",
-        "date": "2025-10-31",
-        "source": "Entrackr"
-      },
-      {
-        "amount": "₹100 Cr",
-        "round": "IPO",
-        "title": "Sbi mf Invests rs 100 cr in Lenskart in Pre Ipo Round",
-        "url": "https://entrackr.com/news/sbi-mf-invests-rs-100-cr-in-lenskart-in-pre-ipo-round-10603518",
-        "date": "2025-10-29",
-        "source": "Entrackr"
-      },
-      {
-        "round": "IPO",
-        "title": "Lenskart Ipo to Fetch 125 mn For Founders Early Investors Set to Reap up to 17x Returns",
-        "url": "https://entrackr.com/news/lenskart-ipo-to-fetch-125-mn-for-founders-early-investors-set-to-reap-up-to-17x-returns-10597108",
-        "date": "2025-10-27",
-        "source": "Entrackr"
-      },
-      {
-        "amount": "₹2150 Cr",
-        "round": "IPO",
-        "title": "Lenskart Secures Shareholders Nod For rs 2150 cr Ipo Reveals New Esop Plan And co Founders Pay",
-        "url": "https://entrackr.com/news/lenskart-secures-shareholders-nod-for-rs-2150-cr-ipo-reveals-new-esop-plan-and-co-founders-pay-9542409",
-        "date": "2025-07-27",
-        "source": "Entrackr"
-      },
-      {
-        "round": "IPO",
-        "title": "IPO-Bound Lenskart’s Peyush Bansal To Acquire 2% Stake From Investors",
-        "url": "https://inc42.com/buzz/ipo-bound-lenskarts-peyush-bansal-to-acquire-2-stake-from-investors/",
-        "date": "2025-07-05",
-        "source": "Inc42"
-      }
-    ]
-  },
   "yuma-energy": {
     "amount": "$35 Mn",
     "title": "Yuma Energy Bags $35 Mn To Expand Its Battery Swapping Network",
@@ -667,6 +614,22 @@
       }
     ]
   },
+  "alienkind": {
+    "amount": "$3.2 Mn",
+    "title": "Gen Z-Focused Cafe Chain Alienkind Bags $3.2 Mn To Expand Footprint",
+    "url": "https://inc42.com/buzz/gen-z-focused-cafe-chain-alienkind-bags-3-2-mn-to-expand-footprint/",
+    "date": "2026-06-26",
+    "source": "Inc42",
+    "history": [
+      {
+        "round": "Seed",
+        "title": "Juice Brand Alienkind Raises 12 mn in Seed Round",
+        "url": "https://entrackr.com/snippets/juice-brand-alienkind-raises-12-mn-in-seed-round-8924648",
+        "date": "2025-04-04",
+        "source": "Entrackr"
+      }
+    ]
+  },
   "amazon-india": {
     "amount": "$13 Bn",
     "title": "Amazon Announces Additional $13 Bn Investment In India To Boost AI, Cloud Infra",
@@ -861,6 +824,59 @@
     "source": "Inc42",
     "history": []
   },
+  "lenskart": {
+    "amount": "$28 Mn",
+    "title": "Stake Sale At Lenskart, Ethereal Bags $28 Mn &#038; More",
+    "url": "https://inc42.com/buzz/stake-sale-at-lenskart-ethereal-bags-28-mn-more/",
+    "date": "2026-06-12",
+    "source": "Inc42",
+    "history": [
+      {
+        "amount": "₹3268 Cr",
+        "title": "Lenskart Raises rs 3268 cr From Anchor Investors",
+        "url": "https://entrackr.com/news/lenskart-raises-rs-3268-cr-from-anchor-investors-10608740",
+        "date": "2025-10-31",
+        "source": "Entrackr"
+      },
+      {
+        "amount": "₹100 Cr",
+        "round": "IPO",
+        "title": "Sbi mf Invests rs 100 cr in Lenskart in Pre Ipo Round",
+        "url": "https://entrackr.com/news/sbi-mf-invests-rs-100-cr-in-lenskart-in-pre-ipo-round-10603518",
+        "date": "2025-10-29",
+        "source": "Entrackr"
+      },
+      {
+        "round": "IPO",
+        "title": "Lenskart Ipo to Fetch 125 mn For Founders Early Investors Set to Reap up to 17x Returns",
+        "url": "https://entrackr.com/news/lenskart-ipo-to-fetch-125-mn-for-founders-early-investors-set-to-reap-up-to-17x-returns-10597108",
+        "date": "2025-10-27",
+        "source": "Entrackr"
+      },
+      {
+        "amount": "₹2150 Cr",
+        "round": "IPO",
+        "title": "Lenskart Secures Shareholders Nod For rs 2150 cr Ipo Reveals New Esop Plan And co Founders Pay",
+        "url": "https://entrackr.com/news/lenskart-secures-shareholders-nod-for-rs-2150-cr-ipo-reveals-new-esop-plan-and-co-founders-pay-9542409",
+        "date": "2025-07-27",
+        "source": "Entrackr"
+      },
+      {
+        "round": "IPO",
+        "title": "IPO-Bound Lenskart’s Peyush Bansal To Acquire 2% Stake From Investors",
+        "url": "https://inc42.com/buzz/ipo-bound-lenskarts-peyush-bansal-to-acquire-2-stake-from-investors/",
+        "date": "2025-07-05",
+        "source": "Inc42"
+      },
+      {
+        "amount": "₹160 Cr",
+        "title": "Lenskart Raises INR 160 Cr From Peyush Bansal, Other Cofounders",
+        "url": "https://inc42.com/buzz/lenskart-raises-inr-160-cr-from-peyush-bansal-other-cofounders/",
+        "date": "2024-07-18",
+        "source": "Inc42"
+      }
+    ]
+  },
   "exponent-energy": {
     "round": "Series B",
     "title": "Exponent Energy Raises 200 cr in Series b2 Round Led by 360 One Asset And Tdk Ventures",
@@ -1009,6 +1025,14 @@
         "source": "Inc42"
       }
     ]
+  },
+  "truefan-ai": {
+    "round": "Series A",
+    "title": "Video Generation Startup Truefan ai Raises 10 mn in Series a Round",
+    "url": "https://entrackr.com/news/video-generation-startup-truefan-ai-raises-10-mn-in-series-a-round-11999795",
+    "date": "2026-06-04",
+    "source": "Entrackr",
+    "history": []
   },
   "microsoft-india": {
     "amount": "$10 Mn",
@@ -1165,6 +1189,14 @@
         "source": "Entrackr"
       }
     ]
+  },
+  "fairdealmarket": {
+    "amount": "$15 Mn",
+    "title": "Fairdeal.Market Bags $15 Mn To Scale Its B2B Quick Commerce Platform",
+    "url": "https://inc42.com/buzz/fairdeal-market-bags-15-mn-to-scale-its-b2b-quick-commerce-platform/",
+    "date": "2026-05-26",
+    "source": "Inc42",
+    "history": []
   },
   "country-delight": {
     "round": "Debt",
@@ -2452,6 +2484,23 @@
     "source": "Entrackr",
     "history": []
   },
+  "inmobi": {
+    "amount": "₹32 Cr",
+    "round": "IPO",
+    "title": "Exclusive: IPO-Bound InMobi Bags INR 32 Cr From Cofounders",
+    "url": "https://inc42.com/buzz/exclusive-ipo-bound-inmobi-bags-inr-32-cr-from-cofounders/",
+    "date": "2025-07-05",
+    "source": "Inc42",
+    "history": [
+      {
+        "round": "Debt",
+        "title": "Inmobi Secures 100 mn Debt For ai Expansion",
+        "url": "https://entrackr.com/2024/09/inmobi-secures-100-mn-debt-for-ai-expansion/",
+        "date": "2024-09-11",
+        "source": "Entrackr"
+      }
+    ]
+  },
   "entrackr": {
     "round": "IPO",
     "title": "Indian Startups Raise 67 bn in h1 Amid Ipo Buzz Entrackr Report",
@@ -3290,6 +3339,14 @@
     "title": "Westbridge Leads 35 mn Series c Round in Edtech Startup Sunstone",
     "url": "https://entrackr.com/2022/08/westbridge-leads-35-mn-series-c-round-in-edtech-startup-sunstone/",
     "date": "2022-08-19",
+    "source": "Entrackr",
+    "history": []
+  },
+  "kennect-inc": {
+    "round": "Seed",
+    "title": "Kennect Raises Seed Round Led by Fortytwo vc",
+    "url": "https://entrackr.com/2022/08/kennect-raises-seed-round-led-by-fortytwo-vc/",
+    "date": "2022-08-09",
     "source": "Entrackr",
     "history": []
   },
