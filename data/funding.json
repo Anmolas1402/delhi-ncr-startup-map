@@ -8,14 +8,6 @@
     "source": "Entrackr",
     "history": []
   },
-  "firi": {
-    "amount": "$3 Mn",
-    "title": "Beauty quick commerce startup Firi raises $3 Mn led by 360 ONE Asset",
-    "url": "https://entrackr.com/snippets/beauty-quick-commerce-startup-firi-raises-3-mn-led-by-360-one-asset-12538816",
-    "date": "Wed, 16 Sep 2026 09:41:15 +0530",
-    "source": "Entrackr",
-    "history": []
-  },
   "yuma-energy": {
     "amount": "$35 Mn",
     "title": "Yuma Energy Bags $35 Mn To Expand Its Battery Swapping Network",
@@ -97,6 +89,51 @@
     "date": "2026-08-25",
     "source": "Inc42",
     "history": []
+  },
+  "navi": {
+    "round": "IPO",
+    "title": "Navi Raises 100 mn From Prosus Ahead of Ipo",
+    "url": "https://entrackr.com/news/navi-raises-100-mn-from-prosus-ahead-of-ipo-12396548",
+    "date": "2026-08-19",
+    "source": "Entrackr",
+    "history": [
+      {
+        "amount": "$100 Mn",
+        "round": "IPO",
+        "title": "IPO-Bound Navi Raises $100 Mn From Prosus In Maiden Institutional Round",
+        "url": "https://inc42.com/buzz/ipo-bound-navi-raises-100-mn-from-prosus-in-maiden-institutional-round/",
+        "date": "2026-08-19",
+        "source": "Inc42"
+      },
+      {
+        "round": "IPO",
+        "title": "Navi Plans To File For IPO By Fiscal-End, In Talks For Equity Funding",
+        "url": "https://inc42.com/buzz/navi-plans-to-file-for-ipo-by-fiscal-end-in-talks-for-equity-funding/",
+        "date": "2026-07-06",
+        "source": "Inc42"
+      },
+      {
+        "round": "Debt",
+        "title": "Exclusive Sachin Bansals Navi Raises 20 mn Debt",
+        "url": "https://entrackr.com/exclusive/exclusive-sachin-bansals-navi-raises-20-mn-debt-9585170",
+        "date": "2025-07-28",
+        "source": "Entrackr"
+      },
+      {
+        "amount": "₹150 Cr",
+        "title": "Exclusive Sachin Bansals Navi Raises rs 150 cr Via Ncds",
+        "url": "https://entrackr.com/2024/05/exclusive-sachin-bansals-navi-raises-rs-150-cr-via-ncds/",
+        "date": "2024-05-22",
+        "source": "Entrackr"
+      },
+      {
+        "amount": "₹600 Cr",
+        "title": "Sachin Bansal Led Navi Set to Raise rs 600 cr Via Ncds",
+        "url": "https://entrackr.com/2024/02/sachin-bansal-led-navi-set-to-raise-rs-600-cr-via-ncds/",
+        "date": "2024-02-12",
+        "source": "Entrackr"
+      }
+    ]
   },
   "dehaat": {
     "amount": "₹35 Cr",
@@ -589,6 +626,14 @@
         "source": "Entrackr"
       }
     ]
+  },
+  "jewelbox": {
+    "amount": "₹50 Cr",
+    "title": "Exclusive: Lab-Grown Diamond Brand Jewelbox In Talks To Raise ₹50 Cr",
+    "url": "https://inc42.com/buzz/lab-grown-diamond-brand-jewelbox-in-talks-to-raise-%e2%82%b950-cr/",
+    "date": "2026-07-10",
+    "source": "Inc42",
+    "history": []
   },
   "livspace": {
     "amount": "$15 Mn",
@@ -2003,6 +2048,14 @@
       }
     ]
   },
+  "openhouse": {
+    "round": "Seed",
+    "title": "Proptech Startup Openhouse Raises 2 mn in Seed Round",
+    "url": "https://entrackr.com/snippets/proptech-startup-openhouse-raises-2-mn-in-seed-round-10606190",
+    "date": "2025-10-30",
+    "source": "Entrackr",
+    "history": []
+  },
   "snapmint": {
     "round": "Series B",
     "title": "Exclusive Snapmint to Raise 375 mn in Series b Led by General Atlantic",
@@ -2256,6 +2309,57 @@
         "url": "https://entrackr.com/2024/07/payu-backed-vayana-network-raises-20-mn-in-series-d/",
         "date": "2024-07-30",
         "source": "Entrackr"
+      }
+    ]
+  },
+  "boost": {
+    "amount": "$7.2 Mn",
+    "title": "Reveal Healthtech Raises $7.2 Mn To Boost AI-Led Clinical Solutions",
+    "url": "https://inc42.com/buzz/reveal-healthtech-raises-7-2-mn-to-boost-ai-led-clinical-solutions/",
+    "date": "2025-09-04",
+    "source": "Inc42",
+    "history": [
+      {
+        "amount": "$4.8 Mn",
+        "title": "Zango Bags $4.8 Mn To Boost AI-Native Compliance Tools",
+        "url": "https://inc42.com/buzz/zango-bags-4-8-mn-to-boost-ai-native-compliance-tools/",
+        "date": "2025-07-01",
+        "source": "Inc42"
+      },
+      {
+        "amount": "$2 Mn",
+        "title": "Zenergize Bags $2 Mn To Boost Production Of &#8216;Made in India' EV Fast Chargers",
+        "url": "https://inc42.com/buzz/zenergize-bags-2-mn-to-boost-production-of-made-in-india-ev-fast-chargers/",
+        "date": "2025-05-15",
+        "source": "Inc42"
+      },
+      {
+        "amount": "$100 Mn",
+        "title": "Zepto Gets Domestic Shareholding Boost In $100 Mn Round",
+        "url": "https://inc42.com/buzz/zepto-gets-domestic-shareholding-boost-in-100-mn-round/",
+        "date": "2025-05-12",
+        "source": "Inc42"
+      },
+      {
+        "amount": "$10 Mn",
+        "title": "M1xchange Raises $10 Mn To Boost Supply Chain Financing For MSMEs",
+        "url": "https://inc42.com/buzz/m1xchange-raises-10-mn-to-boost-supply-chain-financing-for-msmes/",
+        "date": "2025-05-12",
+        "source": "Inc42"
+      },
+      {
+        "amount": "₹85 Cr",
+        "title": "Insurance Samadhan Secures rs 85 cr to Boost Tech Infrastructure",
+        "url": "https://entrackr.com/snippets/insurance-samadhan-secures-rs-85-cr-to-boost-tech-infrastructure-9040178",
+        "date": "2025-05-06",
+        "source": "Entrackr"
+      },
+      {
+        "amount": "$2.5 Mn",
+        "title": "Fuel Aggregator Startup Nawgati Bags $2.5 Mn To Boost Fleet Management Offerings",
+        "url": "https://inc42.com/buzz/fuel-aggregator-startup-nawgati-bags-2-5-mn-to-boost-fleet-management-offerings/",
+        "date": "2025-05-06",
+        "source": "Inc42"
       }
     ]
   },
@@ -2716,6 +2820,14 @@
     "url": "https://entrackr.com/snippets/gostops-bags-rs-35-cr-in-series-a-round-led-by-blume-ventures-8841407",
     "date": "2025-03-11",
     "source": "Entrackr",
+    "history": []
+  },
+  "bacca-bucci": {
+    "amount": "$2.5 Mn",
+    "title": "Exclusive: D2C Footwear Brand Bacca Bucci Bags $2.5 Mn In Maiden Funding Round",
+    "url": "https://inc42.com/buzz/exclusive-d2c-footwear-brand-bacca-bucci-bags-2-5-mn-in-maiden-funding-round/",
+    "date": "2025-03-07",
+    "source": "Inc42",
     "history": []
   },
   "nuuk": {
