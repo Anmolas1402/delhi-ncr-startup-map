@@ -1,12 +1,34 @@
 {
-  "factrika": {
-    "amount": "₹8.9 Cr",
-    "round": "Seed",
-    "title": "Info Edge leads Rs 8.9 Cr seed round in Factrika",
-    "url": "https://entrackr.com/snippets/info-edge-leads-rs-89-cr-seed-round-in-factrika-12544954",
-    "date": "Thu, 17 Sep 2026 16:46:56 +0530",
-    "source": "Entrackr",
-    "history": []
+  "amazon-india": {
+    "amount": "$3 Bn",
+    "title": "Amazon India To Invest $3 Bn In Quick Commerce Arm By 2030: Report",
+    "url": "https://inc42.com/buzz/amazon-india-to-invest-3-bn-in-quick-commerce-arm-by-2030-report/",
+    "date": "Thu, 24 Sep 2026 19:55:51 +0000",
+    "source": "Inc42",
+    "history": [
+      {
+        "amount": "$13 Bn",
+        "title": "Amazon Announces Additional $13 Bn Investment In India To Boost AI, Cloud Infra",
+        "url": "https://inc42.com/buzz/amazon-announces-additional-13-bn-investment-in-india-to-boost-ai-cloud-infra/",
+        "date": "2026-06-25",
+        "source": "Inc42"
+      },
+      {
+        "amount": "₹2800 Cr",
+        "title": "Amazon India to Invest rs 2800 cr to Boost Logistics Quick Commerce Push",
+        "url": "https://entrackr.com/snippets/amazon-india-to-invest-rs-2800-cr-to-boost-logistics-quick-commerce-push-11757284",
+        "date": "2026-04-23",
+        "source": "Entrackr"
+      },
+      {
+        "amount": "₹2,000 Cr",
+        "round": "IPO",
+        "title": "Amazon-Backed More Retail Plans To Raise INR 2,000 Cr Via IPO: Report",
+        "url": "https://inc42.com/buzz/amazon-backed-more-retail-plans-to-raise-inr-2000-cr-via-ipo-report/",
+        "date": "2025-05-13",
+        "source": "Inc42"
+      }
+    ]
   },
   "yuma-energy": {
     "amount": "$35 Mn",
@@ -672,30 +694,6 @@
         "url": "https://entrackr.com/snippets/juice-brand-alienkind-raises-12-mn-in-seed-round-8924648",
         "date": "2025-04-04",
         "source": "Entrackr"
-      }
-    ]
-  },
-  "amazon-india": {
-    "amount": "$13 Bn",
-    "title": "Amazon Announces Additional $13 Bn Investment In India To Boost AI, Cloud Infra",
-    "url": "https://inc42.com/buzz/amazon-announces-additional-13-bn-investment-in-india-to-boost-ai-cloud-infra/",
-    "date": "2026-06-25",
-    "source": "Inc42",
-    "history": [
-      {
-        "amount": "₹2800 Cr",
-        "title": "Amazon India to Invest rs 2800 cr to Boost Logistics Quick Commerce Push",
-        "url": "https://entrackr.com/snippets/amazon-india-to-invest-rs-2800-cr-to-boost-logistics-quick-commerce-push-11757284",
-        "date": "2026-04-23",
-        "source": "Entrackr"
-      },
-      {
-        "amount": "₹2,000 Cr",
-        "round": "IPO",
-        "title": "Amazon-Backed More Retail Plans To Raise INR 2,000 Cr Via IPO: Report",
-        "url": "https://inc42.com/buzz/amazon-backed-more-retail-plans-to-raise-inr-2000-cr-via-ipo-report/",
-        "date": "2025-05-13",
-        "source": "Inc42"
       }
     ]
   },
@@ -1371,6 +1369,24 @@
       }
     ]
   },
+  "house-of-chikankari": {
+    "amount": "₹25 Cr",
+    "round": "Series A",
+    "title": "Cap Alpha Ventures Leads rs 25 cr in Series a Round in House of Chikankari",
+    "url": "https://entrackr.com/snippets/cap-alpha-ventures-leads-rs-25-cr-in-series-a-round-in-house-of-chikankari-11774125",
+    "date": "2026-04-28",
+    "source": "Entrackr",
+    "history": [
+      {
+        "amount": "₹4 Cr",
+        "round": "Seed",
+        "title": "House of Chikankari Bags rs 4 cr in Seed Round",
+        "url": "https://entrackr.com/snippets/house-of-chikankari-bags-rs-4-cr-in-seed-round-8625846",
+        "date": "2025-01-16",
+        "source": "Entrackr"
+      }
+    ]
+  },
   "the-hosteller": {
     "amount": "₹150 Cr",
     "round": "Series B",
@@ -1893,6 +1909,22 @@
     "date": "2025-12-17",
     "source": "Entrackr",
     "history": []
+  },
+  "conscious-chemist": {
+    "round": "Bridge",
+    "title": "Conscious Chemist Raises 18 mn in Bridge Round Led by Atomic Capital",
+    "url": "https://entrackr.com/snippets/conscious-chemist-raises-18-mn-in-bridge-round-led-by-atomic-capital-10891759",
+    "date": "2025-12-08",
+    "source": "Entrackr",
+    "history": [
+      {
+        "round": "Debt",
+        "title": "Conscious Chemist Raises Debt From Recur",
+        "url": "https://entrackr.com/2024/02/conscious-chemist-raises-debt-from-recur/",
+        "date": "2024-02-13",
+        "source": "Entrackr"
+      }
+    ]
   },
   "furlenco": {
     "amount": "₹125 Cr",
@@ -3022,6 +3054,22 @@
       }
     ]
   },
+  "sustvest": {
+    "round": "Pre Series A",
+    "title": "Sustvest Raises 17 mn in Pre Series a",
+    "url": "https://entrackr.com/snippets/sustvest-raises-17-mn-in-pre-series-a-8549550",
+    "date": "2024-12-23",
+    "source": "Entrackr",
+    "history": [
+      {
+        "round": "Angel",
+        "title": "Sustvest Raises 160k From Angel Investors",
+        "url": "https://entrackr.com/2022/05/sustvest-raises-160k-from-angel-investors/",
+        "date": "2022-05-19",
+        "source": "Entrackr"
+      }
+    ]
+  },
   "google-india": {
     "round": "Series B",
     "title": "Google Backed Spacetech Startup Pixxel Raises 24 mn More in Series b",
@@ -3366,6 +3414,14 @@
       }
     ]
   },
+  "teleport": {
+    "round": "Pre Seed",
+    "title": "Peak xv Backed Traveltech Startup Teleport Raises Pre Seed Round",
+    "url": "https://entrackr.com/2023/08/peak-xv-backed-traveltech-startup-teleport-raises-pre-seed-round/",
+    "date": "2023-08-17",
+    "source": "Entrackr",
+    "history": []
+  },
   "credgenics": {
     "round": "Series B",
     "title": "Credgenics Raises 50 mn in Series b From Westbridge Accel And Others",
@@ -3411,6 +3467,15 @@
     "title": "Logistics Firm Pidge Raises 3 mn in Pre Series a Round",
     "url": "https://entrackr.com/2023/03/logistics-firm-pidge-raises-3-mn-in-pre-series-a-round/",
     "date": "2023-03-06",
+    "source": "Entrackr",
+    "history": []
+  },
+  "admitkard": {
+    "amount": "₹50 Cr",
+    "round": "Series A",
+    "title": "Edtech Startup Admitkard Raises rs 50 cr in Series a Round",
+    "url": "https://entrackr.com/2023/02/edtech-startup-admitkard-raises-rs-50-cr-in-series-a-round/",
+    "date": "2023-02-22",
     "source": "Entrackr",
     "history": []
   },
