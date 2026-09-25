@@ -14,6 +14,13 @@
     "example": "https://www.linkedin.com/posts/sandeep-rathore-93124436a_wearehiring-deerikahypermart-deerikawholesale-activity-7501953491247022080-5KQZ#deerika-wholesale-gurgaon-svr-sector-75-"
   },
   {
+    "key": "vextarainfo",
+    "name": "Vextarainfo",
+    "seen": 31,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/vextara_hiring-technicallead-engineeringlead-activity-7502602673775607808-DKA1#lead-development-based-on-microservices-"
+  },
+  {
     "key": "timusconsulting",
     "name": "Timusconsulting",
     "seen": 30,
@@ -98,11 +105,32 @@
     "example": "https://www.linkedin.com/posts/ai-jobs-pulse_software-engineer-ii-activity-7502581183252385792-BRvr#senior-qa-engineer-functional-system-tes"
   },
   {
+    "key": "medwynk",
+    "name": "Medwynk",
+    "seen": 16,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/akash-aswaall-35ab52bb_hiring-oralcare-formulation-activity-7509151423465488384-m-hj#toothpaste-dentifrice-formulation"
+  },
+  {
     "key": "vashiintegratedsolution",
     "name": "Vashi Integrated Solution",
     "seen": 15,
     "lastSeen": "2026-09-10",
     "example": "https://www.linkedin.com/posts/gunjan-yadav-a46886261_hiring-jobsinnoida-noidajobs-activity-7503707983969759232-TIm4#sap-s-4hana-knowledge"
+  },
+  {
+    "key": "banksterindia",
+    "name": "Banksterindia",
+    "seen": 15,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/trivesh-kumar-90a43a3a_urgently-hiring-for-some-of-the-big-budgeted-activity-7501154121572524032-gRKp"
+  },
+  {
+    "key": "righthr",
+    "name": "Righthr",
+    "seen": 15,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/right-human-resource-associates_urgenthiring-amchiring-assetmanagement-activity-7509152132873453569-J2sY#nism-series-v-a-certification-mandatory-"
   },
   {
     "key": "norvayaconsultancy",
@@ -182,6 +210,13 @@
     "example": "https://www.linkedin.com/posts/richa-verman-a018711b1_hiring-alert-financial-due-diligence-fdd-activity-7508062496264593408-UsBn#manage-client-relationships-and-mentor-j"
   },
   {
+    "key": "rims",
+    "name": "R Ims",
+    "seen": 12,
+    "lastSeen": "2026-09-24",
+    "example": "https://www.linkedin.com/posts/shivangi-singh-292716192_hiring-phpdeveloper-laraveldeveloper-activity-7508864876958625792-KW4C#strong-php-laravel-with-oop-and-mvc"
+  },
+  {
     "key": "preciholemachine",
     "name": "Precihole Machine",
     "seen": 11,
@@ -231,11 +266,11 @@
     "example": "https://www.linkedin.com/posts/activity-7502619920518635520-UbqH#performance-marketing-specialists"
   },
   {
-    "key": "vextarainfo",
-    "name": "Vextarainfo",
-    "seen": 9,
-    "lastSeen": "2026-09-07",
-    "example": "https://www.linkedin.com/posts/vextara_hiring-technicallead-engineeringlead-activity-7502602673775607808-DKA1#lead-development-based-on-microservices-"
+    "key": "twsol",
+    "name": "Twsol",
+    "seen": 10,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/anthonyrajpillipogu_hiring-aml-edd-analyst-financial-activity-7509147794318934018-jRan#conduct-investigations-on-high-risk-cust"
   },
   {
     "key": "sunkind",
@@ -250,13 +285,6 @@
     "seen": 9,
     "lastSeen": "2026-09-10",
     "example": "https://www.linkedin.com/posts/ash-digitalmarketingconsultant_were-hiring-linkedin-outreach-executive-activity-7503680037833949186-3dXV#follow-the-company-s-linkedin-outreach-p"
-  },
-  {
-    "key": "banksterindia",
-    "name": "Banksterindia",
-    "seen": 9,
-    "lastSeen": "2026-09-08",
-    "example": "https://www.linkedin.com/posts/trivesh-kumar-90a43a3a_urgently-hiring-for-some-of-the-big-budgeted-activity-7501154121572524032-gRKp"
   },
   {
     "key": "grecian",
@@ -343,6 +371,27 @@
     "example": "https://www.linkedin.com/posts/rinkiprajapati465_hiring-civilengineering-civilconstruction-activity-7508058060620419074-hAmE#develop-and-maintain-strong-client-relat"
   },
   {
+    "key": "ubiquesystems",
+    "name": "Ubique Systems",
+    "seen": 8,
+    "lastSeen": "2026-09-22",
+    "example": "https://www.linkedin.com/posts/hritirpan_hiring-urgenthiring-strategicaccountmanager-activity-7501487004388573184-ynpO"
+  },
+  {
+    "key": "pagaarindia",
+    "name": "Pagaarindia",
+    "seen": 8,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/pagaarindia_data-scientist-data-analyst-giri-consultancy-activity-7509152672311169024-M38i"
+  },
+  {
+    "key": "tradeindia",
+    "name": "Trade India",
+    "seen": 8,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/prachi-yadav-7a0039293_wearehiring-hiring-jobs-activity-7509153069541212160-03Ue#assistant-manager-sales"
+  },
+  {
     "key": "prasheetan",
     "name": "Prasheetan",
     "seen": 7,
@@ -385,18 +434,18 @@
     "example": "https://www.linkedin.com/posts/monisha-boopathy-6241b4113_hello-folks-we-are-hiring-for-aws-data-engineer-activity-7506968548393730048-B72G"
   },
   {
-    "key": "ubiquesystems",
-    "name": "Ubique Systems",
-    "seen": 7,
-    "lastSeen": "2026-09-20",
-    "example": "https://www.linkedin.com/posts/hritirpan_hiring-urgenthiring-strategicaccountmanager-activity-7501487004388573184-ynpO"
-  },
-  {
     "key": "trellisconsulting",
     "name": "Trellisconsulting",
     "seen": 7,
     "lastSeen": "2026-09-22",
     "example": "https://www.linkedin.com/posts/komalsingh_hiring-diversityhiring-womenintech-activity-7508062623838433280-2Xbv#erp-implementation-and-transformation"
+  },
+  {
+    "key": "vertexgroupofcompanies",
+    "name": "Vertexgroupofcompanies",
+    "seen": 7,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/anju-deswal_were-hiring-build-the-future-of-marketing-activity-7509150079853973504-Q5i2#own-and-scale-the-complete-digital-deman"
   },
   {
     "key": "golcha",
@@ -469,6 +518,41 @@
     "example": "https://www.linkedin.com/posts/kinjal-goswami-46895593_hiring-regulatoryaffairs-pharmajobs-activity-7508061746989932545-ix_M#fda-licensing-liaisoning-maharashtra-guj"
   },
   {
+    "key": "corporatebanking",
+    "name": "Corporate Banking",
+    "seen": 6,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/debnath-d-8976ab109_humanresourcesmanagement-excutiveandmanagement-activity-7501884293372080128-Fmov"
+  },
+  {
+    "key": "influencingindianews",
+    "name": "Influencing India News",
+    "seen": 6,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/influencing-india-news_the-indian-express-is-hiring-a-cameraperson-activity-7502594237943697408-vNI8"
+  },
+  {
+    "key": "umanistglobal",
+    "name": "Umanist Global",
+    "seen": 6,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/3m-umanist_hiring-qahiring-qaengineer-activity-7509147933976633346--yqn#selenium-webdriver"
+  },
+  {
+    "key": "adorishindia",
+    "name": "Adorishindia",
+    "seen": 6,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/adorish-india-private-limited_sap-hiring-storeexecutive-activity-7509152370552074240-B9aV#manage-spare-parts-inventory-storage-dis"
+  },
+  {
+    "key": "anmolindustries",
+    "name": "Anmolindustries",
+    "seen": 6,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/anmol-industries-limited_anmol-anmolindustries-hiring-activity-7509153117645660160-5Dj9#support-new-product-development-and-laun"
+  },
+  {
     "key": "hrhai",
     "name": "Hrhai",
     "seen": 5,
@@ -539,13 +623,6 @@
     "example": "https://www.linkedin.com/posts/nancy-sharma-b988381ab_hiring-socialmediajobs-gurugramjobs-activity-7504627376971214848-YtdM#social-media-intern-0-1-year-exp"
   },
   {
-    "key": "corporatebanking",
-    "name": "Corporate Banking",
-    "seen": 5,
-    "lastSeen": "2026-09-19",
-    "example": "https://www.linkedin.com/posts/debnath-d-8976ab109_humanresourcesmanagement-excutiveandmanagement-activity-7501884293372080128-Fmov"
-  },
-  {
     "key": "joulecube",
     "name": "Joulecube",
     "seen": 5,
@@ -579,6 +656,20 @@
     "seen": 5,
     "lastSeen": "2026-09-22",
     "example": "https://www.linkedin.com/posts/sai-prakash-sake-145484246_hiring-businessanalyst-businessanalysis-activity-7508062163064832001-h3ra#chf-evidence-collection-validation-repos"
+  },
+  {
+    "key": "aspiringsouls",
+    "name": "Aspiring Souls",
+    "seen": 5,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/nidhi-shukla-612158261_lumex-urgenthiring-100jobs-activity-7509151369967173632-3qJF#trainee-engineer-get"
+  },
+  {
+    "key": "webmobrilinchrtrainee",
+    "name": "WebMobril Inc. HR Trainee",
+    "seen": 5,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/nandini-agarwal-46ab48287_hiring-businessdevelopment-bdmanager-activity-7509152493830868992-7UY8#acquire-and-manage-b2b-b2c-clients"
   },
   {
     "key": "mahatt",
@@ -714,6 +805,20 @@
     "example": "https://www.linkedin.com/posts/activity-7508062228689035264-Dj8Z#good-communication-and-interpersonal-ski"
   },
   {
+    "key": "viatii",
+    "name": "Viatii",
+    "seen": 4,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/suhani-patel-746245256_hiring-urgenthiring-bilingualqa-activity-7509123128271450112-ZBOg#relevant-qa-experience-preferred"
+  },
+  {
+    "key": "wikilabs",
+    "name": "Wikilabs",
+    "seen": 4,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/dharani-n-0a777b364_legalhiring-corporatelaw-commerciallaw-activity-7509152182361874433-nnyK#strong-experience-with-corporate-commerc"
+  },
+  {
     "key": "elenadigital",
     "name": "Elenadigital",
     "seen": 3,
@@ -826,13 +931,6 @@
     "example": "https://www.linkedin.com/posts/simran-jangra-03058a2a9_wearehiring-hiringalert-fresherjobs-activity-7502621258044387328-87Ro"
   },
   {
-    "key": "influencingindianews",
-    "name": "Influencing India News",
-    "seen": 3,
-    "lastSeen": "2026-09-10",
-    "example": "https://www.linkedin.com/posts/influencing-india-news_the-indian-express-is-hiring-a-cameraperson-activity-7502594237943697408-vNI8"
-  },
-  {
     "key": "suzukigc",
     "name": "Suzuki Gc",
     "seen": 3,
@@ -901,6 +999,27 @@
     "seen": 3,
     "lastSeen": "2026-09-22",
     "example": "https://www.linkedin.com/posts/renumoktan_were-hiring-head-purchase-location-activity-7508062711080095745-JcK-#develop-and-manage-domestic-internationa"
+  },
+  {
+    "key": "giamarketing",
+    "name": "Giamarketing",
+    "seen": 3,
+    "lastSeen": "2026-09-22",
+    "example": "https://www.linkedin.com/posts/sushant-arora-41b649b2_retailstoremanager-luxury-beauty-activity-7505658142102282240-00Ud"
+  },
+  {
+    "key": "antrors",
+    "name": "Antrors",
+    "seen": 3,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/mehraruchika_hiring-for-senior-editoreditor-5-10-yrs-activity-7509141797525327872-TkUW"
+  },
+  {
+    "key": "tgstheglobalskills",
+    "name": "TGS The Global Skills",
+    "seen": 3,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/sheetal-gupta-27b70543a_hiring-alliancemanager-recruitment-activity-7509152032000286721-DCgu#strong-oem-vendor-partner-relationship-m"
   },
   {
     "key": "talastra",
@@ -1253,13 +1372,6 @@
     "example": "https://www.linkedin.com/posts/symphonihr_operations-executive-activity-7503708393979899904-7qCV"
   },
   {
-    "key": "giamarketing",
-    "name": "Giamarketing",
-    "seen": 2,
-    "lastSeen": "2026-09-15",
-    "example": "https://www.linkedin.com/posts/sushant-arora-41b649b2_retailstoremanager-luxury-beauty-activity-7505658142102282240-00Ud"
-  },
-  {
     "key": "tathastuics",
     "name": "Tathastuics",
     "seen": 2,
@@ -1363,6 +1475,27 @@
     "seen": 2,
     "lastSeen": "2026-09-22",
     "example": "https://www.linkedin.com/posts/madhu-manjari-25a444210_bizten-hiring-wearehiring-activity-7508062750149976064-05ZJ"
+  },
+  {
+    "key": "buddypowerintotech",
+    "name": "Buddypowerintotech",
+    "seen": 2,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/umadevi-sureshraja-45659525_hiring-activity-7509153416103780353-ieMI"
+  },
+  {
+    "key": "vodafoneidea",
+    "name": "Vodafone Idea",
+    "seen": 2,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/vartika-vartika_women-hiring-alert-store-manager-vodafone-activity-7509152211780710400-aT0n"
+  },
+  {
+    "key": "growingstarsconsulting",
+    "name": "Growingstarsconsulting",
+    "seen": 2,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/sumaiya-manzoor_hiring-managementtrainee-financejobs-activity-7509148333735587840-acsT"
   },
   {
     "key": "silarisinformationsindia",
@@ -2861,5 +2994,187 @@
     "seen": 1,
     "lastSeen": "2026-09-22",
     "example": "https://www.linkedin.com/posts/upendra-prajapati-662624380_hiring-insurancejobs-claimsjobs-activity-7508062945348571136-8I7l"
+  },
+  {
+    "key": "aletheconsultingpvt",
+    "name": "Alethe Consulting Pvt",
+    "seen": 1,
+    "lastSeen": "2026-09-24",
+    "example": "https://www.linkedin.com/posts/devender-shah-575bb8118_hi-all-urgently-require-data-scientist-for-activity-7508751219083948032-SAu9"
+  },
+  {
+    "key": "eventnationforyou",
+    "name": "Event Nation For You",
+    "seen": 1,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/event-nation-for-you_we-are-hiring-event-nation-for-you-ladies-activity-7509148149991624704-w6y2"
+  },
+  {
+    "key": "eaplworld",
+    "name": "Eaplworld",
+    "seen": 1,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/yogyata-singh-587213210_powerelectronics-hups-homeups-activity-7509150164641603584-WXEB"
+  },
+  {
+    "key": "karmicbeauty",
+    "name": "Karmicbeauty",
+    "seen": 1,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/karmic-beauty_karmicbeauty-skinlongevity-hiring-activity-7509151483242729472-J_ls"
+  },
+  {
+    "key": "yadavp162",
+    "name": "Yadavp162",
+    "seen": 1,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/yadavp162_aijobs-generativeai-llm-activity-7509151510417756161-1tiF"
+  },
+  {
+    "key": "nextbigtechnology",
+    "name": "Next Big Technology",
+    "seen": 1,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/sonal-sharma-27212775_workday-consultant-integration-production-activity-7509117178269507584-PRzu"
+  },
+  {
+    "key": "nilanktechnologiespvt",
+    "name": "Nilank Technologies Pvt",
+    "seen": 1,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/kanishka-arya-511916229_hiring-wearehiring-jobopening-activity-7509140261025890304-b-p0"
+  },
+  {
+    "key": "testmuai",
+    "name": "TestMu AI",
+    "seen": 1,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/saurabh-tiwari-3591111b9_testmuai-hiring-accountexecutives-activity-7509149470971015168-hPqI"
+  },
+  {
+    "key": "annaadarshcollegefor",
+    "name": "Anna Adarsh College For",
+    "seen": 1,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/suganthi-gajendran-3419a1345_huge-openings-limited-positions-immediate-activity-7509121073477701632-xsyS"
+  },
+  {
+    "key": "nttdatabusinesssolutions",
+    "name": "NTT Data Business Solutions",
+    "seen": 1,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/jovita-l-129121117_were-hiring-sap-abap-for-hana-consultant-activity-7509150450063941632-gYMW"
+  },
+  {
+    "key": "hikahosystem",
+    "name": "Hikaho System",
+    "seen": 1,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/hema-garg-himanshi-gupta-9339b73b_hiring-alert-position-gm-avp-architecture-activity-7509153103716274176-knNU"
+  },
+  {
+    "key": "nrserv",
+    "name": "Nrserv",
+    "seen": 1,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/hr-adda-india_urgent-hiring-hr-recruiter-ta-executive-activity-7509147762689556480-D8Xw"
+  },
+  {
+    "key": "pmp",
+    "name": "PMP",
+    "seen": 1,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/vinod-mishra-57840316_hiring-gsoc-securityoperations-activity-7509149217030897664-gkKC"
+  },
+  {
+    "key": "loansaarthi",
+    "name": "Loansaarthi",
+    "seen": 1,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/loansaarthi_hiring-wearehiring-jobopening-activity-7509153193759625217-oHXG"
+  },
+  {
+    "key": "victrixsystems",
+    "name": "Victrix Systems",
+    "seen": 1,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/darshana-lokhande-2708_hiring-dotnetdeveloper-seniordotnetdeveloper-activity-7509138474726498304-O4CT"
+  },
+  {
+    "key": "souravbosepeoplecapital",
+    "name": "Souravbose People Capital",
+    "seen": 1,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/souravbose-people-capital_hiring-salesjobs-edtech-activity-7509143560898707457-OE-0"
+  },
+  {
+    "key": "adorishindiapvt",
+    "name": "Adorish India Pvt",
+    "seen": 1,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/rajni-gupta-853034263_hiring-storeexecutive-automobilejobs-activity-7509152674576044032-vi7u"
+  },
+  {
+    "key": "klmlab",
+    "name": "Klmlab",
+    "seen": 1,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/klm-laboratories-pvt-ltd_hiring-delhijobs-keyaccountmanager-activity-7509152284124143617-Cen4"
+  },
+  {
+    "key": "sarvaankassociates",
+    "name": "Sarvaankassociates",
+    "seen": 1,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/sarvaankassociates_hiring-legaljobs-lawyerjobs-activity-7509151798553821185-LO4a"
+  },
+  {
+    "key": "nexsahaystartupadvisory",
+    "name": "Nexsahay Startup Advisory",
+    "seen": 1,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/ritik-singh-54b715342_hiring-wearehiring-graphicdesigner-activity-7509153480553672704-nI_G"
+  },
+  {
+    "key": "globtier",
+    "name": "Globtier",
+    "seen": 1,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/swati-gupta-048a81194_hiring-itsales-freshers-activity-7509152942856519680-4BED"
+  },
+  {
+    "key": "bvgindia",
+    "name": "Bvgindia",
+    "seen": 1,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/jyoti-shukla-hr_immediatehiring-hiring-solarjobs-activity-7509152355284856832-yOs1"
+  },
+  {
+    "key": "icgmedical",
+    "name": "ICG Medical",
+    "seen": 1,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/activity-7509153527584403456-65nC"
+  },
+  {
+    "key": "kanpekiworkforcepvt",
+    "name": "Kanpeki Workforce Pvt",
+    "seen": 1,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/neeraj-sharma-a2b55a137_manager-scm-manufacturing-activity-7509152438847811584-2dIu"
+  },
+  {
+    "key": "admatrixdigital",
+    "name": "Admatrixdigital",
+    "seen": 1,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/akshaykumarrana61_hiring-affiliatemarketing-digitalmarketing-activity-7509152254537572353-8nQQ"
+  },
+  {
+    "key": "drmanuboraaclexpert",
+    "name": "Dr Manu Bora Acl Expert",
+    "seen": 1,
+    "lastSeen": "2026-09-25",
+    "example": "https://www.linkedin.com/posts/dr-manu-bora-acl-expert_wearehiring-hiring-jobopening-activity-7509151046271836161-Jeuy"
   }
 ]
