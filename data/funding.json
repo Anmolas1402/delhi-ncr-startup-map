@@ -326,6 +326,22 @@
       }
     ]
   },
+  "hulp": {
+    "round": "Seed",
+    "title": "Personal Assistance Startup Hulp Secures 26 mn Seed Funding",
+    "url": "https://entrackr.com/snippets/personal-assistance-startup-hulp-secures-26-mn-seed-funding-12230169",
+    "date": "2026-08-05",
+    "source": "Entrackr",
+    "history": [
+      {
+        "amount": "$2.6 Mn",
+        "title": "AI Concierge Startup Hulp Raises $2.6 Mn From Sparrow Capital, BITKRAFT",
+        "url": "https://inc42.com/buzz/ai-concierge-startup-hulp-raises-2-6-mn-from-sparrow-capital-bitkraft/",
+        "date": "2026-08-05",
+        "source": "Inc42"
+      }
+    ]
+  },
   "sarvam": {
     "amount": "$74 Mn",
     "round": "Series B",
@@ -770,7 +786,7 @@
       }
     ]
   },
-  "sambhav": {
+  "karo-sambhav": {
     "amount": "₹56 Cr",
     "round": "Pre Series A",
     "title": "Karo Sambhav Raises rs 56 cr in Pre Series a Round Led by Rainmatter",
@@ -943,6 +959,29 @@
     "date": "2026-06-10",
     "source": "Entrackr",
     "history": []
+  },
+  "celebal-technologies": {
+    "amount": "₹50 Cr",
+    "title": "Celebal Technologies Raises rs 50 cr From Blacksoil Capital",
+    "url": "https://entrackr.com/snippets/celebal-technologies-raises-rs-50-cr-from-blacksoil-capital-12017982",
+    "date": "2026-06-09",
+    "source": "Entrackr",
+    "history": [
+      {
+        "round": "Series B",
+        "title": "Exclusive Celebal Tech Kicks Off Series b Round With 2x Valuation Jump",
+        "url": "https://entrackr.com/exclusive/exclusive-celebal-tech-kicks-off-series-b-round-with-2x-valuation-jump-9043034",
+        "date": "2025-05-07",
+        "source": "Entrackr"
+      },
+      {
+        "round": "Debt",
+        "title": "Celebal Tech Raises Debt From Blacksoil",
+        "url": "https://entrackr.com/2024/06/celebal-tech-raises-debt-from-blacksoil/",
+        "date": "2024-06-27",
+        "source": "Entrackr"
+      }
+    ]
   },
   "the-wedding-company": {
     "round": "Seed",
