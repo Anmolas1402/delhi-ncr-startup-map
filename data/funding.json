@@ -1,32 +1,17 @@
 {
-  "amazon-india": {
-    "amount": "$3 Bn",
-    "title": "Amazon India To Invest $3 Bn In Quick Commerce Arm By 2030: Report",
-    "url": "https://inc42.com/buzz/amazon-india-to-invest-3-bn-in-quick-commerce-arm-by-2030-report/",
-    "date": "Thu, 24 Sep 2026 19:55:51 +0000",
+  "tonbo-imaging": {
+    "round": "IPO",
+    "title": "Tonbo Imaging Secures IPO Nod After Refiling Draft Papers",
+    "url": "https://inc42.com/buzz/tonbo-imaging-secures-ipo-nod-after-refiling-draft-papers/",
+    "date": "Mon, 28 Sep 2026 06:57:13 +0000",
     "source": "Inc42",
     "history": [
       {
-        "amount": "$13 Bn",
-        "title": "Amazon Announces Additional $13 Bn Investment In India To Boost AI, Cloud Infra",
-        "url": "https://inc42.com/buzz/amazon-announces-additional-13-bn-investment-in-india-to-boost-ai-cloud-infra/",
-        "date": "2026-06-25",
-        "source": "Inc42"
-      },
-      {
-        "amount": "₹2800 Cr",
-        "title": "Amazon India to Invest rs 2800 cr to Boost Logistics Quick Commerce Push",
-        "url": "https://entrackr.com/snippets/amazon-india-to-invest-rs-2800-cr-to-boost-logistics-quick-commerce-push-11757284",
-        "date": "2026-04-23",
-        "source": "Entrackr"
-      },
-      {
-        "amount": "₹2,000 Cr",
         "round": "IPO",
-        "title": "Amazon-Backed More Retail Plans To Raise INR 2,000 Cr Via IPO: Report",
-        "url": "https://inc42.com/buzz/amazon-backed-more-retail-plans-to-raise-inr-2000-cr-via-ipo-report/",
-        "date": "2025-05-13",
-        "source": "Inc42"
+        "title": "Tonbo Imaging Raises 21 mn in Pre Ipo Round",
+        "url": "https://entrackr.com/snippets/tonbo-imaging-raises-21-mn-in-pre-ipo-round-8921571",
+        "date": "2025-04-03",
+        "source": "Entrackr"
       }
     ]
   },
@@ -388,13 +373,6 @@
         "source": "Inc42"
       },
       {
-        "amount": "$25 Mn",
-        "title": "Zomato-Backed AdOnMo Raises $25 Mn To Expand Presence To 40 Indian Cities",
-        "url": "https://inc42.com/buzz/zomato-backed-adonmo-raises-25-mn-to-expand-presence-to-40-indian-cities/",
-        "date": "2024-09-25",
-        "source": "Inc42"
-      },
-      {
         "amount": "$2 Mn",
         "title": "Exclusive: Former Zomato Executive’s Startup Ninecamp Bags $2 Mn To Disrupt Premium Dining Space",
         "url": "https://inc42.com/buzz/exclusive-former-zomato-executives-startup-ninecamp-bags-2-mn-to-disrupt-premium-dining-space/",
@@ -710,6 +688,30 @@
         "url": "https://entrackr.com/snippets/juice-brand-alienkind-raises-12-mn-in-seed-round-8924648",
         "date": "2025-04-04",
         "source": "Entrackr"
+      }
+    ]
+  },
+  "amazon-india": {
+    "amount": "$13 Bn",
+    "title": "Amazon Announces Additional $13 Bn Investment In India To Boost AI, Cloud Infra",
+    "url": "https://inc42.com/buzz/amazon-announces-additional-13-bn-investment-in-india-to-boost-ai-cloud-infra/",
+    "date": "2026-06-25",
+    "source": "Inc42",
+    "history": [
+      {
+        "amount": "₹2800 Cr",
+        "title": "Amazon India to Invest rs 2800 cr to Boost Logistics Quick Commerce Push",
+        "url": "https://entrackr.com/snippets/amazon-india-to-invest-rs-2800-cr-to-boost-logistics-quick-commerce-push-11757284",
+        "date": "2026-04-23",
+        "source": "Entrackr"
+      },
+      {
+        "amount": "₹2,000 Cr",
+        "round": "IPO",
+        "title": "Amazon-Backed More Retail Plans To Raise INR 2,000 Cr Via IPO: Report",
+        "url": "https://inc42.com/buzz/amazon-backed-more-retail-plans-to-raise-inr-2000-cr-via-ipo-report/",
+        "date": "2025-05-13",
+        "source": "Inc42"
       }
     ]
   },
@@ -1252,6 +1254,44 @@
         "title": "Exclusive Mobikwik Secures Debt From Blacksoil Amid Ipo Delay",
         "url": "https://entrackr.com/2022/08/exclusive-mobikwik-secures-debt-from-blacksoil-amid-ipo-delay/",
         "date": "2022-08-04",
+        "source": "Entrackr"
+      }
+    ]
+  },
+  "simple-energy": {
+    "amount": "₹250 Cr",
+    "round": "Debt",
+    "title": "Simple Energy Raises rs 250 cr in Debt And Equity Round Ahead of Ipo Plans",
+    "url": "https://entrackr.com/news/simple-energy-raises-rs-250-cr-in-debt-and-equity-round-ahead-of-ipo-plans-11894747",
+    "date": "2026-06-01",
+    "source": "Entrackr",
+    "history": [
+      {
+        "round": "Bridge",
+        "title": "Simple Energy Raises 10 mn in Bridge Round",
+        "url": "https://entrackr.com/snippets/simple-energy-raises-10-mn-in-bridge-round-10499888",
+        "date": "2025-09-25",
+        "source": "Entrackr"
+      },
+      {
+        "round": "Series A",
+        "title": "ev Scooter Maker Simple Energy Raises 20 mn in Series a",
+        "url": "https://entrackr.com/2024/07/ev-scooter-maker-simple-energy-raises-20-mn-in-series-a/",
+        "date": "2024-07-29",
+        "source": "Entrackr"
+      },
+      {
+        "amount": "$20 Mn",
+        "title": "Simple Energy Bags $20 Mn To Scale Up Its Electric Scooters Portfolio, Eyes New Markets",
+        "url": "https://inc42.com/buzz/simple-energy-bags-20-mn-to-scale-up-its-electric-scooters-portfolio-eyes-new-markets/",
+        "date": "2024-07-29",
+        "source": "Inc42"
+      },
+      {
+        "round": "Bridge",
+        "title": "ev Scooter Maker Simple Energy Raises 20 mn in Bridge Round",
+        "url": "https://entrackr.com/2023/02/ev-scooter-maker-simple-energy-raises-20-mn-in-bridge-round/",
+        "date": "2023-02-07",
         "source": "Entrackr"
       }
     ]
@@ -1931,6 +1971,14 @@
     "title": "D2c Accessories Brand Salty Raises rs 301 cr Led by mg Investment",
     "url": "https://entrackr.com/snippets/d2c-accessories-brand-salty-raises-rs-301-cr-led-by-mg-investment-11011455",
     "date": "2026-01-19",
+    "source": "Entrackr",
+    "history": []
+  },
+  "nitro-commerce": {
+    "round": "Series A",
+    "title": "Nitro Commerce Raises 5 mn in Series a Led by Cornerstone Ventures",
+    "url": "https://entrackr.com/snippets/nitro-commerce-raises-5-mn-in-series-a-led-by-cornerstone-ventures-10981056",
+    "date": "2026-01-08",
     "source": "Entrackr",
     "history": []
   },
@@ -2885,14 +2933,6 @@
     "source": "Entrackr",
     "history": []
   },
-  "tonbo-imaging": {
-    "round": "IPO",
-    "title": "Tonbo Imaging Raises 21 mn in Pre Ipo Round",
-    "url": "https://entrackr.com/snippets/tonbo-imaging-raises-21-mn-in-pre-ipo-round-8921571",
-    "date": "2025-04-03",
-    "source": "Entrackr",
-    "history": []
-  },
   "firefly-diamonds": {
     "round": "Seed",
     "title": "Firefly Diamonds Raises 3 mn in Seed Round Led by Westbridge Capital",
@@ -3276,6 +3316,14 @@
     "source": "Inc42",
     "history": []
   },
+  "adonmo": {
+    "amount": "$25 Mn",
+    "title": "Zomato-Backed AdOnMo Raises $25 Mn To Expand Presence To 40 Indian Cities",
+    "url": "https://inc42.com/buzz/zomato-backed-adonmo-raises-25-mn-to-expand-presence-to-40-indian-cities/",
+    "date": "2024-09-25",
+    "source": "Inc42",
+    "history": []
+  },
   "atlys": {
     "amount": "$20 Mn",
     "title": "Visa Processing Platform Atlys Raises $20 Mn To Boost Product Stack, Expand Market Footprint",
@@ -3483,6 +3531,31 @@
     "title": "Credgenics Raises 50 mn in Series b From Westbridge Accel And Others",
     "url": "https://entrackr.com/2023/08/credgenics-raises-50-mn-in-series-b-from-westbridge-accel-and-others/",
     "date": "2023-08-09",
+    "source": "Entrackr",
+    "history": []
+  },
+  "wiom": {
+    "round": "Series A",
+    "title": "Telecom Startup Wiom Secures 17 mn in Series a Led by Rtp Global",
+    "url": "https://entrackr.com/2023/07/telecom-startup-wiom-secures-17-mn-in-series-a-led-by-rtp-global/",
+    "date": "2023-07-27",
+    "source": "Entrackr",
+    "history": [
+      {
+        "amount": "₹30 Cr",
+        "round": "Seed",
+        "title": "Wiom Raises rs 30 cr in Seed Round",
+        "url": "https://entrackr.com/2022/04/wiom-raises-rs-30-cr-in-seed-round/",
+        "date": "2022-04-21",
+        "source": "Entrackr"
+      }
+    ]
+  },
+  "rannkly": {
+    "round": "Seed",
+    "title": "Rannkly Raises 185k in Seed Round",
+    "url": "https://entrackr.com/2023/06/rannkly-raises-185k-in-seed-round/",
+    "date": "2023-06-27",
     "source": "Entrackr",
     "history": []
   },
