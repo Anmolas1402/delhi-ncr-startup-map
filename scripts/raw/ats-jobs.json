@@ -37,35 +37,17 @@
       "source": "careers"
     }
   ],
-  "teleport": [
+  "athena-education": [
     {
-      "title": "AI/ML Engineer",
-      "url": "https://apply.workable.com/j/72E1B82EC6",
-      "location": "Gurugram, India",
+      "title": "Associate/ Associate Manager - Writing",
+      "url": "https://jobs.lever.co/athena-education/8f9cb4b5-155f-4eae-8f77-ef801a4110da",
+      "location": "Gurugram",
       "source": "careers"
     },
     {
-      "title": "HR Business Partner (India)",
-      "url": "https://apply.workable.com/j/A8D473B936",
-      "location": "Gurugram, India",
-      "source": "careers"
-    },
-    {
-      "title": "Product Specialist II",
-      "url": "https://apply.workable.com/j/A6901AB400",
-      "location": "Gurugram, India",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Software Engineer",
-      "url": "https://apply.workable.com/j/74C485D51E",
-      "location": "Gurugram, India",
-      "source": "careers"
-    },
-    {
-      "title": "Software Development Engineer in Test",
-      "url": "https://apply.workable.com/j/7DF4628D4F",
-      "location": "Gurugram, India",
+      "title": "Technical Director- Writing",
+      "url": "https://jobs.lever.co/athena-education/4b1432e7-7ed4-4502-9441-506861d6ebe9",
+      "location": "Gurugram",
       "source": "careers"
     }
   ],
@@ -77,9 +59,35 @@
       "source": "careers"
     },
     {
+      "title": "Editor/Writer",
+      "url": "https://job-boards.greenhouse.io/theknotworldwide/jobs/5438266008",
+      "location": "Gurugram, Haryana, India",
+      "source": "careers"
+    },
+    {
       "title": "Sales Associate, Venue",
       "url": "https://job-boards.greenhouse.io/theknotworldwide/jobs/5404653008",
       "location": "Gurugram, Haryana, India",
+      "source": "careers"
+    },
+    {
+      "title": "Sales Associate, Venue (Field)",
+      "url": "https://job-boards.greenhouse.io/theknotworldwide/jobs/5437509008",
+      "location": "Gurugram, Haryana, India",
+      "source": "careers"
+    }
+  ],
+  "smart-working": [
+    {
+      "title": "Lead PHP/Symfony Engineer (Remote, Full-Time) - [HR191]",
+      "url": "https://jobs.lever.co/smart-working-solutions/eb63f1a9-443b-48a4-88ec-99c8516a8c06",
+      "location": "Noida",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Full Stack Developer (Remote, Contractual) [HR214]",
+      "url": "https://jobs.lever.co/smart-working-solutions/63807795-e2bd-4254-aea0-10f79c7027c3",
+      "location": "Delhi",
       "source": "careers"
     }
   ],
@@ -121,11 +129,35 @@
       "source": "careers"
     }
   ],
-  "taylor-and-francis-group": [
+  "teleport": [
     {
-      "title": "Manager – Strategic Insights & Impact (12 months Fixed Term Contract)",
-      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000151013319",
-      "location": "New Delhi, in",
+      "title": "AI/ML Engineer",
+      "url": "https://apply.workable.com/j/72E1B82EC6",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "HR Business Partner (India)",
+      "url": "https://apply.workable.com/j/A8D473B936",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Product Specialist II",
+      "url": "https://apply.workable.com/j/A6901AB400",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Software Engineer",
+      "url": "https://apply.workable.com/j/74C485D51E",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Software Development Engineer in Test",
+      "url": "https://apply.workable.com/j/7DF4628D4F",
+      "location": "Gurugram, India",
       "source": "careers"
     }
   ],
@@ -191,28 +223,6 @@
       "source": "careers"
     }
   ],
-  "primevigilance": [
-    {
-      "title": "Finance Project Coordinator",
-      "url": "https://careers.smartrecruiters.com/Ergomed/744000147199784",
-      "location": "Noida, in",
-      "source": "careers"
-    }
-  ],
-  "ontic": [
-    {
-      "title": "Staff Engineer - UI",
-      "url": "https://jobs.ashbyhq.com/Ontic/e3c570d0-688d-4385-99fd-9f5fb6643e61",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Manager, Product Design",
-      "url": "https://jobs.ashbyhq.com/Ontic/d47d7285-75bd-43cb-87e4-f06070249283",
-      "location": "Noida, India",
-      "source": "careers"
-    }
-  ],
   "map": [
     {
       "title": "AEM - UI EDS - Consultant",
@@ -233,6 +243,66 @@
       "source": "careers"
     }
   ],
+  "ontic": [
+    {
+      "title": "Staff Engineer - UI",
+      "url": "https://jobs.ashbyhq.com/Ontic/e3c570d0-688d-4385-99fd-9f5fb6643e61",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Manager, Product Design",
+      "url": "https://jobs.ashbyhq.com/Ontic/d47d7285-75bd-43cb-87e4-f06070249283",
+      "location": "Noida, India",
+      "source": "careers"
+    }
+  ],
+  "taylor-and-francis-group": [
+    {
+      "title": "Manager – Strategic Insights & Impact (12 months Fixed Term Contract)",
+      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000152394779",
+      "location": "New Delhi, in",
+      "source": "careers"
+    }
+  ],
+  "welocalize": [
+    {
+      "title": "Associate Project Manager- Gen AI Operations",
+      "url": "https://jobs.lever.co/weloglobal/b1e0450f-3f8e-4c0d-8db5-f2e40278f8fa",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Associate Technical Publication Engineer",
+      "url": "https://jobs.lever.co/weloglobal/7903f79a-fe0f-46e3-ac8b-83b607574453",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Hindi Linguist",
+      "url": "https://jobs.lever.co/weloglobal/b1209960-15d0-4bca-883f-0304548215c0",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "IT Support Engineer",
+      "url": "https://jobs.lever.co/weloglobal/952e6188-856a-490a-bf4d-d7e2b0ff484f",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Lead Program Manager- Generative AI Data Operations",
+      "url": "https://jobs.lever.co/weloglobal/7a1cd362-365b-41a3-b8b7-d484c749dc36",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Project Manager - Generative AI Data Operations",
+      "url": "https://jobs.lever.co/weloglobal/38fe5666-344b-4917-bdfa-88a0bfcc4bf4",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    }
+  ],
   "wizikey": [
     {
       "title": "Sales Executive - B2B SaaS",
@@ -249,6 +319,110 @@
     {
       "title": "Sales Manager – Media Sales & Advertising Sales( 4-8 yrs)",
       "url": "https://careers.smartrecruiters.com/Wizikey/744000147203109",
+      "location": "Gurugram, in",
+      "source": "careers"
+    }
+  ],
+  "primevigilance": [
+    {
+      "title": "Finance Project Coordinator",
+      "url": "https://careers.smartrecruiters.com/Ergomed/744000147199784",
+      "location": "Noida, in",
+      "source": "careers"
+    }
+  ],
+  "alphasense": [
+    {
+      "title": "Compliance Analyst, Expert Network",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8693025002",
+      "location": "Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Content Analyst",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8025882002",
+      "location": "Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Data Engineer",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8849713002",
+      "location": "Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Join AlphaSense India Talent Community",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/7119398002",
+      "location": "Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Staff Site Reliability Engineer",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8358708002",
+      "location": "Delhi",
+      "source": "careers"
+    }
+  ],
+  "shield-ai": [
+    {
+      "title": "Chief of Staff, AI Hive (R5599)",
+      "url": "https://jobs.lever.co/shieldai/a0e81787-f1f0-4bd0-be97-49039b3bed07",
+      "location": "New Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Field Marketing Manager, India (R5942)",
+      "url": "https://jobs.lever.co/shieldai/28136dd4-edd8-4da6-a6a1-7ce139654c96",
+      "location": "New Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Proposal Manager",
+      "url": "https://jobs.lever.co/shieldai/8a7a6074-0334-4f08-a6d7-303580f5fb01",
+      "location": "New Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Software Engineer, Autonomy Applications Engineering",
+      "url": "https://jobs.lever.co/shieldai/c223a9c5-e3b3-4da1-b523-1b1045bdf296",
+      "location": "New Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Staff BD Account Executive - Autonomy Specialist, India (R6015)",
+      "url": "https://jobs.lever.co/shieldai/3964b72e-ae5a-4a9f-a197-1ef07854644d",
+      "location": "New Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Staff Engineer, Software Autonomy (R5125)",
+      "url": "https://jobs.lever.co/shieldai/0a4c3e5c-3b63-4f16-a483-3a8247f78228",
+      "location": "New Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Simulation Specialist, India (R6016)",
+      "url": "https://jobs.lever.co/shieldai/dc5f3c97-0b1f-4fc7-bd7e-b4a8504486b5",
+      "location": "New Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Staff Software Engineer, Autonomy Applications Engineering",
+      "url": "https://jobs.lever.co/shieldai/20ba2fbb-f9b3-4408-ac5c-7809a8446ea3",
+      "location": "New Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Technical Program Manager",
+      "url": "https://jobs.lever.co/shieldai/b851f198-4599-488c-8366-ad4af0a18dd4",
+      "location": "New Delhi",
+      "source": "careers"
+    }
+  ],
+  "cint": [
+    {
+      "title": "Survey Programming Consultant",
+      "url": "https://careers.smartrecruiters.com/Cint/744000148325771",
       "location": "Gurugram, in",
       "source": "careers"
     }
@@ -336,174 +510,6 @@
       "title": "Value Creation | Data and Analytics | Assistant Manager",
       "url": "https://apply.workable.com/j/3D19B5AC22",
       "location": "Gurugram, India",
-      "source": "careers"
-    }
-  ],
-  "alphasense": [
-    {
-      "title": "Compliance Analyst, Expert Network",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8693025002",
-      "location": "Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Content Analyst",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8025882002",
-      "location": "Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Data Engineer",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8849713002",
-      "location": "Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Join AlphaSense India Talent Community",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/7119398002",
-      "location": "Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Staff Site Reliability Engineer",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8358708002",
-      "location": "Delhi",
-      "source": "careers"
-    }
-  ],
-  "cint": [
-    {
-      "title": "Manager/Lead, Salesforce Administration",
-      "url": "https://careers.smartrecruiters.com/Cint/744000151612889",
-      "location": "Gurgaon, in",
-      "source": "careers"
-    },
-    {
-      "title": "Survey Programming Consultant",
-      "url": "https://careers.smartrecruiters.com/Cint/744000148325771",
-      "location": "Gurugram, in",
-      "source": "careers"
-    }
-  ],
-  "shield-ai": [
-    {
-      "title": "Chief of Staff, AI Hive (R5599)",
-      "url": "https://jobs.lever.co/shieldai/a0e81787-f1f0-4bd0-be97-49039b3bed07",
-      "location": "New Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Field Marketing Manager, India (R5942)",
-      "url": "https://jobs.lever.co/shieldai/28136dd4-edd8-4da6-a6a1-7ce139654c96",
-      "location": "New Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Proposal Manager",
-      "url": "https://jobs.lever.co/shieldai/8a7a6074-0334-4f08-a6d7-303580f5fb01",
-      "location": "New Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Software Engineer, Autonomy Applications Engineering",
-      "url": "https://jobs.lever.co/shieldai/c223a9c5-e3b3-4da1-b523-1b1045bdf296",
-      "location": "New Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Staff BD Account Executive - Autonomy Specialist, India (R6015)",
-      "url": "https://jobs.lever.co/shieldai/3964b72e-ae5a-4a9f-a197-1ef07854644d",
-      "location": "New Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Staff Engineer, Software Autonomy (R5125)",
-      "url": "https://jobs.lever.co/shieldai/0a4c3e5c-3b63-4f16-a483-3a8247f78228",
-      "location": "New Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Simulation Specialist, India (R6016)",
-      "url": "https://jobs.lever.co/shieldai/dc5f3c97-0b1f-4fc7-bd7e-b4a8504486b5",
-      "location": "New Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Staff Software Engineer, Autonomy Applications Engineering",
-      "url": "https://jobs.lever.co/shieldai/20ba2fbb-f9b3-4408-ac5c-7809a8446ea3",
-      "location": "New Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Technical Program Manager",
-      "url": "https://jobs.lever.co/shieldai/b851f198-4599-488c-8366-ad4af0a18dd4",
-      "location": "New Delhi",
-      "source": "careers"
-    }
-  ],
-  "smart-working": [
-    {
-      "title": "Lead PHP/Symfony Engineer (Remote, Full-Time) - [HR191]",
-      "url": "https://jobs.lever.co/smart-working-solutions/eb63f1a9-443b-48a4-88ec-99c8516a8c06",
-      "location": "Noida",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Full Stack Developer (Remote, Contractual) [HR214]",
-      "url": "https://jobs.lever.co/smart-working-solutions/63807795-e2bd-4254-aea0-10f79c7027c3",
-      "location": "Delhi",
-      "source": "careers"
-    }
-  ],
-  "athena-education": [
-    {
-      "title": "Associate/ Associate Manager - Writing",
-      "url": "https://jobs.lever.co/athena-education/8f9cb4b5-155f-4eae-8f77-ef801a4110da",
-      "location": "Gurugram",
-      "source": "careers"
-    },
-    {
-      "title": "Technical Director- Writing",
-      "url": "https://jobs.lever.co/athena-education/4b1432e7-7ed4-4502-9441-506861d6ebe9",
-      "location": "Gurugram",
-      "source": "careers"
-    }
-  ],
-  "welocalize": [
-    {
-      "title": "Associate Project Manager- Gen AI Operations",
-      "url": "https://jobs.lever.co/weloglobal/b1e0450f-3f8e-4c0d-8db5-f2e40278f8fa",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Associate Technical Publication Engineer",
-      "url": "https://jobs.lever.co/weloglobal/7903f79a-fe0f-46e3-ac8b-83b607574453",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Hindi Linguist",
-      "url": "https://jobs.lever.co/weloglobal/b1209960-15d0-4bca-883f-0304548215c0",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "IT Support Engineer",
-      "url": "https://jobs.lever.co/weloglobal/952e6188-856a-490a-bf4d-d7e2b0ff484f",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Lead Program Manager- Generative AI Data Operations",
-      "url": "https://jobs.lever.co/weloglobal/7a1cd362-365b-41a3-b8b7-d484c749dc36",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Project Manager - Generative AI Data Operations",
-      "url": "https://jobs.lever.co/weloglobal/38fe5666-344b-4917-bdfa-88a0bfcc4bf4",
-      "location": "Gurgaon, India",
       "source": "careers"
     }
   ]
