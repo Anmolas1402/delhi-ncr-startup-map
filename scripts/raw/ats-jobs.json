@@ -1,4 +1,18 @@
 {
+  "athena-education": [
+    {
+      "title": "Associate/ Associate Manager - Writing",
+      "url": "https://jobs.lever.co/athena-education/8f9cb4b5-155f-4eae-8f77-ef801a4110da",
+      "location": "Gurugram",
+      "source": "careers"
+    },
+    {
+      "title": "Technical Director- Writing",
+      "url": "https://jobs.lever.co/athena-education/4b1432e7-7ed4-4502-9441-506861d6ebe9",
+      "location": "Gurugram",
+      "source": "careers"
+    }
+  ],
   "level-ai": [
     {
       "title": "Senior Machine Learning Engineer (Bangalore/Noida Location)",
@@ -43,6 +57,32 @@
       "source": "careers"
     }
   ],
+  "the-knot-worldwide": [
+    {
+      "title": "Account Executive, Core",
+      "url": "https://job-boards.greenhouse.io/theknotworldwide/jobs/5406517008",
+      "location": "Gurugram, Haryana, India",
+      "source": "careers"
+    },
+    {
+      "title": "Editor/Writer",
+      "url": "https://job-boards.greenhouse.io/theknotworldwide/jobs/5438266008",
+      "location": "Gurugram, Haryana, India",
+      "source": "careers"
+    },
+    {
+      "title": "Sales Associate, Venue",
+      "url": "https://job-boards.greenhouse.io/theknotworldwide/jobs/5404653008",
+      "location": "Gurugram, Haryana, India",
+      "source": "careers"
+    },
+    {
+      "title": "Sales Associate, Venue (Field)",
+      "url": "https://job-boards.greenhouse.io/theknotworldwide/jobs/5437509008",
+      "location": "Gurugram, Haryana, India",
+      "source": "careers"
+    }
+  ],
   "teleport": [
     {
       "title": "AI/ML Engineer",
@@ -72,32 +112,6 @@
       "title": "Software Development Engineer in Test",
       "url": "https://apply.workable.com/j/7DF4628D4F",
       "location": "Gurugram, India",
-      "source": "careers"
-    }
-  ],
-  "the-knot-worldwide": [
-    {
-      "title": "Account Executive, Core",
-      "url": "https://job-boards.greenhouse.io/theknotworldwide/jobs/5406517008",
-      "location": "Gurugram, Haryana, India",
-      "source": "careers"
-    },
-    {
-      "title": "Editor/Writer",
-      "url": "https://job-boards.greenhouse.io/theknotworldwide/jobs/5438266008",
-      "location": "Gurugram, Haryana, India",
-      "source": "careers"
-    },
-    {
-      "title": "Sales Associate, Venue",
-      "url": "https://job-boards.greenhouse.io/theknotworldwide/jobs/5404653008",
-      "location": "Gurugram, Haryana, India",
-      "source": "careers"
-    },
-    {
-      "title": "Sales Associate, Venue (Field)",
-      "url": "https://job-boards.greenhouse.io/theknotworldwide/jobs/5437509008",
-      "location": "Gurugram, Haryana, India",
       "source": "careers"
     }
   ],
@@ -139,25 +153,17 @@
       "source": "careers"
     }
   ],
-  "athena-education": [
+  "smart-working": [
     {
-      "title": "Associate/ Associate Manager - Writing",
-      "url": "https://jobs.lever.co/athena-education/8f9cb4b5-155f-4eae-8f77-ef801a4110da",
-      "location": "Gurugram",
+      "title": "Lead PHP/Symfony Engineer (Remote, Full-Time) - [HR191]",
+      "url": "https://jobs.lever.co/smart-working-solutions/eb63f1a9-443b-48a4-88ec-99c8516a8c06",
+      "location": "Noida",
       "source": "careers"
     },
     {
-      "title": "Technical Director- Writing",
-      "url": "https://jobs.lever.co/athena-education/4b1432e7-7ed4-4502-9441-506861d6ebe9",
-      "location": "Gurugram",
-      "source": "careers"
-    }
-  ],
-  "ontic": [
-    {
-      "title": "Manager, Product Design",
-      "url": "https://jobs.ashbyhq.com/Ontic/d47d7285-75bd-43cb-87e4-f06070249283",
-      "location": "Noida, India",
+      "title": "Senior Full Stack Developer (Remote, Contractual) [HR214]",
+      "url": "https://jobs.lever.co/smart-working-solutions/63807795-e2bd-4254-aea0-10f79c7027c3",
+      "location": "Delhi",
       "source": "careers"
     }
   ],
@@ -223,14 +229,6 @@
       "source": "careers"
     }
   ],
-  "primevigilance": [
-    {
-      "title": "Finance Project Coordinator",
-      "url": "https://careers.smartrecruiters.com/Ergomed/744000147199784",
-      "location": "Noida, in",
-      "source": "careers"
-    }
-  ],
   "taylor-and-francis-group": [
     {
       "title": "Manager – Strategic Insights & Impact (12 months Fixed Term Contract)",
@@ -259,6 +257,14 @@
       "source": "careers"
     }
   ],
+  "ontic": [
+    {
+      "title": "Manager, Product Design",
+      "url": "https://jobs.ashbyhq.com/Ontic/d47d7285-75bd-43cb-87e4-f06070249283",
+      "location": "Noida, India",
+      "source": "careers"
+    }
+  ],
   "wizikey": [
     {
       "title": "Sales Executive - B2B SaaS",
@@ -276,6 +282,38 @@
       "title": "Sales Manager – Media Sales & Advertising Sales( 4-8 yrs)",
       "url": "https://careers.smartrecruiters.com/Wizikey/744000147203109",
       "location": "Gurugram, in",
+      "source": "careers"
+    }
+  ],
+  "welocalize": [
+    {
+      "title": "Associate Project Manager- Gen AI Operations",
+      "url": "https://jobs.lever.co/weloglobal/b1e0450f-3f8e-4c0d-8db5-f2e40278f8fa",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Associate Technical Publication Engineer",
+      "url": "https://jobs.lever.co/weloglobal/7903f79a-fe0f-46e3-ac8b-83b607574453",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Hindi Linguist",
+      "url": "https://jobs.lever.co/weloglobal/b1209960-15d0-4bca-883f-0304548215c0",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "IT Support Engineer",
+      "url": "https://jobs.lever.co/weloglobal/952e6188-856a-490a-bf4d-d7e2b0ff484f",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Lead Program Manager- Generative AI Data Operations",
+      "url": "https://jobs.lever.co/weloglobal/7a1cd362-365b-41a3-b8b7-d484c749dc36",
+      "location": "Gurgaon, India",
       "source": "careers"
     }
   ],
@@ -397,20 +435,6 @@
       "source": "careers"
     }
   ],
-  "smart-working": [
-    {
-      "title": "Lead PHP/Symfony Engineer (Remote, Full-Time) - [HR191]",
-      "url": "https://jobs.lever.co/smart-working-solutions/eb63f1a9-443b-48a4-88ec-99c8516a8c06",
-      "location": "Noida",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Full Stack Developer (Remote, Contractual) [HR214]",
-      "url": "https://jobs.lever.co/smart-working-solutions/63807795-e2bd-4254-aea0-10f79c7027c3",
-      "location": "Delhi",
-      "source": "careers"
-    }
-  ],
   "cint": [
     {
       "title": "Survey Programming & Data Scrubbing Consultant",
@@ -422,14 +446,6 @@
       "title": "Survey Programming Consultant",
       "url": "https://careers.smartrecruiters.com/Cint/744000148325771",
       "location": "Gurugram, in",
-      "source": "careers"
-    }
-  ],
-  "arket": [
-    {
-      "title": "Quality Technologist (Production Office) - India, Delhi",
-      "url": "https://careers.smartrecruiters.com/HMGroup/744000152930229",
-      "location": "Delhi, in",
       "source": "careers"
     }
   ],
@@ -486,38 +502,6 @@
       "title": "Technical Program Manager",
       "url": "https://jobs.lever.co/shieldai/b851f198-4599-488c-8366-ad4af0a18dd4",
       "location": "New Delhi",
-      "source": "careers"
-    }
-  ],
-  "welocalize": [
-    {
-      "title": "Associate Project Manager- Gen AI Operations",
-      "url": "https://jobs.lever.co/weloglobal/b1e0450f-3f8e-4c0d-8db5-f2e40278f8fa",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Associate Technical Publication Engineer",
-      "url": "https://jobs.lever.co/weloglobal/7903f79a-fe0f-46e3-ac8b-83b607574453",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Hindi Linguist",
-      "url": "https://jobs.lever.co/weloglobal/b1209960-15d0-4bca-883f-0304548215c0",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "IT Support Engineer",
-      "url": "https://jobs.lever.co/weloglobal/952e6188-856a-490a-bf4d-d7e2b0ff484f",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Lead Program Manager- Generative AI Data Operations",
-      "url": "https://jobs.lever.co/weloglobal/7a1cd362-365b-41a3-b8b7-d484c749dc36",
-      "location": "Gurgaon, India",
       "source": "careers"
     }
   ]
