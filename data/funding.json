@@ -1,117 +1,4 @@
 {
-  "boost": {
-    "amount": "₹110 Cr",
-    "title": "Beyond Appliances Raises ₹110 Cr To Expand Product Portfolio, Boost Manufacturing",
-    "url": "https://inc42.com/buzz/beyond-appliances-raises-%e2%82%b9110-cr-to-expand-product-portfolio-boost-manufacturing/",
-    "date": "Tue, 06 Oct 2026 00:30:16 +0000",
-    "source": "Inc42",
-    "history": [
-      {
-        "amount": "$7.2 Mn",
-        "title": "Reveal Healthtech Raises $7.2 Mn To Boost AI-Led Clinical Solutions",
-        "url": "https://inc42.com/buzz/reveal-healthtech-raises-7-2-mn-to-boost-ai-led-clinical-solutions/",
-        "date": "2025-09-04",
-        "source": "Inc42"
-      },
-      {
-        "amount": "$4.8 Mn",
-        "title": "Zango Bags $4.8 Mn To Boost AI-Native Compliance Tools",
-        "url": "https://inc42.com/buzz/zango-bags-4-8-mn-to-boost-ai-native-compliance-tools/",
-        "date": "2025-07-01",
-        "source": "Inc42"
-      },
-      {
-        "amount": "$2 Mn",
-        "title": "Zenergize Bags $2 Mn To Boost Production Of &#8216;Made in India' EV Fast Chargers",
-        "url": "https://inc42.com/buzz/zenergize-bags-2-mn-to-boost-production-of-made-in-india-ev-fast-chargers/",
-        "date": "2025-05-15",
-        "source": "Inc42"
-      },
-      {
-        "amount": "$100 Mn",
-        "title": "Zepto Gets Domestic Shareholding Boost In $100 Mn Round",
-        "url": "https://inc42.com/buzz/zepto-gets-domestic-shareholding-boost-in-100-mn-round/",
-        "date": "2025-05-12",
-        "source": "Inc42"
-      },
-      {
-        "amount": "$10 Mn",
-        "title": "M1xchange Raises $10 Mn To Boost Supply Chain Financing For MSMEs",
-        "url": "https://inc42.com/buzz/m1xchange-raises-10-mn-to-boost-supply-chain-financing-for-msmes/",
-        "date": "2025-05-12",
-        "source": "Inc42"
-      },
-      {
-        "amount": "₹85 Cr",
-        "title": "Insurance Samadhan Secures rs 85 cr to Boost Tech Infrastructure",
-        "url": "https://entrackr.com/snippets/insurance-samadhan-secures-rs-85-cr-to-boost-tech-infrastructure-9040178",
-        "date": "2025-05-06",
-        "source": "Entrackr"
-      }
-    ]
-  },
-  "simple-energy": {
-    "amount": "$182 Mn",
-    "round": "Series C",
-    "title": "EV startup Simple Energy raises $182 Mn in Series C round",
-    "url": "https://entrackr.com/news/ev-startup-simple-energy-raises-182-mn-in-series-c-round-12593947",
-    "date": "Wed, 30 Sep 2026 17:00:05 +0530",
-    "source": "Entrackr",
-    "history": [
-      {
-        "amount": "₹250 Cr",
-        "round": "Debt",
-        "title": "Simple Energy Raises rs 250 cr in Debt And Equity Round Ahead of Ipo Plans",
-        "url": "https://entrackr.com/news/simple-energy-raises-rs-250-cr-in-debt-and-equity-round-ahead-of-ipo-plans-11894747",
-        "date": "2026-06-01",
-        "source": "Entrackr"
-      },
-      {
-        "round": "Bridge",
-        "title": "Simple Energy Raises 10 mn in Bridge Round",
-        "url": "https://entrackr.com/snippets/simple-energy-raises-10-mn-in-bridge-round-10499888",
-        "date": "2025-09-25",
-        "source": "Entrackr"
-      },
-      {
-        "round": "Series A",
-        "title": "ev Scooter Maker Simple Energy Raises 20 mn in Series a",
-        "url": "https://entrackr.com/2024/07/ev-scooter-maker-simple-energy-raises-20-mn-in-series-a/",
-        "date": "2024-07-29",
-        "source": "Entrackr"
-      },
-      {
-        "amount": "$20 Mn",
-        "title": "Simple Energy Bags $20 Mn To Scale Up Its Electric Scooters Portfolio, Eyes New Markets",
-        "url": "https://inc42.com/buzz/simple-energy-bags-20-mn-to-scale-up-its-electric-scooters-portfolio-eyes-new-markets/",
-        "date": "2024-07-29",
-        "source": "Inc42"
-      },
-      {
-        "round": "Bridge",
-        "title": "ev Scooter Maker Simple Energy Raises 20 mn in Bridge Round",
-        "url": "https://entrackr.com/2023/02/ev-scooter-maker-simple-energy-raises-20-mn-in-bridge-round/",
-        "date": "2023-02-07",
-        "source": "Entrackr"
-      }
-    ]
-  },
-  "livspace": {
-    "amount": "$15 Mn",
-    "title": "Former Livspace executives’ startup Gravity raises $15 Mn led by Info Edge Ventures and 3one4 Capital",
-    "url": "https://entrackr.com/news/former-livspace-executives-startup-gravity-raises-15-mn-led-by-info-edge-ventures-and-3one4-capital-12593710",
-    "date": "Wed, 30 Sep 2026 15:55:44 +0530",
-    "source": "Entrackr",
-    "history": [
-      {
-        "amount": "$15 Mn",
-        "title": "Exclusive: Ex-Livspace Duo Saurabh Jain, Lalit Mittal In Talks To Raise $15 Mn For New Startup",
-        "url": "https://inc42.com/buzz/ex-livspace-cofounder-cbo-launch-home-interior-materials-venture-gravity/",
-        "date": "2026-07-10",
-        "source": "Inc42"
-      }
-    ]
-  },
   "yuma-energy": {
     "amount": "$35 Mn",
     "title": "Yuma Energy Bags $35 Mn To Expand Its Battery Swapping Network",
@@ -748,6 +635,14 @@
     "source": "Inc42",
     "history": []
   },
+  "livspace": {
+    "amount": "$15 Mn",
+    "title": "Exclusive: Ex-Livspace Duo Saurabh Jain, Lalit Mittal In Talks To Raise $15 Mn For New Startup",
+    "url": "https://inc42.com/buzz/ex-livspace-cofounder-cbo-launch-home-interior-materials-venture-gravity/",
+    "date": "2026-07-10",
+    "source": "Inc42",
+    "history": []
+  },
   "kapture-cx": {
     "round": "Pre Series B",
     "title": "Bajaj Finserv Ventures Leads 10 mn Pre Series b Round in Kapture cx",
@@ -1343,6 +1238,44 @@
         "title": "Exclusive Mobikwik Secures Debt From Blacksoil Amid Ipo Delay",
         "url": "https://entrackr.com/2022/08/exclusive-mobikwik-secures-debt-from-blacksoil-amid-ipo-delay/",
         "date": "2022-08-04",
+        "source": "Entrackr"
+      }
+    ]
+  },
+  "simple-energy": {
+    "amount": "₹250 Cr",
+    "round": "Debt",
+    "title": "Simple Energy Raises rs 250 cr in Debt And Equity Round Ahead of Ipo Plans",
+    "url": "https://entrackr.com/news/simple-energy-raises-rs-250-cr-in-debt-and-equity-round-ahead-of-ipo-plans-11894747",
+    "date": "2026-06-01",
+    "source": "Entrackr",
+    "history": [
+      {
+        "round": "Bridge",
+        "title": "Simple Energy Raises 10 mn in Bridge Round",
+        "url": "https://entrackr.com/snippets/simple-energy-raises-10-mn-in-bridge-round-10499888",
+        "date": "2025-09-25",
+        "source": "Entrackr"
+      },
+      {
+        "round": "Series A",
+        "title": "ev Scooter Maker Simple Energy Raises 20 mn in Series a",
+        "url": "https://entrackr.com/2024/07/ev-scooter-maker-simple-energy-raises-20-mn-in-series-a/",
+        "date": "2024-07-29",
+        "source": "Entrackr"
+      },
+      {
+        "amount": "$20 Mn",
+        "title": "Simple Energy Bags $20 Mn To Scale Up Its Electric Scooters Portfolio, Eyes New Markets",
+        "url": "https://inc42.com/buzz/simple-energy-bags-20-mn-to-scale-up-its-electric-scooters-portfolio-eyes-new-markets/",
+        "date": "2024-07-29",
+        "source": "Inc42"
+      },
+      {
+        "round": "Bridge",
+        "title": "ev Scooter Maker Simple Energy Raises 20 mn in Bridge Round",
+        "url": "https://entrackr.com/2023/02/ev-scooter-maker-simple-energy-raises-20-mn-in-bridge-round/",
+        "date": "2023-02-07",
         "source": "Entrackr"
       }
     ]
@@ -2488,6 +2421,57 @@
         "url": "https://entrackr.com/2024/07/payu-backed-vayana-network-raises-20-mn-in-series-d/",
         "date": "2024-07-30",
         "source": "Entrackr"
+      }
+    ]
+  },
+  "boost": {
+    "amount": "$7.2 Mn",
+    "title": "Reveal Healthtech Raises $7.2 Mn To Boost AI-Led Clinical Solutions",
+    "url": "https://inc42.com/buzz/reveal-healthtech-raises-7-2-mn-to-boost-ai-led-clinical-solutions/",
+    "date": "2025-09-04",
+    "source": "Inc42",
+    "history": [
+      {
+        "amount": "$4.8 Mn",
+        "title": "Zango Bags $4.8 Mn To Boost AI-Native Compliance Tools",
+        "url": "https://inc42.com/buzz/zango-bags-4-8-mn-to-boost-ai-native-compliance-tools/",
+        "date": "2025-07-01",
+        "source": "Inc42"
+      },
+      {
+        "amount": "$2 Mn",
+        "title": "Zenergize Bags $2 Mn To Boost Production Of &#8216;Made in India' EV Fast Chargers",
+        "url": "https://inc42.com/buzz/zenergize-bags-2-mn-to-boost-production-of-made-in-india-ev-fast-chargers/",
+        "date": "2025-05-15",
+        "source": "Inc42"
+      },
+      {
+        "amount": "$100 Mn",
+        "title": "Zepto Gets Domestic Shareholding Boost In $100 Mn Round",
+        "url": "https://inc42.com/buzz/zepto-gets-domestic-shareholding-boost-in-100-mn-round/",
+        "date": "2025-05-12",
+        "source": "Inc42"
+      },
+      {
+        "amount": "$10 Mn",
+        "title": "M1xchange Raises $10 Mn To Boost Supply Chain Financing For MSMEs",
+        "url": "https://inc42.com/buzz/m1xchange-raises-10-mn-to-boost-supply-chain-financing-for-msmes/",
+        "date": "2025-05-12",
+        "source": "Inc42"
+      },
+      {
+        "amount": "₹85 Cr",
+        "title": "Insurance Samadhan Secures rs 85 cr to Boost Tech Infrastructure",
+        "url": "https://entrackr.com/snippets/insurance-samadhan-secures-rs-85-cr-to-boost-tech-infrastructure-9040178",
+        "date": "2025-05-06",
+        "source": "Entrackr"
+      },
+      {
+        "amount": "$2.5 Mn",
+        "title": "Fuel Aggregator Startup Nawgati Bags $2.5 Mn To Boost Fleet Management Offerings",
+        "url": "https://inc42.com/buzz/fuel-aggregator-startup-nawgati-bags-2-5-mn-to-boost-fleet-management-offerings/",
+        "date": "2025-05-06",
+        "source": "Inc42"
       }
     ]
   },
