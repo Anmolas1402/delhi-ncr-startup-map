@@ -1,4 +1,30 @@
 {
+  "teleport": [
+    {
+      "title": "AI/ML Engineer",
+      "url": "https://apply.workable.com/j/72E1B82EC6",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Manager, Air Partners",
+      "url": "https://apply.workable.com/j/E6BEAC4A2A",
+      "location": "Delhi, India",
+      "source": "careers"
+    },
+    {
+      "title": "Product Specialist II",
+      "url": "https://apply.workable.com/j/A6901AB400",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Software Engineer",
+      "url": "https://apply.workable.com/j/74C485D51E",
+      "location": "Gurugram, India",
+      "source": "careers"
+    }
+  ],
   "the-knot-worldwide": [
     {
       "title": "Account Executive, Core",
@@ -57,46 +83,6 @@
       "source": "careers"
     }
   ],
-  "teleport": [
-    {
-      "title": "AI/ML Engineer",
-      "url": "https://apply.workable.com/j/72E1B82EC6",
-      "location": "Gurugram, India",
-      "source": "careers"
-    },
-    {
-      "title": "Manager, Air Partners",
-      "url": "https://apply.workable.com/j/E6BEAC4A2A",
-      "location": "Delhi, India",
-      "source": "careers"
-    },
-    {
-      "title": "Product Specialist II",
-      "url": "https://apply.workable.com/j/A6901AB400",
-      "location": "Gurugram, India",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Software Engineer",
-      "url": "https://apply.workable.com/j/74C485D51E",
-      "location": "Gurugram, India",
-      "source": "careers"
-    }
-  ],
-  "athena-education": [
-    {
-      "title": "Associate/ Associate Manager - Writing",
-      "url": "https://jobs.lever.co/athena-education/8f9cb4b5-155f-4eae-8f77-ef801a4110da",
-      "location": "Gurugram",
-      "source": "careers"
-    },
-    {
-      "title": "Technical Director- Writing",
-      "url": "https://jobs.lever.co/athena-education/4b1432e7-7ed4-4502-9441-506861d6ebe9",
-      "location": "Gurugram",
-      "source": "careers"
-    }
-  ],
   "trackier": [
     {
       "title": "Content Intern - Hybrid",
@@ -123,17 +109,23 @@
       "source": "careers"
     }
   ],
-  "smart-working": [
+  "taylor-and-francis-group": [
     {
-      "title": "Lead PHP/Symfony Engineer (Remote, Full-Time) - [HR191]",
-      "url": "https://jobs.lever.co/smart-working-solutions/eb63f1a9-443b-48a4-88ec-99c8516a8c06",
-      "location": "Noida",
+      "title": "Marketing Manager (B2C)",
+      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000154977409",
+      "location": "New Delhi, in",
       "source": "careers"
     },
     {
-      "title": "Senior Full Stack Developer (Remote, Contractual) [HR214]",
-      "url": "https://jobs.lever.co/smart-working-solutions/63807795-e2bd-4254-aea0-10f79c7027c3",
-      "location": "Delhi",
+      "title": "Senior Marketing Manager – Academic & Government Affairs",
+      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000153702074",
+      "location": "New Delhi, in",
+      "source": "careers"
+    },
+    {
+      "title": "Marketing Manager (B2B)",
+      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000153705959",
+      "location": "New Delhi, in",
       "source": "careers"
     }
   ],
@@ -199,6 +191,28 @@
       "source": "careers"
     }
   ],
+  "ontic": [
+    {
+      "title": "Manager, Product Design",
+      "url": "https://jobs.ashbyhq.com/Ontic/d47d7285-75bd-43cb-87e4-f06070249283",
+      "location": "Noida, India",
+      "source": "careers"
+    }
+  ],
+  "primevigilance": [
+    {
+      "title": "Operations Manager (PV Technology)",
+      "url": "https://careers.smartrecruiters.com/Ergomed/744000155453259",
+      "location": "Noida, in",
+      "source": "careers"
+    },
+    {
+      "title": "Finance Project Coordinator",
+      "url": "https://careers.smartrecruiters.com/Ergomed/744000147199784",
+      "location": "Noida, in",
+      "source": "careers"
+    }
+  ],
   "map": [
     {
       "title": "AEM - UI EDS - Consultant",
@@ -219,68 +233,6 @@
       "source": "careers"
     }
   ],
-  "ontic": [
-    {
-      "title": "Manager, Product Design",
-      "url": "https://jobs.ashbyhq.com/Ontic/d47d7285-75bd-43cb-87e4-f06070249283",
-      "location": "Noida, India",
-      "source": "careers"
-    }
-  ],
-  "primevigilance": [
-    {
-      "title": "Finance Project Coordinator",
-      "url": "https://careers.smartrecruiters.com/Ergomed/744000147199784",
-      "location": "Noida, in",
-      "source": "careers"
-    }
-  ],
-  "taylor-and-francis-group": [
-    {
-      "title": "Marketing Manager (B2C)",
-      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000154977409",
-      "location": "New Delhi, in",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Marketing Manager – Academic & Government Affairs",
-      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000153702074",
-      "location": "New Delhi, in",
-      "source": "careers"
-    },
-    {
-      "title": "Marketing Manager (B2B)",
-      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000153705959",
-      "location": "New Delhi, in",
-      "source": "careers"
-    }
-  ],
-  "alphasense": [
-    {
-      "title": "Business Analyst II",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8857586002",
-      "location": "Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Compliance Analyst, Expert Network",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8693025002",
-      "location": "Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Content Analyst",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8025882002",
-      "location": "Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Join AlphaSense India Talent Community",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/7119398002",
-      "location": "Delhi",
-      "source": "careers"
-    }
-  ],
   "wizikey": [
     {
       "title": "Sales Executive - B2B SaaS",
@@ -298,38 +250,6 @@
       "title": "Sales Manager – Media Sales & Advertising Sales( 4-8 yrs)",
       "url": "https://careers.smartrecruiters.com/Wizikey/744000147203109",
       "location": "Gurugram, in",
-      "source": "careers"
-    }
-  ],
-  "welocalize": [
-    {
-      "title": "Associate Project Manager- Gen AI Operations",
-      "url": "https://jobs.lever.co/weloglobal/b1e0450f-3f8e-4c0d-8db5-f2e40278f8fa",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Associate Technical Publication Engineer",
-      "url": "https://jobs.lever.co/weloglobal/7903f79a-fe0f-46e3-ac8b-83b607574453",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Hindi Linguist",
-      "url": "https://jobs.lever.co/weloglobal/b1209960-15d0-4bca-883f-0304548215c0",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "IT Support Engineer",
-      "url": "https://jobs.lever.co/weloglobal/952e6188-856a-490a-bf4d-d7e2b0ff484f",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Lead Program Manager- Generative AI Data Operations",
-      "url": "https://jobs.lever.co/weloglobal/7a1cd362-365b-41a3-b8b7-d484c749dc36",
-      "location": "Gurgaon, India",
       "source": "careers"
     }
   ],
@@ -419,6 +339,32 @@
       "source": "careers"
     }
   ],
+  "alphasense": [
+    {
+      "title": "Business Analyst II",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8857586002",
+      "location": "Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Compliance Analyst, Expert Network",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8693025002",
+      "location": "Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Content Analyst",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8025882002",
+      "location": "Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Join AlphaSense India Talent Community",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/7119398002",
+      "location": "Delhi",
+      "source": "careers"
+    }
+  ],
   "cint": [
     {
       "title": "Senior Analyst, Survey Programming & Data Scrubbing ",
@@ -436,6 +382,66 @@
       "title": "Survey Programming & Data Scrubbing Consultant",
       "url": "https://careers.smartrecruiters.com/Cint/744000152914180",
       "location": "Gurugram, in",
+      "source": "careers"
+    }
+  ],
+  "smart-working": [
+    {
+      "title": "Lead PHP/Symfony Engineer (Remote, Full-Time) - [HR191]",
+      "url": "https://jobs.lever.co/smart-working-solutions/eb63f1a9-443b-48a4-88ec-99c8516a8c06",
+      "location": "Noida",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Full Stack Developer (Remote, Contractual) [HR214]",
+      "url": "https://jobs.lever.co/smart-working-solutions/63807795-e2bd-4254-aea0-10f79c7027c3",
+      "location": "Delhi",
+      "source": "careers"
+    }
+  ],
+  "athena-education": [
+    {
+      "title": "Associate/ Associate Manager - Writing",
+      "url": "https://jobs.lever.co/athena-education/8f9cb4b5-155f-4eae-8f77-ef801a4110da",
+      "location": "Gurugram",
+      "source": "careers"
+    },
+    {
+      "title": "Technical Director- Writing",
+      "url": "https://jobs.lever.co/athena-education/4b1432e7-7ed4-4502-9441-506861d6ebe9",
+      "location": "Gurugram",
+      "source": "careers"
+    }
+  ],
+  "welocalize": [
+    {
+      "title": "Associate Project Manager- Gen AI Operations",
+      "url": "https://jobs.lever.co/weloglobal/b1e0450f-3f8e-4c0d-8db5-f2e40278f8fa",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Associate Technical Publication Engineer",
+      "url": "https://jobs.lever.co/weloglobal/7903f79a-fe0f-46e3-ac8b-83b607574453",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Hindi Linguist",
+      "url": "https://jobs.lever.co/weloglobal/b1209960-15d0-4bca-883f-0304548215c0",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "IT Support Engineer",
+      "url": "https://jobs.lever.co/weloglobal/952e6188-856a-490a-bf4d-d7e2b0ff484f",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Lead Program Manager- Generative AI Data Operations",
+      "url": "https://jobs.lever.co/weloglobal/7a1cd362-365b-41a3-b8b7-d484c749dc36",
+      "location": "Gurgaon, India",
       "source": "careers"
     }
   ],
