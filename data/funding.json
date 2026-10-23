@@ -1,18 +1,19 @@
 {
+  "travclan": {
+    "amount": "$5 Mn",
+    "title": "[Update] TravClan Raises $5 Mn From Flipkart, August One",
+    "url": "https://inc42.com/buzz/flipkart-acquires-minority-stake-in-travel-tech-startup-travclan-to-scale-offerings/",
+    "date": "Thu, 22 Oct 2026 11:21:47 +0000",
+    "source": "Inc42",
+    "history": []
+  },
   "invest-india": {
     "amount": "₹35 Cr",
-    "title": "IndiQube To Invest ₹35 Cr In Office Space Developer SaiEdge Realty",
-    "url": "https://inc42.com/buzz/indiqube-to-invest-%e2%82%b935-cr-in-office-space-developer-saiedge-realty/",
-    "date": "Tue, 20 Oct 2026 08:44:42 +0000",
-    "source": "Inc42",
+    "title": "IndiQube to invest Rs 35 Cr in SaiEdge Realty for 49% stake",
+    "url": "https://entrackr.com/news/indiqube-to-invest-rs-35-cr-in-saiedge-realty-for-49-stake-12690289",
+    "date": "Mon, 19 Oct 2026 19:19:33 +0530",
+    "source": "Entrackr",
     "history": [
-      {
-        "amount": "₹35 Cr",
-        "title": "IndiQube to invest Rs 35 Cr in SaiEdge Realty for 49% stake",
-        "url": "https://entrackr.com/news/indiqube-to-invest-rs-35-cr-in-saiedge-realty-for-49-stake-12690289",
-        "date": "Mon, 19 Oct 2026 19:19:33 +0530",
-        "source": "Entrackr"
-      },
       {
         "amount": "$550 Mn",
         "title": "Accel Closes Ninth India Fund With $550 Mn Corpus To Invest In AI, Deeptech",
@@ -46,6 +47,13 @@
         "title": "Delhi Government Plans To Invest ₹15,000 Cr To Fuel Electric Mobility",
         "url": "https://inc42.com/buzz/delhi-government-plans-to-invest-%e2%82%b915000-cr-to-fuel-electric-mobility/",
         "date": "2026-06-29",
+        "source": "Inc42"
+      },
+      {
+        "amount": "$30 Bn",
+        "title": "AirTrunk To Invest $30 Bn In India To Set Up 5 GW Data Centre",
+        "url": "https://inc42.com/buzz/airtrunk-to-invest-30-bn-in-india-to-set-up-5-gw-data-centre/",
+        "date": "2026-06-05",
         "source": "Inc42"
       }
     ]
@@ -164,23 +172,6 @@
         "url": "https://inc42.com/buzz/urban-company-raises-inr-400-cr-from-dharana-capital-via-secondary-deal/",
         "date": "2024-07-17",
         "source": "Inc42"
-      }
-    ]
-  },
-  "tonbo-imaging": {
-    "amount": "₹255 Cr",
-    "round": "IPO",
-    "title": "Tonbo Imaging raises Rs 255 Cr from anchor investors ahead of IPO",
-    "url": "https://entrackr.com/news/tonbo-imaging-raises-rs-255-cr-from-anchor-investors-ahead-of-ipo-12678412",
-    "date": "Thu, 15 Oct 2026 13:44:03 +0530",
-    "source": "Entrackr",
-    "history": [
-      {
-        "round": "IPO",
-        "title": "Tonbo Imaging Raises 21 mn in Pre Ipo Round",
-        "url": "https://entrackr.com/snippets/tonbo-imaging-raises-21-mn-in-pre-ipo-round-8921571",
-        "date": "2025-04-03",
-        "source": "Entrackr"
       }
     ]
   },
@@ -2710,15 +2701,6 @@
     "source": "Entrackr",
     "history": []
   },
-  "holiday-tribe": {
-    "amount": "₹25 Cr",
-    "round": "Pre Series A",
-    "title": "Holiday Tribe Raises rs 25 cr in Pre Series a Round",
-    "url": "https://entrackr.com/snippets/holiday-tribe-raises-rs-25-cr-in-pre-series-a-round-9653385",
-    "date": "2025-08-12",
-    "source": "Entrackr",
-    "history": []
-  },
   "truemeds": {
     "round": "Series C",
     "title": "Truemeds Closes 85 mn Series c Round Led by Accel And Peakxv",
@@ -3103,6 +3085,14 @@
     "source": "Entrackr",
     "history": []
   },
+  "tonbo-imaging": {
+    "round": "IPO",
+    "title": "Tonbo Imaging Raises 21 mn in Pre Ipo Round",
+    "url": "https://entrackr.com/snippets/tonbo-imaging-raises-21-mn-in-pre-ipo-round-8921571",
+    "date": "2025-04-03",
+    "source": "Entrackr",
+    "history": []
+  },
   "firefly-diamonds": {
     "round": "Seed",
     "title": "Firefly Diamonds Raises 3 mn in Seed Round Led by Westbridge Capital",
@@ -3221,6 +3211,14 @@
     "title": "Eximius Ventures Floats 30 mn Fund For Pre Seed Investments",
     "url": "https://entrackr.com/snippets/eximius-ventures-floats-30-mn-fund-for-pre-seed-investments-8646482",
     "date": "2025-01-23",
+    "source": "Entrackr",
+    "history": []
+  },
+  "chelvies-coffee": {
+    "round": "Pre Series A",
+    "title": "Chelvies Coffee Raises 1 mn in Pre Series a Round",
+    "url": "https://entrackr.com/snippets/chelvies-coffee-raises-1-mn-in-pre-series-a-round-8640133",
+    "date": "2025-01-21",
     "source": "Entrackr",
     "history": []
   },
@@ -3958,6 +3956,14 @@
     "title": "Sequoia Backed Gokwik Raises 35 mn in Series b Round",
     "url": "https://entrackr.com/2022/05/sequoia-backed-gokwik-raises-35-mn-in-series-b-round/",
     "date": "2022-05-11",
+    "source": "Entrackr",
+    "history": []
+  },
+  "nutritap": {
+    "round": "Pre Series A",
+    "title": "Retail Tech Startup Nutritap Raises 1 5 mn in Pre Series a",
+    "url": "https://entrackr.com/2022/05/retail-tech-startup-nutritap-raises-1-5-mn-in-pre-series-a/",
+    "date": "2022-05-10",
     "source": "Entrackr",
     "history": []
   },
