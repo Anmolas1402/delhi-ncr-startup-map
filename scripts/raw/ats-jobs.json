@@ -43,6 +43,34 @@
       "source": "careers"
     }
   ],
+  "aljomaih-energy-and-water-company": [
+    {
+      "title": "Techno Commercial Senior Manager - Wind",
+      "url": "https://apply.workable.com/j/B26D12E5F2",
+      "location": "Gurugram, India",
+      "source": "careers"
+    }
+  ],
+  "the-knot-worldwide": [
+    {
+      "title": "Account Executive, Core",
+      "url": "https://job-boards.greenhouse.io/theknotworldwide/jobs/5406517008",
+      "location": "Gurugram, Haryana, India",
+      "source": "careers"
+    },
+    {
+      "title": "Sales Associate, Venue",
+      "url": "https://job-boards.greenhouse.io/theknotworldwide/jobs/5404653008",
+      "location": "Gurugram, Haryana, India",
+      "source": "careers"
+    },
+    {
+      "title": "Sales Associate, Venue (Field)",
+      "url": "https://job-boards.greenhouse.io/theknotworldwide/jobs/5437509008",
+      "location": "Gurugram, Haryana, India",
+      "source": "careers"
+    }
+  ],
   "teleport": [
     {
       "title": "Legal Counsel II",
@@ -75,51 +103,85 @@
       "source": "careers"
     }
   ],
-  "aljomaih-energy-and-water-company": [
+  "smart-working": [
     {
-      "title": "Techno Commercial Senior Manager - Wind",
-      "url": "https://apply.workable.com/j/B26D12E5F2",
-      "location": "Gurugram, India",
+      "title": "Lead PHP/Symfony Engineer (Remote, Full-Time) - [HR191]",
+      "url": "https://jobs.lever.co/smart-working-solutions/eb63f1a9-443b-48a4-88ec-99c8516a8c06",
+      "location": "Noida",
       "source": "careers"
     }
   ],
-  "the-knot-worldwide": [
+  "trackier": [
     {
-      "title": "Account Executive, Core",
-      "url": "https://job-boards.greenhouse.io/theknotworldwide/jobs/5406517008",
-      "location": "Gurugram, Haryana, India",
+      "title": "Business Development Representative - Apptrove",
+      "url": "https://apply.workable.com/j/72C52AF55B",
+      "location": "Noida, India",
       "source": "careers"
     },
     {
-      "title": "Sales Associate, Venue",
-      "url": "https://job-boards.greenhouse.io/theknotworldwide/jobs/5404653008",
-      "location": "Gurugram, Haryana, India",
+      "title": "Business Development Representative - Trackier",
+      "url": "https://apply.workable.com/j/63CCB35972",
+      "location": "Noida, India",
       "source": "careers"
     },
     {
-      "title": "Sales Associate, Venue (Field)",
-      "url": "https://job-boards.greenhouse.io/theknotworldwide/jobs/5437509008",
-      "location": "Gurugram, Haryana, India",
-      "source": "careers"
-    }
-  ],
-  "taylor-and-francis-group": [
-    {
-      "title": "Marketing Manager (B2C)",
-      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000156740319",
-      "location": "New Delhi, in",
+      "title": "Content Intern - Hybrid",
+      "url": "https://apply.workable.com/j/3491801CB7",
+      "location": "Noida, India",
       "source": "careers"
     },
     {
-      "title": "Marketing Manager (B2B)",
-      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000156737649",
-      "location": "New Delhi, in",
+      "title": "Customer Success - Apptrove (Onboarding & Account Management)",
+      "url": "https://apply.workable.com/j/A29BB8BE4C",
+      "location": "Noida, India",
       "source": "careers"
     },
     {
-      "title": "Senior Marketing Manager – Academic & Government Affairs",
-      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000156737169",
-      "location": "New Delhi, in",
+      "title": "Customer Success- Trackier (Account Management)",
+      "url": "https://apply.workable.com/j/B56355EBA6",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Engineering Manager - Affnook (Remote)",
+      "url": "https://apply.workable.com/j/D0177E5AC5",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Engineering Manager - Apptrove",
+      "url": "https://apply.workable.com/j/2FEE06A3C4",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Graphic Design Intern",
+      "url": "https://apply.workable.com/j/E39824ABBB",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Performance Marketing Lead (Growth & Operations) - B.Tech",
+      "url": "https://apply.workable.com/j/6D6218644C",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Product Manager",
+      "url": "https://apply.workable.com/j/14A8660015",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Business Development Represenatative - Trackier",
+      "url": "https://apply.workable.com/j/0B96C287AF",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Business Development Representative - Apptrove",
+      "url": "https://apply.workable.com/j/C23D61BB0A",
+      "location": "Noida, India",
       "source": "careers"
     }
   ],
@@ -225,6 +287,26 @@
       "source": "careers"
     }
   ],
+  "taylor-and-francis-group": [
+    {
+      "title": "Marketing Manager (B2C)",
+      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000156740319",
+      "location": "New Delhi, in",
+      "source": "careers"
+    },
+    {
+      "title": "Marketing Manager (B2B)",
+      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000156737649",
+      "location": "New Delhi, in",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Marketing Manager – Academic & Government Affairs",
+      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000156737169",
+      "location": "New Delhi, in",
+      "source": "careers"
+    }
+  ],
   "primevigilance": [
     {
       "title": "Senior Principal Consultant ",
@@ -244,100 +326,6 @@
       "title": "Manager, Product Design",
       "url": "https://jobs.ashbyhq.com/Ontic/d47d7285-75bd-43cb-87e4-f06070249283",
       "location": "Noida, India",
-      "source": "careers"
-    }
-  ],
-  "trackier": [
-    {
-      "title": "Business Development Representative - Apptrove",
-      "url": "https://apply.workable.com/j/72C52AF55B",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Business Development Representative - Trackier",
-      "url": "https://apply.workable.com/j/63CCB35972",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Content Intern - Hybrid",
-      "url": "https://apply.workable.com/j/3491801CB7",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Customer Success - Apptrove (Onboarding & Account Management)",
-      "url": "https://apply.workable.com/j/A29BB8BE4C",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Customer Success- Trackier (Account Management)",
-      "url": "https://apply.workable.com/j/B56355EBA6",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Engineering Manager - Affnook (Remote)",
-      "url": "https://apply.workable.com/j/D0177E5AC5",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Engineering Manager - Apptrove",
-      "url": "https://apply.workable.com/j/2FEE06A3C4",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Graphic Design Intern",
-      "url": "https://apply.workable.com/j/E39824ABBB",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Performance Marketing Lead (Growth & Operations) - B.Tech",
-      "url": "https://apply.workable.com/j/6D6218644C",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Product Manager",
-      "url": "https://apply.workable.com/j/14A8660015",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Business Development Represenatative - Trackier",
-      "url": "https://apply.workable.com/j/0B96C287AF",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Business Development Representative - Apptrove",
-      "url": "https://apply.workable.com/j/C23D61BB0A",
-      "location": "Noida, India",
-      "source": "careers"
-    }
-  ],
-  "wizikey": [
-    {
-      "title": "Sales Executive - B2B SaaS",
-      "url": "https://careers.smartrecruiters.com/Wizikey/744000150346079",
-      "location": "Gurugram, in",
-      "source": "careers"
-    },
-    {
-      "title": "Sales Manager – B2B SaaS",
-      "url": "https://careers.smartrecruiters.com/Wizikey/744000148672349",
-      "location": "Gurugram, in",
-      "source": "careers"
-    },
-    {
-      "title": "Sales Manager – Media Sales & Advertising Sales( 4-8 yrs)",
-      "url": "https://careers.smartrecruiters.com/Wizikey/744000147203109",
-      "location": "Gurugram, in",
       "source": "careers"
     }
   ],
@@ -370,6 +358,70 @@
       "title": "Join AlphaSense India Talent Community",
       "url": "https://job-boards.greenhouse.io/alphasense/jobs/7119398002",
       "location": "Delhi",
+      "source": "careers"
+    }
+  ],
+  "wizikey": [
+    {
+      "title": "Sales Executive - B2B SaaS",
+      "url": "https://careers.smartrecruiters.com/Wizikey/744000150346079",
+      "location": "Gurugram, in",
+      "source": "careers"
+    },
+    {
+      "title": "Sales Manager – B2B SaaS",
+      "url": "https://careers.smartrecruiters.com/Wizikey/744000148672349",
+      "location": "Gurugram, in",
+      "source": "careers"
+    },
+    {
+      "title": "Sales Manager – Media Sales & Advertising Sales( 4-8 yrs)",
+      "url": "https://careers.smartrecruiters.com/Wizikey/744000147203109",
+      "location": "Gurugram, in",
+      "source": "careers"
+    }
+  ],
+  "shield-ai": [
+    {
+      "title": "Field Marketing Manager, India (R5942)",
+      "url": "https://jobs.lever.co/shieldai/28136dd4-edd8-4da6-a6a1-7ce139654c96",
+      "location": "New Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Proposal Manager",
+      "url": "https://jobs.lever.co/shieldai/8a7a6074-0334-4f08-a6d7-303580f5fb01",
+      "location": "New Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Software Engineer, Autonomy Applications Engineering",
+      "url": "https://jobs.lever.co/shieldai/c223a9c5-e3b3-4da1-b523-1b1045bdf296",
+      "location": "New Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Staff BD Account Executive - Autonomy Specialist, India (R6015)",
+      "url": "https://jobs.lever.co/shieldai/3964b72e-ae5a-4a9f-a197-1ef07854644d",
+      "location": "New Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Staff Engineer, Software Autonomy (R5125)",
+      "url": "https://jobs.lever.co/shieldai/0a4c3e5c-3b63-4f16-a483-3a8247f78228",
+      "location": "New Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Simulation Specialist, India (R6016)",
+      "url": "https://jobs.lever.co/shieldai/dc5f3c97-0b1f-4fc7-bd7e-b4a8504486b5",
+      "location": "New Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Staff Software Engineer, Autonomy Applications Engineering",
+      "url": "https://jobs.lever.co/shieldai/20ba2fbb-f9b3-4408-ac5c-7809a8446ea3",
+      "location": "New Delhi",
       "source": "careers"
     }
   ],
@@ -476,58 +528,6 @@
       "title": "Survey Programming & Data Scrubbing Consultant",
       "url": "https://careers.smartrecruiters.com/Cint/744000152914180",
       "location": "Gurugram, in",
-      "source": "careers"
-    }
-  ],
-  "smart-working": [
-    {
-      "title": "Lead PHP/Symfony Engineer (Remote, Full-Time) - [HR191]",
-      "url": "https://jobs.lever.co/smart-working-solutions/eb63f1a9-443b-48a4-88ec-99c8516a8c06",
-      "location": "Noida",
-      "source": "careers"
-    }
-  ],
-  "shield-ai": [
-    {
-      "title": "Field Marketing Manager, India (R5942)",
-      "url": "https://jobs.lever.co/shieldai/28136dd4-edd8-4da6-a6a1-7ce139654c96",
-      "location": "New Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Proposal Manager",
-      "url": "https://jobs.lever.co/shieldai/8a7a6074-0334-4f08-a6d7-303580f5fb01",
-      "location": "New Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Software Engineer, Autonomy Applications Engineering",
-      "url": "https://jobs.lever.co/shieldai/c223a9c5-e3b3-4da1-b523-1b1045bdf296",
-      "location": "New Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Staff BD Account Executive - Autonomy Specialist, India (R6015)",
-      "url": "https://jobs.lever.co/shieldai/3964b72e-ae5a-4a9f-a197-1ef07854644d",
-      "location": "New Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Staff Engineer, Software Autonomy (R5125)",
-      "url": "https://jobs.lever.co/shieldai/0a4c3e5c-3b63-4f16-a483-3a8247f78228",
-      "location": "New Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Simulation Specialist, India (R6016)",
-      "url": "https://jobs.lever.co/shieldai/dc5f3c97-0b1f-4fc7-bd7e-b4a8504486b5",
-      "location": "New Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Staff Software Engineer, Autonomy Applications Engineering",
-      "url": "https://jobs.lever.co/shieldai/20ba2fbb-f9b3-4408-ac5c-7809a8446ea3",
-      "location": "New Delhi",
       "source": "careers"
     }
   ],
