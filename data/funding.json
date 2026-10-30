@@ -1,4 +1,56 @@
 {
+  "navi": {
+    "amount": "₹940 Cr",
+    "title": "Decoding: Sachin Bansal retains 84.34% stake in Navi after Rs 940 Cr Prosus investment",
+    "url": "https://entrackr.com/decoding/decoding-sachin-bansal-retains-8434-stake-in-navi-after-rs-940-cr-prosus-investment-12766936",
+    "date": "Fri, 30 Oct 2026 10:42:09 +0530",
+    "source": "Entrackr",
+    "history": [
+      {
+        "round": "IPO",
+        "title": "Navi Raises 100 mn From Prosus Ahead of Ipo",
+        "url": "https://entrackr.com/news/navi-raises-100-mn-from-prosus-ahead-of-ipo-12396548",
+        "date": "2026-08-19",
+        "source": "Entrackr"
+      },
+      {
+        "amount": "$100 Mn",
+        "round": "IPO",
+        "title": "IPO-Bound Navi Raises $100 Mn From Prosus In Maiden Institutional Round",
+        "url": "https://inc42.com/buzz/ipo-bound-navi-raises-100-mn-from-prosus-in-maiden-institutional-round/",
+        "date": "2026-08-19",
+        "source": "Inc42"
+      },
+      {
+        "round": "IPO",
+        "title": "Navi Plans To File For IPO By Fiscal-End, In Talks For Equity Funding",
+        "url": "https://inc42.com/buzz/navi-plans-to-file-for-ipo-by-fiscal-end-in-talks-for-equity-funding/",
+        "date": "2026-07-06",
+        "source": "Inc42"
+      },
+      {
+        "round": "Debt",
+        "title": "Exclusive Sachin Bansals Navi Raises 20 mn Debt",
+        "url": "https://entrackr.com/exclusive/exclusive-sachin-bansals-navi-raises-20-mn-debt-9585170",
+        "date": "2025-07-28",
+        "source": "Entrackr"
+      },
+      {
+        "amount": "₹150 Cr",
+        "title": "Exclusive Sachin Bansals Navi Raises rs 150 cr Via Ncds",
+        "url": "https://entrackr.com/2024/05/exclusive-sachin-bansals-navi-raises-rs-150-cr-via-ncds/",
+        "date": "2024-05-22",
+        "source": "Entrackr"
+      },
+      {
+        "amount": "₹600 Cr",
+        "title": "Sachin Bansal Led Navi Set to Raise rs 600 cr Via Ncds",
+        "url": "https://entrackr.com/2024/02/sachin-bansal-led-navi-set-to-raise-rs-600-cr-via-ncds/",
+        "date": "2024-02-12",
+        "source": "Entrackr"
+      }
+    ]
+  },
   "bijnis": {
     "amount": "₹27 Cr",
     "title": "Bijnis rebrands as Zorit, raises Rs 27 Cr led by Sparrow Capital",
@@ -7,72 +59,23 @@
     "source": "Entrackr",
     "history": []
   },
-  "invest-india": {
-    "amount": "$3.5 Bn",
-    "title": "Cognizant In Talks To Invest In Sarvam At $3.5 Bn To $4 Bn Valuation: Report",
-    "url": "https://inc42.com/buzz/cognizant-in-talks-to-invest-in-sarvam-at-3-5-bn-to-4-bn-valuation-report/",
-    "date": "Wed, 28 Oct 2026 09:50:02 +0000",
-    "source": "Inc42",
-    "history": [
-      {
-        "amount": "$550 Mn",
-        "title": "Accel Closes Ninth India Fund With $550 Mn Corpus To Invest In AI, Deeptech",
-        "url": "https://inc42.com/buzz/accel-closes-ninth-india-fund-with-550-mn-corpus-to-invest-in-ai-deeptech/",
-        "date": "2026-08-12",
-        "source": "Inc42"
-      },
-      {
-        "amount": "$250 Mn",
-        "title": "Semiconductor Major Marvell To Invest $250 Mn in India, Double Headcount",
-        "url": "https://inc42.com/buzz/semiconductor-major-marvell-to-invest-250-mn-in-india-double-headcount/",
-        "date": "2026-07-29",
-        "source": "Inc42"
-      },
-      {
-        "amount": "₹65 Cr",
-        "title": "IndiaMART To Invest ₹65 Cr More In Fleetx, Raise Stake To 25.8%",
-        "url": "https://inc42.com/buzz/indiamart-to-invest-%e2%82%b965-cr-more-in-fleetx-raise-stake-to-25-8/",
-        "date": "2026-07-27",
-        "source": "Inc42"
-      },
-      {
-        "amount": "₹100 Cr",
-        "title": "Paytm Drops Bonus Share Plan to Invest rs 100 cr in Paytm Money",
-        "url": "https://entrackr.com/news/paytm-drops-bonus-share-plan-to-invest-rs-100-cr-in-paytm-money-12183396",
-        "date": "2026-07-21",
-        "source": "Entrackr"
-      },
-      {
-        "amount": "₹15,000 Cr",
-        "title": "Delhi Government Plans To Invest ₹15,000 Cr To Fuel Electric Mobility",
-        "url": "https://inc42.com/buzz/delhi-government-plans-to-invest-%e2%82%b915000-cr-to-fuel-electric-mobility/",
-        "date": "2026-06-29",
-        "source": "Inc42"
-      },
-      {
-        "amount": "$30 Bn",
-        "title": "AirTrunk To Invest $30 Bn In India To Set Up 5 GW Data Centre",
-        "url": "https://inc42.com/buzz/airtrunk-to-invest-30-bn-in-india-to-set-up-5-gw-data-centre/",
-        "date": "2026-06-05",
-        "source": "Inc42"
-      }
-    ]
+  "rotoris": {
+    "amount": "₹70 Cr",
+    "round": "Series A",
+    "title": "Luxury watch brand Rotoris raises Rs 70 Cr in Series A round led by Blume Ventures",
+    "url": "https://entrackr.com/news/luxury-watch-brand-rotoris-raises-rs-70-cr-in-series-a-round-led-by-blume-ventures-12757062",
+    "date": "Tue, 27 Oct 2026 13:16:11 +0530",
+    "source": "Entrackr",
+    "history": []
   },
   "troovy": {
     "amount": "₹100 Cr",
-    "title": "Healthy Snacking Brand Troovy Bags ₹100 Cr To Expand Offline Presence, Enter New Categories",
-    "url": "https://inc42.com/buzz/healthy-snacking-brand-troovy-bags-%e2%82%b9100-cr-to-expand-offline-presence-enter-new-categories/",
-    "date": "Tue, 27 Oct 2026 12:30:34 +0000",
-    "source": "Inc42",
+    "round": "Series B",
+    "title": "Fireside Ventures leads Rs 100 Cr Series B round in snack brand Troovy",
+    "url": "https://entrackr.com/news/fireside-ventures-leads-rs-100-cr-series-b-round-in-snack-brand-troovy-12755228",
+    "date": "Tue, 27 Oct 2026 13:00:37 +0530",
+    "source": "Entrackr",
     "history": [
-      {
-        "amount": "₹100 Cr",
-        "round": "Series B",
-        "title": "Fireside Ventures leads Rs 100 Cr Series B round in snack brand Troovy",
-        "url": "https://entrackr.com/news/fireside-ventures-leads-rs-100-cr-series-b-round-in-snack-brand-troovy-12755228",
-        "date": "Tue, 27 Oct 2026 13:00:37 +0530",
-        "source": "Entrackr"
-      },
       {
         "amount": "₹200 Cr",
         "title": "Exclusive Snack Brand Troovy to Raise up to rs 200 cr Led by Adia",
@@ -103,15 +106,6 @@
         "source": "Entrackr"
       }
     ]
-  },
-  "rotoris": {
-    "amount": "₹70 Cr",
-    "round": "Series A",
-    "title": "Luxury watch brand Rotoris raises Rs 70 Cr in Series A round led by Blume Ventures",
-    "url": "https://entrackr.com/news/luxury-watch-brand-rotoris-raises-rs-70-cr-in-series-a-round-led-by-blume-ventures-12757062",
-    "date": "Tue, 27 Oct 2026 13:16:11 +0530",
-    "source": "Entrackr",
-    "history": []
   },
   "yuma-energy": {
     "amount": "$35 Mn",
@@ -195,51 +189,6 @@
     "source": "Inc42",
     "history": []
   },
-  "navi": {
-    "round": "IPO",
-    "title": "Navi Raises 100 mn From Prosus Ahead of Ipo",
-    "url": "https://entrackr.com/news/navi-raises-100-mn-from-prosus-ahead-of-ipo-12396548",
-    "date": "2026-08-19",
-    "source": "Entrackr",
-    "history": [
-      {
-        "amount": "$100 Mn",
-        "round": "IPO",
-        "title": "IPO-Bound Navi Raises $100 Mn From Prosus In Maiden Institutional Round",
-        "url": "https://inc42.com/buzz/ipo-bound-navi-raises-100-mn-from-prosus-in-maiden-institutional-round/",
-        "date": "2026-08-19",
-        "source": "Inc42"
-      },
-      {
-        "round": "IPO",
-        "title": "Navi Plans To File For IPO By Fiscal-End, In Talks For Equity Funding",
-        "url": "https://inc42.com/buzz/navi-plans-to-file-for-ipo-by-fiscal-end-in-talks-for-equity-funding/",
-        "date": "2026-07-06",
-        "source": "Inc42"
-      },
-      {
-        "round": "Debt",
-        "title": "Exclusive Sachin Bansals Navi Raises 20 mn Debt",
-        "url": "https://entrackr.com/exclusive/exclusive-sachin-bansals-navi-raises-20-mn-debt-9585170",
-        "date": "2025-07-28",
-        "source": "Entrackr"
-      },
-      {
-        "amount": "₹150 Cr",
-        "title": "Exclusive Sachin Bansals Navi Raises rs 150 cr Via Ncds",
-        "url": "https://entrackr.com/2024/05/exclusive-sachin-bansals-navi-raises-rs-150-cr-via-ncds/",
-        "date": "2024-05-22",
-        "source": "Entrackr"
-      },
-      {
-        "amount": "₹600 Cr",
-        "title": "Sachin Bansal Led Navi Set to Raise rs 600 cr Via Ncds",
-        "url": "https://entrackr.com/2024/02/sachin-bansal-led-navi-set-to-raise-rs-600-cr-via-ncds/",
-        "date": "2024-02-12",
-        "source": "Entrackr"
-      }
-    ]
-  },
   "dehaat": {
     "amount": "₹35 Cr",
     "title": "DeHaat’s Honest Farms Raises ₹35 Cr To Expand Retail Footprint, Product Portfolio",
@@ -307,6 +256,57 @@
         "title": "Shiprocket To Raise INR 219 Cr From KDT Ventures, Others",
         "url": "https://inc42.com/buzz/shiprocket-to-raise-inr-219-cr-from-kdt-ventures-others/",
         "date": "2024-12-28",
+        "source": "Inc42"
+      }
+    ]
+  },
+  "invest-india": {
+    "amount": "$550 Mn",
+    "title": "Accel Closes Ninth India Fund With $550 Mn Corpus To Invest In AI, Deeptech",
+    "url": "https://inc42.com/buzz/accel-closes-ninth-india-fund-with-550-mn-corpus-to-invest-in-ai-deeptech/",
+    "date": "2026-08-12",
+    "source": "Inc42",
+    "history": [
+      {
+        "amount": "$250 Mn",
+        "title": "Semiconductor Major Marvell To Invest $250 Mn in India, Double Headcount",
+        "url": "https://inc42.com/buzz/semiconductor-major-marvell-to-invest-250-mn-in-india-double-headcount/",
+        "date": "2026-07-29",
+        "source": "Inc42"
+      },
+      {
+        "amount": "₹65 Cr",
+        "title": "IndiaMART To Invest ₹65 Cr More In Fleetx, Raise Stake To 25.8%",
+        "url": "https://inc42.com/buzz/indiamart-to-invest-%e2%82%b965-cr-more-in-fleetx-raise-stake-to-25-8/",
+        "date": "2026-07-27",
+        "source": "Inc42"
+      },
+      {
+        "amount": "₹100 Cr",
+        "title": "Paytm Drops Bonus Share Plan to Invest rs 100 cr in Paytm Money",
+        "url": "https://entrackr.com/news/paytm-drops-bonus-share-plan-to-invest-rs-100-cr-in-paytm-money-12183396",
+        "date": "2026-07-21",
+        "source": "Entrackr"
+      },
+      {
+        "amount": "₹15,000 Cr",
+        "title": "Delhi Government Plans To Invest ₹15,000 Cr To Fuel Electric Mobility",
+        "url": "https://inc42.com/buzz/delhi-government-plans-to-invest-%e2%82%b915000-cr-to-fuel-electric-mobility/",
+        "date": "2026-06-29",
+        "source": "Inc42"
+      },
+      {
+        "amount": "$30 Bn",
+        "title": "AirTrunk To Invest $30 Bn In India To Set Up 5 GW Data Centre",
+        "url": "https://inc42.com/buzz/airtrunk-to-invest-30-bn-in-india-to-set-up-5-gw-data-centre/",
+        "date": "2026-06-05",
+        "source": "Inc42"
+      },
+      {
+        "amount": "$20 Mn",
+        "title": "Cars24 To Invest $20 Mn In Early Stage AI Startups",
+        "url": "https://inc42.com/buzz/cars24-to-invest-20-mn-in-early-stage-ai-startups/",
+        "date": "2026-06-01",
         "source": "Inc42"
       }
     ]
