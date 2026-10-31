@@ -1,11 +1,18 @@
 {
   "navi": {
-    "amount": "₹940 Cr",
-    "title": "Decoding: Sachin Bansal retains 84.34% stake in Navi after Rs 940 Cr Prosus investment",
-    "url": "https://entrackr.com/decoding/decoding-sachin-bansal-retains-8434-stake-in-navi-after-rs-940-cr-prosus-investment-12766936",
-    "date": "Fri, 30 Oct 2026 10:42:09 +0530",
-    "source": "Entrackr",
+    "amount": "$100 Mn",
+    "title": "[Update] CCI Clears Navi&#8217;s $100 Mn Investment From Prosus",
+    "url": "https://inc42.com/buzz/ipo-bound-navi-raises-100-mn-from-prosus-in-maiden-institutional-round/",
+    "date": "Fri, 30 Oct 2026 14:25:27 +0000",
+    "source": "Inc42",
     "history": [
+      {
+        "amount": "₹940 Cr",
+        "title": "Decoding: Sachin Bansal retains 84.34% stake in Navi after Rs 940 Cr Prosus investment",
+        "url": "https://entrackr.com/decoding/decoding-sachin-bansal-retains-8434-stake-in-navi-after-rs-940-cr-prosus-investment-12766936",
+        "date": "Fri, 30 Oct 2026 10:42:09 +0530",
+        "source": "Entrackr"
+      },
       {
         "round": "IPO",
         "title": "Navi Raises 100 mn From Prosus Ahead of Ipo",
@@ -41,23 +48,56 @@
         "url": "https://entrackr.com/2024/05/exclusive-sachin-bansals-navi-raises-rs-150-cr-via-ncds/",
         "date": "2024-05-22",
         "source": "Entrackr"
+      }
+    ]
+  },
+  "pine-labs": {
+    "amount": "$9.9 Mn",
+    "title": "Pine Labs Hits New High, Ace Blend Bags $9.9 Mn &#038; More",
+    "url": "https://inc42.com/buzz/pine-labs-hits-new-high-ace-blend-bags-9-9-mn-more/",
+    "date": "Fri, 30 Oct 2026 02:30:22 +0000",
+    "source": "Inc42",
+    "history": [
+      {
+        "round": "IPO",
+        "title": "Retail Investors Give Lukewarm Response to Pine Labs Ipo",
+        "url": "https://entrackr.com/news/retail-investors-give-lukewarm-response-to-pine-labs-ipo-10647980",
+        "date": "2025-11-11",
+        "source": "Entrackr"
       },
       {
-        "amount": "₹600 Cr",
-        "title": "Sachin Bansal Led Navi Set to Raise rs 600 cr Via Ncds",
-        "url": "https://entrackr.com/2024/02/sachin-bansal-led-navi-set-to-raise-rs-600-cr-via-ncds/",
-        "date": "2024-02-12",
+        "amount": "₹1754 Cr",
+        "round": "IPO",
+        "title": "Pine Labs Raises rs 1754 cr From Anchor Investors Ahead of Ipo",
+        "url": "https://entrackr.com/news/pine-labs-raises-rs-1754-cr-from-anchor-investors-ahead-of-ipo-10635121",
+        "date": "2025-11-07",
         "source": "Entrackr"
       }
     ]
   },
+  "smylo": {
+    "amount": "₹30 Cr",
+    "title": "Exclusive: Smylo In Talks To Raise ₹30 Cr To Expand Cat Food Portfolio",
+    "url": "https://inc42.com/buzz/exclusive-smylo-in-talks-to-raise-%e2%82%b930-cr-to-expand-cat-food-portfolio/",
+    "date": "Fri, 30 Oct 2026 02:30:12 +0000",
+    "source": "Inc42",
+    "history": []
+  },
   "bijnis": {
     "amount": "₹27 Cr",
-    "title": "Bijnis rebrands as Zorit, raises Rs 27 Cr led by Sparrow Capital",
-    "url": "https://entrackr.com/news/bijnis-rebrands-as-zorit-raises-rs-27-cr-led-by-sparrow-capital-12762019",
-    "date": "Wed, 28 Oct 2026 19:05:55 +0530",
-    "source": "Entrackr",
-    "history": []
+    "title": "Bijnis Rebrands As Zorit, Raises ₹27 Cr For B2B Quick Commerce",
+    "url": "https://inc42.com/buzz/bijnis-rebrands-as-zorit-raises-%e2%82%b927-cr-for-b2b-quick-commerce/",
+    "date": "Thu, 29 Oct 2026 16:36:22 +0000",
+    "source": "Inc42",
+    "history": [
+      {
+        "amount": "₹27 Cr",
+        "title": "Bijnis rebrands as Zorit, raises Rs 27 Cr led by Sparrow Capital",
+        "url": "https://entrackr.com/news/bijnis-rebrands-as-zorit-raises-rs-27-cr-led-by-sparrow-capital-12762019",
+        "date": "Wed, 28 Oct 2026 19:05:55 +0530",
+        "source": "Entrackr"
+      }
+    ]
   },
   "rotoris": {
     "amount": "₹70 Cr",
@@ -2232,23 +2272,6 @@
     "date": "2025-11-12",
     "source": "Entrackr",
     "history": []
-  },
-  "pine-labs": {
-    "round": "IPO",
-    "title": "Retail Investors Give Lukewarm Response to Pine Labs Ipo",
-    "url": "https://entrackr.com/news/retail-investors-give-lukewarm-response-to-pine-labs-ipo-10647980",
-    "date": "2025-11-11",
-    "source": "Entrackr",
-    "history": [
-      {
-        "amount": "₹1754 Cr",
-        "round": "IPO",
-        "title": "Pine Labs Raises rs 1754 cr From Anchor Investors Ahead of Ipo",
-        "url": "https://entrackr.com/news/pine-labs-raises-rs-1754-cr-from-anchor-investors-ahead-of-ipo-10635121",
-        "date": "2025-11-07",
-        "source": "Entrackr"
-      }
-    ]
   },
   "the-artment": {
     "amount": "₹10 Cr",
