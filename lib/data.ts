@@ -47,8 +47,13 @@ export const getJobs = (slug: string): Job[] => jobs[slug] ?? [];
 
 export type NewsItem = { title: string; url: string; date: string; source: string; company?: string };
 
-/** A role as shown on the jobs board — company page roles plus standalone ones. */
-export type BoardJob = Job & { company: string; companySlug?: string };
+/**
+ * A role as shown on the jobs board — company page roles plus standalone ones.
+ *
+ * `posted` is omitted: the board sorts and labels from `postedAt`, and leaving
+ * the prose copy out keeps it from being serialised 29,456 times.
+ */
+export type BoardJob = Omit<Job, "posted"> & { company: string; companySlug?: string };
 export type Funding = {
   amount?: string;
   round?: string;
@@ -98,18 +103,36 @@ const bySlug = new Map(companies.map((c) => [c.slug, c]));
 export const getCompany = (slug: string) => bySlug.get(slug);
 
 /**
+ * Strips the tracking query string from a listing URL.
+ *
+ * LinkedIn appends `?trk=public_jobs_topcard-title` to every job link, which
+ * is dead weight: the URL opens the same page without it. Across 26,144 of the
+ * 29,456 roles that query string alone was 1.48 MB of the board payload, and
+ * the board is serialised into the HTML of both `/` and `/jobs`.
+ */
+const cleanUrl = (url: string) => url.split("?", 1)[0];
+
+/**
  * Every role in one flat list for the jobs board: roles attached to a mapped
  * company, plus the standalone listings whose employer is not on the map.
+ *
+ * `posted` ("10 hours ago") is dropped here. It is a second, human-readable
+ * spelling of `postedAt`, only the company page renders it, and carrying it
+ * for 29,456 rows cost 0.46 MB in every page that embeds the board.
  */
 export const allJobs: BoardJob[] = [
   ...Object.entries(jobs).flatMap(([slug, list]) =>
-    list.map((j) => ({
+    list.map(({ posted: _posted, ...j }) => ({
       ...j,
+      url: cleanUrl(j.url),
       company: bySlug.get(slug)?.name ?? slug,
       companySlug: slug,
     })),
   ),
-  ...(standalone as BoardJob[]),
+  // The standalone file still carries `posted`; drop it here like the rest.
+  ...(standalone as (Job & { company: string; companySlug?: string })[]).map(
+    ({ posted: _posted, ...j }) => ({ ...j, url: cleanUrl(j.url) }),
+  ),
 ].sort((a, b) => (b.postedAt ?? "").localeCompare(a.postedAt ?? ""));
 
 /** Distinct values for a field, ordered by how many companies carry them. */

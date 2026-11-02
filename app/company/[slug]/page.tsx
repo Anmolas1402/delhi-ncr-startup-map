@@ -7,8 +7,23 @@ import { companies, getCompany, getFunding, getJobs, getNews } from "@/lib/data"
 
 type Props = { params: Promise<{ slug: string }> };
 
+/**
+ * Prerenders only the pages worth paying for up front.
+ *
+ * Building all 4,680 companies emitted 369 MB of page artifacts, and the
+ * daily refresh redeploys every one of them — roughly 1.2 GB of origin
+ * transfer a day, which is what exhausted the host's free tier on 15 Oct.
+ *
+ * The verified-address companies and the VCs are the ones people actually
+ * land on, so they stay prerendered. `dynamicParams` defaults to true, so the
+ * remaining ~4,400 are generated the first time someone opens them and cached
+ * from then on — same page, same URL, just built on demand instead of in
+ * advance.
+ */
 export function generateStaticParams() {
-  return companies.map((c) => ({ slug: c.slug }));
+  return companies
+    .filter((c) => !c.approx || c.type === "vc")
+    .map((c) => ({ slug: c.slug }));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
