@@ -47,3 +47,6 @@ next-env.d.ts
 # scratch
 /tmp/
 /.dev
+
+# cloudflare adapter build output
+/.open-next/
