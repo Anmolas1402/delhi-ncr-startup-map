@@ -4,7 +4,7 @@ import { Explorer } from "@/components/Explorer";
 import { SubscribeCard } from "@/components/SubscribeCard";
 import sponsors from "@/data/sponsors.json";
 import type { SponsorConfig } from "@/components/SponsorStrip";
-import { allJobs, areas, companies, fundingAmounts, jobText, news, sectors, stages, stats } from "@/lib/data";
+import { areas, boardTotals, companies, fundingAmounts, news, sectors, stages, stats } from "@/lib/data";
 
 export default function Home() {
   return (
@@ -14,16 +14,14 @@ export default function Home() {
           outright — the header rendered but nothing was interactive. */}
       <ClientOnly fallback={<div className="h-dvh bg-neutral-50" />}>
         <Explorer
-          companies={companies}
           areas={areas}
           sectors={sectors}
           stages={stages}
           news={news}
-          jobText={jobText}
           funding={fundingAmounts}
-          jobs={allJobs}
           sponsors={sponsors as SponsorConfig}
           digest={!!process.env.SUBSCRIBERS_URL}
+          totals={boardTotals}
         />
       </ClientOnly>
       <SubscribeCard enabled={!!process.env.SUBSCRIBERS_URL} />
@@ -49,3 +47,4 @@ export default function Home() {
     </>
   );
 }
+

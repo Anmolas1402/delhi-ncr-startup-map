@@ -154,3 +154,16 @@ export const stats = {
   hiring: companies.filter((c) => c.hiring).length,
   openJobs: companies.reduce((n, c) => n + (c.openJobs ?? 0), 0),
 };
+
+
+/**
+ * Build-time counts for the homepage shell. The board itself — all roles and
+ * companies — is fetched from /data/*.json after first paint instead of being
+ * serialised into the page (29k roles came to a 16 MB homepage); these keep
+ * the headline and chips right while it loads.
+ */
+export const boardTotals = {
+  roles: allJobs.length,
+  hiring: stats.hiring,
+  startupTier: stats.startupTier,
+};

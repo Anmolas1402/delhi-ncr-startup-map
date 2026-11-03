@@ -26,8 +26,11 @@ export function CardGrid({
     );
   }
 
+/* grid-cols-1 is load-bearing, not decorative: without an explicit track the
+     single mobile column is implicit and sized by max-content, so the widest
+     card stretched every card past the edge of the screen. */
   return (
-    <div className="grid gap-3.5 sm:grid-cols-2 xl:grid-cols-3">
+    <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2 xl:grid-cols-3">
       {companies.map((c, i) => (
         <Fragment key={c.slug}>
           {i === AFTER && interleave ? interleave : null}
@@ -38,3 +41,4 @@ export function CardGrid({
     </div>
   );
 }
+
