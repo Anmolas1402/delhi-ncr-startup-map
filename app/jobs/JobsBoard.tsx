@@ -93,7 +93,6 @@ export function JobsBoard({ initialJobs, total }: { initialJobs: BoardJob[]; tot
    */
   const [jobs, setJobs] = useState(initialJobs);
   const [loaded, setLoaded] = useState(false);
-  const [filtersOpen, setFiltersOpen] = useState(false);
   useEffect(() => {
     let live = true;
     fetch("/data/jobs.json")
@@ -146,20 +145,6 @@ export function JobsBoard({ initialJobs, total }: { initialJobs: BoardJob[]; tot
   const anyFilter = q || fn || level || maxAge !== null || salaryOnly;
   const shownCount = loaded || anyFilter ? filtered.length : total;
 
-  /* Mobile keeps the three chip groups behind a toggle: open, they pushed the
-     first job below the fold on a 390px screen. The count and summary keep the
-     active selection visible while collapsed. Desktop is untouched: sm:block
-     always shows the groups and the toggle hides itself. */
-  const activeFilterCount = (fn ? 1 : 0) + (level ? 1 : 0) + (maxAge !== null ? 1 : 0) + (salaryOnly ? 1 : 0);
-  const activeFilterSummary = [
-    fn,
-    level,
-    maxAge !== null ? (AGES.find(([, d]) => d === maxAge)?.[0] ?? null) : null,
-    salaryOnly ? "💰 With salary" : null,
-  ]
-    .filter(Boolean)
-    .join(" · ");
-
   return (
     <>
       <div className="sticky top-0 z-10 border-b border-neutral-200 bg-white/95 backdrop-blur">
@@ -189,24 +174,6 @@ export function JobsBoard({ initialJobs, total }: { initialJobs: BoardJob[]; tot
               Map
             </Link>
           </div>
-
-          <button
-            type="button"
-            onClick={() => setFiltersOpen((v) => !v)}
-            aria-expanded={filtersOpen}
-            aria-controls="job-filter-groups"
-            className="mt-2.5 flex h-9 w-full items-center justify-between rounded-lg border border-neutral-200 px-3 text-sm font-medium text-neutral-700 sm:hidden"
-          >
-            <span>
-              Filters
-              {activeFilterCount > 0 ? ` (${activeFilterCount} active)` : ""}
-            </span>
-            <span aria-hidden>{filtersOpen ? "▲" : "▼"}</span>
-          </button>
-          {!filtersOpen && activeFilterSummary && (
-            <p className="mt-1.5 text-xs text-neutral-500 sm:hidden">{activeFilterSummary}</p>
-          )}
-          <div id="job-filter-groups" className={filtersOpen ? undefined : "hidden sm:block"}>
 
           <div className="mt-2.5 flex flex-wrap items-center gap-1.5">
             <span className="mr-1 text-[11px] font-semibold uppercase tracking-wide text-neutral-400">
@@ -256,7 +223,6 @@ export function JobsBoard({ initialJobs, total }: { initialJobs: BoardJob[]; tot
               active={salaryOnly}
               onClick={() => setSalaryOnly((v) => !v)}
             />
-          </div>
           </div>
         </div>
       </div>

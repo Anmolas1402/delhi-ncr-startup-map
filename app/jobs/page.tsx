@@ -16,7 +16,7 @@ export default function JobsPage() {
       {/* Only the first screenful is serialised: the full board is ~13 MB of
           JSON, so JobsBoard fetches it from /data/jobs.json after hydration. */}
       <JobsBoard initialJobs={allJobs.slice(0, 60)} total={allJobs.length} />
-      <SubscribeCard enabled={process.env.SUBSCRIBE_ENABLED === "true"} />
+      <SubscribeCard enabled={!!process.env.SUBSCRIBERS_URL} />
     </>
   );
 }
