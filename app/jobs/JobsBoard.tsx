@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState, useSyncExternalStore } from "react";
+import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
 import type { BoardJob } from "@/lib/data";
 import { SITE } from "@/lib/site";
 // Imported rather than restated — this list had already drifted two roles
@@ -84,7 +84,35 @@ function Chip({
   );
 }
 
-export function JobsBoard({ jobs }: { jobs: BoardJob[] }) {
+export function JobsBoard({ initialJobs, total }: { initialJobs: BoardJob[]; total: number }) {
+  /**
+   * The first screenful arrives in the HTML so the page reads complete (and
+   * indexes) immediately; the full board is ~13 MB of JSON and follows from
+   * /data/jobs.json after hydration. Serialising it whole into the page made
+   * /jobs a 16 MB download.
+   */
+  const [jobs, setJobs] = useState(initialJobs);
+  const [loaded, setLoaded] = useState(false);
+  useEffect(() => {
+    let live = true;
+    fetch("/data/jobs.json")
+      .then((r) => {
+        if (!r.ok) throw new Error(`jobs ${r.status}`);
+        return r.json() as Promise<BoardJob[]>;
+      })
+      .then((all) => {
+        if (live) {
+          setJobs(all);
+          setLoaded(true);
+        }
+      })
+      .catch(() => {
+        /* The first screenful still works; the chips keep their counts hidden. */
+      });
+    return () => {
+      live = false;
+    };
+  }, []);
   const [q, setQ] = useState("");
   const [fn, setFn] = useState<string | null>(null);
   const [level, setLevel] = useState<string | null>(null);
@@ -111,6 +139,11 @@ export function JobsBoard({ jobs }: { jobs: BoardJob[] }) {
       return re.test(j.title) || re.test(j.company) || re.test(j.location ?? "");
     });
   }, [jobs, q, fn, level, maxAge, salaryOnly, now]);
+
+  /* Until the full board arrives, filtering can only see the first 60 roles,
+     so an unfiltered count would read 60. Show the build-time total instead. */
+  const anyFilter = q || fn || level || maxAge !== null || salaryOnly;
+  const shownCount = loaded || anyFilter ? filtered.length : total;
 
   return (
     <>
@@ -150,7 +183,7 @@ export function JobsBoard({ jobs }: { jobs: BoardJob[] }) {
               <Chip
                 key={f}
                 label={f}
-                count={jobs.filter((j) => j.fn === f).length}
+                count={loaded ? jobs.filter((j) => j.fn === f).length : undefined}
                 active={fn === f}
                 onClick={() => setFn(fn === f ? null : f)}
               />
@@ -165,7 +198,7 @@ export function JobsBoard({ jobs }: { jobs: BoardJob[] }) {
               <Chip
                 key={l}
                 label={l}
-                count={jobs.filter((j) => j.level === l).length}
+                count={loaded ? jobs.filter((j) => j.level === l).length : undefined}
                 active={level === l}
                 onClick={() => setLevel(level === l ? null : l)}
               />
@@ -186,7 +219,7 @@ export function JobsBoard({ jobs }: { jobs: BoardJob[] }) {
             ))}
             <Chip
               label="💰 With salary"
-              count={jobs.filter((j) => j.salary).length}
+              count={loaded ? jobs.filter((j) => j.salary).length : undefined}
               active={salaryOnly}
               onClick={() => setSalaryOnly((v) => !v)}
             />
@@ -196,8 +229,8 @@ export function JobsBoard({ jobs }: { jobs: BoardJob[] }) {
 
       <div className="mx-auto max-w-5xl px-4 py-4">
         <p className="text-sm text-neutral-500">
-          <span className="font-semibold text-neutral-900">{filtered.length.toLocaleString("en-IN")}</span>{" "}
-          open {filtered.length === 1 ? "role" : "roles"} in Delhi NCR
+          <span className="font-semibold text-neutral-900">{shownCount.toLocaleString("en-IN")}</span>{" "}
+          open {shownCount === 1 ? "role" : "roles"} in Delhi NCR
         </p>
 
         <ul className="mt-3 divide-y divide-neutral-100 overflow-hidden rounded-xl border border-neutral-200">
@@ -277,3 +310,4 @@ export function JobsBoard({ jobs }: { jobs: BoardJob[] }) {
     </>
   );
 }
+
