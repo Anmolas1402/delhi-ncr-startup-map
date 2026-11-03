@@ -59,9 +59,17 @@ jobs:
 
       - if: steps.creds.outputs.ready == 'true'
         run: npm run build:cf
+        env:
+          # Non-secret feature flag only: the signup form posts to same-origin
+          # /api/subscribe, so the static build needs to know the digest backend
+          # exists, never the webhook URL or token themselves. Explicit "true":
+          # the backend is configured on the Worker (verified live); flip to
+          # "false" if it is ever removed.
+          SUBSCRIBE_ENABLED: "true"
 
       - if: steps.creds.outputs.ready == 'true'
         run: npx wrangler deploy
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+
