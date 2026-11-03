@@ -84,12 +84,17 @@ console.log(`\npruned ${pruned} company prefetch segment files`);
  * with no content type. The portfolio fetches it cross-origin for its live
  * numbers and was being blocked by CORS; both are fixed here.
  */
+// /data/*.json back the live board; the daily refresh redeploys them, so a
+// short max-age plus ETag revalidation keeps repeat visits cheap without
+// serving a stale board for long.
 writeFileSync(
   join(root, "out/_headers"),
   `/api/stats
   Content-Type: application/json; charset=utf-8
   Access-Control-Allow-Origin: *
   Cache-Control: public, max-age=600
+/data/*
+  Cache-Control: public, max-age=300, must-revalidate
 `,
 );
 
@@ -113,3 +118,4 @@ if (files > MAX_FILES || oversize.length) {
   for (const o of oversize) console.error(`Over the 25 MiB per-file limit: ${o}`);
   process.exit(1);
 }
+
