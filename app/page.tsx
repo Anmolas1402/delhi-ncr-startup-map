@@ -20,11 +20,11 @@ export default function Home() {
           news={news}
           funding={fundingAmounts}
           sponsors={sponsors as SponsorConfig}
-          digest={!!process.env.SUBSCRIBERS_URL}
+          digest={process.env.SUBSCRIBE_ENABLED === "true"}
           totals={boardTotals}
         />
       </ClientOnly>
-      <SubscribeCard enabled={!!process.env.SUBSCRIBERS_URL} />
+      <SubscribeCard enabled={process.env.SUBSCRIBE_ENABLED === "true"} />
       {/* Crawlable copy + links; the interactive UI above is client-rendered. */}
       <div className="sr-only">
         <h1>{SITE.name} — jobs at companies hiring across Delhi NCR</h1>
