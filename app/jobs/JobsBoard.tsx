@@ -223,6 +223,7 @@ export function JobsBoard({ jobs }: { jobs: BoardJob[] }) {
                   {j.companySlug ? (
                     <Link
                       href={`/company/${j.companySlug}`}
+                      prefetch={false}
                       className="relative z-10 font-medium text-neutral-700 hover:underline"
                     >
                       {j.company}

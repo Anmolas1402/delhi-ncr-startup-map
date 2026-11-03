@@ -2,6 +2,9 @@ import { SITE } from "@/lib/site";
 import type { MetadataRoute } from "next";
 import { companies } from "@/lib/data";
 
+// Generated once at build: the static export has no server to answer it.
+export const dynamic = "force-static";
+
 const base = SITE.url;
 
 export default function sitemap(): MetadataRoute.Sitemap {

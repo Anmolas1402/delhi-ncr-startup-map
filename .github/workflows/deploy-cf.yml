@@ -1,0 +1,67 @@
+# Builds the static export and deploys it, with the form worker, to Cloudflare.
+#
+# Vercel used to redeploy on every push by itself. Cloudflare does not, so this
+# does it: on code pushes, and after each daily refresh. The refresh commits
+# with GITHUB_TOKEN, and pushes made with that token never trigger other
+# workflows' `push` events — hence the workflow_run trigger as well.
+#
+# Required secrets: CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID.
+# Until they exist this exits early instead of failing, so main stays green.
+name: Deploy to Cloudflare
+
+on:
+  push:
+    branches: [main]
+  workflow_run:
+    workflows: ["Refresh data"]
+    types: [completed]
+  workflow_dispatch:
+
+# Two deploys racing could publish an older build last; the newer one wins.
+concurrency:
+  group: deploy-cf
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    # A failed refresh has nothing new to ship.
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check Cloudflare credentials
+        id: creds
+        env:
+          TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          if [ -z "$TOKEN" ]; then
+            echo "CLOUDFLARE_API_TOKEN is not set; skipping deploy."
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - if: steps.creds.outputs.ready == 'true'
+        uses: actions/checkout@v4
+        with:
+          # After a refresh, deploy the commit it just pushed, not the one that
+          # happened to be checked out when the run was queued.
+          ref: main
+
+      - if: steps.creds.outputs.ready == 'true'
+        uses: actions/setup-node@v4
+        with:
+          # Wrangler needs Node 22 or newer.
+          node-version: 22
+          cache: npm
+
+      - if: steps.creds.outputs.ready == 'true'
+        run: npm ci
+
+      - if: steps.creds.outputs.ready == 'true'
+        run: npm run build:cf
+
+      - if: steps.creds.outputs.ready == 'true'
+        run: npx wrangler deploy
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

@@ -21,6 +21,9 @@ type Props = { params: Promise<{ slug: string }> };
  * advance.
  */
 export function generateStaticParams() {
+  // A static export has no request-time render to fall back on, so every page
+  // has to exist as a file. Pages cost nothing to serve there.
+  if (process.env.STATIC_EXPORT === "1") return companies.map((c) => ({ slug: c.slug }));
   return companies
     .filter((c) => !c.approx || c.type === "vc")
     .map((c) => ({ slug: c.slug }));

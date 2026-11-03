@@ -41,6 +41,7 @@ export function CompanyCard({ company: c, funding }: { company: Company; funding
   return (
     <Link
       href={`/company/${c.slug}`}
+      prefetch={false}
       className="group flex h-full flex-col rounded-2xl border border-neutral-200 bg-white p-4 transition hover:-translate-y-0.5 hover:border-neutral-300 hover:shadow-md"
     >
       <div className="flex items-center justify-between gap-2">

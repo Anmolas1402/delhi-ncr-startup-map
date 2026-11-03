@@ -6,7 +6,11 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "build:cf": "node scripts/build-cf.mjs",
+    "deploy:cf": "node scripts/build-cf.mjs && wrangler deploy",
+    "preview:cf": "wrangler dev",
+    "cf-typegen": "wrangler types worker/worker-configuration.d.ts"
   },
   "dependencies": {
     "@next/third-parties": "^16.3.4",
@@ -19,7 +23,6 @@
     "react-leaflet": "^5.0.0"
   },
   "devDependencies": {
-    "@opennextjs/cloudflare": "^1.19.0",
     "@tailwindcss/postcss": "^4",
     "@types/leaflet": "^1.9.22",
     "@types/leaflet.markercluster": "^1.5.6",

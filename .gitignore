@@ -48,5 +48,8 @@ next-env.d.ts
 /tmp/
 /.dev
 
-# cloudflare adapter build output
-/.open-next/
+# cloudflare
+/.wrangler/
+# build-cf.mjs parks the POST routes here mid-build
+/.cf-api-stash/
+/worker/worker-configuration.d.ts

@@ -71,6 +71,7 @@ export function NewsPanel({ items }: { items: NewsItem[] }) {
               {n.company ? (
                 <Link
                   href={`/company/${n.company}`}
+                  prefetch={false}
                   className="ml-auto rounded bg-neutral-100 px-1.5 py-0.5 font-medium text-neutral-600 hover:bg-neutral-200"
                 >
                   on the map ↗

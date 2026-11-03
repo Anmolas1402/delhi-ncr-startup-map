@@ -1,27 +1,14 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "main": ".open-next/worker.js",
   "name": "ncrhiring",
+  "main": "worker/index.ts",
   "compatibility_date": "2026-10-01",
-  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  // Buffer for the advertise uploads, and process.env populated from secrets.
+  "compatibility_flags": ["nodejs_compat"],
   "assets": {
-    "directory": ".open-next/assets",
-    "binding": "ASSETS"
-  },
-  "services": [
-    {
-      // Must match "name" above; the cache handler calls the worker back.
-      "binding": "WORKER_SELF_REFERENCE",
-      "service": "ncrhiring"
-    }
-  ],
-  "r2_buckets": [
-    {
-      "binding": "NEXT_INC_CACHE_R2_BUCKET",
-      "bucket_name": "ncrhiring-opennext-cache"
-    }
-  ],
-  "images": {
-    "binding": "IMAGES"
+    "directory": "out",
+    "binding": "ASSETS",
+    // Unknown paths get the export's own 404 page rather than a bare error.
+    "not_found_handling": "404-page"
   }
 }
