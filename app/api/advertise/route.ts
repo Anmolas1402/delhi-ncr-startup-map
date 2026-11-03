@@ -1,4 +1,3 @@
-import { NextResponse } from "next/server";
 import { SITE } from "@/lib/site";
 
 export const runtime = "nodejs";
@@ -23,7 +22,7 @@ export async function POST(req: Request) {
   try {
     form = await req.formData();
   } catch {
-    return NextResponse.json({ error: "Could not read the form" }, { status: 400 });
+    return Response.json({ error: "Could not read the form" }, { status: 400 });
   }
 
   const text = Object.fromEntries(
@@ -32,7 +31,7 @@ export async function POST(req: Request) {
 
   for (const required of ["company", "website", "cta", "poc", "email"]) {
     if (!text[required]?.trim())
-      return NextResponse.json({ error: `Missing ${required}` }, { status: 400 });
+      return Response.json({ error: `Missing ${required}` }, { status: 400 });
   }
 
   const files: { name: string; file: File }[] = [];
@@ -40,7 +39,7 @@ export async function POST(req: Request) {
     const f = form.get(key);
     if (f instanceof File && f.size > 0) {
       if (f.size > MAX_FILE_BYTES)
-        return NextResponse.json({ error: `${key} must be under 2 MB` }, { status: 400 });
+        return Response.json({ error: `${key} must be under 2 MB` }, { status: 400 });
       files.push({ name: key, file: f });
     }
   }
@@ -75,12 +74,12 @@ export async function POST(req: Request) {
         }),
       });
       const out = (await res.json().catch(() => ({}))) as { ok?: boolean };
-      if (res.ok && out.ok) return NextResponse.json({ ok: true });
+      if (res.ok && out.ok) return Response.json({ ok: true });
       console.error("[advertise] store rejected the write:", res.status, out);
     } catch (err) {
       console.error("[advertise] store unreachable:", err);
     }
-    return NextResponse.json(
+    return Response.json(
       { error: "Could not save that. Please email it instead." },
       { status: 502 },
     );
@@ -108,9 +107,9 @@ export async function POST(req: Request) {
     });
     if (!res.ok) {
       console.error("[advertise] resend failed:", await res.text());
-      return NextResponse.json({ error: "Could not send. Please email instead." }, { status: 502 });
+      return Response.json({ error: "Could not send. Please email instead." }, { status: 502 });
     }
-    return NextResponse.json({ ok: true });
+    return Response.json({ ok: true });
   }
 
   const webhook = process.env.SUBMIT_WEBHOOK_URL;
@@ -122,7 +121,7 @@ export async function POST(req: Request) {
         text: `New ad submission\n${summary}\n\n(images not forwarded — no RESEND_API_KEY set)`,
       }),
     });
-    return NextResponse.json({ ok: true });
+    return Response.json({ ok: true });
   }
 
   // Nothing configured. In development that is expected; in production it
@@ -130,10 +129,10 @@ export async function POST(req: Request) {
   // telling them "ok" would be the lie that costs the most.
   if (process.env.NODE_ENV !== "production") {
     console.log("[advertise] no store configured; submission:", text);
-    return NextResponse.json({ ok: true });
+    return Response.json({ ok: true });
   }
   console.error("[advertise] no store configured in production — submission dropped:", text.email);
-  return NextResponse.json(
+  return Response.json(
     { error: "Could not save that. Please email it instead." },
     { status: 503 },
   );

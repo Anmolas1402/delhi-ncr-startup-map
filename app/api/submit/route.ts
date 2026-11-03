@@ -1,4 +1,3 @@
-import { NextResponse } from "next/server";
 
 export const runtime = "nodejs";
 
@@ -21,16 +20,16 @@ const FIELDS = [
 export async function POST(req: Request) {
   let body: Record<string, unknown>;
   try {
-    body = await req.json();
+    body = (await req.json()) as typeof body;
   } catch {
-    return NextResponse.json({ error: "Could not read the form" }, { status: 400 });
+    return Response.json({ error: "Could not read the form" }, { status: 400 });
   }
 
   const fields = Object.fromEntries(
     FIELDS.map((k) => [k, String(body[k] ?? "").trim().slice(0, 500)]),
   );
   if (!fields.company || !fields.contact) {
-    return NextResponse.json({ error: "Name and your email are both required" }, { status: 400 });
+    return Response.json({ error: "Name and your email are both required" }, { status: 400 });
   }
 
   const url = process.env.SUBSCRIBERS_URL;
@@ -44,18 +43,18 @@ export async function POST(req: Request) {
         body: JSON.stringify({ token, action: "submission", fields }),
       });
       const out = (await res.json().catch(() => ({}))) as { ok?: boolean };
-      if (res.ok && out.ok) return NextResponse.json({ ok: true });
+      if (res.ok && out.ok) return Response.json({ ok: true });
       console.error("[submit] store rejected the write:", res.status, out);
     } catch (err) {
       console.error("[submit] store unreachable:", err);
     }
-    return NextResponse.json({ error: "Could not save that. Try again shortly." }, { status: 502 });
+    return Response.json({ error: "Could not save that. Try again shortly." }, { status: 502 });
   }
 
   if (process.env.NODE_ENV !== "production") {
     console.log("[submit] no store configured; submission:", fields);
-    return NextResponse.json({ ok: true });
+    return Response.json({ ok: true });
   }
   console.error("[submit] no store configured in production — submission dropped");
-  return NextResponse.json({ error: "Could not save that. Try again shortly." }, { status: 503 });
+  return Response.json({ error: "Could not save that. Try again shortly." }, { status: 503 });
 }

@@ -1,4 +1,3 @@
-import { NextResponse } from "next/server";
 
 export const runtime = "nodejs";
 
@@ -11,13 +10,19 @@ export const runtime = "nodejs";
  */
 export async function POST(req: Request) {
   const { id } = (await req.json().catch(() => ({}))) as { id?: string };
-  if (!id) return NextResponse.json({ error: "Missing id" }, { status: 400 });
+  if (!id) return Response.json({ error: "Missing id" }, { status: 400 });
 
   const url = process.env.SUBSCRIBERS_URL;
   const token = process.env.SUBSCRIBERS_TOKEN;
   if (!url || !token) {
-    console.log("[unsubscribe] no SUBSCRIBERS_URL/TOKEN set; would remove:", id);
-    return NextResponse.json({ ok: true });
+    // Telling someone they are unsubscribed when nothing was removed means they
+    // keep getting mail they asked to stop. Only pretend in development.
+    if (process.env.NODE_ENV !== "production") {
+      console.log("[unsubscribe] no SUBSCRIBERS_URL/TOKEN set; would remove:", id);
+      return Response.json({ ok: true });
+    }
+    console.error("[unsubscribe] no store configured in production — not removed:", id);
+    return Response.json({ error: "Could not unsubscribe you" }, { status: 503 });
   }
 
   const res = await fetch(url, {
@@ -27,10 +32,10 @@ export async function POST(req: Request) {
     body: JSON.stringify({ token, action: "unsubscribe", id }),
   }).catch(() => null);
 
-  const out = await res?.json().catch(() => ({}) as { ok?: boolean });
+  const out = (await res?.json().catch(() => ({}))) as { ok?: boolean } | undefined;
   if (!res?.ok || !out?.ok) {
     console.error("[unsubscribe] failed for", id, res?.status, out);
-    return NextResponse.json({ error: "Could not unsubscribe you" }, { status: 502 });
+    return Response.json({ error: "Could not unsubscribe you" }, { status: 502 });
   }
-  return NextResponse.json({ ok: true });
+  return Response.json({ ok: true });
 }
