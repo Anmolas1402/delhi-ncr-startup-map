@@ -32,6 +32,10 @@ const MOBILE_SPONSOR_AFTER = 2;
  *  same as not being there. */
 const MOBILE_SUBMIT_AFTER = 6;
 
+/** Empty stand-ins so the memos can run before the board arrives. */
+const NO_JOBS: BoardJob[] = [];
+const NO_COMPANIES: Company[] = [];
+
 const JOB_AGES = [
   ["Today", 1],
   ["3 days", 3],
@@ -56,21 +60,19 @@ const MapView = dynamic(() => import("./MapView"), {
 });
 
 type Props = {
-  companies: Company[];
   areas: string[];
   sectors: string[];
   stages: string[];
   news: NewsItem[];
-  /** slug -> lowercased text of that company's open roles, for search. */
-  jobText: Record<string, string>;
   /** slug -> latest round amount, shown on the cards. */
   funding: Record<string, string>;
-  /** Every open role on the board, for the Jobs tab. */
-  jobs: BoardJob[];
   sponsors: SponsorConfig;
   /** Whether the digest has somewhere to write. A button that opens a form
    *  which cannot save an address is worse than no button. */
   digest?: boolean;
+  /** Build-time counts for the headline and chips, so they are right before
+   *  the board data arrives from /data/*.json. */
+  totals: { roles: number; hiring: number; startupTier: number };
 };
 
 /**
@@ -113,7 +115,7 @@ function CountSelect({
   );
 }
 
-export function Explorer({ companies, areas, sectors, stages, news, jobText, funding, jobs, sponsors, digest = false }: Props) {
+export function Explorer({ areas, sectors, stages, news, funding, sponsors, digest = false, totals }: Props) {
   /**
    * The view and the filters live in the URL, not only in React state.
    *
@@ -149,6 +151,57 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
    * fail hydration, which is what once killed every filter on /jobs.
    */
   const [now] = useState(() => Date.now());
+
+  /**
+   * The board's two datasets arrive after first paint. Serialising all of
+   * them into the page props made the homepage 16 MB (2.5 MB even after
+   * brotli) — a long blank first visit on mobile data, and the transfer
+   * volume is what burned the bandwidth quotas on the previous two hosts.
+   * As static files they cache on their own, compress just as well, and the
+   * page renders before a single role has arrived.
+   */
+  const [board, setBoard] = useState<{ jobs: BoardJob[]; companies: Company[] } | null>(null);
+  const [boardFailed, setBoardFailed] = useState(false);
+  useEffect(() => {
+    let live = true;
+    Promise.all([
+      fetch("/data/jobs.json").then((r) => {
+        if (!r.ok) throw new Error(`jobs ${r.status}`);
+        return r.json() as Promise<BoardJob[]>;
+      }),
+      fetch("/data/companies.json").then((r) => {
+        if (!r.ok) throw new Error(`companies ${r.status}`);
+        return r.json() as Promise<Company[]>;
+      }),
+    ])
+      .then(([jobs, companies]) => {
+        if (live) setBoard({ jobs, companies });
+      })
+      .catch(() => {
+        if (live) setBoardFailed(true);
+      });
+    return () => {
+      live = false;
+    };
+  }, []);
+
+  const jobs = useMemo(() => board?.jobs ?? NO_JOBS, [board]);
+  const companies = useMemo(() => board?.companies ?? NO_COMPANIES, [board]);
+  /**
+   * slug -> searchable text of that company's open roles, built here from the
+   * same jobs the board renders. lib/data builds the same index server-side;
+   * shipping it pre-built sent every role's title over the wire twice.
+   */
+  const jobText = useMemo(() => {
+    const bySlug = new Map<string, string[]>();
+    for (const j of jobs) {
+      if (!j.companySlug) continue;
+      const parts = bySlug.get(j.companySlug) ?? [];
+      parts.push(`${j.title} ${j.fn ?? ""} ${j.level ?? ""}`);
+      bySlug.set(j.companySlug, parts);
+    }
+    return Object.fromEntries([...bySlug].map(([slug, parts]) => [slug, parts.join(" ").toLowerCase()]));
+  }, [jobs]);
   const [q, setQ] = useState(params.get("q") ?? "");
   const [type, setType] = useState<string[]>(list("type"));
   const [area, setArea] = useState<string[]>(list("area"));
@@ -296,10 +349,6 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
    * second dropdown at all — thirty options under "all fields" is a worse
    * question than the one it is trying to refine.
    */
-  /** Companies actually advertising something. `companies` also carries the
-   *  ones with no open roles, and the headline was counting those as hiring. */
-  const hiringCount = useMemo(() => companies.filter((c) => c.hiring).length, [companies]);
-
   /**
    * How many roles arrived in the newest batch.
    *
@@ -351,15 +400,14 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
   const anyFilter = q || type.length || area.length || stage.length || sector.length || hiringOnly || showAll;
   const anyJobFilter = q || fn.length || level.length || maxAge || startupsOnly || specialty.length || remoteOnly;
   const otherCount = companies.filter((c) => c.tier === "company").length;
-  const startupCount = companies.length - otherCount;
   const openJobs = filtered.reduce((n, c) => n + (c.openJobs ?? 0), 0);
 
   const counts = (
     <>
       <span className="pointer-events-auto rounded-full bg-white px-3 py-1.5 text-xs font-medium text-neutral-700 shadow ring-1 ring-black/5">
         {view === "jobs"
-          ? `${jobsFiltered.length.toLocaleString("en-IN")} ${jobsFiltered.length === 1 ? "role" : "roles"}`
-          : `${filtered.length} ${filtered.length === 1 ? "company" : "companies"}`}
+          ? `${(board ? jobsFiltered.length : totals.roles).toLocaleString("en-IN")} ${(board ? jobsFiltered.length : totals.roles) === 1 ? "role" : "roles"}`
+          : `${(board ? filtered.length : totals.startupTier).toLocaleString("en-IN")} ${(board ? filtered.length : totals.startupTier) === 1 ? "company" : "companies"}`}
       </span>
       {view !== "jobs" && openJobs > 0 ? (
         <span className="pointer-events-auto rounded-full bg-emerald-600 px-3 py-1.5 text-xs font-medium text-white shadow">
@@ -549,9 +597,11 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
         }`}
       >
         🏠 Remote
-        <span className={remoteOnly ? "ml-1.5 text-sky-400" : "ml-1.5 text-neutral-400"}>
-          {jobs.filter((j) => j.remote && jobPasses(j, "remote")).length}
-        </span>
+        {board ? (
+          <span className={remoteOnly ? "ml-1.5 text-sky-400" : "ml-1.5 text-neutral-400"}>
+            {jobs.filter((j) => j.remote && jobPasses(j, "remote")).length}
+          </span>
+        ) : null}
       </button>
       <button
         onClick={() => setStartupsOnly((v) => !v)}
@@ -563,9 +613,11 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
         }`}
       >
         🚀 Startups only
-        <span className={startupsOnly ? "ml-1.5 text-indigo-400" : "ml-1.5 text-neutral-400"}>
-          {jobs.filter((j) => startupSlugs.has(j.companySlug ?? "") && jobPasses(j, "su")).length}
-        </span>
+        {board ? (
+          <span className={startupsOnly ? "ml-1.5 text-indigo-400" : "ml-1.5 text-neutral-400"}>
+            {jobs.filter((j) => startupSlugs.has(j.companySlug ?? "") && jobPasses(j, "su")).length}
+          </span>
+        ) : null}
       </button>
     </div>
   );
@@ -635,7 +687,11 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
 
       {view === "map" ? (
         <>
-          <div className="flex flex-wrap items-center gap-2 border-b border-neutral-200 bg-white px-4 py-2.5">
+          {/* Five wrapped rows of filters used to take half a phone's screen
+              before the map even started. One scrollable row instead; the
+              dropdowns are native selects and MultiSelect portals its panel,
+              so nothing clips. */}
+          <div className="flex items-center gap-2 overflow-x-auto border-b border-neutral-200 bg-white px-4 py-2.5 sm:flex-wrap sm:overflow-visible">
             <div className="flex min-w-[200px] flex-1">{searchBox}</div>
             <MultiSelect
               label="Which sector?"
@@ -648,7 +704,13 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
             {toggles}
           </div>
           <main className="relative min-h-0 flex-1 overflow-hidden">
-            <MapView companies={filtered} />
+            {board ? (
+              <MapView companies={filtered} />
+            ) : (
+              <div className="flex h-full items-center justify-center text-sm text-neutral-400">
+                Loading map…
+              </div>
+            )}
             <NewsPanel items={news} />
             <SponsorStrip config={sponsors} variant="floating" />
             {/* The sponsor strip is centred along the same bottom edge. On a
@@ -688,12 +750,12 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
                 <>
                   Stop scrolling LinkedIn.{" "}
                   <span className="text-indigo-600">
-                    {jobs.length.toLocaleString("en-IN")} NCR jobs, one page.
+                    {totals.roles.toLocaleString("en-IN")} NCR jobs, one page.
                   </span>
                 </>
               ) : (
                 <>
-                  {hiringCount.toLocaleString("en-IN")} companies in NCR{" "}
+                  {totals.hiring.toLocaleString("en-IN")} companies in NCR{" "}
                   <span className="text-indigo-600">are hiring right now.</span>
                 </>
               )}
@@ -712,7 +774,7 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
                 </>
               ) : (
                 <>
-                  {startupCount.toLocaleString("en-IN")} of them are startups. See exactly where
+                  {totals.startupTier.toLocaleString("en-IN")} of them are startups. See exactly where
                   each one sits on the map.
                   <span className="hidden sm:inline">
                     {" "}
@@ -782,13 +844,34 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
             <div className="mt-4 flex gap-6">
               <div className="min-w-0 flex-1">
               {view === "jobs" ? (
-                jobsFiltered.length === 0 ? (
+                !board ? (
+                  <div className="rounded-2xl border border-neutral-200 bg-white px-4 py-24 text-center text-sm text-neutral-500">
+                    {boardFailed ? (
+                      <>
+                        The board did not load.{" "}
+                        <button
+                          onClick={() => window.location.reload()}
+                          className="font-medium text-indigo-700 underline"
+                        >
+                          Try again
+                        </button>
+                      </>
+                    ) : (
+                      <>Loading {totals.roles.toLocaleString("en-IN")} roles…</>
+                    )}
+                  </div>
+                ) : jobsFiltered.length === 0 ? (
                   <p className="px-4 py-24 text-center text-sm text-neutral-500">
                     No roles match these filters.
                   </p>
                 ) : (
                   <>
-                    <div className="grid gap-3.5 sm:grid-cols-2 xl:grid-cols-3">
+                    {/* grid-cols-1 is load-bearing, not decorative: without an
+                        explicit track the single mobile column is implicit and
+                        sized by max-content, so the widest card (or the sponsor
+                        strip's 582px tile row) stretched every card past the
+                        edge of the screen. */}
+                    <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2 xl:grid-cols-3">
                       {jobsFiltered.slice(0, shown).map((j, i) => (
                         /* id, not url: several roles can share one hiring
                            post, and they used to be told apart by a #slug on
@@ -840,6 +923,11 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
                   </>
                 )
               ) : (
+                !board ? (
+                  <div className="rounded-2xl border border-neutral-200 bg-white px-4 py-24 text-center text-sm text-neutral-500">
+                    {boardFailed ? "The board did not load." : "Loading companies…"}
+                  </div>
+                ) : (
                 <>
                   <CardGrid companies={filtered.slice(0, shown)} funding={funding} />
                   {shown < filtered.length ? (
@@ -851,6 +939,7 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
                     </button>
                   ) : null}
                 </>
+                )
               )}
               </div>
 
@@ -867,3 +956,4 @@ export function Explorer({ companies, areas, sectors, stages, news, jobText, fun
     </div>
   );
 }
+
