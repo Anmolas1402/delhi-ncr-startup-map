@@ -1,4 +1,34 @@
 {
+  "physicswallah": {
+    "amount": "$80 Mn",
+    "title": "PhysicsWallah’s Q2 Profit Surge, Elo Elo Bags $80 Mn &#038; More",
+    "url": "https://inc42.com/buzz/physicswallahs-q2-profit-surge-elo-elo-bags-80-mn-more/",
+    "date": "Thu, 05 Nov 2026 02:30:11 +0000",
+    "source": "Inc42",
+    "history": [
+      {
+        "amount": "₹718 Cr",
+        "title": "Physicswallah Acquires Controlling Stake in Sarrthi Ias With rs 718 cr Investment",
+        "url": "https://entrackr.com/news/physicswallah-acquires-controlling-stake-in-sarrthi-ias-with-rs-718-cr-investment-12171448",
+        "date": "2026-07-16",
+        "source": "Entrackr"
+      },
+      {
+        "amount": "₹123 Cr",
+        "title": "Physicswallah Raises Stake in Xylem Learning to 7727 in rs 123 cr Deal",
+        "url": "https://entrackr.com/news/physicswallah-raises-stake-in-xylem-learning-to-7727-in-rs-123-cr-deal-10921819",
+        "date": "2025-12-18",
+        "source": "Entrackr"
+      },
+      {
+        "amount": "₹1563 Cr",
+        "title": "Physicswallah Raises rs 1563 cr From Anchor Investors",
+        "url": "https://entrackr.com/news/physicswallah-raises-rs-1563-cr-from-anchor-investors-10645636",
+        "date": "2025-11-10",
+        "source": "Entrackr"
+      }
+    ]
+  },
   "unify-foodworks": {
     "amount": "₹5 Cr",
     "round": "Seed",
@@ -7,58 +37,6 @@
     "date": "Tue, 03 Nov 2026 13:46:37 +0530",
     "source": "Entrackr",
     "history": []
-  },
-  "navi": {
-    "amount": "₹940 Cr",
-    "title": "Decoding: Sachin Bansal retains 84.34% stake in Navi after Rs 940 Cr Prosus investment",
-    "url": "https://entrackr.com/decoding/decoding-sachin-bansal-retains-8434-stake-in-navi-after-rs-940-cr-prosus-investment-12766936",
-    "date": "Fri, 30 Oct 2026 10:42:09 +0530",
-    "source": "Entrackr",
-    "history": [
-      {
-        "round": "IPO",
-        "title": "Navi Raises 100 mn From Prosus Ahead of Ipo",
-        "url": "https://entrackr.com/news/navi-raises-100-mn-from-prosus-ahead-of-ipo-12396548",
-        "date": "2026-08-19",
-        "source": "Entrackr"
-      },
-      {
-        "amount": "$100 Mn",
-        "round": "IPO",
-        "title": "IPO-Bound Navi Raises $100 Mn From Prosus In Maiden Institutional Round",
-        "url": "https://inc42.com/buzz/ipo-bound-navi-raises-100-mn-from-prosus-in-maiden-institutional-round/",
-        "date": "2026-08-19",
-        "source": "Inc42"
-      },
-      {
-        "round": "IPO",
-        "title": "Navi Plans To File For IPO By Fiscal-End, In Talks For Equity Funding",
-        "url": "https://inc42.com/buzz/navi-plans-to-file-for-ipo-by-fiscal-end-in-talks-for-equity-funding/",
-        "date": "2026-07-06",
-        "source": "Inc42"
-      },
-      {
-        "round": "Debt",
-        "title": "Exclusive Sachin Bansals Navi Raises 20 mn Debt",
-        "url": "https://entrackr.com/exclusive/exclusive-sachin-bansals-navi-raises-20-mn-debt-9585170",
-        "date": "2025-07-28",
-        "source": "Entrackr"
-      },
-      {
-        "amount": "₹150 Cr",
-        "title": "Exclusive Sachin Bansals Navi Raises rs 150 cr Via Ncds",
-        "url": "https://entrackr.com/2024/05/exclusive-sachin-bansals-navi-raises-rs-150-cr-via-ncds/",
-        "date": "2024-05-22",
-        "source": "Entrackr"
-      },
-      {
-        "amount": "₹600 Cr",
-        "title": "Sachin Bansal Led Navi Set to Raise rs 600 cr Via Ncds",
-        "url": "https://entrackr.com/2024/02/sachin-bansal-led-navi-set-to-raise-rs-600-cr-via-ncds/",
-        "date": "2024-02-12",
-        "source": "Entrackr"
-      }
-    ]
   },
   "yuma-energy": {
     "amount": "$35 Mn",
@@ -141,6 +119,51 @@
     "date": "2026-08-25",
     "source": "Inc42",
     "history": []
+  },
+  "navi": {
+    "round": "IPO",
+    "title": "Navi Raises 100 mn From Prosus Ahead of Ipo",
+    "url": "https://entrackr.com/news/navi-raises-100-mn-from-prosus-ahead-of-ipo-12396548",
+    "date": "2026-08-19",
+    "source": "Entrackr",
+    "history": [
+      {
+        "amount": "$100 Mn",
+        "round": "IPO",
+        "title": "IPO-Bound Navi Raises $100 Mn From Prosus In Maiden Institutional Round",
+        "url": "https://inc42.com/buzz/ipo-bound-navi-raises-100-mn-from-prosus-in-maiden-institutional-round/",
+        "date": "2026-08-19",
+        "source": "Inc42"
+      },
+      {
+        "round": "IPO",
+        "title": "Navi Plans To File For IPO By Fiscal-End, In Talks For Equity Funding",
+        "url": "https://inc42.com/buzz/navi-plans-to-file-for-ipo-by-fiscal-end-in-talks-for-equity-funding/",
+        "date": "2026-07-06",
+        "source": "Inc42"
+      },
+      {
+        "round": "Debt",
+        "title": "Exclusive Sachin Bansals Navi Raises 20 mn Debt",
+        "url": "https://entrackr.com/exclusive/exclusive-sachin-bansals-navi-raises-20-mn-debt-9585170",
+        "date": "2025-07-28",
+        "source": "Entrackr"
+      },
+      {
+        "amount": "₹150 Cr",
+        "title": "Exclusive Sachin Bansals Navi Raises rs 150 cr Via Ncds",
+        "url": "https://entrackr.com/2024/05/exclusive-sachin-bansals-navi-raises-rs-150-cr-via-ncds/",
+        "date": "2024-05-22",
+        "source": "Entrackr"
+      },
+      {
+        "amount": "₹600 Cr",
+        "title": "Sachin Bansal Led Navi Set to Raise rs 600 cr Via Ncds",
+        "url": "https://entrackr.com/2024/02/sachin-bansal-led-navi-set-to-raise-rs-600-cr-via-ncds/",
+        "date": "2024-02-12",
+        "source": "Entrackr"
+      }
+    ]
   },
   "dehaat": {
     "amount": "₹35 Cr",
@@ -539,29 +562,6 @@
         "title": "Hero Motocorp Invests rs 124 cr in Ather Energy Now Controls Nearly 42 Stake",
         "url": "https://entrackr.com/2024/06/hero-motocorp-invests-rs-124-cr-in-ather-energy-now-controls-nearly-42-stake/",
         "date": "2024-06-06",
-        "source": "Entrackr"
-      }
-    ]
-  },
-  "physicswallah": {
-    "amount": "₹718 Cr",
-    "title": "Physicswallah Acquires Controlling Stake in Sarrthi Ias With rs 718 cr Investment",
-    "url": "https://entrackr.com/news/physicswallah-acquires-controlling-stake-in-sarrthi-ias-with-rs-718-cr-investment-12171448",
-    "date": "2026-07-16",
-    "source": "Entrackr",
-    "history": [
-      {
-        "amount": "₹123 Cr",
-        "title": "Physicswallah Raises Stake in Xylem Learning to 7727 in rs 123 cr Deal",
-        "url": "https://entrackr.com/news/physicswallah-raises-stake-in-xylem-learning-to-7727-in-rs-123-cr-deal-10921819",
-        "date": "2025-12-18",
-        "source": "Entrackr"
-      },
-      {
-        "amount": "₹1563 Cr",
-        "title": "Physicswallah Raises rs 1563 cr From Anchor Investors",
-        "url": "https://entrackr.com/news/physicswallah-raises-rs-1563-cr-from-anchor-investors-10645636",
-        "date": "2025-11-10",
         "source": "Entrackr"
       }
     ]
