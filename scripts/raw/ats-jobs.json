@@ -1,4 +1,18 @@
 {
+  "aljomaih-energy-and-water-company": [
+    {
+      "title": "Techno commercial Senior Manager - Utility-Scale BESS & PV",
+      "url": "https://apply.workable.com/j/60B254C4C9",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Techno Commercial Senior Manager - Wind",
+      "url": "https://apply.workable.com/j/B26D12E5F2",
+      "location": "Gurugram, India",
+      "source": "careers"
+    }
+  ],
   "level-ai": [
     {
       "title": "Senior Machine Learning Engineer (Bangalore/Noida Location)",
@@ -71,20 +85,6 @@
     {
       "title": "Senior Software Engineer",
       "url": "https://apply.workable.com/j/74C485D51E",
-      "location": "Gurugram, India",
-      "source": "careers"
-    }
-  ],
-  "aljomaih-energy-and-water-company": [
-    {
-      "title": "Techno commercial Senior Manager - Utility-Scale BESS & PV",
-      "url": "https://apply.workable.com/j/60B254C4C9",
-      "location": "Gurugram, India",
-      "source": "careers"
-    },
-    {
-      "title": "Techno Commercial Senior Manager - Wind",
-      "url": "https://apply.workable.com/j/B26D12E5F2",
       "location": "Gurugram, India",
       "source": "careers"
     }
@@ -189,14 +189,6 @@
       "source": "careers"
     }
   ],
-  "athena-education": [
-    {
-      "title": "Technical Director- Writing",
-      "url": "https://jobs.lever.co/athena-education/4b1432e7-7ed4-4502-9441-506861d6ebe9",
-      "location": "Gurugram",
-      "source": "careers"
-    }
-  ],
   "paypay-india": [
     {
       "title": "01.Backend Engineer",
@@ -291,11 +283,11 @@
       "source": "careers"
     }
   ],
-  "ontic": [
+  "primevigilance": [
     {
-      "title": "Manager, Product Design",
-      "url": "https://jobs.ashbyhq.com/Ontic/d47d7285-75bd-43cb-87e4-f06070249283",
-      "location": "Noida, India",
+      "title": "Operations Manager (PV Systems)",
+      "url": "https://careers.smartrecruiters.com/Ergomed/744000159560000",
+      "location": "Noida, in",
       "source": "careers"
     }
   ],
@@ -307,63 +299,11 @@
       "source": "careers"
     }
   ],
-  "primevigilance": [
+  "ontic": [
     {
-      "title": "Operations Manager (PV Systems)",
-      "url": "https://careers.smartrecruiters.com/Ergomed/744000159560000",
-      "location": "Noida, in",
-      "source": "careers"
-    }
-  ],
-  "wizikey": [
-    {
-      "title": "Sales Executive - B2B SaaS",
-      "url": "https://careers.smartrecruiters.com/Wizikey/744000150346079",
-      "location": "Gurugram, in",
-      "source": "careers"
-    },
-    {
-      "title": "Sales Manager – B2B SaaS",
-      "url": "https://careers.smartrecruiters.com/Wizikey/744000148672349",
-      "location": "Gurugram, in",
-      "source": "careers"
-    },
-    {
-      "title": "Sales Manager – Media Sales & Advertising Sales( 4-8 yrs)",
-      "url": "https://careers.smartrecruiters.com/Wizikey/744000147203109",
-      "location": "Gurugram, in",
-      "source": "careers"
-    }
-  ],
-  "alphasense": [
-    {
-      "title": "Business Analyst II",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8857586002",
-      "location": "Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Compliance Analyst",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8630664002",
-      "location": "Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Compliance Analyst, Expert Network",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8693025002",
-      "location": "Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Content Analyst",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8025882002",
-      "location": "Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Join AlphaSense India Talent Community",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/7119398002",
-      "location": "Delhi",
+      "title": "Manager, Product Design",
+      "url": "https://jobs.ashbyhq.com/Ontic/d47d7285-75bd-43cb-87e4-f06070249283",
+      "location": "Noida, India",
       "source": "careers"
     }
   ],
@@ -453,6 +393,58 @@
       "source": "careers"
     }
   ],
+  "alphasense": [
+    {
+      "title": "Business Analyst II",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8857586002",
+      "location": "Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Compliance Analyst",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8630664002",
+      "location": "Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Compliance Analyst, Expert Network",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8693025002",
+      "location": "Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Content Analyst",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8025882002",
+      "location": "Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Join AlphaSense India Talent Community",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/7119398002",
+      "location": "Delhi",
+      "source": "careers"
+    }
+  ],
+  "wizikey": [
+    {
+      "title": "Sales Executive - B2B SaaS",
+      "url": "https://careers.smartrecruiters.com/Wizikey/744000150346079",
+      "location": "Gurugram, in",
+      "source": "careers"
+    },
+    {
+      "title": "Sales Manager – B2B SaaS",
+      "url": "https://careers.smartrecruiters.com/Wizikey/744000148672349",
+      "location": "Gurugram, in",
+      "source": "careers"
+    },
+    {
+      "title": "Sales Manager – Media Sales & Advertising Sales( 4-8 yrs)",
+      "url": "https://careers.smartrecruiters.com/Wizikey/744000147203109",
+      "location": "Gurugram, in",
+      "source": "careers"
+    }
+  ],
   "cint": [
     {
       "title": "Senior Manager, Global Coverage/Project Manager",
@@ -534,6 +526,14 @@
       "title": "Staff Software Engineer, Autonomy Applications Engineering",
       "url": "https://jobs.lever.co/shieldai/20ba2fbb-f9b3-4408-ac5c-7809a8446ea3",
       "location": "New Delhi",
+      "source": "careers"
+    }
+  ],
+  "athena-education": [
+    {
+      "title": "Technical Director- Writing",
+      "url": "https://jobs.lever.co/athena-education/4b1432e7-7ed4-4502-9441-506861d6ebe9",
+      "location": "Gurugram",
       "source": "careers"
     }
   ]
