@@ -1,4 +1,28 @@
 {
+  "inmobi": {
+    "amount": "₹65 Cr",
+    "title": "InMobi Secures Naming Rights For Bengaluru’s Ibbaluru Metro Station For ₹65 Cr",
+    "url": "https://inc42.com/buzz/inmobi-secures-naming-rights-for-bengalurus-ibbaluru-metro-station-for-%e2%82%b965-cr/",
+    "date": "Tue, 10 Nov 2026 06:37:10 +0000",
+    "source": "Inc42",
+    "history": [
+      {
+        "amount": "₹32 Cr",
+        "round": "IPO",
+        "title": "Exclusive: IPO-Bound InMobi Bags INR 32 Cr From Cofounders",
+        "url": "https://inc42.com/buzz/exclusive-ipo-bound-inmobi-bags-inr-32-cr-from-cofounders/",
+        "date": "2025-07-05",
+        "source": "Inc42"
+      },
+      {
+        "round": "Debt",
+        "title": "Inmobi Secures 100 mn Debt For ai Expansion",
+        "url": "https://entrackr.com/2024/09/inmobi-secures-100-mn-debt-for-ai-expansion/",
+        "date": "2024-09-11",
+        "source": "Entrackr"
+      }
+    ]
+  },
   "unify-foodworks": {
     "amount": "₹5 Cr",
     "round": "Seed",
@@ -2821,23 +2845,6 @@
     "date": "2025-07-07",
     "source": "Entrackr",
     "history": []
-  },
-  "inmobi": {
-    "amount": "₹32 Cr",
-    "round": "IPO",
-    "title": "Exclusive: IPO-Bound InMobi Bags INR 32 Cr From Cofounders",
-    "url": "https://inc42.com/buzz/exclusive-ipo-bound-inmobi-bags-inr-32-cr-from-cofounders/",
-    "date": "2025-07-05",
-    "source": "Inc42",
-    "history": [
-      {
-        "round": "Debt",
-        "title": "Inmobi Secures 100 mn Debt For ai Expansion",
-        "url": "https://entrackr.com/2024/09/inmobi-secures-100-mn-debt-for-ai-expansion/",
-        "date": "2024-09-11",
-        "source": "Entrackr"
-      }
-    ]
   },
   "entrackr": {
     "round": "IPO",

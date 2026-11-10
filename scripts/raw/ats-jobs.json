@@ -1,18 +1,4 @@
 {
-  "aljomaih-energy-and-water-company": [
-    {
-      "title": "Techno commercial Senior Manager - Utility-Scale BESS & PV",
-      "url": "https://apply.workable.com/j/60B254C4C9",
-      "location": "Gurugram, India",
-      "source": "careers"
-    },
-    {
-      "title": "Techno Commercial Senior Manager - Wind",
-      "url": "https://apply.workable.com/j/B26D12E5F2",
-      "location": "Gurugram, India",
-      "source": "careers"
-    }
-  ],
   "level-ai": [
     {
       "title": "Senior Machine Learning Engineer (Bangalore/Noida Location)",
@@ -57,6 +43,40 @@
       "source": "careers"
     }
   ],
+  "aljomaih-energy-and-water-company": [
+    {
+      "title": "Techno commercial Senior Manager - Utility-Scale BESS & PV",
+      "url": "https://apply.workable.com/j/60B254C4C9",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Techno Commercial Senior Manager - Wind",
+      "url": "https://apply.workable.com/j/B26D12E5F2",
+      "location": "Gurugram, India",
+      "source": "careers"
+    }
+  ],
+  "the-knot-worldwide": [
+    {
+      "title": "Account Executive, Core",
+      "url": "https://job-boards.greenhouse.io/theknotworldwide/jobs/5406517008",
+      "location": "Gurugram, Haryana, India",
+      "source": "careers"
+    },
+    {
+      "title": "Sales Associate, Venue",
+      "url": "https://job-boards.greenhouse.io/theknotworldwide/jobs/5404653008",
+      "location": "Gurugram, Haryana, India",
+      "source": "careers"
+    },
+    {
+      "title": "Sales Associate, Venue (Field)",
+      "url": "https://job-boards.greenhouse.io/theknotworldwide/jobs/5437509008",
+      "location": "Gurugram, Haryana, India",
+      "source": "careers"
+    }
+  ],
   "teleport": [
     {
       "title": "Legal Counsel II",
@@ -86,26 +106,6 @@
       "title": "Senior Software Engineer",
       "url": "https://apply.workable.com/j/74C485D51E",
       "location": "Gurugram, India",
-      "source": "careers"
-    }
-  ],
-  "the-knot-worldwide": [
-    {
-      "title": "Account Executive, Core",
-      "url": "https://job-boards.greenhouse.io/theknotworldwide/jobs/5406517008",
-      "location": "Gurugram, Haryana, India",
-      "source": "careers"
-    },
-    {
-      "title": "Sales Associate, Venue",
-      "url": "https://job-boards.greenhouse.io/theknotworldwide/jobs/5404653008",
-      "location": "Gurugram, Haryana, India",
-      "source": "careers"
-    },
-    {
-      "title": "Sales Associate, Venue (Field)",
-      "url": "https://job-boards.greenhouse.io/theknotworldwide/jobs/5437509008",
-      "location": "Gurugram, Haryana, India",
       "source": "careers"
     }
   ],
@@ -189,6 +189,46 @@
       "source": "careers"
     }
   ],
+  "taylor-and-francis-group": [
+    {
+      "title": "Sr. Business Development Manager- Open Access",
+      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000158668969",
+      "location": "New Delhi, in",
+      "source": "careers"
+    },
+    {
+      "title": "Editorial Assistant - 9 month fixed-term contract",
+      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000158256839",
+      "location": "New Delhi, in",
+      "source": "careers"
+    },
+    {
+      "title": "Marketing Manager (B2C)",
+      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000156740319",
+      "location": "New Delhi, in",
+      "source": "careers"
+    },
+    {
+      "title": "Marketing Manager (B2B)",
+      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000156737649",
+      "location": "New Delhi, in",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Marketing Manager – Academic & Government Affairs",
+      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000156737169",
+      "location": "New Delhi, in",
+      "source": "careers"
+    }
+  ],
+  "primevigilance": [
+    {
+      "title": "Operations Manager (PV Systems)",
+      "url": "https://careers.smartrecruiters.com/Ergomed/744000159560000",
+      "location": "Noida, in",
+      "source": "careers"
+    }
+  ],
   "paypay-india": [
     {
       "title": "01.Backend Engineer",
@@ -251,43 +291,11 @@
       "source": "careers"
     }
   ],
-  "taylor-and-francis-group": [
+  "ontic": [
     {
-      "title": "Sr. Business Development Manager- Open Access",
-      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000158668969",
-      "location": "New Delhi, in",
-      "source": "careers"
-    },
-    {
-      "title": "Editorial Assistant - 9 month fixed-term contract",
-      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000158256839",
-      "location": "New Delhi, in",
-      "source": "careers"
-    },
-    {
-      "title": "Marketing Manager (B2C)",
-      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000156740319",
-      "location": "New Delhi, in",
-      "source": "careers"
-    },
-    {
-      "title": "Marketing Manager (B2B)",
-      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000156737649",
-      "location": "New Delhi, in",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Marketing Manager – Academic & Government Affairs",
-      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000156737169",
-      "location": "New Delhi, in",
-      "source": "careers"
-    }
-  ],
-  "primevigilance": [
-    {
-      "title": "Operations Manager (PV Systems)",
-      "url": "https://careers.smartrecruiters.com/Ergomed/744000159560000",
-      "location": "Noida, in",
+      "title": "Manager, Product Design",
+      "url": "https://jobs.ashbyhq.com/Ontic/d47d7285-75bd-43cb-87e4-f06070249283",
+      "location": "Noida, India",
       "source": "careers"
     }
   ],
@@ -296,14 +304,6 @@
       "title": "Lead QA Engineer",
       "url": "https://job-boards.greenhouse.io/map/jobs/8441199002",
       "location": "New Delhi, Delhi, India",
-      "source": "careers"
-    }
-  ],
-  "ontic": [
-    {
-      "title": "Manager, Product Design",
-      "url": "https://jobs.ashbyhq.com/Ontic/d47d7285-75bd-43cb-87e4-f06070249283",
-      "location": "Noida, India",
       "source": "careers"
     }
   ],
@@ -393,6 +393,26 @@
       "source": "careers"
     }
   ],
+  "wizikey": [
+    {
+      "title": "Sales Executive - B2B SaaS",
+      "url": "https://careers.smartrecruiters.com/Wizikey/744000150346079",
+      "location": "Gurugram, in",
+      "source": "careers"
+    },
+    {
+      "title": "Sales Manager – B2B SaaS",
+      "url": "https://careers.smartrecruiters.com/Wizikey/744000148672349",
+      "location": "Gurugram, in",
+      "source": "careers"
+    },
+    {
+      "title": "Sales Manager – Media Sales & Advertising Sales( 4-8 yrs)",
+      "url": "https://careers.smartrecruiters.com/Wizikey/744000147203109",
+      "location": "Gurugram, in",
+      "source": "careers"
+    }
+  ],
   "alphasense": [
     {
       "title": "Business Analyst II",
@@ -422,26 +442,6 @@
       "title": "Join AlphaSense India Talent Community",
       "url": "https://job-boards.greenhouse.io/alphasense/jobs/7119398002",
       "location": "Delhi",
-      "source": "careers"
-    }
-  ],
-  "wizikey": [
-    {
-      "title": "Sales Executive - B2B SaaS",
-      "url": "https://careers.smartrecruiters.com/Wizikey/744000150346079",
-      "location": "Gurugram, in",
-      "source": "careers"
-    },
-    {
-      "title": "Sales Manager – B2B SaaS",
-      "url": "https://careers.smartrecruiters.com/Wizikey/744000148672349",
-      "location": "Gurugram, in",
-      "source": "careers"
-    },
-    {
-      "title": "Sales Manager – Media Sales & Advertising Sales( 4-8 yrs)",
-      "url": "https://careers.smartrecruiters.com/Wizikey/744000147203109",
-      "location": "Gurugram, in",
       "source": "careers"
     }
   ],
