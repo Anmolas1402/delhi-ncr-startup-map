@@ -15,18 +15,6 @@
   ],
   "teleport": [
     {
-      "title": "Legal Counsel II",
-      "url": "https://apply.workable.com/j/40E3A91D5E",
-      "location": "Delhi, India",
-      "source": "careers"
-    },
-    {
-      "title": "Legal Counsel II",
-      "url": "https://apply.workable.com/j/40E3A91D5E",
-      "location": "Gurugram, India",
-      "source": "careers"
-    },
-    {
       "title": "Manager, Air Partners",
       "url": "https://apply.workable.com/j/E6BEAC4A2A",
       "location": "Delhi, India",
@@ -151,6 +139,14 @@
       "source": "careers"
     }
   ],
+  "primevigilance": [
+    {
+      "title": "Operations Manager (PV Systems)",
+      "url": "https://careers.smartrecruiters.com/Ergomed/744000159560000",
+      "location": "Noida, in",
+      "source": "careers"
+    }
+  ],
   "taylor-and-francis-group": [
     {
       "title": "Sr. Business Development Manager- Open Access",
@@ -221,19 +217,25 @@
       "source": "careers"
     }
   ],
+  "wizikey": [
+    {
+      "title": "Sales Executive - B2B SaaS ",
+      "url": "https://careers.smartrecruiters.com/Wizikey/744000160831752",
+      "location": "Gurugram, in",
+      "source": "careers"
+    },
+    {
+      "title": "Sales Manager – Media Sales & Advertising Sales( 4-8 yrs)",
+      "url": "https://careers.smartrecruiters.com/Wizikey/744000147203109",
+      "location": "Gurugram, in",
+      "source": "careers"
+    }
+  ],
   "map": [
     {
       "title": "Lead QA Engineer",
       "url": "https://job-boards.greenhouse.io/map/jobs/8441199002",
       "location": "New Delhi, Delhi, India",
-      "source": "careers"
-    }
-  ],
-  "primevigilance": [
-    {
-      "title": "Operations Manager (PV Systems)",
-      "url": "https://careers.smartrecruiters.com/Ergomed/744000159560000",
-      "location": "Noida, in",
       "source": "careers"
     }
   ],
@@ -323,14 +325,6 @@
       "source": "careers"
     }
   ],
-  "athena-education": [
-    {
-      "title": "Technical Director- Writing",
-      "url": "https://jobs.lever.co/athena-education/4b1432e7-7ed4-4502-9441-506861d6ebe9",
-      "location": "Gurugram",
-      "source": "careers"
-    }
-  ],
   "archipelago": [
     {
       "title": "Senior Software Development Engineer in Test",
@@ -371,20 +365,6 @@
       "source": "careers"
     }
   ],
-  "wizikey": [
-    {
-      "title": "Sales Executive - B2B SaaS ",
-      "url": "https://careers.smartrecruiters.com/Wizikey/744000160831752",
-      "location": "Gurugram, in",
-      "source": "careers"
-    },
-    {
-      "title": "Sales Manager – Media Sales & Advertising Sales( 4-8 yrs)",
-      "url": "https://careers.smartrecruiters.com/Wizikey/744000147203109",
-      "location": "Gurugram, in",
-      "source": "careers"
-    }
-  ],
   "welocalize": [
     {
       "title": "Associate Technical Publication Engineer",
@@ -414,6 +394,14 @@
       "title": "Trust and Safety Specialist",
       "url": "https://jobs.lever.co/weloglobal/affa98bf-9d49-4b66-b57b-aae2c8f1c89c",
       "location": "Gurgaon, India",
+      "source": "careers"
+    }
+  ],
+  "athena-education": [
+    {
+      "title": "Technical Director- Writing",
+      "url": "https://jobs.lever.co/athena-education/4b1432e7-7ed4-4502-9441-506861d6ebe9",
+      "location": "Gurugram",
       "source": "careers"
     }
   ]
