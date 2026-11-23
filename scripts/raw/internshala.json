@@ -24671,7 +24671,7 @@
     "company": "Zopper",
     "location": "Delhi, Noida",
     "url": "https://internshala.com/job/detail/fresher-growth-associate-job-in-multiple-locations-at-zopper1794559264",
-    "actively_hiring": true
+    "actively_hiring": false
   },
   {
     "kind": "job",
@@ -25327,8 +25327,8 @@
     "title": "Inside Sales",
     "company": "Niyasa Global",
     "location": "Delhi",
-    "stipend": "₹ 4,000 - 15,000 /month",
-    "duration": "6 Months",
+    "stipend": "₹ 12,000 - 20,001 /month",
+    "duration": "3 Months",
     "url": "https://internshala.com/internship/detail/inside-sales-internship-in-delhi-at-niyasa-global1794890836",
     "actively_hiring": true
   },
@@ -27334,6 +27334,164 @@
     "company": "CoverYou",
     "location": "Gurgaon",
     "url": "https://internshala.com/job/detail/strategic-alliances-associate-job-in-gurgaon-at-coveryou1795326970",
+    "actively_hiring": true
+  },
+  {
+    "kind": "internship",
+    "title": "Sales",
+    "company": "STARTUP GROWW CONSULTING SERVICES PRIVATE LIMITED",
+    "location": "Delhi",
+    "stipend": "₹ 12,000 - 15,000 /month",
+    "duration": "4 Months",
+    "url": "https://internshala.com/internship/detail/sales-internship-in-delhi-at-startup-groww-consulting-services-private-limited1795412520",
+    "actively_hiring": true
+  },
+  {
+    "kind": "internship",
+    "title": "Tax & Legal",
+    "company": "Stirring Minds",
+    "location": "Delhi",
+    "stipend": "₹ 6,000 - 10,000 /month",
+    "duration": "6 Months",
+    "url": "https://internshala.com/internship/detail/tax-legal-internship-in-delhi-at-stirring-minds1795415227",
+    "actively_hiring": true
+  },
+  {
+    "kind": "internship",
+    "title": "Sales & Marketing",
+    "company": "Opulent Real Estate",
+    "location": "Gurgaon",
+    "stipend": "₹ 15,000 - 30,000 /month",
+    "duration": "3 Months",
+    "url": "https://internshala.com/internship/detail/sales-marketing-internship-in-gurgaon-at-opulent-real-estate1792984075",
+    "actively_hiring": false
+  },
+  {
+    "kind": "internship",
+    "title": "Business Development (Sales)",
+    "company": "Timber Acoustics (Kamal Timbers India Private Limited)",
+    "location": "Faridabad",
+    "stipend": "₹ 10,000 - 15,000 /month",
+    "duration": "3 Months",
+    "url": "https://internshala.com/internship/detail/business-development-sales-internship-in-faridabad-at-timber-acoustics-kamal-timbers-india-private-limited1795343256",
+    "actively_hiring": true
+  },
+  {
+    "kind": "internship",
+    "title": "Founder’s Office & Business Operations",
+    "company": "Aap Ka Bazaar Tradeweb Llp",
+    "location": "Delhi",
+    "stipend": "₹ 11,000 - 28,000 /month",
+    "duration": "6 Months",
+    "url": "https://internshala.com/internship/detail/founders-office-business-operations-internship-in-delhi-at-aap-ka-bazaar-tradeweb-llp1795351692",
+    "actively_hiring": true
+  },
+  {
+    "kind": "internship",
+    "title": "Human Resources (HR)",
+    "company": "Star Media Network Private Limited",
+    "location": "Delhi, Ludhiana, Noida",
+    "stipend": "₹ 10,000 - 12,000 /month",
+    "duration": "3 Months",
+    "url": "https://internshala.com/internship/detail/human-resources-hr-internship-in-multiple-locations-at-star-media-network-private-limited1795336221",
+    "actively_hiring": true
+  },
+  {
+    "kind": "internship",
+    "title": "Content Writing (Health/Medical)",
+    "company": "MedBound India",
+    "location": "Delhi",
+    "stipend": "₹ 20,000 - 22,000 /month",
+    "duration": "3 Months",
+    "url": "https://internshala.com/internship/detail/content-writing-health-medical-internship-in-delhi-at-medbound-india1795335757",
+    "actively_hiring": true
+  },
+  {
+    "kind": "job",
+    "title": "Performance Marketer",
+    "company": "Team Car Delight",
+    "location": "Delhi",
+    "url": "https://internshala.com/job/detail/performance-marketer-job-in-delhi-at-team-car-delight1793769779",
+    "actively_hiring": true
+  },
+  {
+    "kind": "job",
+    "title": "Business Development Manager",
+    "company": "The Agency Source",
+    "location": "Delhi, South",
+    "url": "https://internshala.com/job/detail/fresher-business-development-manager-job-in-multiple-locations-at-the-agency-source1795162924",
+    "actively_hiring": true
+  },
+  {
+    "kind": "job",
+    "title": "Junior Telecaller",
+    "company": "Ayushi Goel",
+    "location": "Delhi",
+    "url": "https://internshala.com/job/detail/junior-telecaller-job-in-delhi-at-ayushi-goel1795341140",
+    "actively_hiring": true
+  },
+  {
+    "kind": "job",
+    "title": "Business Development Executive",
+    "company": "JIRAIYA EDUCATION LLP",
+    "location": "Delhi, Gurgaon, Noida",
+    "url": "https://internshala.com/job/detail/fresher-business-development-executive-job-in-gurgaon-at-jiraiya-education-llp1795413786",
+    "actively_hiring": true
+  },
+  {
+    "kind": "job",
+    "title": "Senior Business Development Associate",
+    "company": "StoryYell Private Limited",
+    "location": "Gurgaon, Delhi, Noida",
+    "url": "https://internshala.com/job/detail/senior-business-development-associate-job-in-multiple-locations-at-storyyell-private-limited1795411804",
+    "actively_hiring": true
+  },
+  {
+    "kind": "job",
+    "title": "Student Onboarding Associate",
+    "company": "StoryYell Private Limited",
+    "location": "Gurgaon, Delhi, Noida",
+    "url": "https://internshala.com/job/detail/student-onboarding-associate-job-in-multiple-locations-at-storyyell-private-limited1795411971",
+    "actively_hiring": true
+  },
+  {
+    "kind": "job",
+    "title": "US Healthcare Analyst",
+    "company": "ASCLOUDSECURE",
+    "location": "Chennai, Delhi, Gurgaon, Pune, Hyderabad, Mumbai, Noida, Bangalore",
+    "url": "https://internshala.com/job/detail/fresher-us-healthcare-analyst-job-in-multiple-locations-at-ascloudsecure1795413990",
+    "actively_hiring": true
+  },
+  {
+    "kind": "job",
+    "title": "Medical Billing AR Executive",
+    "company": "ASCLOUDSECURE",
+    "location": "Chennai, Gurgaon, Indore, Pune, Hyderabad, Mumbai, Jaipur, Noida, Bangalore",
+    "url": "https://internshala.com/job/detail/fresher-medical-billing-ar-executive-job-in-multiple-locations-at-ascloudsecure1795413842",
+    "actively_hiring": true
+  },
+  {
+    "kind": "job",
+    "title": "Customer Service Manager",
+    "company": "Blue Nectar",
+    "location": "Gurgaon",
+    "url": "https://internshala.com/job/detail/fresher-customer-service-manager-job-in-gurgaon-at-blue-nectar1795413858",
+    "actively_hiring": true
+  },
+  {
+    "kind": "job",
+    "title": "Video Editor",
+    "company": "Badowl",
+    "location": "Faridabad, Delhi, Noida",
+    "url": "https://internshala.com/job/detail/video-editor-job-in-multiple-locations-at-badowl1795094798",
+    "actively_hiring": true
+  },
+  {
+    "kind": "job",
+    "title": "Finance Executive",
+    "company": "Complianto Consulting LLP",
+    "location": "Noida",
+    "url": "https://internshala.com/job/detail/finance-executive-job-in-noida-at-complianto-consulting-llp1795417887",
     "actively_hiring": true
   }
 ]

@@ -1,32 +1,4 @@
 {
-  "athena-education": [
-    {
-      "title": "Technical Director- Writing",
-      "url": "https://jobs.lever.co/athena-education/4b1432e7-7ed4-4502-9441-506861d6ebe9",
-      "location": "Gurugram",
-      "source": "careers"
-    }
-  ],
-  "the-knot-worldwide": [
-    {
-      "title": "Account Executive, Core",
-      "url": "https://job-boards.greenhouse.io/theknotworldwide/jobs/5406517008",
-      "location": "Gurugram, Haryana, India",
-      "source": "careers"
-    },
-    {
-      "title": "Sales Associate, Venue",
-      "url": "https://job-boards.greenhouse.io/theknotworldwide/jobs/5404653008",
-      "location": "Gurugram, Haryana, India",
-      "source": "careers"
-    },
-    {
-      "title": "Sales Associate, Venue (Field)",
-      "url": "https://job-boards.greenhouse.io/theknotworldwide/jobs/5489311008",
-      "location": "Gurugram, Haryana, India",
-      "source": "careers"
-    }
-  ],
   "aljomaih-energy-and-water-company": [
     {
       "title": "Techno commercial Senior Manager - Utility-Scale BESS & PV",
@@ -67,11 +39,23 @@
       "source": "careers"
     }
   ],
-  "smart-working": [
+  "the-knot-worldwide": [
     {
-      "title": "Senior DevSecOps Engineer (Remote, Full-Time) [AS355]",
-      "url": "https://jobs.lever.co/smart-working-solutions/ea7609d0-fbe7-443e-ae95-5e92f5d1939f",
-      "location": "Delhi",
+      "title": "Account Executive, Core",
+      "url": "https://job-boards.greenhouse.io/theknotworldwide/jobs/5406517008",
+      "location": "Gurugram, Haryana, India",
+      "source": "careers"
+    },
+    {
+      "title": "Sales Associate, Venue",
+      "url": "https://job-boards.greenhouse.io/theknotworldwide/jobs/5404653008",
+      "location": "Gurugram, Haryana, India",
+      "source": "careers"
+    },
+    {
+      "title": "Sales Associate, Venue (Field)",
+      "url": "https://job-boards.greenhouse.io/theknotworldwide/jobs/5489311008",
+      "location": "Gurugram, Haryana, India",
       "source": "careers"
     }
   ],
@@ -80,6 +64,94 @@
       "title": "Identity & Access Management Architect ",
       "url": "https://job-boards.greenhouse.io/xebiaapac/jobs/6231828004",
       "location": "Gurgaon",
+      "source": "careers"
+    }
+  ],
+  "trackier": [
+    {
+      "title": "Business Development Representative - Apptrove",
+      "url": "https://apply.workable.com/j/72C52AF55B",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Business Development Representative - Trackier",
+      "url": "https://apply.workable.com/j/63CCB35972",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Content Intern - Hybrid",
+      "url": "https://apply.workable.com/j/3491801CB7",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Customer Success - Apptrove (Onboarding & Account Management)",
+      "url": "https://apply.workable.com/j/A29BB8BE4C",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Customer Success- Trackier (Account Management)",
+      "url": "https://apply.workable.com/j/B56355EBA6",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Engineering Manager - Affnook (Remote)",
+      "url": "https://apply.workable.com/j/D0177E5AC5",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Engineering Manager - Apptrove",
+      "url": "https://apply.workable.com/j/2FEE06A3C4",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Human Resources - Intern",
+      "url": "https://apply.workable.com/j/ED501576FD",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Performance Marketing Lead (Growth & Operations) - B.Tech",
+      "url": "https://apply.workable.com/j/6D6218644C",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Business Development Represenatative - Trackier",
+      "url": "https://apply.workable.com/j/0B96C287AF",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Business Development Representative - Apptrove",
+      "url": "https://apply.workable.com/j/C23D61BB0A",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Product Manager",
+      "url": "https://apply.workable.com/j/14A8660015",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Web Developer (Marketing Technology & Integrations)",
+      "url": "https://apply.workable.com/j/E72B6CAB4A",
+      "location": "Noida, India",
+      "source": "careers"
+    }
+  ],
+  "athena-education": [
+    {
+      "title": "Technical Director- Writing",
+      "url": "https://jobs.lever.co/athena-education/4b1432e7-7ed4-4502-9441-506861d6ebe9",
+      "location": "Gurugram",
       "source": "careers"
     }
   ],
@@ -145,59 +217,11 @@
       "source": "careers"
     }
   ],
-  "welocalize": [
+  "ontic": [
     {
-      "title": "Associate Project Manager- Gen AI Operations",
-      "url": "https://jobs.lever.co/weloglobal/b1e0450f-3f8e-4c0d-8db5-f2e40278f8fa",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Associate Software Localization Engineer",
-      "url": "https://jobs.lever.co/weloglobal/0316fd7c-6dcd-455a-8f6c-cc2fb986be95",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Associate Technical Publication Engineer",
-      "url": "https://jobs.lever.co/weloglobal/7903f79a-fe0f-46e3-ac8b-83b607574453",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Associate Testing QA Engineer",
-      "url": "https://jobs.lever.co/weloglobal/0628962f-fd19-4bf9-92f0-d067e8115a12",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Hindi Linguist",
-      "url": "https://jobs.lever.co/weloglobal/b1209960-15d0-4bca-883f-0304548215c0",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Hindi Quality Coordinator",
-      "url": "https://jobs.lever.co/weloglobal/a84abd2f-b1f3-4139-8f7c-a154956c8e6b",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Instructional Designer",
-      "url": "https://jobs.lever.co/weloglobal/767e262b-1bd2-4d83-9671-b1c1140f200f",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Software Development Engineer",
-      "url": "https://jobs.lever.co/weloglobal/29eb882e-9a19-43b7-a935-a5b017ae2518",
+      "title": "Senior Software Engineer (iOS Developer)",
+      "url": "https://jobs.ashbyhq.com/Ontic/cf5b7f81-d1d1-4ae6-9894-da3aa4775e86",
       "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Software Localization Engineer",
-      "url": "https://jobs.lever.co/weloglobal/8ca2e39c-ee06-48ef-9f41-e3ddb7e5bd1a",
-      "location": "Gurgaon, India",
       "source": "careers"
     }
   ],
@@ -209,111 +233,17 @@
       "source": "careers"
     }
   ],
-  "trackier": [
+  "wizikey": [
     {
-      "title": "Business Development Representative - Apptrove",
-      "url": "https://apply.workable.com/j/72C52AF55B",
-      "location": "Noida, India",
+      "title": "Sales Executive - B2B SaaS ",
+      "url": "https://careers.smartrecruiters.com/Wizikey/744000160831752",
+      "location": "Gurugram, in",
       "source": "careers"
     },
     {
-      "title": "Business Development Representative - Trackier",
-      "url": "https://apply.workable.com/j/63CCB35972",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Content Intern - Hybrid",
-      "url": "https://apply.workable.com/j/3491801CB7",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Customer Success - Apptrove (Onboarding & Account Management)",
-      "url": "https://apply.workable.com/j/A29BB8BE4C",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Customer Success- Trackier (Account Management)",
-      "url": "https://apply.workable.com/j/B56355EBA6",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Engineering Manager - Affnook (Remote)",
-      "url": "https://apply.workable.com/j/D0177E5AC5",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Engineering Manager - Apptrove",
-      "url": "https://apply.workable.com/j/2FEE06A3C4",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Human Resources",
-      "url": "https://apply.workable.com/j/09BC3B7951",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Human Resources - Intern",
-      "url": "https://apply.workable.com/j/ED501576FD",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Performance Marketing Lead (Growth & Operations) - B.Tech",
-      "url": "https://apply.workable.com/j/6D6218644C",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Business Development Represenatative - Trackier",
-      "url": "https://apply.workable.com/j/0B96C287AF",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Business Development Representative - Apptrove",
-      "url": "https://apply.workable.com/j/C23D61BB0A",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Product Manager",
-      "url": "https://apply.workable.com/j/14A8660015",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Web Developer (Marketing Technology & Integrations)",
-      "url": "https://apply.workable.com/j/E72B6CAB4A",
-      "location": "Noida, India",
-      "source": "careers"
-    }
-  ],
-  "taylor-and-francis-group": [
-    {
-      "title": "Supplier Service Delivery Manager",
-      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000162703339",
-      "location": "New Delhi, in",
-      "source": "careers"
-    },
-    {
-      "title": "Sr. Business Development Manager- Open Access",
-      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000158668969",
-      "location": "New Delhi, in",
-      "source": "careers"
-    }
-  ],
-  "ontic": [
-    {
-      "title": "Senior Software Engineer (iOS Developer)",
-      "url": "https://jobs.ashbyhq.com/Ontic/cf5b7f81-d1d1-4ae6-9894-da3aa4775e86",
-      "location": "Noida, India",
+      "title": "Sales Manager – Media Sales & Advertising Sales( 4-8 yrs)",
+      "url": "https://careers.smartrecruiters.com/Wizikey/744000147203109",
+      "location": "Gurugram, in",
       "source": "careers"
     }
   ],
@@ -322,6 +252,14 @@
       "title": "Senior Software Development Engineer in Test",
       "url": "https://job-boards.greenhouse.io/onarchipelago/jobs/4709368006",
       "location": "Noida, Uttar Pradesh, India",
+      "source": "careers"
+    }
+  ],
+  "smart-working": [
+    {
+      "title": "Senior DevSecOps Engineer (Remote, Full-Time) [AS355]",
+      "url": "https://jobs.lever.co/smart-working-solutions/ea7609d0-fbe7-443e-ae95-5e92f5d1939f",
+      "location": "Delhi",
       "source": "careers"
     }
   ],
@@ -348,20 +286,6 @@
       "title": "Join AlphaSense India Talent Community",
       "url": "https://job-boards.greenhouse.io/alphasense/jobs/7119398002",
       "location": "Delhi",
-      "source": "careers"
-    }
-  ],
-  "wizikey": [
-    {
-      "title": "Sales Executive - B2B SaaS ",
-      "url": "https://careers.smartrecruiters.com/Wizikey/744000160831752",
-      "location": "Gurugram, in",
-      "source": "careers"
-    },
-    {
-      "title": "Sales Manager – Media Sales & Advertising Sales( 4-8 yrs)",
-      "url": "https://careers.smartrecruiters.com/Wizikey/744000147203109",
-      "location": "Gurugram, in",
       "source": "careers"
     }
   ],
@@ -460,6 +384,76 @@
       "title": "Value Creation | Data and Analytics | Assistant Manager",
       "url": "https://apply.workable.com/j/3D19B5AC22",
       "location": "Gurugram, India",
+      "source": "careers"
+    }
+  ],
+  "taylor-and-francis-group": [
+    {
+      "title": "Supplier Service Delivery Manager",
+      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000162703339",
+      "location": "New Delhi, in",
+      "source": "careers"
+    },
+    {
+      "title": "Sr. Business Development Manager- Open Access",
+      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000158668969",
+      "location": "New Delhi, in",
+      "source": "careers"
+    }
+  ],
+  "welocalize": [
+    {
+      "title": "Associate Project Manager- Gen AI Operations",
+      "url": "https://jobs.lever.co/weloglobal/b1e0450f-3f8e-4c0d-8db5-f2e40278f8fa",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Associate Software Localization Engineer",
+      "url": "https://jobs.lever.co/weloglobal/0316fd7c-6dcd-455a-8f6c-cc2fb986be95",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Associate Technical Publication Engineer",
+      "url": "https://jobs.lever.co/weloglobal/7903f79a-fe0f-46e3-ac8b-83b607574453",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Associate Testing QA Engineer",
+      "url": "https://jobs.lever.co/weloglobal/0628962f-fd19-4bf9-92f0-d067e8115a12",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Hindi Linguist",
+      "url": "https://jobs.lever.co/weloglobal/b1209960-15d0-4bca-883f-0304548215c0",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Hindi Quality Coordinator",
+      "url": "https://jobs.lever.co/weloglobal/a84abd2f-b1f3-4139-8f7c-a154956c8e6b",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Instructional Designer",
+      "url": "https://jobs.lever.co/weloglobal/767e262b-1bd2-4d83-9671-b1c1140f200f",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Software Development Engineer",
+      "url": "https://jobs.lever.co/weloglobal/29eb882e-9a19-43b7-a935-a5b017ae2518",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Software Localization Engineer",
+      "url": "https://jobs.lever.co/weloglobal/8ca2e39c-ee06-48ef-9f41-e3ddb7e5bd1a",
+      "location": "Gurgaon, India",
       "source": "careers"
     }
   ]
