@@ -81,12 +81,6 @@
       "source": "careers"
     },
     {
-      "title": "Content Intern - Hybrid",
-      "url": "https://apply.workable.com/j/3491801CB7",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
       "title": "Customer Success - Apptrove (Onboarding & Account Management)",
       "url": "https://apply.workable.com/j/A29BB8BE4C",
       "location": "Noida, India",
@@ -113,6 +107,12 @@
     {
       "title": "Human Resources - Intern",
       "url": "https://apply.workable.com/j/ED501576FD",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Machine Learning Engineer - (Founding ML Hire)",
+      "url": "https://apply.workable.com/j/F057462AA7",
       "location": "Noida, India",
       "source": "careers"
     },
@@ -147,11 +147,17 @@
       "source": "careers"
     }
   ],
-  "athena-education": [
+  "taylor-and-francis-group": [
     {
-      "title": "Technical Director- Writing",
-      "url": "https://jobs.lever.co/athena-education/4b1432e7-7ed4-4502-9441-506861d6ebe9",
-      "location": "Gurugram",
+      "title": "Supplier Service Delivery Manager",
+      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000162703339",
+      "location": "New Delhi, in",
+      "source": "careers"
+    },
+    {
+      "title": "Sr. Business Development Manager- Open Access",
+      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000158668969",
+      "location": "New Delhi, in",
       "source": "careers"
     }
   ],
@@ -217,14 +223,6 @@
       "source": "careers"
     }
   ],
-  "ontic": [
-    {
-      "title": "Senior Software Engineer (iOS Developer)",
-      "url": "https://jobs.ashbyhq.com/Ontic/cf5b7f81-d1d1-4ae6-9894-da3aa4775e86",
-      "location": "Noida, India",
-      "source": "careers"
-    }
-  ],
   "map": [
     {
       "title": "Lead QA Engineer",
@@ -233,59 +231,11 @@
       "source": "careers"
     }
   ],
-  "wizikey": [
+  "ontic": [
     {
-      "title": "Sales Executive - B2B SaaS ",
-      "url": "https://careers.smartrecruiters.com/Wizikey/744000160831752",
-      "location": "Gurugram, in",
-      "source": "careers"
-    },
-    {
-      "title": "Sales Manager – Media Sales & Advertising Sales( 4-8 yrs)",
-      "url": "https://careers.smartrecruiters.com/Wizikey/744000147203109",
-      "location": "Gurugram, in",
-      "source": "careers"
-    }
-  ],
-  "archipelago": [
-    {
-      "title": "Senior Software Development Engineer in Test",
-      "url": "https://job-boards.greenhouse.io/onarchipelago/jobs/4709368006",
-      "location": "Noida, Uttar Pradesh, India",
-      "source": "careers"
-    }
-  ],
-  "smart-working": [
-    {
-      "title": "Senior DevSecOps Engineer (Remote, Full-Time) [AS355]",
-      "url": "https://jobs.lever.co/smart-working-solutions/ea7609d0-fbe7-443e-ae95-5e92f5d1939f",
-      "location": "Delhi",
-      "source": "careers"
-    }
-  ],
-  "alphasense": [
-    {
-      "title": "Business Analyst II",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8857586002",
-      "location": "Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Compliance Analyst",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8630664002",
-      "location": "Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Content Analyst",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8025882002",
-      "location": "Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Join AlphaSense India Talent Community",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/7119398002",
-      "location": "Delhi",
+      "title": "Senior Software Engineer (iOS Developer)",
+      "url": "https://jobs.ashbyhq.com/Ontic/cf5b7f81-d1d1-4ae6-9894-da3aa4775e86",
+      "location": "Noida, India",
       "source": "careers"
     }
   ],
@@ -387,17 +337,59 @@
       "source": "careers"
     }
   ],
-  "taylor-and-francis-group": [
+  "wizikey": [
     {
-      "title": "Supplier Service Delivery Manager",
-      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000162703339",
-      "location": "New Delhi, in",
+      "title": "Sales Executive - B2B SaaS ",
+      "url": "https://careers.smartrecruiters.com/Wizikey/744000160831752",
+      "location": "Gurugram, in",
       "source": "careers"
     },
     {
-      "title": "Sr. Business Development Manager- Open Access",
-      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000158668969",
-      "location": "New Delhi, in",
+      "title": "Sales Manager – Media Sales & Advertising Sales( 4-8 yrs)",
+      "url": "https://careers.smartrecruiters.com/Wizikey/744000147203109",
+      "location": "Gurugram, in",
+      "source": "careers"
+    }
+  ],
+  "archipelago": [
+    {
+      "title": "Senior Software Development Engineer in Test",
+      "url": "https://job-boards.greenhouse.io/onarchipelago/jobs/4709368006",
+      "location": "Noida, Uttar Pradesh, India",
+      "source": "careers"
+    }
+  ],
+  "alphasense": [
+    {
+      "title": "Business Analyst II",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8857586002",
+      "location": "Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Compliance Analyst",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8630664002",
+      "location": "Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Content Analyst",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8025882002",
+      "location": "Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Join AlphaSense India Talent Community",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/7119398002",
+      "location": "Delhi",
+      "source": "careers"
+    }
+  ],
+  "smart-working": [
+    {
+      "title": "Senior DevSecOps Engineer (Remote, Full-Time) [AS355]",
+      "url": "https://jobs.lever.co/smart-working-solutions/ea7609d0-fbe7-443e-ae95-5e92f5d1939f",
+      "location": "Delhi",
       "source": "careers"
     }
   ],
