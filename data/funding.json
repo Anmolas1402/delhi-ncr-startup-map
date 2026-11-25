@@ -1,4 +1,12 @@
 {
+  "bloom": {
+    "amount": "$75 Mn",
+    "title": "Hospitality brand Bloom raises $75 Mn in funding round led by Kedaara Capital",
+    "url": "https://entrackr.com/snippets/hospitality-brand-bloom-raises-75-mn-in-funding-round-led-by-kedaara-capital-12838049",
+    "date": "Tue, 24 Nov 2026 17:11:49 +0530",
+    "source": "Entrackr",
+    "history": []
+  },
   "invest-india": {
     "amount": "$40 Mn",
     "title": "Exclusive: Prosus set to invest in Vegapay at $40 Mn valuation",
@@ -58,23 +66,6 @@
     "date": "Mon, 23 Nov 2026 13:01:46 +0530",
     "source": "Entrackr",
     "history": []
-  },
-  "xpressbees": {
-    "amount": "₹100 Cr",
-    "round": "Debt",
-    "title": "Exclusive: Xpressbees raises Rs 100 Cr debt from BlackSoil",
-    "url": "https://entrackr.com/exclusive/exclusive-xpressbees-raises-rs-100-cr-debt-from-blacksoil-12813197",
-    "date": "Mon, 16 Nov 2026 11:48:18 +0530",
-    "source": "Entrackr",
-    "history": [
-      {
-        "round": "Series G",
-        "title": "Decoding Xpressbees 80 mn Series g Round Esops Buyback And More",
-        "url": "https://entrackr.com/2024/01/decoding-xpressbees-80-mn-series-g-round-esops-buyback-and-more/",
-        "date": "2024-01-26",
-        "source": "Entrackr"
-      }
-    ]
   },
   "yuma-energy": {
     "amount": "$35 Mn",
@@ -3661,6 +3652,14 @@
     "title": "Moove Raises 10 mn in Debt Round From Stride Ventures",
     "url": "https://entrackr.com/2024/02/moove-raises-10-mn-in-debt-round-from-stride-ventures/",
     "date": "2024-02-14",
+    "source": "Entrackr",
+    "history": []
+  },
+  "xpressbees": {
+    "round": "Series G",
+    "title": "Decoding Xpressbees 80 mn Series g Round Esops Buyback And More",
+    "url": "https://entrackr.com/2024/01/decoding-xpressbees-80-mn-series-g-round-esops-buyback-and-more/",
+    "date": "2024-01-26",
     "source": "Entrackr",
     "history": []
   },

@@ -1356,6 +1356,94 @@
       "source": "adzuna",
       "fn": "HR & Recruiter",
       "level": "Mid"
+    },
+    {
+      "title": "Senior Data Engineering Manager - T&T",
+      "url": "https://www.adzuna.in/details/5976573225?utm_medium=api&utm_source=116859ef",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-11-24",
+      "firstSeen": "2026-11-24",
+      "source": "adzuna",
+      "fn": "Software Engineer",
+      "level": "Senior"
+    },
+    {
+      "title": "Data Scientist",
+      "url": "https://www.adzuna.in/details/5976573265?utm_medium=api&utm_source=116859ef",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-11-24",
+      "firstSeen": "2026-11-24",
+      "source": "adzuna",
+      "fn": "Data Scientist & AI/ML",
+      "level": "Mid"
+    },
+    {
+      "title": "Data Lead, Program Leo",
+      "url": "https://www.adzuna.in/details/5976573266?utm_medium=api&utm_source=116859ef",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-11-24",
+      "firstSeen": "2026-11-24",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Lead"
+    },
+    {
+      "title": "Talent Acquisition Business Partner II",
+      "url": "https://www.adzuna.in/details/5976573277?utm_medium=api&utm_source=116859ef",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-11-24",
+      "firstSeen": "2026-11-24",
+      "source": "adzuna",
+      "fn": "HR & Recruiter",
+      "level": "Mid"
+    },
+    {
+      "title": "Sr Manager, IT Engineering - HR",
+      "url": "https://www.adzuna.in/details/5976573293?utm_medium=api&utm_source=116859ef",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-11-24",
+      "firstSeen": "2026-11-24",
+      "source": "adzuna",
+      "fn": "Software Engineer",
+      "level": "Senior"
+    },
+    {
+      "title": "Global HR Data Analyst II",
+      "url": "https://www.adzuna.in/details/5976573273?utm_medium=api&utm_source=116859ef",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-11-24",
+      "firstSeen": "2026-11-24",
+      "source": "adzuna",
+      "fn": "Data Analyst",
+      "level": "Junior"
+    },
+    {
+      "title": "Packaging CAD Technologist",
+      "url": "https://www.adzuna.in/details/5976573257?utm_medium=api&utm_source=116859ef",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-11-24",
+      "firstSeen": "2026-11-24",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Mid"
+    },
+    {
+      "title": "PAYROLL COORDINATOR",
+      "url": "https://www.adzuna.in/details/5976573295?utm_medium=api&utm_source=116859ef",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-11-24",
+      "firstSeen": "2026-11-24",
+      "source": "adzuna",
+      "fn": "Finance & Accounts",
+      "level": "Mid"
     }
   ],
   "yum-brands": [
@@ -1364,8 +1452,9 @@
       "url": "https://in.linkedin.com/jobs/view/specialist-equity-accounting-at-yum%21-brands-4441037728?trk=public_jobs_topcard-title",
       "location": "Gurugram, Haryana",
       "posted": "19 hours ago",
-      "postedAt": "2026-10-17",
+      "postedAt": "2026-11-08",
       "firstSeen": "2026-10-18",
+      "checkedAt": "2026-11-25T09:06:07.979Z",
       "type": "Full-time",
       "level": "Senior",
       "source": "linkedin",
@@ -1442,8 +1531,9 @@
       "url": "https://in.linkedin.com/jobs/view/senior-associate-expert-services-at-kroll-4461158368?trk=public_jobs_topcard-title",
       "location": "New Delhi, Delhi",
       "posted": "11 hours ago",
-      "postedAt": "2026-10-17",
+      "postedAt": "2026-11-07",
       "firstSeen": "2026-10-18",
+      "checkedAt": "2026-11-25T09:06:07.979Z",
       "type": "Full-time",
       "level": "Senior",
       "source": "linkedin",
@@ -1652,8 +1742,9 @@
       "url": "https://in.linkedin.com/jobs/view/senior-manager-incident-change-management-itil-expertise-%2B-experience-in-network-infra-data-centre-application-support-is-a-must-at-sita-4469786333?trk=public_jobs_topcard-title",
       "location": "Delhi",
       "posted": "13 hours ago",
-      "postedAt": "2026-10-16",
+      "postedAt": "2026-11-07",
       "firstSeen": "2026-10-17",
+      "checkedAt": "2026-11-25T09:06:07.979Z",
       "type": "Full-time",
       "level": "Senior",
       "source": "linkedin",
@@ -2206,71 +2297,6 @@
       "fn": "Operations & Supply Chain"
     }
   ],
-  "mccain-foods": [
-    {
-      "title": "Sr. AI Engineering Manager",
-      "url": "https://in.linkedin.com/jobs/view/sr-ai-engineering-manager-at-mccain-foods-4469811668?trk=public_jobs_topcard-title",
-      "location": "Gurgaon, Haryana",
-      "posted": "9 hours ago",
-      "postedAt": "2026-11-02",
-      "firstSeen": "2026-09-21",
-      "checkedAt": "2026-11-03T07:15:22.994Z",
-      "type": "Full-time",
-      "level": "Senior",
-      "source": "linkedin",
-      "fn": "Data Scientist & AI/ML"
-    },
-    {
-      "title": "S/4HANA Functional Engineer - Treasury, Tax & Compliance",
-      "url": "https://in.linkedin.com/jobs/view/s-4hana-functional-engineer-treasury-tax-compliance-at-mccain-foods-4431892569?trk=public_jobs_topcard-title",
-      "location": "Gurgaon, Haryana",
-      "posted": "11 hours ago",
-      "postedAt": "2026-10-11",
-      "firstSeen": "2026-09-20",
-      "checkedAt": "2026-11-02T06:48:34.796Z",
-      "type": "Full-time",
-      "level": "Mid",
-      "source": "linkedin",
-      "fn": "Software Engineer"
-    },
-    {
-      "title": "Knowledge Engineering Manager",
-      "url": "https://in.linkedin.com/jobs/view/knowledge-engineering-manager-at-mccain-foods-4455283861?trk=public_jobs_topcard-title",
-      "location": "Gurgaon, Haryana",
-      "posted": "11 hours ago",
-      "postedAt": "2026-10-21",
-      "firstSeen": "2026-10-22",
-      "type": "Full-time",
-      "level": "Senior",
-      "source": "linkedin",
-      "fn": "Software Engineer"
-    },
-    {
-      "title": "Sensory Scientist",
-      "url": "https://in.linkedin.com/jobs/view/sensory-scientist-at-mccain-foods-4480502335?trk=public_jobs_topcard-title",
-      "location": "Gurgaon, Haryana",
-      "posted": "13 hours ago",
-      "postedAt": "2026-11-06",
-      "firstSeen": "2026-10-17",
-      "checkedAt": "2026-11-16T07:14:50.961Z",
-      "type": "Full-time",
-      "level": "Mid",
-      "source": "linkedin",
-      "fn": "Other"
-    },
-    {
-      "title": "MDM Engineer - Business Partner",
-      "url": "https://in.linkedin.com/jobs/view/mdm-engineer-business-partner-at-mccain-foods-4444724273?trk=public_jobs_topcard-title",
-      "location": "Gurgaon, Haryana",
-      "posted": "13 hours ago",
-      "postedAt": "2026-10-18",
-      "firstSeen": "2026-10-19",
-      "type": "Full-time",
-      "level": "Mid",
-      "source": "linkedin",
-      "fn": "Software Engineer"
-    }
-  ],
   "rhombus-power-inc": [
     {
       "title": "Assistant Forward Deployment Data Engineer",
@@ -2317,8 +2343,9 @@
       "url": "https://in.linkedin.com/jobs/view/associate-deals-advisory-deals-strategy-at-pwc-acceleration-center-india-4450811404?trk=public_jobs_topcard-title",
       "location": "Gurugram, Haryana",
       "posted": "12 hours ago",
-      "postedAt": "2026-10-18",
+      "postedAt": "2026-11-09",
       "firstSeen": "2026-10-19",
+      "checkedAt": "2026-11-25T09:06:07.979Z",
       "type": "Full-time",
       "level": "Junior",
       "source": "linkedin",
@@ -2735,6 +2762,58 @@
       "fn": "Data Analyst"
     }
   ],
+  "mccain-foods": [
+    {
+      "title": "Sr. AI Engineering Manager",
+      "url": "https://in.linkedin.com/jobs/view/sr-ai-engineering-manager-at-mccain-foods-4469811668?trk=public_jobs_topcard-title",
+      "location": "Gurgaon, Haryana",
+      "posted": "9 hours ago",
+      "postedAt": "2026-11-02",
+      "firstSeen": "2026-09-21",
+      "checkedAt": "2026-11-03T07:15:22.994Z",
+      "type": "Full-time",
+      "level": "Senior",
+      "source": "linkedin",
+      "fn": "Data Scientist & AI/ML"
+    },
+    {
+      "title": "Knowledge Engineering Manager",
+      "url": "https://in.linkedin.com/jobs/view/knowledge-engineering-manager-at-mccain-foods-4455283861?trk=public_jobs_topcard-title",
+      "location": "Gurgaon, Haryana",
+      "posted": "11 hours ago",
+      "postedAt": "2026-10-21",
+      "firstSeen": "2026-10-22",
+      "type": "Full-time",
+      "level": "Senior",
+      "source": "linkedin",
+      "fn": "Software Engineer"
+    },
+    {
+      "title": "Sensory Scientist",
+      "url": "https://in.linkedin.com/jobs/view/sensory-scientist-at-mccain-foods-4480502335?trk=public_jobs_topcard-title",
+      "location": "Gurgaon, Haryana",
+      "posted": "13 hours ago",
+      "postedAt": "2026-11-06",
+      "firstSeen": "2026-10-17",
+      "checkedAt": "2026-11-16T07:14:50.961Z",
+      "type": "Full-time",
+      "level": "Mid",
+      "source": "linkedin",
+      "fn": "Other"
+    },
+    {
+      "title": "MDM Engineer - Business Partner",
+      "url": "https://in.linkedin.com/jobs/view/mdm-engineer-business-partner-at-mccain-foods-4444724273?trk=public_jobs_topcard-title",
+      "location": "Gurgaon, Haryana",
+      "posted": "13 hours ago",
+      "postedAt": "2026-10-18",
+      "firstSeen": "2026-10-19",
+      "type": "Full-time",
+      "level": "Mid",
+      "source": "linkedin",
+      "fn": "Software Engineer"
+    }
+  ],
   "connor-clark-and-lunn-financial-group-cc-and-l": [
     {
       "title": "Analyst/Specialist, Institutional Portfolio Operations (ABC)",
@@ -2849,18 +2928,6 @@
       "postedAt": "2026-11-07",
       "firstSeen": "2026-10-17",
       "checkedAt": "2026-11-15T07:09:22.045Z",
-      "type": "Full-time",
-      "level": "Lead",
-      "source": "linkedin",
-      "fn": "Software Engineer"
-    },
-    {
-      "title": "Principal Architect",
-      "url": "https://in.linkedin.com/jobs/view/principal-architect-at-wsp-in-india-4479372771?trk=public_jobs_topcard-title",
-      "location": "Noida, Uttar Pradesh",
-      "posted": "12 hours ago",
-      "postedAt": "2026-10-16",
-      "firstSeen": "2026-10-17",
       "type": "Full-time",
       "level": "Lead",
       "source": "linkedin",
@@ -4378,18 +4445,6 @@
       "fn": "Software Engineer"
     },
     {
-      "title": "SEO Copywriter",
-      "url": "https://in.linkedin.com/jobs/view/seo-copywriter-at-tide-4470302989?trk=public_jobs_topcard-title",
-      "location": "Greater Delhi Area",
-      "posted": "15 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Mid",
-      "source": "linkedin",
-      "fn": "Content Writer"
-    },
-    {
       "title": "Product Sales Executive (Banking & Payments)",
       "url": "https://in.linkedin.com/jobs/view/product-sales-executive-banking-payments-at-tide-4471323993?trk=public_jobs_topcard-title",
       "location": "Greater Delhi Area",
@@ -4467,6 +4522,17 @@
       "source": "adzuna",
       "fn": "Business Development & Sales",
       "level": "Senior"
+    },
+    {
+      "title": "SEO Copywriter",
+      "url": "https://www.adzuna.in/details/5900717263?utm_medium=api&utm_source=116859ef",
+      "location": "Delhi",
+      "posted": "",
+      "postedAt": "2026-09-27",
+      "firstSeen": "2026-09-27",
+      "source": "adzuna",
+      "fn": "Content Writer",
+      "level": "Mid"
     },
     {
       "title": "Inside Sales Executive (Fintech / SME Growth)",
@@ -5969,6 +6035,50 @@
       "source": "adzuna",
       "fn": "Cybersecurity",
       "level": "Mid"
+    },
+    {
+      "title": "Infrastructure Engineer",
+      "url": "https://www.adzuna.in/details/5976572169?utm_medium=api&utm_source=116859ef",
+      "location": "Ator Nagla, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-11-24",
+      "firstSeen": "2026-11-24",
+      "source": "adzuna",
+      "fn": "Cloud & DevOps",
+      "level": "Mid"
+    },
+    {
+      "title": "Platform Engineer",
+      "url": "https://www.adzuna.in/details/5973146829?utm_medium=api&utm_source=116859ef",
+      "location": "Ator Nagla, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-11-20",
+      "firstSeen": "2026-11-20",
+      "source": "adzuna",
+      "fn": "Cloud & DevOps",
+      "level": "Mid"
+    },
+    {
+      "title": "Network Administrator",
+      "url": "https://www.adzuna.in/details/5977570676?utm_medium=api&utm_source=116859ef",
+      "location": "Ator Nagla, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-11-25",
+      "firstSeen": "2026-11-25",
+      "source": "adzuna",
+      "fn": "IT Support & Admin",
+      "level": "Mid"
+    },
+    {
+      "title": "Product Owner",
+      "url": "https://www.adzuna.in/details/5977570680?utm_medium=api&utm_source=116859ef",
+      "location": "Ator Nagla, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-11-25",
+      "firstSeen": "2026-11-25",
+      "source": "adzuna",
+      "fn": "Product Manager",
+      "level": "Mid"
     }
   ],
   "tresvista": [
@@ -7072,6 +7182,17 @@
       "source": "adzuna",
       "fn": "Product Manager",
       "level": "Lead"
+    },
+    {
+      "title": "Sr Mgr. Professional Services Consulting",
+      "url": "https://www.adzuna.in/details/5973691836?utm_medium=api&utm_source=116859ef",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-11-21",
+      "firstSeen": "2026-11-21",
+      "source": "adzuna",
+      "fn": "Consultant",
+      "level": "Senior"
     }
   ],
   "optum-india": [
@@ -8064,18 +8185,6 @@
       "level": "Senior",
       "source": "linkedin",
       "fn": "Business Development & Sales"
-    },
-    {
-      "title": "Operation Intern ( Talent Mobility )",
-      "url": "https://in.linkedin.com/jobs/view/operation-intern-talent-mobility-at-upgrad-4479922266?trk=public_jobs_topcard-title",
-      "location": "Noida, Uttar Pradesh",
-      "posted": "21 hours ago",
-      "postedAt": "2026-10-18",
-      "firstSeen": "2026-10-19",
-      "type": "Internship",
-      "level": "Intern",
-      "source": "linkedin",
-      "fn": "HR & Recruiter"
     },
     {
       "title": "HR Business Partner",
@@ -9115,8 +9224,9 @@
       "url": "https://in.linkedin.com/jobs/view/vp-apac-operations-at-coreweave-4477743000?trk=public_jobs_topcard-title",
       "location": "Delhi, Delhi",
       "posted": "6 hours ago",
-      "postedAt": "2026-10-16",
+      "postedAt": "2026-11-07",
       "firstSeen": "2026-10-17",
+      "checkedAt": "2026-11-25T09:06:07.979Z",
       "type": "Full-time",
       "level": "Exec",
       "source": "linkedin",
@@ -9147,70 +9257,6 @@
       "type": "Full-time",
       "source": "adzuna",
       "fn": "Business Development & Sales",
-      "level": "Junior"
-    }
-  ],
-  "wealth-redefine": [
-    {
-      "title": "Mutual Funds Consultant",
-      "url": "https://in.linkedin.com/jobs/view/mutual-funds-consultant-at-wealth-redefine-4479332863?trk=public_jobs_topcard-title",
-      "location": "Noida, Uttar Pradesh",
-      "posted": "20 hours ago",
-      "postedAt": "2026-10-16",
-      "firstSeen": "2026-10-17",
-      "type": "Full-time",
-      "level": "Senior",
-      "source": "linkedin",
-      "fn": "Consultant"
-    }
-  ],
-  "crepdog-crew": [
-    {
-      "title": "Performance Marketing Manager - Luxury D2C Fashion Brands",
-      "url": "https://in.linkedin.com/jobs/view/performance-marketing-manager-luxury-d2c-fashion-brands-at-crepdog-crew-4479350941?trk=public_jobs_topcard-title",
-      "location": "Saket, Delhi",
-      "posted": "14 hours ago",
-      "postedAt": "2026-10-16",
-      "firstSeen": "2026-10-17",
-      "type": "Full-time",
-      "level": "Senior",
-      "source": "linkedin",
-      "fn": "Digital Marketing"
-    },
-    {
-      "title": "Financial Analyst (Retail/E-Commerce)",
-      "url": "https://in.linkedin.com/jobs/view/financial-analyst-retail-e-commerce-at-crepdog-crew-4481347800?trk=public_jobs_topcard-title",
-      "location": "Saket, Delhi",
-      "posted": "15 hours ago",
-      "postedAt": "2026-10-22",
-      "firstSeen": "2026-10-23",
-      "type": "Full-time",
-      "level": "Junior",
-      "source": "linkedin",
-      "fn": "Business Development & Sales"
-    },
-    {
-      "title": "Key Account Manger (D2C Brands)",
-      "url": "https://www.adzuna.in/land/ad/5893926276?se=OpHN_Ne38RGJcPq4vVuUOA&utm_medium=api&utm_source=116859ef&v=2DB30E49D2548FF69CC706903B13822985ADD873",
-      "location": "Saket, South Delhi",
-      "posted": "",
-      "postedAt": "2026-09-22",
-      "firstSeen": "2026-09-22",
-      "type": "Full-time",
-      "source": "adzuna",
-      "fn": "Digital Marketing",
-      "level": "Mid"
-    },
-    {
-      "title": "Key Account Executive (D2C Brands)",
-      "url": "https://www.adzuna.in/land/ad/5893926276?se=nIZ9K6G48RGj3rbruZk4CQ&utm_medium=api&utm_source=116859ef&v=2DB30E49D2548FF69CC706903B13822985ADD873",
-      "location": "Saket, South Delhi",
-      "posted": "",
-      "postedAt": "2026-09-22",
-      "firstSeen": "2026-09-22",
-      "type": "Full-time",
-      "source": "adzuna",
-      "fn": "Digital Marketing",
       "level": "Junior"
     }
   ],
@@ -9768,20 +9814,6 @@
       "level": "Senior"
     }
   ],
-  "playsuper": [
-    {
-      "title": "Product Associate",
-      "url": "https://in.linkedin.com/jobs/view/product-associate-at-playsuper-4477364505?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "16 hours ago",
-      "postedAt": "2026-10-16",
-      "firstSeen": "2026-10-17",
-      "type": "Internship",
-      "level": "Junior",
-      "source": "linkedin",
-      "fn": "Other"
-    }
-  ],
   "onespan": [
     {
       "title": "Cloud DevOps Engineer",
@@ -9902,20 +9934,6 @@
       "level": "Senior",
       "source": "linkedin",
       "fn": "Software Engineer"
-    }
-  ],
-  "angie-homes": [
-    {
-      "title": "Ecommerce Catalog & Marketplace Specialist",
-      "url": "https://in.linkedin.com/jobs/view/ecommerce-catalog-marketplace-specialist-at-angie-homes-4477755143?trk=public_jobs_topcard-title",
-      "location": "New Delhi, Delhi",
-      "posted": "55 minutes ago",
-      "postedAt": "2026-10-14",
-      "firstSeen": "2026-10-17",
-      "type": "Full-time",
-      "level": "Senior",
-      "source": "linkedin",
-      "fn": "Business Development & Sales"
     }
   ],
   "simcorp": [
@@ -10125,73 +10143,6 @@
       "level": "Lead"
     }
   ],
-  "within": [
-    {
-      "title": "Retail Sales Associate",
-      "url": "https://in.linkedin.com/jobs/view/retail-sales-associate-at-within-4479355510?trk=public_jobs_topcard-title",
-      "location": "Delhi",
-      "posted": "16 hours ago",
-      "postedAt": "2026-10-16",
-      "firstSeen": "2026-10-17",
-      "type": "Full-time",
-      "level": "Junior",
-      "source": "linkedin",
-      "fn": "Business Development & Sales"
-    }
-  ],
-  "pantheon-digital": [
-    {
-      "title": "HRMS PERFORMANCE MARKETING & LEAD GENERATION SPECIALIST",
-      "url": "https://in.linkedin.com/jobs/view/hrms-performance-marketing-lead-generation-specialist-at-pantheon-digital-4479632786?trk=public_jobs_topcard-title",
-      "location": "Saket, Delhi",
-      "posted": "3 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-17",
-      "type": "Full-time",
-      "level": "Lead",
-      "source": "linkedin",
-      "fn": "Digital Marketing"
-    },
-    {
-      "title": "HRMS/CRM Sales Executive",
-      "url": "https://www.adzuna.in/land/ad/5868154125?se=FOZ2CDao8RGAquma5vUeHg&utm_medium=api&utm_source=116859ef&v=A74F0982A6888A13E8810440A1C0A290EE1F85A5",
-      "location": "Saket, South Delhi",
-      "posted": "",
-      "postedAt": "2026-09-03",
-      "firstSeen": "2026-09-03",
-      "source": "adzuna",
-      "fn": "Business Development & Sales",
-      "level": "Junior"
-    }
-  ],
-  "prable-global": [
-    {
-      "title": "Business Development Executive",
-      "url": "https://in.linkedin.com/jobs/view/business-development-executive-at-prable-global-4479348338?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "19 hours ago",
-      "postedAt": "2026-10-16",
-      "firstSeen": "2026-10-17",
-      "type": "Full-time",
-      "level": "Junior",
-      "source": "linkedin",
-      "fn": "Business Development & Sales"
-    }
-  ],
-  "metaguise": [
-    {
-      "title": "Sales Business Development: Aluminium Doors and Windows Industry",
-      "url": "https://in.linkedin.com/jobs/view/sales-business-development-aluminium-doors-and-windows-industry-at-metaguise-4479653691?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "17 minutes ago",
-      "postedAt": "2026-10-16",
-      "firstSeen": "2026-10-17",
-      "type": "Full-time",
-      "level": "Junior",
-      "source": "linkedin",
-      "fn": "Business Development & Sales"
-    }
-  ],
   "willware-technologies": [
     {
       "title": "Senior DevOps Engineer",
@@ -10205,444 +10156,6 @@
       "level": "Senior",
       "source": "linkedin",
       "fn": "Cloud & DevOps"
-    }
-  ],
-  "housr": [
-    {
-      "title": "Financial Reporting Manager",
-      "url": "https://in.linkedin.com/jobs/view/financial-reporting-manager-at-housr-4480472482?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "15 hours ago",
-      "postedAt": "2026-10-20",
-      "firstSeen": "2026-10-21",
-      "type": "Full-time",
-      "level": "Senior",
-      "source": "linkedin",
-      "fn": "Finance & Accounts"
-    },
-    {
-      "title": "System Administrator",
-      "url": "https://in.linkedin.com/jobs/view/system-administrator-at-housr-4479336416?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "21 hours ago",
-      "postedAt": "2026-10-16",
-      "firstSeen": "2026-10-17",
-      "type": "Full-time",
-      "level": "Senior",
-      "source": "linkedin",
-      "fn": "IT Support & Admin"
-    },
-    {
-      "title": "Inside Sales",
-      "url": "https://internshala.com/internship/detail/part-time-inside-sales-internship-in-gurgaon-at-housr-technologies-private-limited1794806757",
-      "location": "Gurgaon",
-      "posted": "",
-      "postedAt": "2026-11-16",
-      "firstSeen": "2026-11-16",
-      "salary": "₹ 10,000 - 25,000 /month",
-      "type": "Internship",
-      "source": "internshala",
-      "fn": "Business Development & Sales",
-      "level": "Mid"
-    }
-  ],
-  "destiny-sscience": [
-    {
-      "title": "CRM & Marketing Automation Specialist — APIs & Integrations",
-      "url": "https://in.linkedin.com/jobs/view/crm-marketing-automation-specialist-%E2%80%94-apis-integrations-at-destiny-sscience-4479658966?trk=public_jobs_topcard-title",
-      "location": "New Delhi, Delhi",
-      "posted": "21 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Senior",
-      "source": "linkedin",
-      "fn": "Digital Marketing"
-    },
-    {
-      "title": "Sales Executive (High Ticket Closer)",
-      "url": "https://www.adzuna.in/land/ad/5875170982?se=pOEa4UOr8RG3C7W4H6Pk-A&utm_medium=api&utm_source=116859ef&v=7EDDBAFF5E66C57B96888B7D05B71473D4BD7715",
-      "location": "West Delhi",
-      "posted": "",
-      "postedAt": "2026-09-08",
-      "firstSeen": "2026-09-08",
-      "source": "adzuna",
-      "fn": "Business Development & Sales",
-      "level": "Junior"
-    },
-    {
-      "title": "Data Automation & CRM Specialist",
-      "url": "https://www.adzuna.in/land/ad/5900875492?se=rDgTlQC78RGTeLAe_5iUig&utm_medium=api&utm_source=116859ef&v=2202D2B6B71B74F6B7D8611307A91DA6F7809E3D",
-      "location": "New Delhi",
-      "posted": "",
-      "postedAt": "2026-09-28",
-      "firstSeen": "2026-09-28",
-      "type": "Full-time",
-      "source": "adzuna",
-      "fn": "Other",
-      "level": "Senior"
-    }
-  ],
-  "accenture-services-pvt-ltd": [
-    {
-      "title": "Financial Plan & Analysis Analyst",
-      "url": "https://in.linkedin.com/jobs/view/financial-plan-analysis-analyst-at-accenture-services-pvt-ltd-4479671719?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "19 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Junior",
-      "source": "linkedin",
-      "fn": "Finance & Accounts"
-    },
-    {
-      "title": "Financial Plan & Analysis Senior Analyst",
-      "url": "https://in.linkedin.com/jobs/view/financial-plan-analysis-senior-analyst-at-accenture-services-pvt-ltd-4479670771?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "19 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Senior",
-      "source": "linkedin",
-      "fn": "Finance & Accounts"
-    },
-    {
-      "title": "Technology Support Engineer",
-      "url": "https://in.linkedin.com/jobs/view/technology-support-engineer-at-accenture-services-pvt-ltd-4479680255?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "19 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Mid",
-      "source": "linkedin",
-      "fn": "Software Engineer"
-    },
-    {
-      "title": "#ACN I&P- GN -Talent - Graphic Designer - Senior Analyst",
-      "url": "https://in.linkedin.com/jobs/view/%23acn-i-p-gn-talent-graphic-designer-senior-analyst-at-accenture-services-pvt-ltd-4479679290?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "19 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Senior",
-      "source": "linkedin",
-      "fn": "UI/UX & Graphic Design"
-    },
-    {
-      "title": "#ACN I&P- GN -Talent - T&W - Leadership & Change - Consultant",
-      "url": "https://in.linkedin.com/jobs/view/%23acn-i-p-gn-talent-t-w-leadership-change-consultant-at-accenture-services-pvt-ltd-4479670789?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "19 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Mid",
-      "source": "linkedin",
-      "fn": "Consultant"
-    },
-    {
-      "title": "Application Support Engineer",
-      "url": "https://in.linkedin.com/jobs/view/application-support-engineer-at-accenture-services-pvt-ltd-4479676314?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "19 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Mid",
-      "source": "linkedin",
-      "fn": "Software Engineer"
-    },
-    {
-      "title": "S&C Global Network - AI - Resources - Data Science Analyst",
-      "url": "https://in.linkedin.com/jobs/view/s-c-global-network-ai-resources-data-science-analyst-at-accenture-services-pvt-ltd-4479665882?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "19 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Junior",
-      "source": "linkedin",
-      "fn": "Data Scientist & AI/ML"
-    },
-    {
-      "title": "Custom Software Engineer",
-      "url": "https://in.linkedin.com/jobs/view/custom-software-engineer-at-accenture-services-pvt-ltd-4479684177?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "19 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Mid",
-      "source": "linkedin",
-      "fn": "Software Engineer"
-    },
-    {
-      "title": "Business Analyst",
-      "url": "https://in.linkedin.com/jobs/view/business-analyst-at-accenture-services-pvt-ltd-4479684183?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "19 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Junior",
-      "source": "linkedin",
-      "fn": "Data Analyst"
-    },
-    {
-      "title": "Delivery Operations Associate Manager",
-      "url": "https://in.linkedin.com/jobs/view/delivery-operations-associate-manager-at-accenture-services-pvt-ltd-4479669828?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "19 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Senior",
-      "source": "linkedin",
-      "fn": "Operations & Supply Chain"
-    },
-    {
-      "title": "Delivery Operations Associate Manager - INC",
-      "url": "https://in.linkedin.com/jobs/view/delivery-operations-associate-manager-inc-at-accenture-services-pvt-ltd-4479679294?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "19 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Senior",
-      "source": "linkedin",
-      "fn": "Operations & Supply Chain"
-    },
-    {
-      "title": "I&P GN - SC&E – Analyst - Enterprise AI Value Strategy-EVS",
-      "url": "https://in.linkedin.com/jobs/view/i-p-gn-sc-e-%E2%80%93-analyst-enterprise-ai-value-strategy-evs-at-accenture-services-pvt-ltd-4479687060?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "19 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Junior",
-      "source": "linkedin",
-      "fn": "Founder's Office & Strategy"
-    },
-    {
-      "title": "Customer Service Analyst",
-      "url": "https://in.linkedin.com/jobs/view/customer-service-analyst-at-accenture-services-pvt-ltd-4479675348?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "19 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Junior",
-      "source": "linkedin",
-      "fn": "Customer Support"
-    },
-    {
-      "title": "Procure to Pay Operations Specialist",
-      "url": "https://in.linkedin.com/jobs/view/procure-to-pay-operations-specialist-at-accenture-services-pvt-ltd-4479685167?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "19 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Senior",
-      "source": "linkedin",
-      "fn": "Operations & Supply Chain"
-    },
-    {
-      "title": "Procurement Operations Analyst",
-      "url": "https://in.linkedin.com/jobs/view/procurement-operations-analyst-at-accenture-services-pvt-ltd-4479663955?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "19 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Junior",
-      "source": "linkedin",
-      "fn": "Operations & Supply Chain"
-    },
-    {
-      "title": "Procurement Practice Associate",
-      "url": "https://in.linkedin.com/jobs/view/procurement-practice-associate-at-accenture-services-pvt-ltd-4479672657?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "19 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Junior",
-      "source": "linkedin",
-      "fn": "Operations & Supply Chain"
-    },
-    {
-      "title": "Procurement Practice Analyst",
-      "url": "https://in.linkedin.com/jobs/view/procurement-practice-analyst-at-accenture-services-pvt-ltd-4479664900?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "19 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Junior",
-      "source": "linkedin",
-      "fn": "Operations & Supply Chain"
-    },
-    {
-      "title": "Record to Report Ops Analyst",
-      "url": "https://in.linkedin.com/jobs/view/record-to-report-ops-analyst-at-accenture-services-pvt-ltd-4479685169?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "19 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Junior",
-      "source": "linkedin",
-      "fn": "Operations & Supply Chain"
-    },
-    {
-      "title": "Order to Cash Operations Analyst",
-      "url": "https://in.linkedin.com/jobs/view/order-to-cash-operations-analyst-at-accenture-services-pvt-ltd-4479685137?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "19 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Junior",
-      "source": "linkedin",
-      "fn": "Operations & Supply Chain"
-    },
-    {
-      "title": "Chemicals Research Senior Analyst",
-      "url": "https://in.linkedin.com/jobs/view/chemicals-research-senior-analyst-at-accenture-services-pvt-ltd-4479682216?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "19 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Senior",
-      "source": "linkedin",
-      "fn": "Data Analyst"
-    },
-    {
-      "title": "Order to Cash Operations Senior Analyst - Voice",
-      "url": "https://in.linkedin.com/jobs/view/order-to-cash-operations-senior-analyst-voice-at-accenture-services-pvt-ltd-4479666786?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "19 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Senior",
-      "source": "linkedin",
-      "fn": "Operations & Supply Chain"
-    },
-    {
-      "title": "Order to Cash Operations Associate",
-      "url": "https://in.linkedin.com/jobs/view/order-to-cash-operations-associate-at-accenture-services-pvt-ltd-4479665861?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "19 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Junior",
-      "source": "linkedin",
-      "fn": "Operations & Supply Chain"
-    },
-    {
-      "title": "Record to Report Ops New Associate",
-      "url": "https://in.linkedin.com/jobs/view/record-to-report-ops-new-associate-at-accenture-services-pvt-ltd-4479676339?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "19 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Junior",
-      "source": "linkedin",
-      "fn": "Operations & Supply Chain"
-    },
-    {
-      "title": "PPSM Sr Analyst",
-      "url": "https://in.linkedin.com/jobs/view/ppsm-sr-analyst-at-accenture-services-pvt-ltd-4479681275?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "19 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Senior",
-      "source": "linkedin",
-      "fn": "Data Analyst"
-    },
-    {
-      "title": "AI / ML Engineer",
-      "url": "https://in.linkedin.com/jobs/view/ai-ml-engineer-at-accenture-services-pvt-ltd-4479679301?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "19 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Mid",
-      "source": "linkedin",
-      "fn": "Data Scientist & AI/ML"
-    },
-    {
-      "title": "Procure to Pay Operations New Associate",
-      "url": "https://in.linkedin.com/jobs/view/procure-to-pay-operations-new-associate-at-accenture-services-pvt-ltd-4479687059?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "19 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Junior",
-      "source": "linkedin",
-      "fn": "Operations & Supply Chain"
-    },
-    {
-      "title": "Quality Engineering Lead",
-      "url": "https://in.linkedin.com/jobs/view/quality-engineering-lead-at-accenture-services-pvt-ltd-4479671717?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "19 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Lead",
-      "source": "linkedin",
-      "fn": "Software Engineer"
-    },
-    {
-      "title": "Contract Manager",
-      "url": "https://in.linkedin.com/jobs/view/contract-manager-at-accenture-services-pvt-ltd-4479672654?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "19 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Contract",
-      "level": "Senior",
-      "source": "linkedin",
-      "fn": "Other"
-    },
-    {
-      "title": "Record to Report Ops Associate",
-      "url": "https://in.linkedin.com/jobs/view/record-to-report-ops-associate-at-accenture-services-pvt-ltd-4479670796?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "19 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Junior",
-      "source": "linkedin",
-      "fn": "Operations & Supply Chain"
-    },
-    {
-      "title": "Procurement Practice Senior Analyst",
-      "url": "https://in.linkedin.com/jobs/view/procurement-practice-senior-analyst-at-accenture-services-pvt-ltd-4479676337?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "19 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Senior",
-      "source": "linkedin",
-      "fn": "Operations & Supply Chain"
     }
   ],
   "antino": [
@@ -10912,6 +10425,272 @@
       "source": "linkedin",
       "fn": "Software Engineer",
       "specialty": "Frontend"
+    }
+  ],
+  "accenture-services-pvt-ltd": [
+    {
+      "title": "Financial Plan & Analysis Senior Analyst",
+      "url": "https://in.linkedin.com/jobs/view/financial-plan-analysis-senior-analyst-at-accenture-services-pvt-ltd-4479670771?trk=public_jobs_topcard-title",
+      "location": "Gurugram, Haryana",
+      "posted": "19 hours ago",
+      "postedAt": "2026-10-17",
+      "firstSeen": "2026-10-18",
+      "type": "Full-time",
+      "level": "Senior",
+      "source": "linkedin",
+      "fn": "Finance & Accounts"
+    },
+    {
+      "title": "Technology Support Engineer",
+      "url": "https://in.linkedin.com/jobs/view/technology-support-engineer-at-accenture-services-pvt-ltd-4479680255?trk=public_jobs_topcard-title",
+      "location": "Gurugram, Haryana",
+      "posted": "19 hours ago",
+      "postedAt": "2026-10-17",
+      "firstSeen": "2026-10-18",
+      "type": "Full-time",
+      "level": "Mid",
+      "source": "linkedin",
+      "fn": "Software Engineer"
+    },
+    {
+      "title": "#ACN I&P- GN -Talent - Graphic Designer - Senior Analyst",
+      "url": "https://in.linkedin.com/jobs/view/%23acn-i-p-gn-talent-graphic-designer-senior-analyst-at-accenture-services-pvt-ltd-4479679290?trk=public_jobs_topcard-title",
+      "location": "Gurugram, Haryana",
+      "posted": "19 hours ago",
+      "postedAt": "2026-10-17",
+      "firstSeen": "2026-10-18",
+      "type": "Full-time",
+      "level": "Senior",
+      "source": "linkedin",
+      "fn": "UI/UX & Graphic Design"
+    },
+    {
+      "title": "#ACN I&P- GN -Talent - T&W - Leadership & Change - Consultant",
+      "url": "https://in.linkedin.com/jobs/view/%23acn-i-p-gn-talent-t-w-leadership-change-consultant-at-accenture-services-pvt-ltd-4479670789?trk=public_jobs_topcard-title",
+      "location": "Gurugram, Haryana",
+      "posted": "19 hours ago",
+      "postedAt": "2026-10-17",
+      "firstSeen": "2026-10-18",
+      "type": "Full-time",
+      "level": "Mid",
+      "source": "linkedin",
+      "fn": "Consultant"
+    },
+    {
+      "title": "Application Support Engineer",
+      "url": "https://in.linkedin.com/jobs/view/application-support-engineer-at-accenture-services-pvt-ltd-4479676314?trk=public_jobs_topcard-title",
+      "location": "Gurugram, Haryana",
+      "posted": "19 hours ago",
+      "postedAt": "2026-10-17",
+      "firstSeen": "2026-10-18",
+      "type": "Full-time",
+      "level": "Mid",
+      "source": "linkedin",
+      "fn": "Software Engineer"
+    },
+    {
+      "title": "S&C Global Network - AI - Resources - Data Science Analyst",
+      "url": "https://in.linkedin.com/jobs/view/s-c-global-network-ai-resources-data-science-analyst-at-accenture-services-pvt-ltd-4479665882?trk=public_jobs_topcard-title",
+      "location": "Gurugram, Haryana",
+      "posted": "19 hours ago",
+      "postedAt": "2026-10-17",
+      "firstSeen": "2026-10-18",
+      "type": "Full-time",
+      "level": "Junior",
+      "source": "linkedin",
+      "fn": "Data Scientist & AI/ML"
+    },
+    {
+      "title": "Custom Software Engineer",
+      "url": "https://in.linkedin.com/jobs/view/custom-software-engineer-at-accenture-services-pvt-ltd-4479684177?trk=public_jobs_topcard-title",
+      "location": "Gurugram, Haryana",
+      "posted": "19 hours ago",
+      "postedAt": "2026-10-17",
+      "firstSeen": "2026-10-18",
+      "type": "Full-time",
+      "level": "Mid",
+      "source": "linkedin",
+      "fn": "Software Engineer"
+    },
+    {
+      "title": "Business Analyst",
+      "url": "https://in.linkedin.com/jobs/view/business-analyst-at-accenture-services-pvt-ltd-4479684183?trk=public_jobs_topcard-title",
+      "location": "Gurugram, Haryana",
+      "posted": "19 hours ago",
+      "postedAt": "2026-10-17",
+      "firstSeen": "2026-10-18",
+      "type": "Full-time",
+      "level": "Junior",
+      "source": "linkedin",
+      "fn": "Data Analyst"
+    },
+    {
+      "title": "Delivery Operations Associate Manager",
+      "url": "https://in.linkedin.com/jobs/view/delivery-operations-associate-manager-at-accenture-services-pvt-ltd-4479669828?trk=public_jobs_topcard-title",
+      "location": "Gurugram, Haryana",
+      "posted": "19 hours ago",
+      "postedAt": "2026-10-17",
+      "firstSeen": "2026-10-18",
+      "type": "Full-time",
+      "level": "Senior",
+      "source": "linkedin",
+      "fn": "Operations & Supply Chain"
+    },
+    {
+      "title": "I&P GN - SC&E – Analyst - Enterprise AI Value Strategy-EVS",
+      "url": "https://in.linkedin.com/jobs/view/i-p-gn-sc-e-%E2%80%93-analyst-enterprise-ai-value-strategy-evs-at-accenture-services-pvt-ltd-4479687060?trk=public_jobs_topcard-title",
+      "location": "Gurugram, Haryana",
+      "posted": "19 hours ago",
+      "postedAt": "2026-10-17",
+      "firstSeen": "2026-10-18",
+      "type": "Full-time",
+      "level": "Junior",
+      "source": "linkedin",
+      "fn": "Founder's Office & Strategy"
+    },
+    {
+      "title": "Financial Plan & Analysis Analyst",
+      "url": "https://in.linkedin.com/jobs/view/financial-plan-analysis-analyst-at-accenture-services-pvt-ltd-4479672677?trk=public_jobs_topcard-title",
+      "location": "Gurugram, Haryana",
+      "posted": "19 hours ago",
+      "postedAt": "2026-10-17",
+      "firstSeen": "2026-10-18",
+      "type": "Full-time",
+      "level": "Junior",
+      "source": "linkedin",
+      "fn": "Finance & Accounts"
+    },
+    {
+      "title": "Procure to Pay Operations Specialist",
+      "url": "https://in.linkedin.com/jobs/view/procure-to-pay-operations-specialist-at-accenture-services-pvt-ltd-4479685167?trk=public_jobs_topcard-title",
+      "location": "Gurugram, Haryana",
+      "posted": "19 hours ago",
+      "postedAt": "2026-10-17",
+      "firstSeen": "2026-10-18",
+      "type": "Full-time",
+      "level": "Senior",
+      "source": "linkedin",
+      "fn": "Operations & Supply Chain"
+    },
+    {
+      "title": "Procurement Operations Analyst",
+      "url": "https://in.linkedin.com/jobs/view/procurement-operations-analyst-at-accenture-services-pvt-ltd-4479663955?trk=public_jobs_topcard-title",
+      "location": "Gurugram, Haryana",
+      "posted": "19 hours ago",
+      "postedAt": "2026-10-17",
+      "firstSeen": "2026-10-18",
+      "type": "Full-time",
+      "level": "Junior",
+      "source": "linkedin",
+      "fn": "Operations & Supply Chain"
+    },
+    {
+      "title": "Procurement Practice Analyst",
+      "url": "https://in.linkedin.com/jobs/view/procurement-practice-analyst-at-accenture-services-pvt-ltd-4479664900?trk=public_jobs_topcard-title",
+      "location": "Gurugram, Haryana",
+      "posted": "19 hours ago",
+      "postedAt": "2026-10-17",
+      "firstSeen": "2026-10-18",
+      "type": "Full-time",
+      "level": "Junior",
+      "source": "linkedin",
+      "fn": "Operations & Supply Chain"
+    },
+    {
+      "title": "Chemicals Research Senior Analyst",
+      "url": "https://in.linkedin.com/jobs/view/chemicals-research-senior-analyst-at-accenture-services-pvt-ltd-4479682216?trk=public_jobs_topcard-title",
+      "location": "Gurugram, Haryana",
+      "posted": "19 hours ago",
+      "postedAt": "2026-10-17",
+      "firstSeen": "2026-10-18",
+      "type": "Full-time",
+      "level": "Senior",
+      "source": "linkedin",
+      "fn": "Data Analyst"
+    },
+    {
+      "title": "Order to Cash Operations Analyst",
+      "url": "https://in.linkedin.com/jobs/view/order-to-cash-operations-analyst-at-accenture-services-pvt-ltd-4479679276?trk=public_jobs_topcard-title",
+      "location": "Gurugram, Haryana",
+      "posted": "19 hours ago",
+      "postedAt": "2026-10-17",
+      "firstSeen": "2026-10-18",
+      "type": "Full-time",
+      "level": "Junior",
+      "source": "linkedin",
+      "fn": "Operations & Supply Chain"
+    },
+    {
+      "title": "Order to Cash Operations Senior Analyst - Voice",
+      "url": "https://in.linkedin.com/jobs/view/order-to-cash-operations-senior-analyst-voice-at-accenture-services-pvt-ltd-4479666786?trk=public_jobs_topcard-title",
+      "location": "Gurugram, Haryana",
+      "posted": "19 hours ago",
+      "postedAt": "2026-10-17",
+      "firstSeen": "2026-10-18",
+      "type": "Full-time",
+      "level": "Senior",
+      "source": "linkedin",
+      "fn": "Operations & Supply Chain"
+    },
+    {
+      "title": "Order to Cash Operations Associate",
+      "url": "https://in.linkedin.com/jobs/view/order-to-cash-operations-associate-at-accenture-services-pvt-ltd-4479665861?trk=public_jobs_topcard-title",
+      "location": "Gurugram, Haryana",
+      "posted": "19 hours ago",
+      "postedAt": "2026-10-17",
+      "firstSeen": "2026-10-18",
+      "type": "Full-time",
+      "level": "Junior",
+      "source": "linkedin",
+      "fn": "Operations & Supply Chain"
+    },
+    {
+      "title": "Record to Report Ops New Associate",
+      "url": "https://in.linkedin.com/jobs/view/record-to-report-ops-new-associate-at-accenture-services-pvt-ltd-4479676339?trk=public_jobs_topcard-title",
+      "location": "Gurugram, Haryana",
+      "posted": "19 hours ago",
+      "postedAt": "2026-10-17",
+      "firstSeen": "2026-10-18",
+      "type": "Full-time",
+      "level": "Junior",
+      "source": "linkedin",
+      "fn": "Operations & Supply Chain"
+    },
+    {
+      "title": "PPSM Sr Analyst",
+      "url": "https://in.linkedin.com/jobs/view/ppsm-sr-analyst-at-accenture-services-pvt-ltd-4479681275?trk=public_jobs_topcard-title",
+      "location": "Gurugram, Haryana",
+      "posted": "19 hours ago",
+      "postedAt": "2026-10-17",
+      "firstSeen": "2026-10-18",
+      "type": "Full-time",
+      "level": "Senior",
+      "source": "linkedin",
+      "fn": "Data Analyst"
+    },
+    {
+      "title": "Procure to Pay Operations New Associate",
+      "url": "https://in.linkedin.com/jobs/view/procure-to-pay-operations-new-associate-at-accenture-services-pvt-ltd-4479687059?trk=public_jobs_topcard-title",
+      "location": "Gurugram, Haryana",
+      "posted": "19 hours ago",
+      "postedAt": "2026-10-17",
+      "firstSeen": "2026-10-18",
+      "type": "Full-time",
+      "level": "Junior",
+      "source": "linkedin",
+      "fn": "Operations & Supply Chain"
+    },
+    {
+      "title": "Contract Manager",
+      "url": "https://in.linkedin.com/jobs/view/contract-manager-at-accenture-services-pvt-ltd-4479672654?trk=public_jobs_topcard-title",
+      "location": "Gurugram, Haryana",
+      "posted": "19 hours ago",
+      "postedAt": "2026-10-17",
+      "firstSeen": "2026-10-18",
+      "type": "Contract",
+      "level": "Senior",
+      "source": "linkedin",
+      "fn": "Other"
     }
   ],
   "kheewa-incorporation": [
@@ -11551,18 +11330,6 @@
       "fn": "Business Development & Sales"
     },
     {
-      "title": "Senior Leadership Role – Manufacturing & Industrial Competitiveness",
-      "url": "https://in.linkedin.com/jobs/view/senior-leadership-role-%E2%80%93-manufacturing-industrial-competitiveness-at-confidential-4480831202?trk=public_jobs_topcard-title",
-      "location": "New Delhi, Delhi",
-      "posted": "19 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Senior",
-      "source": "linkedin",
-      "fn": "Operations & Supply Chain"
-    },
-    {
       "title": "SAP Architecture Lead",
       "url": "https://in.linkedin.com/jobs/view/sap-architecture-lead-at-confidential-4482453899?trk=public_jobs_topcard-title",
       "location": "Gurugram, Haryana",
@@ -11766,20 +11533,6 @@
       "level": "Intern",
       "source": "linkedin",
       "fn": "UI/UX & Graphic Design"
-    }
-  ],
-  "skillairo": [
-    {
-      "title": "Business Development Intern",
-      "url": "https://in.linkedin.com/jobs/view/business-development-intern-at-skillairo-4478225604?trk=public_jobs_topcard-title",
-      "location": "Noida, Uttar Pradesh",
-      "posted": "15 hours ago",
-      "postedAt": "2026-10-18",
-      "firstSeen": "2026-10-19",
-      "type": "Full-time",
-      "level": "Intern",
-      "source": "linkedin",
-      "fn": "Business Development & Sales"
     }
   ],
   "skillinabox": [
@@ -13017,18 +12770,6 @@
       "fn": "Consultant"
     },
     {
-      "title": "Network Engineer",
-      "url": "https://in.linkedin.com/jobs/view/network-engineer-at-hitachi-digital-4480834397?trk=public_jobs_topcard-title",
-      "location": "New Delhi, Delhi",
-      "posted": "15 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Mid",
-      "source": "linkedin",
-      "fn": "IT Support & Admin"
-    },
-    {
       "title": "Governance Program Management - Project Manager IT",
       "url": "https://in.linkedin.com/jobs/view/governance-program-management-project-manager-it-at-hitachi-digital-4453386426?trk=public_jobs_topcard-title",
       "location": "New Delhi, Delhi",
@@ -13039,43 +12780,6 @@
       "level": "Senior",
       "source": "linkedin",
       "fn": "Operations & Supply Chain"
-    }
-  ],
-  "bent-chair": [
-    {
-      "title": "Senior Business Development Manager- Delhi & Goa",
-      "url": "https://in.linkedin.com/jobs/view/senior-business-development-manager-delhi-goa-at-bent-chair-4479676479?trk=public_jobs_topcard-title",
-      "location": "Delhi",
-      "posted": "17 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Senior",
-      "source": "linkedin",
-      "fn": "Business Development & Sales"
-    },
-    {
-      "title": "Industrial Furniture Designer",
-      "url": "https://www.adzuna.in/land/ad/5874134884?se=drMg6wys8RGV3tAPjXZ_gA&utm_medium=api&utm_source=116859ef&v=62BCC0039F6B655C84642BABFDCDF05A05E57011",
-      "location": "Delhi",
-      "posted": "",
-      "postedAt": "2026-09-07",
-      "firstSeen": "2026-09-07",
-      "source": "adzuna",
-      "fn": "UI/UX & Graphic Design",
-      "level": "Mid"
-    },
-    {
-      "title": "Business Development Manager — Interiors & Architecture-Goa",
-      "url": "https://www.adzuna.in/land/ad/5891691093?se=YrZYLaG48RG1DsNrO-iKNQ&utm_medium=api&utm_source=116859ef&v=E9E2C1822FAAF687C4F0F4B07D09AFC88767C1E6",
-      "location": "Delhi",
-      "posted": "",
-      "postedAt": "2026-09-20",
-      "firstSeen": "2026-09-20",
-      "type": "Full-time",
-      "source": "adzuna",
-      "fn": "Software Engineer",
-      "level": "Senior"
     }
   ],
   "adhyayan-mantra-india": [
@@ -13215,18 +12919,6 @@
       "fn": "Other"
     },
     {
-      "title": "Sales(Real Estate)",
-      "url": "https://in.linkedin.com/jobs/view/sales-real-estate-at-propkarmaa-private-limited-4479904799?trk=public_jobs_topcard-title",
-      "location": "Gautam Buddha Nagar, Uttar Pradesh",
-      "posted": "24 minutes ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Junior",
-      "source": "linkedin",
-      "fn": "Business Development & Sales"
-    },
-    {
       "title": "Sales || Fresher || Experienced",
       "url": "https://www.adzuna.in/details/5866084054?utm_medium=api&utm_source=116859ef",
       "location": "Delhi",
@@ -13238,6 +12930,19 @@
       "source": "adzuna",
       "fn": "Business Development & Sales",
       "level": "Junior"
+    },
+    {
+      "title": "Sales(Real Estate)",
+      "url": "https://www.adzuna.in/details/5875071684?utm_medium=api&utm_source=116859ef",
+      "location": "Delhi",
+      "posted": "",
+      "postedAt": "2026-09-08",
+      "firstSeen": "2026-09-08",
+      "salary": "2.4 LPA – 6 LPA",
+      "type": "Full-time",
+      "source": "adzuna",
+      "fn": "Business Development & Sales",
+      "level": "Mid"
     },
     {
       "title": "Sales",
@@ -13648,104 +13353,6 @@
       "fn": "Other"
     }
   ],
-  "aparna-kaushik-design-group": [
-    {
-      "title": "Senior 3D Render Artist",
-      "url": "https://in.linkedin.com/jobs/view/senior-3d-render-artist-at-aparna-kaushik-design-group-4480825285?trk=public_jobs_topcard-title",
-      "location": "Noida, Uttar Pradesh",
-      "posted": "19 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Senior",
-      "source": "linkedin",
-      "fn": "UI/UX & Graphic Design"
-    },
-    {
-      "title": "Media Communication Architect",
-      "url": "https://www.adzuna.in/land/ad/5868792442?se=ctP8BDao8RG5EMkOnuyoTA&utm_medium=api&utm_source=116859ef&v=C6BE8C5EE0D1E5E414281F0E4609C5EB5AED5AB1",
-      "location": "Noida, Ghaziabad",
-      "posted": "",
-      "postedAt": "2026-09-03",
-      "firstSeen": "2026-09-03",
-      "source": "adzuna",
-      "fn": "Software Engineer",
-      "level": "Mid"
-    },
-    {
-      "title": "Senior Project Architect",
-      "url": "https://www.adzuna.in/land/ad/5869559173?se=IHoD4Hqq8RGWOOQlug3usg&utm_medium=api&utm_source=116859ef&v=2F3B6D51D3414C0F134ED5BCE5BBD1664298F333",
-      "location": "Noida, Ghaziabad",
-      "posted": "",
-      "postedAt": "2026-09-04",
-      "firstSeen": "2026-09-04",
-      "source": "adzuna",
-      "fn": "Software Engineer",
-      "level": "Senior"
-    },
-    {
-      "title": "Interior Designer",
-      "url": "https://www.adzuna.in/land/ad/5876872277?se=MEzYVp-t8RG8TYGIYVr4FA&utm_medium=api&utm_source=116859ef&v=E00F50EE7DD2080036DE2BF56046DA5CC8BE6E58",
-      "location": "Noida, Ghaziabad",
-      "posted": "",
-      "postedAt": "2026-09-09",
-      "firstSeen": "2026-09-09",
-      "source": "adzuna",
-      "fn": "UI/UX & Graphic Design",
-      "level": "Mid"
-    },
-    {
-      "title": "Executive Assistant",
-      "url": "https://www.adzuna.in/land/ad/5901132900?se=mLKBmAC78RGTeLAe_5iUig&utm_medium=api&utm_source=116859ef&v=D60EDD66AA9DD5C6F88EC759C3ECA199AAC2389D",
-      "location": "Noida, Ghaziabad",
-      "posted": "",
-      "postedAt": "2026-09-28",
-      "firstSeen": "2026-09-28",
-      "source": "adzuna",
-      "fn": "Admin & Legal",
-      "level": "Junior"
-    },
-    {
-      "title": "Senior Interior Designer – Concept & Design Development, Luxury Residential",
-      "url": "https://www.adzuna.in/land/ad/5899976048?se=5lwGmQC78RGTeLAe_5iUig&utm_medium=api&utm_source=116859ef&v=AECFD1940992C60C0B3E5B1DC78DA3E357450C58",
-      "location": "Noida, Ghaziabad",
-      "posted": "",
-      "postedAt": "2026-09-27",
-      "firstSeen": "2026-09-27",
-      "source": "adzuna",
-      "fn": "UI/UX & Graphic Design",
-      "level": "Senior"
-    }
-  ],
-  "brizsolution-technology-private-limited": [
-    {
-      "title": ".NET Technical Lead – Full Stack Developer",
-      "url": "https://in.linkedin.com/jobs/view/net-technical-lead-%E2%80%93-full-stack-developer-at-brizsolution-technology-private-limited-4479664629?trk=public_jobs_topcard-title",
-      "location": "Noida, Uttar Pradesh",
-      "posted": "21 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Lead",
-      "source": "linkedin",
-      "fn": "Software Engineer",
-      "specialty": "Full-stack"
-    }
-  ],
-  "the-red-carpet-ventures": [
-    {
-      "title": "Manager Growth & Strategic Initiatives",
-      "url": "https://in.linkedin.com/jobs/view/manager-growth-strategic-initiatives-at-the-red-carpet-ventures-4479342100?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "22 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Senior",
-      "source": "linkedin",
-      "fn": "Founder's Office & Strategy"
-    }
-  ],
   "sanzad-international": [
     {
       "title": "Field Sales Executive",
@@ -13758,100 +13365,6 @@
       "level": "Junior",
       "source": "linkedin",
       "fn": "Business Development & Sales"
-    }
-  ],
-  "analytics-training-hub": [
-    {
-      "title": "Client Acquisition Executive",
-      "url": "https://in.linkedin.com/jobs/view/client-acquisition-executive-at-analytics-training-hub-4479671270?trk=public_jobs_topcard-title",
-      "location": "New Delhi, Delhi",
-      "posted": "23 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Junior",
-      "source": "linkedin",
-      "fn": "Other"
-    }
-  ],
-  "cosentus": [
-    {
-      "title": "Backend Engineer – AI/LLM Applications (AWS) USA",
-      "url": "https://in.linkedin.com/jobs/view/backend-engineer-%E2%80%93-ai-llm-applications-aws-usa-at-cosentus-4479695296?trk=public_jobs_topcard-title",
-      "location": "New Delhi, Delhi",
-      "posted": "13 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Junior",
-      "source": "linkedin",
-      "fn": "Data Scientist & AI/ML"
-    }
-  ],
-  "interactive-bees": [
-    {
-      "title": "Media Public Relations Manager",
-      "url": "https://in.linkedin.com/jobs/view/media-public-relations-manager-at-interactive-bees-4479670751?trk=public_jobs_topcard-title",
-      "location": "Delhi",
-      "posted": "19 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Senior",
-      "source": "linkedin",
-      "fn": "Digital Marketing"
-    }
-  ],
-  "rodez-web-technologies": [
-    {
-      "title": "It bde (1-2 years of experience only appy )",
-      "url": "https://in.linkedin.com/jobs/view/it-bde-1-2-years-of-experience-only-appy-at-rodez-web-technologies-4479921131?trk=public_jobs_topcard-title",
-      "location": "Noida, Uttar Pradesh",
-      "posted": "1 hour ago",
-      "postedAt": "2026-10-18",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Junior",
-      "source": "linkedin",
-      "fn": "Other"
-    },
-    {
-      "title": "Digital marketing BDE",
-      "url": "https://in.linkedin.com/jobs/view/digital-marketing-bde-at-rodez-web-technologies-4480780337?trk=public_jobs_topcard-title",
-      "location": "Noida, Uttar Pradesh",
-      "posted": "22 hours ago",
-      "postedAt": "2026-10-21",
-      "firstSeen": "2026-10-22",
-      "type": "Full-time",
-      "level": "Junior",
-      "source": "linkedin",
-      "fn": "Digital Marketing"
-    }
-  ],
-  "dream-travel-yaari": [
-    {
-      "title": "Sr. Travel Sales Consultant",
-      "url": "https://in.linkedin.com/jobs/view/sr-travel-sales-consultant-at-dream-travel-yaari-4481304385?trk=public_jobs_topcard-title",
-      "location": "Faridabad, Haryana",
-      "posted": "5 hours ago",
-      "postedAt": "2026-10-23",
-      "firstSeen": "2026-10-23",
-      "type": "Full-time",
-      "level": "Senior",
-      "source": "linkedin",
-      "fn": "Consultant"
-    },
-    {
-      "title": "Destination Expert – International Travel",
-      "url": "https://in.linkedin.com/jobs/view/destination-expert-%E2%80%93-international-travel-at-dream-travel-yaari-4479657718?trk=public_jobs_topcard-title",
-      "location": "Noida, Uttar Pradesh",
-      "posted": "14 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Senior",
-      "source": "linkedin",
-      "fn": "Other"
     }
   ],
   "central-park": [
@@ -13906,44 +13419,6 @@
       "fn": "Other"
     }
   ],
-  "amitoje-india": [
-    {
-      "title": "Assistant Production Manager",
-      "url": "https://in.linkedin.com/jobs/view/assistant-production-manager-at-amitoje-india-4480817119?trk=public_jobs_topcard-title",
-      "location": "Delhi",
-      "posted": "23 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Senior",
-      "source": "linkedin",
-      "fn": "Operations & Supply Chain"
-    },
-    {
-      "title": "Plant Human Resources Manager",
-      "url": "https://in.linkedin.com/jobs/view/plant-human-resources-manager-at-amitoje-india-4480879347?trk=public_jobs_topcard-title",
-      "location": "Noida, Uttar Pradesh",
-      "posted": "23 hours ago",
-      "postedAt": "2026-10-18",
-      "firstSeen": "2026-10-19",
-      "type": "Full-time",
-      "level": "Senior",
-      "source": "linkedin",
-      "fn": "HR & Recruiter"
-    },
-    {
-      "title": "Key Account Manager",
-      "url": "https://in.linkedin.com/jobs/view/key-account-manager-at-amitoje-india-4480870725?trk=public_jobs_topcard-title",
-      "location": "Delhi",
-      "posted": "23 hours ago",
-      "postedAt": "2026-10-18",
-      "firstSeen": "2026-10-19",
-      "type": "Full-time",
-      "level": "Senior",
-      "source": "linkedin",
-      "fn": "Business Development & Sales"
-    }
-  ],
   "anand-rathi-share-and-stock-brokers-ltd": [
     {
       "title": "PCG- RM",
@@ -13967,111 +13442,6 @@
       "source": "adzuna",
       "fn": "Business Development & Sales",
       "level": "Senior"
-    }
-  ],
-  "mattrade-resources-private-limited": [
-    {
-      "title": "Finance Treasurer",
-      "url": "https://in.linkedin.com/jobs/view/finance-treasurer-at-mattrade-resources-private-limited-4479672615?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "19 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Lead",
-      "source": "linkedin",
-      "fn": "Finance & Accounts"
-    }
-  ],
-  "saar-e-commerce-india-pvt-ltd": [
-    {
-      "title": "Category Head- Large Electronic Appliances (Liquidation)",
-      "url": "https://in.linkedin.com/jobs/view/category-head-large-electronic-appliances-liquidation-at-saar-e-commerce-india-pvt-ltd-4478863520?trk=public_jobs_topcard-title",
-      "location": "Noida, Uttar Pradesh",
-      "posted": "20 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Lead",
-      "source": "linkedin",
-      "fn": "Other"
-    },
-    {
-      "title": "Sales Executive – Refurbished Mobiles & Laptops",
-      "url": "https://in.linkedin.com/jobs/view/sales-executive-%E2%80%93-refurbished-mobiles-laptops-at-saar-e-commerce-india-pvt-ltd-4479977158?trk=public_jobs_topcard-title",
-      "location": "Noida, Uttar Pradesh",
-      "posted": "21 hours ago",
-      "postedAt": "2026-10-19",
-      "firstSeen": "2026-10-20",
-      "type": "Full-time",
-      "level": "Junior",
-      "source": "linkedin",
-      "fn": "Business Development & Sales"
-    },
-    {
-      "title": "Sales Executive – Refurbish Electronics",
-      "url": "https://www.adzuna.in/land/ad/5899511062?se=CG5UjTa68RG3jpCv9xpWmA&utm_medium=api&utm_source=116859ef&v=426C131CD95F2CF91BC5950E268946FB04FB1065",
-      "location": "Noida, Ghaziabad",
-      "posted": "",
-      "postedAt": "2026-09-26",
-      "firstSeen": "2026-09-26",
-      "source": "adzuna",
-      "fn": "Business Development & Sales",
-      "level": "Junior"
-    }
-  ],
-  "identicube-video-marketing-company": [
-    {
-      "title": "Product Manager Intern: (UnPaid&Remote)",
-      "url": "https://in.linkedin.com/jobs/view/product-manager-intern-unpaid-remote-at-identicube-video-marketing-company-4478254148?trk=public_jobs_topcard-title",
-      "location": "Delhi",
-      "posted": "1 hour ago",
-      "postedAt": "2026-10-19",
-      "firstSeen": "2026-10-19",
-      "type": "Internship",
-      "level": "Intern",
-      "source": "linkedin",
-      "fn": "Product Manager",
-      "remote": true
-    },
-    {
-      "title": "Content Writer Intern-Remote(UNPAID)",
-      "url": "https://in.linkedin.com/jobs/view/content-writer-intern-remote-unpaid-at-identicube-video-marketing-company-4478253111?trk=public_jobs_topcard-title",
-      "location": "Delhi",
-      "posted": "1 hour ago",
-      "postedAt": "2026-10-19",
-      "firstSeen": "2026-10-19",
-      "type": "Internship",
-      "level": "Intern",
-      "source": "linkedin",
-      "fn": "Content Writer",
-      "remote": true
-    },
-    {
-      "title": "HR Intern-Remote",
-      "url": "https://in.linkedin.com/jobs/view/hr-intern-remote-at-identicube-video-marketing-company-4478986107?trk=public_jobs_topcard-title",
-      "location": "Delhi",
-      "posted": "6 minutes ago",
-      "postedAt": "2026-10-20",
-      "firstSeen": "2026-10-21",
-      "type": "Internship",
-      "level": "Intern",
-      "source": "linkedin",
-      "fn": "HR & Recruiter",
-      "remote": true
-    },
-    {
-      "title": "Content Writer Intern[Unpaid]-Remote",
-      "url": "https://in.linkedin.com/jobs/view/content-writer-intern-unpaid-remote-at-identicube-video-marketing-company-4477786156?trk=public_jobs_topcard-title",
-      "location": "Delhi",
-      "posted": "17 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Internship",
-      "level": "Intern",
-      "source": "linkedin",
-      "fn": "Content Writer",
-      "remote": true
     }
   ],
   "hike-education": [
@@ -14234,46 +13604,6 @@
       "fn": "Business Development & Sales"
     }
   ],
-  "bridgeway-power": [
-    {
-      "title": "Senior Account Executive",
-      "url": "https://in.linkedin.com/jobs/view/senior-account-executive-at-bridgeway-power-4479691714?trk=public_jobs_topcard-title",
-      "location": "South Delhi, Delhi",
-      "posted": "9 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Senior",
-      "source": "linkedin",
-      "fn": "Business Development & Sales"
-    }
-  ],
-  "ashiana-housing-limited": [
-    {
-      "title": "AGM Architecture",
-      "url": "https://in.linkedin.com/jobs/view/agm-architecture-at-ashiana-housing-limited-4479671786?trk=public_jobs_topcard-title",
-      "location": "New Delhi, Delhi",
-      "posted": "18 hours ago",
-      "postedAt": "2026-10-17",
-      "firstSeen": "2026-10-18",
-      "type": "Full-time",
-      "level": "Senior",
-      "source": "linkedin",
-      "fn": "Software Engineer"
-    },
-    {
-      "title": "Internal Auditor",
-      "url": "https://in.linkedin.com/jobs/view/internal-auditor-at-ashiana-housing-limited-4481193935?trk=public_jobs_topcard-title",
-      "location": "New Delhi, Delhi",
-      "posted": "22 hours ago",
-      "postedAt": "2026-10-22",
-      "firstSeen": "2026-10-23",
-      "type": "Full-time",
-      "level": "Junior",
-      "source": "linkedin",
-      "fn": "Finance & Accounts"
-    }
-  ],
   "oneguardian-brands": [
     {
       "title": "Intern-Influencer Content Creator",
@@ -14300,20 +13630,6 @@
       "level": "Intern",
       "source": "linkedin",
       "fn": "Content Writer"
-    }
-  ],
-  "anp-consulting": [
-    {
-      "title": "Talent Acquisition Intern (With Full Time Conversion)",
-      "url": "https://in.linkedin.com/jobs/view/talent-acquisition-intern-with-full-time-conversion-at-anp-consulting-4479945680?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "3 hours ago",
-      "postedAt": "2026-10-19",
-      "firstSeen": "2026-10-19",
-      "type": "Full-time",
-      "level": "Intern",
-      "source": "linkedin",
-      "fn": "HR & Recruiter"
     }
   ],
   "aviocian-technologies": [
@@ -14352,32 +13668,6 @@
       "fn": "Software Engineer",
       "specialty": "Embedded & hardware",
       "level": "Mid"
-    }
-  ],
-  "prism-ip": [
-    {
-      "title": "Patent Research Associate",
-      "url": "https://in.linkedin.com/jobs/view/patent-research-associate-at-prism-ip-4479958576?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "11 minutes ago",
-      "postedAt": "2026-10-18",
-      "firstSeen": "2026-10-19",
-      "type": "Full-time",
-      "level": "Junior",
-      "source": "linkedin",
-      "fn": "Other"
-    },
-    {
-      "title": "Patent Associate-Interns",
-      "url": "https://in.linkedin.com/jobs/view/patent-associate-interns-at-prism-ip-4479952767?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "13 minutes ago",
-      "postedAt": "2026-10-18",
-      "firstSeen": "2026-10-19",
-      "type": "Full-time",
-      "level": "Intern",
-      "source": "linkedin",
-      "fn": "Other"
     }
   ],
   "brisk-olive": [
@@ -14445,6 +13735,20 @@
       "fn": "Digital Marketing"
     }
   ],
+  "skillairo": [
+    {
+      "title": "Business Development Intern",
+      "url": "https://in.linkedin.com/jobs/view/business-development-intern-at-skillairo-4478225604?trk=public_jobs_topcard-title",
+      "location": "Noida, Uttar Pradesh",
+      "posted": "15 hours ago",
+      "postedAt": "2026-10-18",
+      "firstSeen": "2026-10-19",
+      "type": "Full-time",
+      "level": "Intern",
+      "source": "linkedin",
+      "fn": "Business Development & Sales"
+    }
+  ],
   "blue-moon-marketing": [
     {
       "title": "Paid Ads Specialist",
@@ -14457,6 +13761,47 @@
       "level": "Senior",
       "source": "linkedin",
       "fn": "Other"
+    }
+  ],
+  "identicube-video-marketing-company": [
+    {
+      "title": "Product Manager Intern: (UnPaid&Remote)",
+      "url": "https://in.linkedin.com/jobs/view/product-manager-intern-unpaid-remote-at-identicube-video-marketing-company-4478254148?trk=public_jobs_topcard-title",
+      "location": "Delhi",
+      "posted": "1 hour ago",
+      "postedAt": "2026-10-19",
+      "firstSeen": "2026-10-19",
+      "type": "Internship",
+      "level": "Intern",
+      "source": "linkedin",
+      "fn": "Product Manager",
+      "remote": true
+    },
+    {
+      "title": "Content Writer Intern-Remote(UNPAID)",
+      "url": "https://in.linkedin.com/jobs/view/content-writer-intern-remote-unpaid-at-identicube-video-marketing-company-4478253111?trk=public_jobs_topcard-title",
+      "location": "Delhi",
+      "posted": "1 hour ago",
+      "postedAt": "2026-10-19",
+      "firstSeen": "2026-10-19",
+      "type": "Internship",
+      "level": "Intern",
+      "source": "linkedin",
+      "fn": "Content Writer",
+      "remote": true
+    },
+    {
+      "title": "HR Intern-Remote",
+      "url": "https://in.linkedin.com/jobs/view/hr-intern-remote-at-identicube-video-marketing-company-4478986107?trk=public_jobs_topcard-title",
+      "location": "Delhi",
+      "posted": "6 minutes ago",
+      "postedAt": "2026-10-20",
+      "firstSeen": "2026-10-21",
+      "type": "Internship",
+      "level": "Intern",
+      "source": "linkedin",
+      "fn": "HR & Recruiter",
+      "remote": true
     }
   ],
   "neuroid": [
@@ -14530,84 +13875,6 @@
       "postedAt": "2026-10-18",
       "firstSeen": "2026-10-19",
       "type": "Internship",
-      "level": "Intern",
-      "source": "linkedin",
-      "fn": "Digital Marketing"
-    }
-  ],
-  "starzen": [
-    {
-      "title": "Human Resources Intern",
-      "url": "https://in.linkedin.com/jobs/view/human-resources-intern-at-starzen-4480885282?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "19 hours ago",
-      "postedAt": "2026-10-18",
-      "firstSeen": "2026-10-19",
-      "type": "Full-time",
-      "level": "Intern",
-      "source": "linkedin",
-      "fn": "HR & Recruiter"
-    }
-  ],
-  "peakpals": [
-    {
-      "title": "Founder's Office + Influencer Marketing Intern (Delhi NCR)",
-      "url": "https://in.linkedin.com/jobs/view/founder-s-office-%2B-influencer-marketing-intern-delhi-ncr-at-peakpals-4479951575?trk=public_jobs_topcard-title",
-      "location": "Noida, Uttar Pradesh",
-      "posted": "1 hour ago",
-      "postedAt": "2026-10-19",
-      "firstSeen": "2026-10-19",
-      "type": "Internship",
-      "level": "Intern",
-      "source": "linkedin",
-      "fn": "Digital Marketing"
-    },
-    {
-      "title": "Design & Marketing Intern",
-      "url": "https://in.linkedin.com/jobs/view/design-marketing-intern-at-peakpals-4480409343?trk=public_jobs_topcard-title",
-      "location": "Greater Delhi Area",
-      "posted": "3 hours ago",
-      "postedAt": "2026-10-20",
-      "firstSeen": "2026-10-20",
-      "type": "Internship",
-      "level": "Intern",
-      "source": "linkedin",
-      "fn": "UI/UX & Graphic Design"
-    },
-    {
-      "title": "Social Media & Graphic Design Intern",
-      "url": "https://in.linkedin.com/jobs/view/social-media-graphic-design-intern-at-peakpals-4479959459?trk=public_jobs_topcard-title",
-      "location": "Greater Delhi Area",
-      "posted": "54 minutes ago",
-      "postedAt": "2026-10-16",
-      "firstSeen": "2026-10-19",
-      "type": "Internship",
-      "level": "Intern",
-      "source": "linkedin",
-      "fn": "UI/UX & Graphic Design"
-    },
-    {
-      "title": "Founder;s Office & Growth Intern",
-      "url": "https://in.linkedin.com/jobs/view/founder-s-office-growth-intern-at-peakpals-4479948871?trk=public_jobs_topcard-title",
-      "location": "Greater Delhi Area",
-      "posted": "58 minutes ago",
-      "postedAt": "2026-10-16",
-      "firstSeen": "2026-10-19",
-      "type": "Internship",
-      "level": "Intern",
-      "source": "linkedin",
-      "fn": "Founder's Office & Strategy"
-    }
-  ],
-  "iidl-growth-lab": [
-    {
-      "title": "Digital Marketing Intern",
-      "url": "https://in.linkedin.com/jobs/view/digital-marketing-intern-at-iidl-growth-lab-4479932863?trk=public_jobs_topcard-title",
-      "location": "Dwarka, Delhi",
-      "posted": "1 hour ago",
-      "postedAt": "2026-10-19",
-      "firstSeen": "2026-10-19",
-      "type": "Full-time",
       "level": "Intern",
       "source": "linkedin",
       "fn": "Digital Marketing"
@@ -14999,18 +14266,6 @@
       "fn": "Operations & Supply Chain"
     },
     {
-      "title": "Distributor & Retail Relationship Executive – FMCG",
-      "url": "https://in.linkedin.com/jobs/view/distributor-retail-relationship-executive-%E2%80%93-fmcg-at-wellversed-4479949742?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "54 minutes ago",
-      "postedAt": "2026-10-16",
-      "firstSeen": "2026-10-19",
-      "type": "Full-time",
-      "level": "Junior",
-      "source": "linkedin",
-      "fn": "Other"
-    },
-    {
       "title": "B2B Sales Trainee - FMCG",
       "url": "https://in.linkedin.com/jobs/view/b2b-sales-trainee-fmcg-at-wellversed-4479947954?trk=public_jobs_topcard-title",
       "location": "Gurugram, Haryana",
@@ -15122,62 +14377,15 @@
       "fn": "UI/UX & Graphic Design"
     }
   ],
-  "buffalo-soldiers": [
-    {
-      "title": "IPBL Graphic Designer",
-      "url": "https://in.linkedin.com/jobs/view/ipbl-graphic-designer-at-buffalo-soldiers-4479952748?trk=public_jobs_topcard-title",
-      "location": "Noida, Uttar Pradesh",
-      "posted": "3 minutes ago",
-      "postedAt": "2026-10-19",
-      "firstSeen": "2026-10-19",
-      "type": "Full-time",
-      "level": "Junior",
-      "source": "linkedin",
-      "fn": "UI/UX & Graphic Design"
-    },
-    {
-      "title": "IPBL Motion Graphics Designer",
-      "url": "https://in.linkedin.com/jobs/view/ipbl-motion-graphics-designer-at-buffalo-soldiers-4479969889?trk=public_jobs_topcard-title",
-      "location": "Noida, Uttar Pradesh",
-      "posted": "19 hours ago",
-      "postedAt": "2026-10-19",
-      "firstSeen": "2026-10-20",
-      "type": "Full-time",
-      "level": "Junior",
-      "source": "linkedin",
-      "fn": "UI/UX & Graphic Design"
-    },
-    {
-      "title": "Copywriter",
-      "url": "https://www.adzuna.in/land/ad/5876869873?se=NtlUddas8RGnuL6Fc8YS3w&utm_medium=api&utm_source=116859ef&v=0D014A74772EED4E28A43CD1A83FF7063A5E6AB3",
-      "location": "Noida, Ghaziabad",
-      "posted": "",
-      "postedAt": "2026-09-09",
-      "firstSeen": "2026-09-09",
-      "source": "adzuna",
-      "fn": "Content Writer",
-      "level": "Mid"
-    },
-    {
-      "title": "Graphic Designer",
-      "url": "https://www.adzuna.in/land/ad/5879668681?se=dEaZ_Wau8RGw3foOHxJxCQ&utm_medium=api&utm_source=116859ef&v=7203039F8F1941C062990E61E0F09C57D20BD988",
-      "location": "Noida, Ghaziabad",
-      "posted": "",
-      "postedAt": "2026-09-11",
-      "firstSeen": "2026-09-11",
-      "source": "adzuna",
-      "fn": "UI/UX & Graphic Design",
-      "level": "Mid"
-    }
-  ],
   "assystem": [
     {
       "title": "BIM Modeler - Revit",
       "url": "https://in.linkedin.com/jobs/view/bim-modeler-revit-at-assystem-4478237893?trk=public_jobs_topcard-title",
       "location": "Gurugram, Haryana",
       "posted": "39 minutes ago",
-      "postedAt": "2026-10-17",
+      "postedAt": "2026-11-12",
       "firstSeen": "2026-10-19",
+      "checkedAt": "2026-11-25T09:06:07.979Z",
       "type": "Full-time",
       "level": "Senior",
       "source": "linkedin",
@@ -15195,16 +14403,28 @@
       "level": "Senior"
     }
   ],
-  "merchandise-corporation": [
+  "peakpals": [
     {
-      "title": "Furniture Designer",
-      "url": "https://in.linkedin.com/jobs/view/furniture-designer-at-merchandise-corporation-4479931344?trk=public_jobs_topcard-title",
-      "location": "Delhi",
-      "posted": "16 hours ago",
-      "postedAt": "2026-10-18",
+      "title": "Design & Marketing Intern",
+      "url": "https://in.linkedin.com/jobs/view/design-marketing-intern-at-peakpals-4480409343?trk=public_jobs_topcard-title",
+      "location": "Greater Delhi Area",
+      "posted": "3 hours ago",
+      "postedAt": "2026-10-20",
+      "firstSeen": "2026-10-20",
+      "type": "Internship",
+      "level": "Intern",
+      "source": "linkedin",
+      "fn": "UI/UX & Graphic Design"
+    },
+    {
+      "title": "Social Media & Graphic Design Intern",
+      "url": "https://in.linkedin.com/jobs/view/social-media-graphic-design-intern-at-peakpals-4479959459?trk=public_jobs_topcard-title",
+      "location": "Greater Delhi Area",
+      "posted": "54 minutes ago",
+      "postedAt": "2026-10-16",
       "firstSeen": "2026-10-19",
-      "type": "Full-time",
-      "level": "Junior",
+      "type": "Internship",
+      "level": "Intern",
       "source": "linkedin",
       "fn": "UI/UX & Graphic Design"
     }
@@ -15437,6 +14657,20 @@
       "source": "adzuna",
       "fn": "Operations & Supply Chain",
       "level": "Senior"
+    }
+  ],
+  "prism-ip": [
+    {
+      "title": "Patent Research Associate",
+      "url": "https://in.linkedin.com/jobs/view/patent-research-associate-at-prism-ip-4479958576?trk=public_jobs_topcard-title",
+      "location": "Gurugram, Haryana",
+      "posted": "11 minutes ago",
+      "postedAt": "2026-10-18",
+      "firstSeen": "2026-10-19",
+      "type": "Full-time",
+      "level": "Junior",
+      "source": "linkedin",
+      "fn": "Other"
     }
   ],
   "makemytrip": [
@@ -16094,20 +15328,6 @@
       "level": "Mid"
     }
   ],
-  "oxford-university-press": [
-    {
-      "title": "Technology Analyst",
-      "url": "https://in.linkedin.com/jobs/view/technology-analyst-at-oxford-university-press-4480865898?trk=public_jobs_topcard-title",
-      "location": "Noida, Uttar Pradesh",
-      "posted": "22 hours ago",
-      "postedAt": "2026-10-18",
-      "firstSeen": "2026-10-19",
-      "type": "Full-time",
-      "level": "Junior",
-      "source": "linkedin",
-      "fn": "Data Analyst"
-    }
-  ],
   "finlender": [
     {
       "title": "Analyst – Deal Execution",
@@ -16120,20 +15340,6 @@
       "level": "Junior",
       "source": "linkedin",
       "fn": "Data Analyst"
-    }
-  ],
-  "path": [
-    {
-      "title": "Intern- Digital Health, AI & MedTech",
-      "url": "https://in.linkedin.com/jobs/view/intern-digital-health-ai-medtech-at-path-4480889868?trk=public_jobs_topcard-title",
-      "location": "Greater Delhi Area",
-      "posted": "16 hours ago",
-      "postedAt": "2026-10-18",
-      "firstSeen": "2026-10-19",
-      "type": "Full-time",
-      "level": "Intern",
-      "source": "linkedin",
-      "fn": "Other"
     }
   ],
   "runmap-infotech-private-ltd": [
@@ -16188,67 +15394,6 @@
       "fn": "Content Writer"
     }
   ],
-  "worxwide-consulting": [
-    {
-      "title": "Marketing Intern",
-      "url": "https://in.linkedin.com/jobs/view/marketing-intern-at-worxwide-consulting-4478276119?trk=public_jobs_topcard-title",
-      "location": "Greater Delhi Area",
-      "posted": "19 hours ago",
-      "postedAt": "2026-10-19",
-      "firstSeen": "2026-10-20",
-      "type": "Full-time",
-      "level": "Intern",
-      "source": "linkedin",
-      "fn": "Digital Marketing"
-    },
-    {
-      "title": "Product Marketing Consultant",
-      "url": "https://in.linkedin.com/jobs/view/product-marketing-consultant-at-worxwide-consulting-4478988613?trk=public_jobs_topcard-title",
-      "location": "Greater Delhi Area",
-      "posted": "19 hours ago",
-      "postedAt": "2026-10-21",
-      "firstSeen": "2026-10-22",
-      "type": "Full-time",
-      "level": "Junior",
-      "source": "linkedin",
-      "fn": "Consultant"
-    },
-    {
-      "title": "Manager - Talent Acquisition & Management",
-      "url": "https://in.linkedin.com/jobs/view/manager-talent-acquisition-management-at-worxwide-consulting-4478672239?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "20 hours ago",
-      "postedAt": "2026-10-20",
-      "firstSeen": "2026-10-21",
-      "type": "Full-time",
-      "level": "Senior",
-      "source": "linkedin",
-      "fn": "HR & Recruiter"
-    },
-    {
-      "title": "Chief Sales Marketing Officer",
-      "url": "https://in.linkedin.com/jobs/view/chief-sales-marketing-officer-at-worxwide-consulting-4478202894?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "22 hours ago",
-      "postedAt": "2026-10-18",
-      "firstSeen": "2026-10-19",
-      "type": "Full-time",
-      "level": "Exec",
-      "source": "linkedin",
-      "fn": "Digital Marketing"
-    },
-    {
-      "title": "Salesforce Slack Expert",
-      "url": "https://www.adzuna.in/land/ad/5875170900?se=9AFj4kOr8RGeZZqPEbx3QQ&utm_medium=api&utm_source=116859ef&v=3207BAD2ECF6770F9A3AAD73C212F17723D0B37D",
-      "location": "Delhi",
-      "posted": "",
-      "postedAt": "2026-09-08",
-      "firstSeen": "2026-09-08",
-      "source": "adzuna",
-      "fn": "Consultant",
-      "level": "Mid"
-    }
-  ],
   "makerspace-masters": [
     {
       "title": "Sr. Executive / Asst. Manager, Helpdesk & Implementation (IFPD, Video Walls, AV and IT)",
@@ -16281,8 +15426,9 @@
       "url": "https://in.linkedin.com/jobs/view/technical-architect-at-dunnhumby-4480915179?trk=public_jobs_topcard-title",
       "location": "Gurugram, Haryana",
       "posted": "13 hours ago",
-      "postedAt": "2026-10-18",
+      "postedAt": "2026-11-08",
       "firstSeen": "2026-10-19",
+      "checkedAt": "2026-11-25T09:06:07.979Z",
       "type": "Full-time",
       "level": "Senior",
       "source": "linkedin",
@@ -16648,46 +15794,6 @@
       "level": "Mid"
     }
   ],
-  "cosmofeed": [
-    {
-      "title": "Finance Operations Executive",
-      "url": "https://in.linkedin.com/jobs/view/finance-operations-executive-at-cosmofeed-4480903856?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "14 hours ago",
-      "postedAt": "2026-10-18",
-      "firstSeen": "2026-10-19",
-      "type": "Full-time",
-      "level": "Junior",
-      "source": "linkedin",
-      "fn": "Finance & Accounts"
-    }
-  ],
-  "mj-global": [
-    {
-      "title": "Senior Vice President Operations",
-      "url": "https://in.linkedin.com/jobs/view/senior-vice-president-operations-at-mj-global-4481359444?trk=public_jobs_topcard-title",
-      "location": "Noida, Uttar Pradesh",
-      "posted": "15 hours ago",
-      "postedAt": "2026-10-22",
-      "firstSeen": "2026-10-23",
-      "type": "Full-time",
-      "level": "Exec",
-      "source": "linkedin",
-      "fn": "Operations & Supply Chain"
-    },
-    {
-      "title": "Vice President of Finance And Operations",
-      "url": "https://in.linkedin.com/jobs/view/vice-president-of-finance-and-operations-at-mj-global-4479929044?trk=public_jobs_topcard-title",
-      "location": "Noida, Uttar Pradesh",
-      "posted": "20 hours ago",
-      "postedAt": "2026-10-18",
-      "firstSeen": "2026-10-19",
-      "type": "Full-time",
-      "level": "Exec",
-      "source": "linkedin",
-      "fn": "Finance & Accounts"
-    }
-  ],
   "quick-clean-laundry-solutions": [
     {
       "title": "Chief Human Resources Officer",
@@ -16700,42 +15806,6 @@
       "level": "Exec",
       "source": "linkedin",
       "fn": "HR & Recruiter"
-    }
-  ],
-  "itg-telematics-pvt-ltd-india": [
-    {
-      "title": "Chief Technology Officer",
-      "url": "https://in.linkedin.com/jobs/view/chief-technology-officer-at-itg-telematics-pvt-ltd-india-4477381629?trk=public_jobs_topcard-title",
-      "location": "New Delhi, Delhi",
-      "posted": "21 hours ago",
-      "postedAt": "2026-10-18",
-      "firstSeen": "2026-10-19",
-      "type": "Full-time",
-      "level": "Exec",
-      "source": "linkedin",
-      "fn": "Other"
-    },
-    {
-      "title": "Projects Coordinator - Insurance Domain",
-      "url": "https://www.adzuna.in/land/ad/5876870078?se=fjHad9as8RGLWNueJPgGLw&utm_medium=api&utm_source=116859ef&v=C3D8CE480B81531F8A8C25AFBF6144E1E35282D1",
-      "location": "New Delhi",
-      "posted": "",
-      "postedAt": "2026-09-09",
-      "firstSeen": "2026-09-09",
-      "source": "adzuna",
-      "fn": "Operations & Supply Chain",
-      "level": "Mid"
-    },
-    {
-      "title": "Business Development Executive",
-      "url": "https://www.adzuna.in/land/ad/5876870068?se=IgWGWJ-t8RGZ166tHMwFqg&utm_medium=api&utm_source=116859ef&v=53F548D8D6BA6C8CFB97715E5E409C669443E9BB",
-      "location": "Delhi",
-      "posted": "",
-      "postedAt": "2026-09-09",
-      "firstSeen": "2026-09-09",
-      "source": "adzuna",
-      "fn": "Business Development & Sales",
-      "level": "Junior"
     }
   ],
   "3pillar": [
@@ -16954,32 +16024,6 @@
       "level": "Senior",
       "source": "linkedin",
       "fn": "Other"
-    }
-  ],
-  "hypronline": [
-    {
-      "title": "Client Servicing Manager- Digital Marketing Agency",
-      "url": "https://in.linkedin.com/jobs/view/client-servicing-manager-digital-marketing-agency-at-hypronline%E2%84%A2-4479949645?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "1 hour ago",
-      "postedAt": "2026-10-19",
-      "firstSeen": "2026-10-19",
-      "type": "Full-time",
-      "level": "Senior",
-      "source": "linkedin",
-      "fn": "Digital Marketing"
-    },
-    {
-      "title": "Senior Video Editor ( Social Media, Podcasts, Reels, Shows)",
-      "url": "https://in.linkedin.com/jobs/view/senior-video-editor-social-media-podcasts-reels-shows-at-hypronline%E2%84%A2-4480497658?trk=public_jobs_topcard-title",
-      "location": "Gurugram, Haryana",
-      "posted": "12 hours ago",
-      "postedAt": "2026-10-20",
-      "firstSeen": "2026-10-21",
-      "type": "Full-time",
-      "level": "Senior",
-      "source": "linkedin",
-      "fn": "Content Writer"
     }
   ],
   "30-sundays": [
@@ -17532,6 +16576,32 @@
       "level": "Junior",
       "source": "linkedin",
       "fn": "Business Development & Sales"
+    }
+  ],
+  "amitoje-india": [
+    {
+      "title": "Key Account Manager",
+      "url": "https://in.linkedin.com/jobs/view/key-account-manager-at-amitoje-india-4480870725?trk=public_jobs_topcard-title",
+      "location": "Delhi",
+      "posted": "23 hours ago",
+      "postedAt": "2026-10-18",
+      "firstSeen": "2026-10-19",
+      "type": "Full-time",
+      "level": "Senior",
+      "source": "linkedin",
+      "fn": "Business Development & Sales"
+    },
+    {
+      "title": "Assistant Production Manager",
+      "url": "https://in.linkedin.com/jobs/view/assistant-production-manager-at-amitoje-india-4480882198?trk=public_jobs_topcard-title",
+      "location": "Delhi",
+      "posted": "23 hours ago",
+      "postedAt": "2026-10-18",
+      "firstSeen": "2026-10-19",
+      "type": "Full-time",
+      "level": "Senior",
+      "source": "linkedin",
+      "fn": "Operations & Supply Chain"
     }
   ],
   "kotak-life": [
@@ -21230,6 +20300,42 @@
       "level": "Junior",
       "source": "linkedin",
       "fn": "Other"
+    }
+  ],
+  "buffalo-soldiers": [
+    {
+      "title": "IPBL Motion Graphics Designer",
+      "url": "https://in.linkedin.com/jobs/view/ipbl-motion-graphics-designer-at-buffalo-soldiers-4479969889?trk=public_jobs_topcard-title",
+      "location": "Noida, Uttar Pradesh",
+      "posted": "19 hours ago",
+      "postedAt": "2026-10-19",
+      "firstSeen": "2026-10-20",
+      "type": "Full-time",
+      "level": "Junior",
+      "source": "linkedin",
+      "fn": "UI/UX & Graphic Design"
+    },
+    {
+      "title": "Copywriter",
+      "url": "https://www.adzuna.in/land/ad/5876869873?se=NtlUddas8RGnuL6Fc8YS3w&utm_medium=api&utm_source=116859ef&v=0D014A74772EED4E28A43CD1A83FF7063A5E6AB3",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-09",
+      "firstSeen": "2026-09-09",
+      "source": "adzuna",
+      "fn": "Content Writer",
+      "level": "Mid"
+    },
+    {
+      "title": "Graphic Designer",
+      "url": "https://www.adzuna.in/land/ad/5879668681?se=dEaZ_Wau8RGw3foOHxJxCQ&utm_medium=api&utm_source=116859ef&v=7203039F8F1941C062990E61E0F09C57D20BD988",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-11",
+      "firstSeen": "2026-09-11",
+      "source": "adzuna",
+      "fn": "UI/UX & Graphic Design",
+      "level": "Mid"
     }
   ],
   "systra": [
@@ -25210,6 +24316,31 @@
       "fn": "Software Engineer"
     }
   ],
+  "saar-e-commerce-india-pvt-ltd": [
+    {
+      "title": "Sales Executive – Refurbished Mobiles & Laptops",
+      "url": "https://in.linkedin.com/jobs/view/sales-executive-%E2%80%93-refurbished-mobiles-laptops-at-saar-e-commerce-india-pvt-ltd-4479977158?trk=public_jobs_topcard-title",
+      "location": "Noida, Uttar Pradesh",
+      "posted": "21 hours ago",
+      "postedAt": "2026-10-19",
+      "firstSeen": "2026-10-20",
+      "type": "Full-time",
+      "level": "Junior",
+      "source": "linkedin",
+      "fn": "Business Development & Sales"
+    },
+    {
+      "title": "Sales Executive – Refurbish Electronics",
+      "url": "https://www.adzuna.in/land/ad/5899511062?se=CG5UjTa68RG3jpCv9xpWmA&utm_medium=api&utm_source=116859ef&v=426C131CD95F2CF91BC5950E268946FB04FB1065",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-26",
+      "firstSeen": "2026-09-26",
+      "source": "adzuna",
+      "fn": "Business Development & Sales",
+      "level": "Junior"
+    }
+  ],
   "d-succeed-learners-private-limited": [
     {
       "title": "AI Engineer – Agentic AI & Automation",
@@ -26583,6 +25714,55 @@
       "level": "Mid"
     }
   ],
+  "worxwide-consulting": [
+    {
+      "title": "Marketing Intern",
+      "url": "https://in.linkedin.com/jobs/view/marketing-intern-at-worxwide-consulting-4478276119?trk=public_jobs_topcard-title",
+      "location": "Greater Delhi Area",
+      "posted": "19 hours ago",
+      "postedAt": "2026-10-19",
+      "firstSeen": "2026-10-20",
+      "type": "Full-time",
+      "level": "Intern",
+      "source": "linkedin",
+      "fn": "Digital Marketing"
+    },
+    {
+      "title": "Product Marketing Consultant",
+      "url": "https://in.linkedin.com/jobs/view/product-marketing-consultant-at-worxwide-consulting-4478988613?trk=public_jobs_topcard-title",
+      "location": "Greater Delhi Area",
+      "posted": "19 hours ago",
+      "postedAt": "2026-10-21",
+      "firstSeen": "2026-10-22",
+      "type": "Full-time",
+      "level": "Junior",
+      "source": "linkedin",
+      "fn": "Consultant"
+    },
+    {
+      "title": "Manager - Talent Acquisition & Management",
+      "url": "https://in.linkedin.com/jobs/view/manager-talent-acquisition-management-at-worxwide-consulting-4478672239?trk=public_jobs_topcard-title",
+      "location": "Gurugram, Haryana",
+      "posted": "20 hours ago",
+      "postedAt": "2026-10-20",
+      "firstSeen": "2026-10-21",
+      "type": "Full-time",
+      "level": "Senior",
+      "source": "linkedin",
+      "fn": "HR & Recruiter"
+    },
+    {
+      "title": "Salesforce Slack Expert",
+      "url": "https://www.adzuna.in/land/ad/5875170900?se=9AFj4kOr8RGeZZqPEbx3QQ&utm_medium=api&utm_source=116859ef&v=3207BAD2ECF6770F9A3AAD73C212F17723D0B37D",
+      "location": "Delhi",
+      "posted": "",
+      "postedAt": "2026-09-08",
+      "firstSeen": "2026-09-08",
+      "source": "adzuna",
+      "fn": "Consultant",
+      "level": "Mid"
+    }
+  ],
   "times-internet": [
     {
       "title": "Customer Support Intern",
@@ -27928,6 +27108,17 @@
       "posted": "",
       "postedAt": "2026-11-20",
       "firstSeen": "2026-11-20",
+      "source": "adzuna",
+      "fn": "Teaching & Training",
+      "level": "Lead"
+    },
+    {
+      "title": "Team Lead - RCM Trainer (US Healthcare)",
+      "url": "https://www.adzuna.in/details/5976760060?utm_medium=api&utm_source=116859ef",
+      "location": "Industrial Complex Dundahera, Gurgaon",
+      "posted": "",
+      "postedAt": "2026-11-24",
+      "firstSeen": "2026-11-24",
       "source": "adzuna",
       "fn": "Teaching & Training",
       "level": "Lead"
@@ -30091,6 +29282,32 @@
       "source": "internshala",
       "fn": "Other",
       "level": "Mid"
+    },
+    {
+      "title": "Social Media Executive",
+      "url": "https://internshala.com/internship/detail/social-media-executive-internship-in-gurgaon-at-consultbae1795088856",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-11-19",
+      "firstSeen": "2026-11-19",
+      "salary": "₹ 10,000 - 12,000 /month",
+      "type": "Internship",
+      "source": "internshala",
+      "fn": "Digital Marketing",
+      "level": "Junior"
+    },
+    {
+      "title": "Social Media Associate",
+      "url": "https://internshala.com/internship/detail/social-media-associate-internship-in-gurgaon-at-consultbae1795088924",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-11-19",
+      "firstSeen": "2026-11-19",
+      "salary": "₹ 10,000 - 12,000 /month",
+      "type": "Internship",
+      "source": "internshala",
+      "fn": "Digital Marketing",
+      "level": "Junior"
     }
   ],
   "indus-insights": [
@@ -32309,6 +31526,20 @@
       "level": "Mid",
       "source": "linkedin",
       "fn": "UI/UX & Graphic Design"
+    }
+  ],
+  "hypronline": [
+    {
+      "title": "Senior Video Editor ( Social Media, Podcasts, Reels, Shows)",
+      "url": "https://in.linkedin.com/jobs/view/senior-video-editor-social-media-podcasts-reels-shows-at-hypronline%E2%84%A2-4480497658?trk=public_jobs_topcard-title",
+      "location": "Gurugram, Haryana",
+      "posted": "12 hours ago",
+      "postedAt": "2026-10-20",
+      "firstSeen": "2026-10-21",
+      "type": "Full-time",
+      "level": "Senior",
+      "source": "linkedin",
+      "fn": "Content Writer"
     }
   ],
   "relco-a-kovalus-separation-solutions-company": [
@@ -35589,6 +34820,17 @@
       "source": "adzuna",
       "fn": "HR & Recruiter",
       "level": "Mid"
+    },
+    {
+      "title": "Compliance Manager",
+      "url": "https://www.adzuna.in/details/5974800887?utm_medium=api&utm_source=116859ef",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-11-22",
+      "firstSeen": "2026-11-22",
+      "source": "adzuna",
+      "fn": "Admin & Legal",
+      "level": "Senior"
     }
   ],
   "stride-asset-management": [
@@ -36402,6 +35644,33 @@
       "fn": "Other"
     }
   ],
+  "housr": [
+    {
+      "title": "Financial Reporting Manager",
+      "url": "https://in.linkedin.com/jobs/view/financial-reporting-manager-at-housr-4480472482?trk=public_jobs_topcard-title",
+      "location": "Gurugram, Haryana",
+      "posted": "15 hours ago",
+      "postedAt": "2026-10-20",
+      "firstSeen": "2026-10-21",
+      "type": "Full-time",
+      "level": "Senior",
+      "source": "linkedin",
+      "fn": "Finance & Accounts"
+    },
+    {
+      "title": "Inside Sales",
+      "url": "https://internshala.com/internship/detail/part-time-inside-sales-internship-in-gurgaon-at-housr-technologies-private-limited1794806757",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-11-16",
+      "firstSeen": "2026-11-16",
+      "salary": "₹ 10,000 - 25,000 /month",
+      "type": "Internship",
+      "source": "internshala",
+      "fn": "Business Development & Sales",
+      "level": "Mid"
+    }
+  ],
   "motadata": [
     {
       "title": "Enterprise Sales Manager",
@@ -36547,6 +35816,18 @@
       "posted": "",
       "postedAt": "2026-11-07",
       "firstSeen": "2026-11-07",
+      "type": "Full-time",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Senior"
+    },
+    {
+      "title": "Contracts Manager",
+      "url": "https://www.adzuna.in/details/5971853282?utm_medium=api&utm_source=116859ef",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-11-19",
+      "firstSeen": "2026-11-19",
       "type": "Full-time",
       "source": "adzuna",
       "fn": "Other",
@@ -36841,6 +36122,17 @@
     }
   ],
   "arket": [
+    {
+      "title": "CONSTRUCTION PROJECT MANAGER",
+      "url": "https://careers.smartrecruiters.com/HMGroup/744000163614128",
+      "location": "Delhi, in",
+      "source": "careers",
+      "posted": "",
+      "postedAt": "2026-11-25",
+      "firstSeen": "2026-11-25",
+      "fn": "Operations & Supply Chain",
+      "level": "Senior"
+    },
     {
       "title": "Quality Technologist (Production Office) - India, Delhi",
       "url": "https://in.linkedin.com/jobs/view/quality-technologist-production-office-india-delhi-at-arket-4474186534?trk=public_jobs_topcard-title",
@@ -46661,6 +45953,20 @@
       "level": "Junior"
     }
   ],
+  "rodez-web-technologies": [
+    {
+      "title": "Digital marketing BDE",
+      "url": "https://in.linkedin.com/jobs/view/digital-marketing-bde-at-rodez-web-technologies-4480780337?trk=public_jobs_topcard-title",
+      "location": "Noida, Uttar Pradesh",
+      "posted": "22 hours ago",
+      "postedAt": "2026-10-21",
+      "firstSeen": "2026-10-22",
+      "type": "Full-time",
+      "level": "Junior",
+      "source": "linkedin",
+      "fn": "Digital Marketing"
+    }
+  ],
   "medscoders-llc": [
     {
       "title": "US Healthcare Business Development Associate",
@@ -47133,6 +46439,44 @@
       "level": "Junior",
       "source": "linkedin",
       "fn": "Data Analyst"
+    }
+  ],
+  "crepdog-crew": [
+    {
+      "title": "Financial Analyst (Retail/E-Commerce)",
+      "url": "https://in.linkedin.com/jobs/view/financial-analyst-retail-e-commerce-at-crepdog-crew-4481347800?trk=public_jobs_topcard-title",
+      "location": "Saket, Delhi",
+      "posted": "15 hours ago",
+      "postedAt": "2026-10-22",
+      "firstSeen": "2026-10-23",
+      "type": "Full-time",
+      "level": "Junior",
+      "source": "linkedin",
+      "fn": "Business Development & Sales"
+    },
+    {
+      "title": "Key Account Manger (D2C Brands)",
+      "url": "https://www.adzuna.in/land/ad/5893926276?se=OpHN_Ne38RGJcPq4vVuUOA&utm_medium=api&utm_source=116859ef&v=2DB30E49D2548FF69CC706903B13822985ADD873",
+      "location": "Saket, South Delhi",
+      "posted": "",
+      "postedAt": "2026-09-22",
+      "firstSeen": "2026-09-22",
+      "type": "Full-time",
+      "source": "adzuna",
+      "fn": "Digital Marketing",
+      "level": "Mid"
+    },
+    {
+      "title": "Key Account Executive (D2C Brands)",
+      "url": "https://www.adzuna.in/land/ad/5893926276?se=nIZ9K6G48RGj3rbruZk4CQ&utm_medium=api&utm_source=116859ef&v=2DB30E49D2548FF69CC706903B13822985ADD873",
+      "location": "Saket, South Delhi",
+      "posted": "",
+      "postedAt": "2026-09-22",
+      "firstSeen": "2026-09-22",
+      "type": "Full-time",
+      "source": "adzuna",
+      "fn": "Digital Marketing",
+      "level": "Junior"
     }
   ],
   "prometric": [
@@ -49069,6 +48413,20 @@
       "fn": "Other"
     }
   ],
+  "mj-global": [
+    {
+      "title": "Senior Vice President Operations",
+      "url": "https://in.linkedin.com/jobs/view/senior-vice-president-operations-at-mj-global-4481359444?trk=public_jobs_topcard-title",
+      "location": "Noida, Uttar Pradesh",
+      "posted": "15 hours ago",
+      "postedAt": "2026-10-22",
+      "firstSeen": "2026-10-23",
+      "type": "Full-time",
+      "level": "Exec",
+      "source": "linkedin",
+      "fn": "Operations & Supply Chain"
+    }
+  ],
   "avian-we": [
     {
       "title": "Senior Public Relations Executive",
@@ -50851,6 +50209,20 @@
       "fn": "Other"
     }
   ],
+  "ashiana-housing-limited": [
+    {
+      "title": "Internal Auditor",
+      "url": "https://in.linkedin.com/jobs/view/internal-auditor-at-ashiana-housing-limited-4481193935?trk=public_jobs_topcard-title",
+      "location": "New Delhi, Delhi",
+      "posted": "22 hours ago",
+      "postedAt": "2026-10-22",
+      "firstSeen": "2026-10-23",
+      "type": "Full-time",
+      "level": "Junior",
+      "source": "linkedin",
+      "fn": "Finance & Accounts"
+    }
+  ],
   "unitedlex": [
     {
       "title": "Sr Manager",
@@ -52376,6 +51748,20 @@
       "fn": "Digital Marketing"
     }
   ],
+  "dream-travel-yaari": [
+    {
+      "title": "Sr. Travel Sales Consultant",
+      "url": "https://in.linkedin.com/jobs/view/sr-travel-sales-consultant-at-dream-travel-yaari-4481304385?trk=public_jobs_topcard-title",
+      "location": "Faridabad, Haryana",
+      "posted": "5 hours ago",
+      "postedAt": "2026-10-23",
+      "firstSeen": "2026-10-23",
+      "type": "Full-time",
+      "level": "Senior",
+      "source": "linkedin",
+      "fn": "Consultant"
+    }
+  ],
   "the-bristol": [
     {
       "title": "Sous Chef ( Indian Cuisine)",
@@ -53057,17 +52443,6 @@
       "level": "Senior"
     },
     {
-      "title": "Product Specialist II",
-      "url": "https://apply.workable.com/j/A6901AB400",
-      "location": "Gurugram, India",
-      "source": "careers",
-      "posted": "",
-      "postedAt": "2026-09-26",
-      "firstSeen": "2026-09-26",
-      "fn": "Other",
-      "level": "Senior"
-    },
-    {
       "title": "Senior Software Engineer",
       "url": "https://apply.workable.com/j/74C485D51E",
       "location": "Gurugram, India",
@@ -53276,19 +52651,6 @@
       "level": "Mid"
     }
   ],
-  "map": [
-    {
-      "title": "Lead QA Engineer",
-      "url": "https://job-boards.greenhouse.io/map/jobs/8441199002",
-      "location": "New Delhi, Delhi, India",
-      "source": "careers",
-      "posted": "",
-      "postedAt": "2026-10-20",
-      "firstSeen": "2026-10-20",
-      "fn": "QA & Testing",
-      "level": "Lead"
-    }
-  ],
   "ontic": [
     {
       "title": "Senior Software Engineer (iOS Developer)",
@@ -53303,6 +52665,69 @@
       "level": "Senior"
     }
   ],
+  "athena-education": [
+    {
+      "title": "Technical Director- Writing",
+      "url": "https://jobs.lever.co/athena-education/4b1432e7-7ed4-4502-9441-506861d6ebe9",
+      "location": "Gurugram",
+      "source": "careers",
+      "posted": "",
+      "postedAt": "2026-11-25",
+      "firstSeen": "2026-11-25",
+      "fn": "Other",
+      "level": "Lead"
+    }
+  ],
+  "map": [
+    {
+      "title": "Lead QA Engineer",
+      "url": "https://job-boards.greenhouse.io/map/jobs/8441199002",
+      "location": "New Delhi, Delhi, India",
+      "source": "careers",
+      "posted": "",
+      "postedAt": "2026-10-20",
+      "firstSeen": "2026-10-20",
+      "fn": "QA & Testing",
+      "level": "Lead"
+    }
+  ],
+  "archipelago": [
+    {
+      "title": "Senior Software Development Engineer in Test",
+      "url": "https://job-boards.greenhouse.io/onarchipelago/jobs/4709368006",
+      "location": "Noida, Uttar Pradesh, India",
+      "source": "careers",
+      "posted": "",
+      "postedAt": "2026-11-14",
+      "firstSeen": "2026-11-14",
+      "fn": "Software Engineer",
+      "level": "Senior"
+    }
+  ],
+  "wizikey": [
+    {
+      "title": "Sales Executive - B2B SaaS ",
+      "url": "https://careers.smartrecruiters.com/Wizikey/744000160831752",
+      "location": "Gurugram, in",
+      "source": "careers",
+      "posted": "",
+      "postedAt": "2026-11-11",
+      "firstSeen": "2026-11-11",
+      "fn": "Business Development & Sales",
+      "level": "Junior"
+    },
+    {
+      "title": "Sales Manager – Media Sales & Advertising Sales( 4-8 yrs)",
+      "url": "https://careers.smartrecruiters.com/Wizikey/744000147203109",
+      "location": "Gurugram, in",
+      "source": "careers",
+      "posted": "",
+      "postedAt": "2026-09-07",
+      "firstSeen": "2026-09-07",
+      "fn": "Business Development & Sales",
+      "level": "Senior"
+    }
+  ],
   "interpath": [
     {
       "title": "AI - Centre of Excellence Lead, India",
@@ -53314,6 +52739,17 @@
       "firstSeen": "2026-09-07",
       "fn": "Other",
       "level": "Lead"
+    },
+    {
+      "title": "AI - Tech Engineer - Manager",
+      "url": "https://apply.workable.com/j/6F6D72E3B6",
+      "location": "Gurugram, India",
+      "source": "careers",
+      "posted": "",
+      "postedAt": "2026-11-25",
+      "firstSeen": "2026-11-25",
+      "fn": "Software Engineer",
+      "level": "Senior"
     },
     {
       "title": "Artificial Intelligence PMO Lead - Assistant Manager",
@@ -53478,43 +52914,6 @@
       "postedAt": "2026-09-07",
       "firstSeen": "2026-09-07",
       "fn": "Data Analyst",
-      "level": "Senior"
-    }
-  ],
-  "wizikey": [
-    {
-      "title": "Sales Executive - B2B SaaS ",
-      "url": "https://careers.smartrecruiters.com/Wizikey/744000160831752",
-      "location": "Gurugram, in",
-      "source": "careers",
-      "posted": "",
-      "postedAt": "2026-11-11",
-      "firstSeen": "2026-11-11",
-      "fn": "Business Development & Sales",
-      "level": "Junior"
-    },
-    {
-      "title": "Sales Manager – Media Sales & Advertising Sales( 4-8 yrs)",
-      "url": "https://careers.smartrecruiters.com/Wizikey/744000147203109",
-      "location": "Gurugram, in",
-      "source": "careers",
-      "posted": "",
-      "postedAt": "2026-09-07",
-      "firstSeen": "2026-09-07",
-      "fn": "Business Development & Sales",
-      "level": "Senior"
-    }
-  ],
-  "archipelago": [
-    {
-      "title": "Senior Software Development Engineer in Test",
-      "url": "https://job-boards.greenhouse.io/onarchipelago/jobs/4709368006",
-      "location": "Noida, Uttar Pradesh, India",
-      "source": "careers",
-      "posted": "",
-      "postedAt": "2026-11-14",
-      "firstSeen": "2026-11-14",
-      "fn": "Software Engineer",
       "level": "Senior"
     }
   ],
@@ -55713,6 +55112,63 @@
       "source": "adzuna",
       "fn": "Finance & Accounts",
       "level": "Junior"
+    }
+  ],
+  "aparna-kaushik-design-group": [
+    {
+      "title": "Media Communication Architect",
+      "url": "https://www.adzuna.in/land/ad/5868792442?se=ctP8BDao8RG5EMkOnuyoTA&utm_medium=api&utm_source=116859ef&v=C6BE8C5EE0D1E5E414281F0E4609C5EB5AED5AB1",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-03",
+      "firstSeen": "2026-09-03",
+      "source": "adzuna",
+      "fn": "Software Engineer",
+      "level": "Mid"
+    },
+    {
+      "title": "Senior Project Architect",
+      "url": "https://www.adzuna.in/land/ad/5869559173?se=IHoD4Hqq8RGWOOQlug3usg&utm_medium=api&utm_source=116859ef&v=2F3B6D51D3414C0F134ED5BCE5BBD1664298F333",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-04",
+      "firstSeen": "2026-09-04",
+      "source": "adzuna",
+      "fn": "Software Engineer",
+      "level": "Senior"
+    },
+    {
+      "title": "Interior Designer",
+      "url": "https://www.adzuna.in/land/ad/5876872277?se=MEzYVp-t8RG8TYGIYVr4FA&utm_medium=api&utm_source=116859ef&v=E00F50EE7DD2080036DE2BF56046DA5CC8BE6E58",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-09",
+      "firstSeen": "2026-09-09",
+      "source": "adzuna",
+      "fn": "UI/UX & Graphic Design",
+      "level": "Mid"
+    },
+    {
+      "title": "Executive Assistant",
+      "url": "https://www.adzuna.in/land/ad/5901132900?se=mLKBmAC78RGTeLAe_5iUig&utm_medium=api&utm_source=116859ef&v=D60EDD66AA9DD5C6F88EC759C3ECA199AAC2389D",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-28",
+      "firstSeen": "2026-09-28",
+      "source": "adzuna",
+      "fn": "Admin & Legal",
+      "level": "Junior"
+    },
+    {
+      "title": "Senior Interior Designer – Concept & Design Development, Luxury Residential",
+      "url": "https://www.adzuna.in/land/ad/5899976048?se=5lwGmQC78RGTeLAe_5iUig&utm_medium=api&utm_source=116859ef&v=AECFD1940992C60C0B3E5B1DC78DA3E357450C58",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-09-27",
+      "firstSeen": "2026-09-27",
+      "source": "adzuna",
+      "fn": "UI/UX & Graphic Design",
+      "level": "Senior"
     }
   ],
   "health-tick": [
@@ -58031,6 +57487,19 @@
       "level": "Mid"
     }
   ],
+  "pantheon-digital": [
+    {
+      "title": "HRMS/CRM Sales Executive",
+      "url": "https://www.adzuna.in/land/ad/5868154125?se=FOZ2CDao8RGAquma5vUeHg&utm_medium=api&utm_source=116859ef&v=A74F0982A6888A13E8810440A1C0A290EE1F85A5",
+      "location": "Saket, South Delhi",
+      "posted": "",
+      "postedAt": "2026-09-03",
+      "firstSeen": "2026-09-03",
+      "source": "adzuna",
+      "fn": "Business Development & Sales",
+      "level": "Junior"
+    }
+  ],
   "stonex-global": [
     {
       "title": "Curator",
@@ -59207,6 +58676,18 @@
       "source": "adzuna",
       "fn": "Other",
       "level": "Senior"
+    },
+    {
+      "title": "Talent Development Trainer - Gurgaon, India",
+      "url": "https://www.adzuna.in/details/5974347142?utm_medium=api&utm_source=116859ef",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-11-21",
+      "firstSeen": "2026-11-21",
+      "type": "Full-time",
+      "source": "adzuna",
+      "fn": "HR & Recruiter",
+      "level": "Mid"
     }
   ],
   "bio-rad-laboratories": [
@@ -59838,6 +59319,74 @@
       "source": "adzuna",
       "fn": "Other",
       "level": "Lead"
+    },
+    {
+      "title": "Technical Manager",
+      "url": "https://www.adzuna.in/details/5977323066?utm_medium=api&utm_source=116859ef",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-11-24",
+      "firstSeen": "2026-11-24",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Senior"
+    },
+    {
+      "title": "Lead System Engineer",
+      "url": "https://www.adzuna.in/details/5977318252?utm_medium=api&utm_source=116859ef",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-11-24",
+      "firstSeen": "2026-11-24",
+      "source": "adzuna",
+      "fn": "Software Engineer",
+      "level": "Lead"
+    },
+    {
+      "title": "Senior Specialist",
+      "url": "https://www.adzuna.in/details/5977326128?utm_medium=api&utm_source=116859ef",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-11-24",
+      "firstSeen": "2026-11-24",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Senior"
+    },
+    {
+      "title": "Deputy Manager",
+      "url": "https://www.adzuna.in/details/5977318755?utm_medium=api&utm_source=116859ef",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-11-24",
+      "firstSeen": "2026-11-24",
+      "salary": "24 LPA",
+      "type": "Full-time",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Senior"
+    },
+    {
+      "title": "Technical Lead",
+      "url": "https://www.adzuna.in/details/5977346867?utm_medium=api&utm_source=116859ef",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-11-24",
+      "firstSeen": "2026-11-24",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Lead"
+    },
+    {
+      "title": "Support Engineer",
+      "url": "https://www.adzuna.in/details/5977344873?utm_medium=api&utm_source=116859ef",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-11-24",
+      "firstSeen": "2026-11-24",
+      "source": "adzuna",
+      "fn": "Software Engineer",
+      "level": "Mid"
     }
   ],
   "elesa-ganter-india": [
@@ -62231,6 +61780,17 @@
     {
       "title": "SAP HR / SAP Human Capital Management for SAP S/4HANA (H4S4)",
       "url": "https://www.adzuna.in/details/5972598141?utm_medium=api&utm_source=116859ef",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-11-20",
+      "firstSeen": "2026-11-20",
+      "source": "adzuna",
+      "fn": "Consultant",
+      "level": "Mid"
+    },
+    {
+      "title": "SAP SD/Order to Cash",
+      "url": "https://www.adzuna.in/details/5972598118?utm_medium=api&utm_source=116859ef",
       "location": "Gurgaon",
       "posted": "",
       "postedAt": "2026-11-20",
@@ -64779,6 +64339,17 @@
       "source": "adzuna",
       "fn": "Digital Marketing",
       "level": "Junior"
+    },
+    {
+      "title": "Google Ads Specialist II Dehradun",
+      "url": "https://www.adzuna.in/details/5977223102?utm_medium=api&utm_source=116859ef",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-11-24",
+      "firstSeen": "2026-11-24",
+      "source": "adzuna",
+      "fn": "Digital Marketing",
+      "level": "Senior"
     }
   ],
   "qbit-labs-private-limited": [
@@ -65001,6 +64572,31 @@
       "firstSeen": "2026-09-07",
       "source": "adzuna",
       "fn": "Operations & Supply Chain",
+      "level": "Senior"
+    }
+  ],
+  "destiny-sscience": [
+    {
+      "title": "Sales Executive (High Ticket Closer)",
+      "url": "https://www.adzuna.in/land/ad/5875170982?se=pOEa4UOr8RG3C7W4H6Pk-A&utm_medium=api&utm_source=116859ef&v=7EDDBAFF5E66C57B96888B7D05B71473D4BD7715",
+      "location": "West Delhi",
+      "posted": "",
+      "postedAt": "2026-09-08",
+      "firstSeen": "2026-09-08",
+      "source": "adzuna",
+      "fn": "Business Development & Sales",
+      "level": "Junior"
+    },
+    {
+      "title": "Data Automation & CRM Specialist",
+      "url": "https://www.adzuna.in/land/ad/5900875492?se=rDgTlQC78RGTeLAe_5iUig&utm_medium=api&utm_source=116859ef&v=2202D2B6B71B74F6B7D8611307A91DA6F7809E3D",
+      "location": "New Delhi",
+      "posted": "",
+      "postedAt": "2026-09-28",
+      "firstSeen": "2026-09-28",
+      "type": "Full-time",
+      "source": "adzuna",
+      "fn": "Other",
       "level": "Senior"
     }
   ],
@@ -66415,6 +66011,31 @@
       "level": "Mid"
     }
   ],
+  "bent-chair": [
+    {
+      "title": "Industrial Furniture Designer",
+      "url": "https://www.adzuna.in/land/ad/5874134884?se=drMg6wys8RGV3tAPjXZ_gA&utm_medium=api&utm_source=116859ef&v=62BCC0039F6B655C84642BABFDCDF05A05E57011",
+      "location": "Delhi",
+      "posted": "",
+      "postedAt": "2026-09-07",
+      "firstSeen": "2026-09-07",
+      "source": "adzuna",
+      "fn": "UI/UX & Graphic Design",
+      "level": "Mid"
+    },
+    {
+      "title": "Business Development Manager — Interiors & Architecture-Goa",
+      "url": "https://www.adzuna.in/land/ad/5891691093?se=YrZYLaG48RG1DsNrO-iKNQ&utm_medium=api&utm_source=116859ef&v=E9E2C1822FAAF687C4F0F4B07D09AFC88767C1E6",
+      "location": "Delhi",
+      "posted": "",
+      "postedAt": "2026-09-20",
+      "firstSeen": "2026-09-20",
+      "type": "Full-time",
+      "source": "adzuna",
+      "fn": "Software Engineer",
+      "level": "Senior"
+    }
+  ],
   "uneecops-technologies": [
     {
       "title": "Executive Assistant",
@@ -66862,6 +66483,17 @@
       "source": "adzuna",
       "fn": "Cloud & DevOps",
       "level": "Senior"
+    },
+    {
+      "title": "Senior Genesys Routing Developer with Amazon Connect",
+      "url": "https://www.adzuna.in/details/5978042563?utm_medium=api&utm_source=116859ef",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-11-25",
+      "firstSeen": "2026-11-25",
+      "source": "adzuna",
+      "fn": "Software Engineer",
+      "level": "Senior"
     }
   ],
   "cityfurnish": [
@@ -67180,6 +66812,30 @@
       "source": "adzuna",
       "fn": "Digital Marketing",
       "level": "Senior"
+    }
+  ],
+  "itg-telematics-pvt-ltd-india": [
+    {
+      "title": "Projects Coordinator - Insurance Domain",
+      "url": "https://www.adzuna.in/land/ad/5876870078?se=fjHad9as8RGLWNueJPgGLw&utm_medium=api&utm_source=116859ef&v=C3D8CE480B81531F8A8C25AFBF6144E1E35282D1",
+      "location": "New Delhi",
+      "posted": "",
+      "postedAt": "2026-09-09",
+      "firstSeen": "2026-09-09",
+      "source": "adzuna",
+      "fn": "Operations & Supply Chain",
+      "level": "Mid"
+    },
+    {
+      "title": "Business Development Executive",
+      "url": "https://www.adzuna.in/land/ad/5876870068?se=IgWGWJ-t8RGZ166tHMwFqg&utm_medium=api&utm_source=116859ef&v=53F548D8D6BA6C8CFB97715E5E409C669443E9BB",
+      "location": "Delhi",
+      "posted": "",
+      "postedAt": "2026-09-09",
+      "firstSeen": "2026-09-09",
+      "source": "adzuna",
+      "fn": "Business Development & Sales",
+      "level": "Junior"
     }
   ],
   "m-o-l-e-d-r-o": [
@@ -68153,6 +67809,30 @@
       "source": "adzuna",
       "fn": "Other",
       "level": "Intern"
+    },
+    {
+      "title": "Risk Technology Intern",
+      "url": "https://www.adzuna.in/details/5971879838?utm_medium=api&utm_source=116859ef",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-11-19",
+      "firstSeen": "2026-11-19",
+      "type": "Full-time",
+      "source": "adzuna",
+      "fn": "Admin & Legal",
+      "level": "Intern"
+    },
+    {
+      "title": "Talent Acquisition Associate",
+      "url": "https://www.adzuna.in/details/5971872845?utm_medium=api&utm_source=116859ef",
+      "location": "Noida, Ghaziabad",
+      "posted": "",
+      "postedAt": "2026-11-19",
+      "firstSeen": "2026-11-19",
+      "type": "Full-time",
+      "source": "adzuna",
+      "fn": "HR & Recruiter",
+      "level": "Junior"
     }
   ],
   "portway-solutions-india-private-limited": [
@@ -75018,6 +74698,19 @@
       "source": "adzuna",
       "fn": "Software Engineer",
       "level": "Exec"
+    },
+    {
+      "title": "Deputy IT Manager - Serviced Apartments, Delhi NCR",
+      "url": "https://www.adzuna.in/details/5976751825?utm_medium=api&utm_source=116859ef",
+      "location": "Delhi",
+      "posted": "",
+      "postedAt": "2026-11-24",
+      "firstSeen": "2026-11-24",
+      "salary": "7.5 LPA",
+      "type": "Full-time",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Senior"
     }
   ],
   "transmission": [
@@ -76922,6 +76615,17 @@
       "source": "adzuna",
       "fn": "Software Engineer",
       "level": "Mid"
+    },
+    {
+      "title": "Account Technical Lead",
+      "url": "https://www.adzuna.in/details/5978010460?utm_medium=api&utm_source=116859ef",
+      "location": "Delhi",
+      "posted": "",
+      "postedAt": "2026-11-25",
+      "firstSeen": "2026-11-25",
+      "source": "adzuna",
+      "fn": "Other",
+      "level": "Lead"
     }
   ],
   "winston-india": [
@@ -79287,6 +78991,19 @@
       "type": "Full-time",
       "source": "adzuna",
       "fn": "Business Development & Sales",
+      "level": "Senior"
+    },
+    {
+      "title": "Marketplace Growth Manager - Amazon India | Flipkart | Tata 1mg",
+      "url": "https://www.adzuna.in/details/5972375310?utm_medium=api&utm_source=116859ef",
+      "location": "Delhi",
+      "posted": "",
+      "postedAt": "2026-11-20",
+      "firstSeen": "2026-11-20",
+      "salary": "6 LPA – 12 LPA",
+      "type": "Full-time",
+      "source": "adzuna",
+      "fn": "Other",
       "level": "Senior"
     }
   ],
@@ -81817,6 +81534,39 @@
       "source": "adzuna",
       "fn": "Cloud & DevOps",
       "level": "Mid"
+    },
+    {
+      "title": "Analyst-Risk Management",
+      "url": "https://www.adzuna.in/details/5978014402?utm_medium=api&utm_source=116859ef",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-11-25",
+      "firstSeen": "2026-11-25",
+      "source": "adzuna",
+      "fn": "Admin & Legal",
+      "level": "Junior"
+    },
+    {
+      "title": "Manager-Data Analytics",
+      "url": "https://www.adzuna.in/details/5978014411?utm_medium=api&utm_source=116859ef",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-11-25",
+      "firstSeen": "2026-11-25",
+      "source": "adzuna",
+      "fn": "Data Analyst",
+      "level": "Senior"
+    },
+    {
+      "title": "Senior Lead Analyst",
+      "url": "https://www.adzuna.in/details/5974801195?utm_medium=api&utm_source=116859ef",
+      "location": "Gurgaon",
+      "posted": "",
+      "postedAt": "2026-11-22",
+      "firstSeen": "2026-11-22",
+      "source": "adzuna",
+      "fn": "Data Analyst",
+      "level": "Lead"
     }
   ],
   "people-prime-worldwide": [

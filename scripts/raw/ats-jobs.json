@@ -1,29 +1,9 @@
 {
-  "aljomaih-energy-and-water-company": [
-    {
-      "title": "Techno commercial Senior Manager - Utility-Scale BESS & PV",
-      "url": "https://apply.workable.com/j/60B254C4C9",
-      "location": "Gurugram, India",
-      "source": "careers"
-    },
-    {
-      "title": "Techno Commercial Senior Manager - Wind",
-      "url": "https://apply.workable.com/j/B26D12E5F2",
-      "location": "Gurugram, India",
-      "source": "careers"
-    }
-  ],
   "teleport": [
     {
       "title": "Manager, Air Partners",
       "url": "https://apply.workable.com/j/E6BEAC4A2A",
       "location": "Delhi, India",
-      "source": "careers"
-    },
-    {
-      "title": "Product Specialist II",
-      "url": "https://apply.workable.com/j/A6901AB400",
-      "location": "Gurugram, India",
       "source": "careers"
     },
     {
@@ -35,6 +15,20 @@
     {
       "title": "System Reliability Engineer / T2 Support Engineer",
       "url": "https://apply.workable.com/j/878A07AD45",
+      "location": "Gurugram, India",
+      "source": "careers"
+    }
+  ],
+  "aljomaih-energy-and-water-company": [
+    {
+      "title": "Techno commercial Senior Manager - Utility-Scale BESS & PV",
+      "url": "https://apply.workable.com/j/60B254C4C9",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Techno Commercial Senior Manager - Wind",
+      "url": "https://apply.workable.com/j/B26D12E5F2",
       "location": "Gurugram, India",
       "source": "careers"
     }
@@ -223,14 +217,6 @@
       "source": "careers"
     }
   ],
-  "map": [
-    {
-      "title": "Lead QA Engineer",
-      "url": "https://job-boards.greenhouse.io/map/jobs/8441199002",
-      "location": "New Delhi, Delhi, India",
-      "source": "careers"
-    }
-  ],
   "ontic": [
     {
       "title": "Senior Software Engineer (iOS Developer)",
@@ -239,10 +225,54 @@
       "source": "careers"
     }
   ],
+  "athena-education": [
+    {
+      "title": "Technical Director- Writing",
+      "url": "https://jobs.lever.co/athena-education/4b1432e7-7ed4-4502-9441-506861d6ebe9",
+      "location": "Gurugram",
+      "source": "careers"
+    }
+  ],
+  "map": [
+    {
+      "title": "Lead QA Engineer",
+      "url": "https://job-boards.greenhouse.io/map/jobs/8441199002",
+      "location": "New Delhi, Delhi, India",
+      "source": "careers"
+    }
+  ],
+  "archipelago": [
+    {
+      "title": "Senior Software Development Engineer in Test",
+      "url": "https://job-boards.greenhouse.io/onarchipelago/jobs/4709368006",
+      "location": "Noida, Uttar Pradesh, India",
+      "source": "careers"
+    }
+  ],
+  "wizikey": [
+    {
+      "title": "Sales Executive - B2B SaaS ",
+      "url": "https://careers.smartrecruiters.com/Wizikey/744000160831752",
+      "location": "Gurugram, in",
+      "source": "careers"
+    },
+    {
+      "title": "Sales Manager – Media Sales & Advertising Sales( 4-8 yrs)",
+      "url": "https://careers.smartrecruiters.com/Wizikey/744000147203109",
+      "location": "Gurugram, in",
+      "source": "careers"
+    }
+  ],
   "interpath": [
     {
       "title": "AI - Centre of Excellence Lead, India",
       "url": "https://apply.workable.com/j/06DB6B028D",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "AI - Tech Engineer - Manager",
+      "url": "https://apply.workable.com/j/6F6D72E3B6",
       "location": "Gurugram, India",
       "source": "careers"
     },
@@ -337,28 +367,6 @@
       "source": "careers"
     }
   ],
-  "wizikey": [
-    {
-      "title": "Sales Executive - B2B SaaS ",
-      "url": "https://careers.smartrecruiters.com/Wizikey/744000160831752",
-      "location": "Gurugram, in",
-      "source": "careers"
-    },
-    {
-      "title": "Sales Manager – Media Sales & Advertising Sales( 4-8 yrs)",
-      "url": "https://careers.smartrecruiters.com/Wizikey/744000147203109",
-      "location": "Gurugram, in",
-      "source": "careers"
-    }
-  ],
-  "archipelago": [
-    {
-      "title": "Senior Software Development Engineer in Test",
-      "url": "https://job-boards.greenhouse.io/onarchipelago/jobs/4709368006",
-      "location": "Noida, Uttar Pradesh, India",
-      "source": "careers"
-    }
-  ],
   "alphasense": [
     {
       "title": "Business Analyst II",
@@ -390,6 +398,14 @@
       "title": "Senior DevSecOps Engineer (Remote, Full-Time) [AS355]",
       "url": "https://jobs.lever.co/smart-working-solutions/ea7609d0-fbe7-443e-ae95-5e92f5d1939f",
       "location": "Delhi",
+      "source": "careers"
+    }
+  ],
+  "arket": [
+    {
+      "title": "CONSTRUCTION PROJECT MANAGER",
+      "url": "https://careers.smartrecruiters.com/HMGroup/744000163614128",
+      "location": "Delhi, in",
       "source": "careers"
     }
   ],

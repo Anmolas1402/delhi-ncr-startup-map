@@ -26622,7 +26622,7 @@
     "company": "Swageazy",
     "location": "Gurgaon",
     "url": "https://internshala.com/job/detail/video-editor-job-in-gurgaon-at-swageazy1795154025",
-    "actively_hiring": false
+    "actively_hiring": true
   },
   {
     "kind": "job",
@@ -26646,7 +26646,7 @@
     "company": "FitFare",
     "location": "Delhi, Gurgaon",
     "url": "https://internshala.com/job/detail/software-developer-flutter-backend-integration-job-in-multiple-locations-at-fitfare1795152643",
-    "actively_hiring": false
+    "actively_hiring": true
   },
   {
     "kind": "job",
@@ -27037,7 +27037,7 @@
     "company": "Mojopanda Exim Private Limited",
     "location": "Gurgaon, Delhi, Dwarka",
     "url": "https://internshala.com/job/detail/senior-telecaller-job-in-multiple-locations-at-mojopanda-exim-private-limited1795170150",
-    "actively_hiring": false
+    "actively_hiring": true
   },
   {
     "kind": "job",
@@ -28091,6 +28091,229 @@
     "company": "She Can Foundation",
     "location": "Ghaziabad, Greater Noida, Noida",
     "url": "https://internshala.com/job/detail/fresher-human-resources-hr-executive-job-in-multiple-locations-at-she-can-foundation1795180419",
+    "actively_hiring": true
+  },
+  {
+    "kind": "internship",
+    "title": "Travel & Tourism",
+    "company": "Great India Travel",
+    "location": "Delhi",
+    "stipend": "₹ 15,000 - 20,000 /month",
+    "duration": "6 Months",
+    "url": "https://internshala.com/internship/detail/travel-tourism-internship-in-delhi-at-great-india-travel1795519401",
+    "actively_hiring": true
+  },
+  {
+    "kind": "internship",
+    "title": "Social Media Executive",
+    "company": "ConsultBae",
+    "location": "Gurgaon",
+    "stipend": "₹ 10,000 - 12,000 /month",
+    "duration": "6 Months",
+    "url": "https://internshala.com/internship/detail/social-media-executive-internship-in-gurgaon-at-consultbae1795088856",
+    "actively_hiring": true
+  },
+  {
+    "kind": "internship",
+    "title": "Social Media Associate",
+    "company": "ConsultBae",
+    "location": "Gurgaon",
+    "stipend": "₹ 10,000 - 12,000 /month",
+    "duration": "6 Months",
+    "url": "https://internshala.com/internship/detail/social-media-associate-internship-in-gurgaon-at-consultbae1795088924",
+    "actively_hiring": true
+  },
+  {
+    "kind": "internship",
+    "title": "Sales and Marketing",
+    "company": "Maximyz Cloud",
+    "location": "Delhi",
+    "stipend": "₹ 8,500 - 12,500 /month",
+    "duration": "3 Months",
+    "url": "https://internshala.com/internship/detail/sales-and-marketing-internship-in-delhi-at-maximyz-cloud1795586617",
+    "actively_hiring": false
+  },
+  {
+    "kind": "internship",
+    "title": "Human Resources (HR)",
+    "company": "INNOVISION Limited",
+    "location": "Gurgaon",
+    "stipend": "₹ 10,000 - 12,000 /month",
+    "duration": "3 Months",
+    "url": "https://internshala.com/internship/detail/human-resources-hr-internship-in-gurgaon-at-innovision-limited1795517391",
+    "actively_hiring": false
+  },
+  {
+    "kind": "internship",
+    "title": "Insurance Sales",
+    "company": "MUTHOOT FINANCE LIMITED",
+    "location": "Delhi",
+    "stipend": "₹ 12,300 - 14,000 /month",
+    "duration": "6 Months",
+    "url": "https://internshala.com/internship/detail/insurance-sales-internship-in-delhi-at-muthoot-finance-limited1795516615",
+    "actively_hiring": false
+  },
+  {
+    "kind": "internship",
+    "title": "Human Resources (HR)",
+    "company": "SciAstra Education Private Limited",
+    "location": "Noida",
+    "stipend": "₹ 15,000 - 20,000 /month",
+    "duration": "3 Months",
+    "url": "https://internshala.com/internship/detail/human-resources-hr-internship-in-noida-at-sciastra-education-private-limited1795594681",
+    "actively_hiring": true
+  },
+  {
+    "kind": "internship",
+    "title": "Business Development (Sales)",
+    "company": "Gigde Global Solutions Private Limited",
+    "location": "Noida",
+    "stipend": "₹ 15,000 - 18,000 /month",
+    "duration": "6 Months",
+    "url": "https://internshala.com/internship/detail/business-development-sales-internship-in-noida-at-gigde-global-solutions-private-limited1795593044",
+    "actively_hiring": true
+  },
+  {
+    "kind": "internship",
+    "title": "Human Resources (HR)",
+    "company": "Energyevoke India Pvt Ltd",
+    "location": "Noida",
+    "stipend": "₹ 9,000 - 12,000 /month",
+    "duration": "3 Months",
+    "url": "https://internshala.com/internship/detail/human-resources-hr-internship-in-noida-at-energyevoke-india-pvt-ltd1795584387",
+    "actively_hiring": true
+  },
+  {
+    "kind": "internship",
+    "title": "Content Writing",
+    "company": "CollegeReviewz.com",
+    "location": "Faridabad, Kolkata",
+    "stipend": "₹ 7,000 - 8,000 /month",
+    "duration": "3 Months",
+    "url": "https://internshala.com/internship/detail/content-writing-internship-in-multiple-locations-at-collegereviewzcom1795515865",
+    "actively_hiring": true
+  },
+  {
+    "kind": "internship",
+    "title": "Teaching And Education Intern(Female Only)",
+    "company": "Northbridge Consulting",
+    "stipend": "₹ 5,000 - 12,500 /month",
+    "duration": "6 Months",
+    "url": "https://internshala.com/internship/detail/part-time-teaching-and-education-internfemale-only-internship-in-multiple-locations-at-northbridge-consulting1795521510",
+    "actively_hiring": true
+  },
+  {
+    "kind": "internship",
+    "title": "Influencer Marketing",
+    "company": "Adz Meta Solutions Private Limited",
+    "location": "Faridabad, Delhi, Ghaziabad, Noida",
+    "stipend": "₹ 8,000 - 15,000 /month",
+    "duration": "3 Months",
+    "url": "https://internshala.com/internship/detail/influencer-marketing-internship-in-multiple-locations-at-adz-meta-solutions-private-limited1795520866",
+    "actively_hiring": true
+  },
+  {
+    "kind": "job",
+    "title": "Video Editor",
+    "company": "Swing Saga",
+    "location": "Delhi, Ghaziabad, Greater Noida, Noida, Greater Noida West",
+    "url": "https://internshala.com/job/detail/video-editor-job-in-multiple-locations-at-swing-saga1795503915",
+    "actively_hiring": true
+  },
+  {
+    "kind": "job",
+    "title": "Human Resources (HR) Executive",
+    "company": "Swing Saga",
+    "location": "Delhi, Greater Noida, Noida",
+    "url": "https://internshala.com/job/detail/human-resources-hr-executive-job-in-multiple-locations-at-swing-saga1795498572",
+    "actively_hiring": true
+  },
+  {
+    "kind": "job",
+    "title": "Business Development Associate",
+    "company": "The Omni Jobs",
+    "location": "Gurgaon",
+    "url": "https://internshala.com/job/detail/fresher-business-development-associate-job-in-gurgaon-at-the-omni-jobs1795521068",
+    "actively_hiring": false
+  },
+  {
+    "kind": "job",
+    "title": "Sales Associate",
+    "company": "PlanetSpark",
+    "location": "Ghaziabad, Lucknow, Bhopal",
+    "url": "https://internshala.com/job/detail/fresher-sales-associate-job-in-multiple-locations-at-planetspark1795594078",
+    "actively_hiring": true
+  },
+  {
+    "kind": "job",
+    "title": "Key Account Executive- Government Digital Media Sales",
+    "company": "Advert Tree Solutions LLP",
+    "location": "Delhi",
+    "url": "https://internshala.com/job/detail/fresher-key-account-executive-government-digital-media-sales-job-in-delhi-at-advert-tree-solutions-llp1795592480",
+    "actively_hiring": true
+  },
+  {
+    "kind": "job",
+    "title": "Business Development Executive",
+    "company": "OpenCaller",
+    "location": "Delhi",
+    "url": "https://internshala.com/job/detail/business-development-executive-job-in-delhi-at-opencaller1795521653",
+    "actively_hiring": false
+  },
+  {
+    "kind": "job",
+    "title": "Junior Social Media Marketing Specialist",
+    "company": "M-Tec Industries",
+    "location": "Gurgaon",
+    "url": "https://internshala.com/job/detail/junior-social-media-marketing-specialist-job-in-gurgaon-at-m-tec-industries1795520182",
+    "actively_hiring": false
+  },
+  {
+    "kind": "job",
+    "title": "Sales Team Lead",
+    "company": "Noxar Insurance Broking Services",
+    "location": "Noida",
+    "url": "https://internshala.com/job/detail/sales-team-lead-job-in-noida-at-noxar-insurance-broking-services1795526837",
+    "actively_hiring": false
+  },
+  {
+    "kind": "job",
+    "title": "Chartered Accountant (CA)",
+    "company": "L.B. Bonafide Private Limited",
+    "location": "Delhi",
+    "url": "https://internshala.com/job/detail/chartered-accountant-ca-job-in-delhi-at-lb-bonafide-private-limited1795510240",
+    "actively_hiring": false
+  },
+  {
+    "kind": "job",
+    "title": "Video Editor",
+    "company": "FabAlley",
+    "location": "Noida",
+    "url": "https://internshala.com/job/detail/video-editor-job-in-noida-at-faballey1795523807",
+    "actively_hiring": true
+  },
+  {
+    "kind": "job",
+    "title": "Business Analyst",
+    "company": "1DigitalStack",
+    "location": "Gurgaon",
+    "url": "https://internshala.com/job/detail/business-analyst-job-in-gurgaon-at-1digitalstack1795582491",
+    "actively_hiring": true
+  },
+  {
+    "kind": "job",
+    "title": "MANAGEMENT TRAINEE – INTERNATIONAL BUSINESS DEVELOPMENT & MARKETING",
+    "company": "SkaleHire",
+    "location": "Gurgaon",
+    "url": "https://internshala.com/job/detail/management-trainee--international-business-development-marketing-job-in-gurgaon-at-skalehire1795583726",
+    "actively_hiring": false
+  },
+  {
+    "kind": "job",
+    "title": "Academic Counselor",
+    "company": "Digicrome Academy",
+    "location": "Noida",
+    "url": "https://internshala.com/job/detail/academic-counsellor-job-in-noida-at-digicrome-academy1795516704",
     "actively_hiring": true
   }
 ]
