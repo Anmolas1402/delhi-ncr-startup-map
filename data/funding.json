@@ -1,4 +1,42 @@
 {
+  "xeboai": {
+    "amount": "$10.5 Mn",
+    "title": "XEBO.ai Bags $10.5 Mn To Expand Its Customer Experience Platform",
+    "url": "https://inc42.com/buzz/xebo-ai-bags-10-5-mn-to-strengthen-ai-solutions-stack/",
+    "date": "Thu, 26 Nov 2026 05:19:22 +0000",
+    "source": "Inc42",
+    "history": []
+  },
+  "univest": {
+    "amount": "₹75 Cr",
+    "title": "Exclusive: Univest to raise Rs 75 Cr at Rs 1,500 Cr valuation",
+    "url": "https://entrackr.com/exclusive/exclusive-univest-to-raise-rs-75-cr-at-rs-1500-cr-valuation-12840305",
+    "date": "Wed, 25 Nov 2026 15:08:58 +0530",
+    "source": "Entrackr",
+    "history": [
+      {
+        "round": "Series A",
+        "title": "Retail Advisory Platform Univest Raises 10 mn in Series a",
+        "url": "https://entrackr.com/snippets/retail-advisory-platform-univest-raises-10-mn-in-series-a-8550272",
+        "date": "2024-12-23",
+        "source": "Entrackr"
+      },
+      {
+        "amount": "$10 Mn",
+        "title": "Wealthtech startup Univest Nets $10 Mn Led By BII",
+        "url": "https://inc42.com/buzz/wealthtech-startup-univest-nets-10-mn-led-by-bii/",
+        "date": "2024-12-23",
+        "source": "Inc42"
+      },
+      {
+        "round": "Pre Seed",
+        "title": "Univest Raises Pre Seed Round From a Clutch of Angels",
+        "url": "https://entrackr.com/2022/09/univest-raises-pre-seed-round-from-a-clutch-of-angels/",
+        "date": "2022-09-22",
+        "source": "Entrackr"
+      }
+    ]
+  },
   "bloom": {
     "amount": "$75 Mn",
     "title": "Hospitality brand Bloom raises $75 Mn in funding round led by Kedaara Capital",
@@ -3309,29 +3347,6 @@
         "url": "https://inc42.com/buzz/nazara-to-raise-another-inr-900-cr-from-sbi-mutual-fund-mithun-sacheti-others/",
         "date": "2024-09-18",
         "source": "Inc42"
-      }
-    ]
-  },
-  "univest": {
-    "round": "Series A",
-    "title": "Retail Advisory Platform Univest Raises 10 mn in Series a",
-    "url": "https://entrackr.com/snippets/retail-advisory-platform-univest-raises-10-mn-in-series-a-8550272",
-    "date": "2024-12-23",
-    "source": "Entrackr",
-    "history": [
-      {
-        "amount": "$10 Mn",
-        "title": "Wealthtech startup Univest Nets $10 Mn Led By BII",
-        "url": "https://inc42.com/buzz/wealthtech-startup-univest-nets-10-mn-led-by-bii/",
-        "date": "2024-12-23",
-        "source": "Inc42"
-      },
-      {
-        "round": "Pre Seed",
-        "title": "Univest Raises Pre Seed Round From a Clutch of Angels",
-        "url": "https://entrackr.com/2022/09/univest-raises-pre-seed-round-from-a-clutch-of-angels/",
-        "date": "2022-09-22",
-        "source": "Entrackr"
       }
     ]
   },

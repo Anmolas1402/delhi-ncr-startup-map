@@ -1,4 +1,18 @@
 {
+  "aljomaih-energy-and-water-company": [
+    {
+      "title": "Techno commercial Senior Manager - Utility-Scale BESS & PV",
+      "url": "https://apply.workable.com/j/60B254C4C9",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Techno Commercial Senior Manager - Wind",
+      "url": "https://apply.workable.com/j/B26D12E5F2",
+      "location": "Gurugram, India",
+      "source": "careers"
+    }
+  ],
   "teleport": [
     {
       "title": "Manager, Air Partners",
@@ -15,20 +29,6 @@
     {
       "title": "System Reliability Engineer / T2 Support Engineer",
       "url": "https://apply.workable.com/j/878A07AD45",
-      "location": "Gurugram, India",
-      "source": "careers"
-    }
-  ],
-  "aljomaih-energy-and-water-company": [
-    {
-      "title": "Techno commercial Senior Manager - Utility-Scale BESS & PV",
-      "url": "https://apply.workable.com/j/60B254C4C9",
-      "location": "Gurugram, India",
-      "source": "careers"
-    },
-    {
-      "title": "Techno Commercial Senior Manager - Wind",
-      "url": "https://apply.workable.com/j/B26D12E5F2",
       "location": "Gurugram, India",
       "source": "careers"
     }
@@ -141,17 +141,11 @@
       "source": "careers"
     }
   ],
-  "taylor-and-francis-group": [
+  "athena-education": [
     {
-      "title": "Supplier Service Delivery Manager",
-      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000162703339",
-      "location": "New Delhi, in",
-      "source": "careers"
-    },
-    {
-      "title": "Sr. Business Development Manager- Open Access",
-      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000158668969",
-      "location": "New Delhi, in",
+      "title": "Technical Director- Writing",
+      "url": "https://jobs.lever.co/athena-education/4b1432e7-7ed4-4502-9441-506861d6ebe9",
+      "location": "Gurugram",
       "source": "careers"
     }
   ],
@@ -217,19 +211,25 @@
       "source": "careers"
     }
   ],
+  "taylor-and-francis-group": [
+    {
+      "title": "Supplier Service Delivery Manager",
+      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000162703339",
+      "location": "New Delhi, in",
+      "source": "careers"
+    },
+    {
+      "title": "Sr. Business Development Manager- Open Access",
+      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000158668969",
+      "location": "New Delhi, in",
+      "source": "careers"
+    }
+  ],
   "ontic": [
     {
       "title": "Senior Software Engineer (iOS Developer)",
       "url": "https://jobs.ashbyhq.com/Ontic/cf5b7f81-d1d1-4ae6-9894-da3aa4775e86",
       "location": "Noida, India",
-      "source": "careers"
-    }
-  ],
-  "athena-education": [
-    {
-      "title": "Technical Director- Writing",
-      "url": "https://jobs.lever.co/athena-education/4b1432e7-7ed4-4502-9441-506861d6ebe9",
-      "location": "Gurugram",
       "source": "careers"
     }
   ],
@@ -249,6 +249,14 @@
       "source": "careers"
     }
   ],
+  "smart-working": [
+    {
+      "title": "Senior DevSecOps Engineer (Remote, Full-Time) [AS355]",
+      "url": "https://jobs.lever.co/smart-working-solutions/ea7609d0-fbe7-443e-ae95-5e92f5d1939f",
+      "location": "Delhi",
+      "source": "careers"
+    }
+  ],
   "wizikey": [
     {
       "title": "Sales Executive - B2B SaaS ",
@@ -260,6 +268,32 @@
       "title": "Sales Manager – Media Sales & Advertising Sales( 4-8 yrs)",
       "url": "https://careers.smartrecruiters.com/Wizikey/744000147203109",
       "location": "Gurugram, in",
+      "source": "careers"
+    }
+  ],
+  "alphasense": [
+    {
+      "title": "Business Analyst II",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8857586002",
+      "location": "Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Compliance Analyst",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8630664002",
+      "location": "Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Content Analyst",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8025882002",
+      "location": "Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Join AlphaSense India Talent Community",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/7119398002",
+      "location": "Delhi",
       "source": "careers"
     }
   ],
@@ -367,48 +401,6 @@
       "source": "careers"
     }
   ],
-  "alphasense": [
-    {
-      "title": "Business Analyst II",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8857586002",
-      "location": "Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Compliance Analyst",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8630664002",
-      "location": "Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Content Analyst",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8025882002",
-      "location": "Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Join AlphaSense India Talent Community",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/7119398002",
-      "location": "Delhi",
-      "source": "careers"
-    }
-  ],
-  "smart-working": [
-    {
-      "title": "Senior DevSecOps Engineer (Remote, Full-Time) [AS355]",
-      "url": "https://jobs.lever.co/smart-working-solutions/ea7609d0-fbe7-443e-ae95-5e92f5d1939f",
-      "location": "Delhi",
-      "source": "careers"
-    }
-  ],
-  "arket": [
-    {
-      "title": "CONSTRUCTION PROJECT MANAGER",
-      "url": "https://careers.smartrecruiters.com/HMGroup/744000163614128",
-      "location": "Delhi, in",
-      "source": "careers"
-    }
-  ],
   "welocalize": [
     {
       "title": "Associate Project Manager- Gen AI Operations",
@@ -462,6 +454,14 @@
       "title": "Software Localization Engineer",
       "url": "https://jobs.lever.co/weloglobal/8ca2e39c-ee06-48ef-9f41-e3ddb7e5bd1a",
       "location": "Gurgaon, India",
+      "source": "careers"
+    }
+  ],
+  "arket": [
+    {
+      "title": "CONSTRUCTION PROJECT MANAGER",
+      "url": "https://careers.smartrecruiters.com/HMGroup/744000163614128",
+      "location": "Delhi, in",
       "source": "careers"
     }
   ]
