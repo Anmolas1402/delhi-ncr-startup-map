@@ -1,12 +1,4 @@
 {
-  "athena-education": [
-    {
-      "title": "Technical Director- Writing",
-      "url": "https://jobs.lever.co/athena-education/4b1432e7-7ed4-4502-9441-506861d6ebe9",
-      "location": "Gurugram",
-      "source": "careers"
-    }
-  ],
   "aljomaih-energy-and-water-company": [
     {
       "title": "Techno commercial Senior Manager - Utility-Scale BESS & PV",
@@ -17,6 +9,26 @@
     {
       "title": "Techno Commercial Senior Manager - Wind",
       "url": "https://apply.workable.com/j/B26D12E5F2",
+      "location": "Gurugram, India",
+      "source": "careers"
+    }
+  ],
+  "teleport": [
+    {
+      "title": "Manager, Air Partners",
+      "url": "https://apply.workable.com/j/E6BEAC4A2A",
+      "location": "Delhi, India",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Software Engineer",
+      "url": "https://apply.workable.com/j/74C485D51E",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "System Reliability Engineer / T2 Support Engineer",
+      "url": "https://apply.workable.com/j/878A07AD45",
       "location": "Gurugram, India",
       "source": "careers"
     }
@@ -41,6 +53,14 @@
       "source": "careers"
     }
   ],
+  "taylor-and-francis-group": [
+    {
+      "title": "Supplier Service Delivery Manager",
+      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000162703339",
+      "location": "New Delhi, in",
+      "source": "careers"
+    }
+  ],
   "xebia-india": [
     {
       "title": "Identity & Access Management Architect ",
@@ -49,23 +69,11 @@
       "source": "careers"
     }
   ],
-  "teleport": [
+  "athena-education": [
     {
-      "title": "Manager, Air Partners",
-      "url": "https://apply.workable.com/j/E6BEAC4A2A",
-      "location": "Delhi, India",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Software Engineer",
-      "url": "https://apply.workable.com/j/74C485D51E",
-      "location": "Gurugram, India",
-      "source": "careers"
-    },
-    {
-      "title": "System Reliability Engineer / T2 Support Engineer",
-      "url": "https://apply.workable.com/j/878A07AD45",
-      "location": "Gurugram, India",
+      "title": "Technical Director- Writing",
+      "url": "https://jobs.lever.co/athena-education/4b1432e7-7ed4-4502-9441-506861d6ebe9",
+      "location": "Gurugram",
       "source": "careers"
     }
   ],
@@ -77,17 +85,11 @@
       "source": "careers"
     }
   ],
-  "taylor-and-francis-group": [
+  "ontic": [
     {
-      "title": "Supplier Service Delivery Manager",
-      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000162703339",
-      "location": "New Delhi, in",
-      "source": "careers"
-    },
-    {
-      "title": "Sr. Business Development Manager- Open Access",
-      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000158668969",
-      "location": "New Delhi, in",
+      "title": "Senior Software Engineer (iOS Developer)",
+      "url": "https://jobs.ashbyhq.com/Ontic/cf5b7f81-d1d1-4ae6-9894-da3aa4775e86",
+      "location": "Noida, India",
       "source": "careers"
     }
   ],
@@ -150,6 +152,14 @@
       "title": "10.Employee Referral (PayPay India)  - For Internal Use Only",
       "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4055032006",
       "location": "Gurugram,India",
+      "source": "careers"
+    }
+  ],
+  "map": [
+    {
+      "title": "Lead QA Engineer",
+      "url": "https://job-boards.greenhouse.io/map/jobs/8441199002",
+      "location": "New Delhi, Delhi, India",
       "source": "careers"
     }
   ],
@@ -233,97 +243,11 @@
       "source": "careers"
     }
   ],
-  "map": [
-    {
-      "title": "Lead QA Engineer",
-      "url": "https://job-boards.greenhouse.io/map/jobs/8441199002",
-      "location": "New Delhi, Delhi, India",
-      "source": "careers"
-    }
-  ],
   "archipelago": [
     {
       "title": "Senior Software Development Engineer in Test",
       "url": "https://job-boards.greenhouse.io/onarchipelago/jobs/4709368006",
       "location": "Noida, Uttar Pradesh, India",
-      "source": "careers"
-    }
-  ],
-  "ontic": [
-    {
-      "title": "Senior Software Engineer (iOS Developer)",
-      "url": "https://jobs.ashbyhq.com/Ontic/cf5b7f81-d1d1-4ae6-9894-da3aa4775e86",
-      "location": "Noida, India",
-      "source": "careers"
-    }
-  ],
-  "welocalize": [
-    {
-      "title": "Associate Project Manager- Gen AI Operations",
-      "url": "https://jobs.lever.co/weloglobal/b1e0450f-3f8e-4c0d-8db5-f2e40278f8fa",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Associate Software Localization Engineer",
-      "url": "https://jobs.lever.co/weloglobal/0316fd7c-6dcd-455a-8f6c-cc2fb986be95",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Associate Technical Publication Engineer",
-      "url": "https://jobs.lever.co/weloglobal/7903f79a-fe0f-46e3-ac8b-83b607574453",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Associate Testing QA Engineer",
-      "url": "https://jobs.lever.co/weloglobal/0628962f-fd19-4bf9-92f0-d067e8115a12",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Hindi Linguist",
-      "url": "https://jobs.lever.co/weloglobal/b1209960-15d0-4bca-883f-0304548215c0",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Hindi Quality Coordinator",
-      "url": "https://jobs.lever.co/weloglobal/a84abd2f-b1f3-4139-8f7c-a154956c8e6b",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Instructional Designer",
-      "url": "https://jobs.lever.co/weloglobal/767e262b-1bd2-4d83-9671-b1c1140f200f",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Software Development Engineer",
-      "url": "https://jobs.lever.co/weloglobal/29eb882e-9a19-43b7-a935-a5b017ae2518",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Software Localization Engineer",
-      "url": "https://jobs.lever.co/weloglobal/8ca2e39c-ee06-48ef-9f41-e3ddb7e5bd1a",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    }
-  ],
-  "wizikey": [
-    {
-      "title": "Sales Executive - B2B SaaS ",
-      "url": "https://careers.smartrecruiters.com/Wizikey/744000160831752",
-      "location": "Gurugram, in",
-      "source": "careers"
-    },
-    {
-      "title": "Sales Manager – Media Sales & Advertising Sales( 4-8 yrs)",
-      "url": "https://careers.smartrecruiters.com/Wizikey/744000147203109",
-      "location": "Gurugram, in",
       "source": "careers"
     }
   ],
@@ -460,6 +384,76 @@
       "title": "Value Creation | Data and Analytics | Assistant Manager",
       "url": "https://apply.workable.com/j/3D19B5AC22",
       "location": "Gurugram, India",
+      "source": "careers"
+    }
+  ],
+  "wizikey": [
+    {
+      "title": "Sales Executive - B2B SaaS ",
+      "url": "https://careers.smartrecruiters.com/Wizikey/744000160831752",
+      "location": "Gurugram, in",
+      "source": "careers"
+    },
+    {
+      "title": "Sales Manager – Media Sales & Advertising Sales( 4-8 yrs)",
+      "url": "https://careers.smartrecruiters.com/Wizikey/744000147203109",
+      "location": "Gurugram, in",
+      "source": "careers"
+    }
+  ],
+  "welocalize": [
+    {
+      "title": "Associate Project Manager- Gen AI Operations",
+      "url": "https://jobs.lever.co/weloglobal/b1e0450f-3f8e-4c0d-8db5-f2e40278f8fa",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Associate Software Localization Engineer",
+      "url": "https://jobs.lever.co/weloglobal/0316fd7c-6dcd-455a-8f6c-cc2fb986be95",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Associate Technical Publication Engineer",
+      "url": "https://jobs.lever.co/weloglobal/7903f79a-fe0f-46e3-ac8b-83b607574453",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Associate Testing QA Engineer",
+      "url": "https://jobs.lever.co/weloglobal/0628962f-fd19-4bf9-92f0-d067e8115a12",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Hindi Linguist",
+      "url": "https://jobs.lever.co/weloglobal/b1209960-15d0-4bca-883f-0304548215c0",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Hindi Quality Coordinator",
+      "url": "https://jobs.lever.co/weloglobal/a84abd2f-b1f3-4139-8f7c-a154956c8e6b",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Instructional Designer",
+      "url": "https://jobs.lever.co/weloglobal/767e262b-1bd2-4d83-9671-b1c1140f200f",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Software Development Engineer",
+      "url": "https://jobs.lever.co/weloglobal/29eb882e-9a19-43b7-a935-a5b017ae2518",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Software Localization Engineer",
+      "url": "https://jobs.lever.co/weloglobal/8ca2e39c-ee06-48ef-9f41-e3ddb7e5bd1a",
+      "location": "Gurgaon, India",
       "source": "careers"
     }
   ]
