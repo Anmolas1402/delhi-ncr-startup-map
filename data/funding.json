@@ -1,4 +1,28 @@
 {
+  "ambak": {
+    "amount": "$15 Mn",
+    "title": "Home Loan Marketplace Ambak Raises $15 Mn To Expand Into Five New Cities",
+    "url": "https://inc42.com/buzz/home-loan-marketplace-ambak-raises-15-mn-to-expand-into-five-new-cities-home-loan-marketplace-ambak-has-raised-15-mn-in-a-series-a-round-co-led-by-z47-and-quona-capital/",
+    "date": "Tue, 01 Dec 2026 06:09:40 +0000",
+    "source": "Inc42",
+    "history": [
+      {
+        "amount": "₹80 Cr",
+        "title": "Exclusive: Home Loan Marketplace Ambak In Talks To Raise ₹80 Cr",
+        "url": "https://inc42.com/buzz/exclusive-home-loan-marketplace-ambak-in-talks-to-raise-%e2%82%b980-cr/",
+        "date": "2026-06-24",
+        "source": "Inc42"
+      },
+      {
+        "amount": "₹69 Cr",
+        "round": "Series A",
+        "title": "Exclusive Ambak Starts Series a Round With rs 69 cr Funding Led by Peak xv And Z47",
+        "url": "https://entrackr.com/exclusive/exclusive-ambak-starts-series-a-round-with-rs-69-cr-funding-led-by-peak-xv-and-z47-10830529",
+        "date": "2025-12-02",
+        "source": "Entrackr"
+      }
+    ]
+  },
   "ripikai": {
     "amount": "$14 Mn",
     "round": "Series B",
@@ -6,14 +30,6 @@
     "url": "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578",
     "date": "Mon, 30 Nov 2026 11:35:40 +0530",
     "source": "Entrackr",
-    "history": []
-  },
-  "coindcx": {
-    "amount": "$75 Mn",
-    "title": "CoinDCX Cofounder’s Astrobase Raises $75 Mn To Build Reusable Rockets",
-    "url": "https://inc42.com/buzz/coindcx-cofounders-astrobase-raises-75-mn-to-build-reusable-rockets/",
-    "date": "Mon, 30 Nov 2026 04:13:48 +0000",
-    "source": "Inc42",
     "history": []
   },
   "delhivery": {
@@ -59,66 +75,6 @@
     "title": "Hospitality brand Bloom raises $75 Mn in funding round led by Kedaara Capital",
     "url": "https://entrackr.com/snippets/hospitality-brand-bloom-raises-75-mn-in-funding-round-led-by-kedaara-capital-12838049",
     "date": "Tue, 24 Nov 2026 17:11:49 +0530",
-    "source": "Entrackr",
-    "history": []
-  },
-  "invest-india": {
-    "amount": "$40 Mn",
-    "title": "Exclusive: Prosus set to invest in Vegapay at $40 Mn valuation",
-    "url": "https://entrackr.com/exclusive/exclusive-prosus-set-to-invest-in-vegapay-at-40-mn-valuation-12836822",
-    "date": "Tue, 24 Nov 2026 10:55:33 +0530",
-    "source": "Entrackr",
-    "history": [
-      {
-        "amount": "$550 Mn",
-        "title": "Accel Closes Ninth India Fund With $550 Mn Corpus To Invest In AI, Deeptech",
-        "url": "https://inc42.com/buzz/accel-closes-ninth-india-fund-with-550-mn-corpus-to-invest-in-ai-deeptech/",
-        "date": "2026-08-12",
-        "source": "Inc42"
-      },
-      {
-        "amount": "$250 Mn",
-        "title": "Semiconductor Major Marvell To Invest $250 Mn in India, Double Headcount",
-        "url": "https://inc42.com/buzz/semiconductor-major-marvell-to-invest-250-mn-in-india-double-headcount/",
-        "date": "2026-07-29",
-        "source": "Inc42"
-      },
-      {
-        "amount": "₹65 Cr",
-        "title": "IndiaMART To Invest ₹65 Cr More In Fleetx, Raise Stake To 25.8%",
-        "url": "https://inc42.com/buzz/indiamart-to-invest-%e2%82%b965-cr-more-in-fleetx-raise-stake-to-25-8/",
-        "date": "2026-07-27",
-        "source": "Inc42"
-      },
-      {
-        "amount": "₹100 Cr",
-        "title": "Paytm Drops Bonus Share Plan to Invest rs 100 cr in Paytm Money",
-        "url": "https://entrackr.com/news/paytm-drops-bonus-share-plan-to-invest-rs-100-cr-in-paytm-money-12183396",
-        "date": "2026-07-21",
-        "source": "Entrackr"
-      },
-      {
-        "amount": "₹15,000 Cr",
-        "title": "Delhi Government Plans To Invest ₹15,000 Cr To Fuel Electric Mobility",
-        "url": "https://inc42.com/buzz/delhi-government-plans-to-invest-%e2%82%b915000-cr-to-fuel-electric-mobility/",
-        "date": "2026-06-29",
-        "source": "Inc42"
-      },
-      {
-        "amount": "$30 Bn",
-        "title": "AirTrunk To Invest $30 Bn In India To Set Up 5 GW Data Centre",
-        "url": "https://inc42.com/buzz/airtrunk-to-invest-30-bn-in-india-to-set-up-5-gw-data-centre/",
-        "date": "2026-06-05",
-        "source": "Inc42"
-      }
-    ]
-  },
-  "zavya": {
-    "amount": "₹22.6 Cr",
-    "round": "Pre-Series A",
-    "title": "Jewellery brand Zavya raises Rs 22.6 Cr in pre-Series A round",
-    "url": "https://entrackr.com/snippets/jewellery-brand-zavya-raises-rs-226-cr-in-pre-series-a-round-12833612",
-    "date": "Mon, 23 Nov 2026 13:01:46 +0530",
     "source": "Entrackr",
     "history": []
   },
@@ -316,6 +272,57 @@
         "title": "Shiprocket To Raise INR 219 Cr From KDT Ventures, Others",
         "url": "https://inc42.com/buzz/shiprocket-to-raise-inr-219-cr-from-kdt-ventures-others/",
         "date": "2024-12-28",
+        "source": "Inc42"
+      }
+    ]
+  },
+  "invest-india": {
+    "amount": "$550 Mn",
+    "title": "Accel Closes Ninth India Fund With $550 Mn Corpus To Invest In AI, Deeptech",
+    "url": "https://inc42.com/buzz/accel-closes-ninth-india-fund-with-550-mn-corpus-to-invest-in-ai-deeptech/",
+    "date": "2026-08-12",
+    "source": "Inc42",
+    "history": [
+      {
+        "amount": "$250 Mn",
+        "title": "Semiconductor Major Marvell To Invest $250 Mn in India, Double Headcount",
+        "url": "https://inc42.com/buzz/semiconductor-major-marvell-to-invest-250-mn-in-india-double-headcount/",
+        "date": "2026-07-29",
+        "source": "Inc42"
+      },
+      {
+        "amount": "₹65 Cr",
+        "title": "IndiaMART To Invest ₹65 Cr More In Fleetx, Raise Stake To 25.8%",
+        "url": "https://inc42.com/buzz/indiamart-to-invest-%e2%82%b965-cr-more-in-fleetx-raise-stake-to-25-8/",
+        "date": "2026-07-27",
+        "source": "Inc42"
+      },
+      {
+        "amount": "₹100 Cr",
+        "title": "Paytm Drops Bonus Share Plan to Invest rs 100 cr in Paytm Money",
+        "url": "https://entrackr.com/news/paytm-drops-bonus-share-plan-to-invest-rs-100-cr-in-paytm-money-12183396",
+        "date": "2026-07-21",
+        "source": "Entrackr"
+      },
+      {
+        "amount": "₹15,000 Cr",
+        "title": "Delhi Government Plans To Invest ₹15,000 Cr To Fuel Electric Mobility",
+        "url": "https://inc42.com/buzz/delhi-government-plans-to-invest-%e2%82%b915000-cr-to-fuel-electric-mobility/",
+        "date": "2026-06-29",
+        "source": "Inc42"
+      },
+      {
+        "amount": "$30 Bn",
+        "title": "AirTrunk To Invest $30 Bn In India To Set Up 5 GW Data Centre",
+        "url": "https://inc42.com/buzz/airtrunk-to-invest-30-bn-in-india-to-set-up-5-gw-data-centre/",
+        "date": "2026-06-05",
+        "source": "Inc42"
+      },
+      {
+        "amount": "$20 Mn",
+        "title": "Cars24 To Invest $20 Mn In Early Stage AI Startups",
+        "url": "https://inc42.com/buzz/cars24-to-invest-20-mn-in-early-stage-ai-startups/",
+        "date": "2026-06-01",
         "source": "Inc42"
       }
     ]
@@ -776,23 +783,6 @@
         "url": "https://inc42.com/buzz/amazon-backed-more-retail-plans-to-raise-inr-2000-cr-via-ipo-report/",
         "date": "2025-05-13",
         "source": "Inc42"
-      }
-    ]
-  },
-  "ambak": {
-    "amount": "₹80 Cr",
-    "title": "Exclusive: Home Loan Marketplace Ambak In Talks To Raise ₹80 Cr",
-    "url": "https://inc42.com/buzz/exclusive-home-loan-marketplace-ambak-in-talks-to-raise-%e2%82%b980-cr/",
-    "date": "2026-06-24",
-    "source": "Inc42",
-    "history": [
-      {
-        "amount": "₹69 Cr",
-        "round": "Series A",
-        "title": "Exclusive Ambak Starts Series a Round With rs 69 cr Funding Led by Peak xv And Z47",
-        "url": "https://entrackr.com/exclusive/exclusive-ambak-starts-series-a-round-with-rs-69-cr-funding-led-by-peak-xv-and-z47-10830529",
-        "date": "2025-12-02",
-        "source": "Entrackr"
       }
     ]
   },
