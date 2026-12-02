@@ -1,4 +1,55 @@
 {
+  "invest-india": {
+    "amount": "$1.5 Bn",
+    "title": "Azim Premji Commits $1.5 Bn To Premji Invest’s New AI Fund",
+    "url": "https://inc42.com/buzz/azim-premji-commits-1-5-bn-to-premji-invests-new-ai-fund/",
+    "date": "Wed, 02 Dec 2026 13:42:50 +0000",
+    "source": "Inc42",
+    "history": [
+      {
+        "amount": "$550 Mn",
+        "title": "Accel Closes Ninth India Fund With $550 Mn Corpus To Invest In AI, Deeptech",
+        "url": "https://inc42.com/buzz/accel-closes-ninth-india-fund-with-550-mn-corpus-to-invest-in-ai-deeptech/",
+        "date": "2026-08-12",
+        "source": "Inc42"
+      },
+      {
+        "amount": "$250 Mn",
+        "title": "Semiconductor Major Marvell To Invest $250 Mn in India, Double Headcount",
+        "url": "https://inc42.com/buzz/semiconductor-major-marvell-to-invest-250-mn-in-india-double-headcount/",
+        "date": "2026-07-29",
+        "source": "Inc42"
+      },
+      {
+        "amount": "₹65 Cr",
+        "title": "IndiaMART To Invest ₹65 Cr More In Fleetx, Raise Stake To 25.8%",
+        "url": "https://inc42.com/buzz/indiamart-to-invest-%e2%82%b965-cr-more-in-fleetx-raise-stake-to-25-8/",
+        "date": "2026-07-27",
+        "source": "Inc42"
+      },
+      {
+        "amount": "₹100 Cr",
+        "title": "Paytm Drops Bonus Share Plan to Invest rs 100 cr in Paytm Money",
+        "url": "https://entrackr.com/news/paytm-drops-bonus-share-plan-to-invest-rs-100-cr-in-paytm-money-12183396",
+        "date": "2026-07-21",
+        "source": "Entrackr"
+      },
+      {
+        "amount": "₹15,000 Cr",
+        "title": "Delhi Government Plans To Invest ₹15,000 Cr To Fuel Electric Mobility",
+        "url": "https://inc42.com/buzz/delhi-government-plans-to-invest-%e2%82%b915000-cr-to-fuel-electric-mobility/",
+        "date": "2026-06-29",
+        "source": "Inc42"
+      },
+      {
+        "amount": "$30 Bn",
+        "title": "AirTrunk To Invest $30 Bn In India To Set Up 5 GW Data Centre",
+        "url": "https://inc42.com/buzz/airtrunk-to-invest-30-bn-in-india-to-set-up-5-gw-data-centre/",
+        "date": "2026-06-05",
+        "source": "Inc42"
+      }
+    ]
+  },
   "fabhotels": {
     "amount": "₹463 Cr",
     "round": "IPO",
@@ -18,10 +69,10 @@
   },
   "ambak": {
     "amount": "$15 Mn",
-    "title": "Home Loan Marketplace Ambak Raises $15 Mn To Expand Into Five New Cities",
-    "url": "https://inc42.com/buzz/home-loan-marketplace-ambak-raises-15-mn-to-expand-into-five-new-cities-home-loan-marketplace-ambak-has-raised-15-mn-in-a-series-a-round-co-led-by-z47-and-quona-capital/",
-    "date": "Tue, 01 Dec 2026 06:09:40 +0000",
-    "source": "Inc42",
+    "title": "Home loan distribution startup Ambak raises $15 Mn led by Z47 and Quona Capital",
+    "url": "https://entrackr.com/news/home-loan-distribution-startup-ambak-raises-15-mn-led-by-z47-and-quona-capital-12855227",
+    "date": "Tue, 01 Dec 2026 10:03:30 +0530",
+    "source": "Entrackr",
     "history": [
       {
         "amount": "₹80 Cr",
@@ -86,14 +137,6 @@
         "source": "Entrackr"
       }
     ]
-  },
-  "bloom": {
-    "amount": "$75 Mn",
-    "title": "Hospitality brand Bloom raises $75 Mn in funding round led by Kedaara Capital",
-    "url": "https://entrackr.com/snippets/hospitality-brand-bloom-raises-75-mn-in-funding-round-led-by-kedaara-capital-12838049",
-    "date": "Tue, 24 Nov 2026 17:11:49 +0530",
-    "source": "Entrackr",
-    "history": []
   },
   "yuma-energy": {
     "amount": "$35 Mn",
@@ -289,57 +332,6 @@
         "title": "Shiprocket To Raise INR 219 Cr From KDT Ventures, Others",
         "url": "https://inc42.com/buzz/shiprocket-to-raise-inr-219-cr-from-kdt-ventures-others/",
         "date": "2024-12-28",
-        "source": "Inc42"
-      }
-    ]
-  },
-  "invest-india": {
-    "amount": "$550 Mn",
-    "title": "Accel Closes Ninth India Fund With $550 Mn Corpus To Invest In AI, Deeptech",
-    "url": "https://inc42.com/buzz/accel-closes-ninth-india-fund-with-550-mn-corpus-to-invest-in-ai-deeptech/",
-    "date": "2026-08-12",
-    "source": "Inc42",
-    "history": [
-      {
-        "amount": "$250 Mn",
-        "title": "Semiconductor Major Marvell To Invest $250 Mn in India, Double Headcount",
-        "url": "https://inc42.com/buzz/semiconductor-major-marvell-to-invest-250-mn-in-india-double-headcount/",
-        "date": "2026-07-29",
-        "source": "Inc42"
-      },
-      {
-        "amount": "₹65 Cr",
-        "title": "IndiaMART To Invest ₹65 Cr More In Fleetx, Raise Stake To 25.8%",
-        "url": "https://inc42.com/buzz/indiamart-to-invest-%e2%82%b965-cr-more-in-fleetx-raise-stake-to-25-8/",
-        "date": "2026-07-27",
-        "source": "Inc42"
-      },
-      {
-        "amount": "₹100 Cr",
-        "title": "Paytm Drops Bonus Share Plan to Invest rs 100 cr in Paytm Money",
-        "url": "https://entrackr.com/news/paytm-drops-bonus-share-plan-to-invest-rs-100-cr-in-paytm-money-12183396",
-        "date": "2026-07-21",
-        "source": "Entrackr"
-      },
-      {
-        "amount": "₹15,000 Cr",
-        "title": "Delhi Government Plans To Invest ₹15,000 Cr To Fuel Electric Mobility",
-        "url": "https://inc42.com/buzz/delhi-government-plans-to-invest-%e2%82%b915000-cr-to-fuel-electric-mobility/",
-        "date": "2026-06-29",
-        "source": "Inc42"
-      },
-      {
-        "amount": "$30 Bn",
-        "title": "AirTrunk To Invest $30 Bn In India To Set Up 5 GW Data Centre",
-        "url": "https://inc42.com/buzz/airtrunk-to-invest-30-bn-in-india-to-set-up-5-gw-data-centre/",
-        "date": "2026-06-05",
-        "source": "Inc42"
-      },
-      {
-        "amount": "$20 Mn",
-        "title": "Cars24 To Invest $20 Mn In Early Stage AI Startups",
-        "url": "https://inc42.com/buzz/cars24-to-invest-20-mn-in-early-stage-ai-startups/",
-        "date": "2026-06-01",
         "source": "Inc42"
       }
     ]
@@ -3420,6 +3412,14 @@
         "source": "Entrackr"
       }
     ]
+  },
+  "wooden-street": {
+    "round": "Series C",
+    "title": "Wooden Street Raises 43 mn in Series c Round From Premji Invest",
+    "url": "https://entrackr.com/snippets/wooden-street-raises-43-mn-in-series-c-round-from-premji-invest-7783562",
+    "date": "2024-12-07",
+    "source": "Entrackr",
+    "history": []
   },
   "neysa": {
     "round": "Series A",
