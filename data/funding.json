@@ -1,4 +1,21 @@
 {
+  "fabhotels": {
+    "amount": "₹463 Cr",
+    "round": "IPO",
+    "title": "FabHotels IPO: Anupam Mittal set for 44X returns as investors offload Rs 463 Cr via OFS",
+    "url": "https://entrackr.com/news-analysis/fabhotels-ipo-anupam-mittal-set-for-44x-returns-as-investors-offload-rs-463-cr-via-ofs-12857002",
+    "date": "Wed, 02 Dec 2026 09:01:37 +0530",
+    "source": "Entrackr",
+    "history": [
+      {
+        "amount": "₹250 Cr",
+        "title": "Fabhotels Parent Files Drhp to Raise rs 250 cr Via Fresh Issue",
+        "url": "https://entrackr.com/news/fabhotels-parent-files-drhp-to-raise-rs-250-cr-via-fresh-issue-10921527",
+        "date": "2025-12-18",
+        "source": "Entrackr"
+      }
+    ]
+  },
   "ambak": {
     "amount": "$15 Mn",
     "title": "Home Loan Marketplace Ambak Raises $15 Mn To Expand Into Five New Cities",
@@ -2094,14 +2111,6 @@
     "source": "Entrackr",
     "history": []
   },
-  "fabhotels": {
-    "amount": "₹250 Cr",
-    "title": "Fabhotels Parent Files Drhp to Raise rs 250 cr Via Fresh Issue",
-    "url": "https://entrackr.com/news/fabhotels-parent-files-drhp-to-raise-rs-250-cr-via-fresh-issue-10921527",
-    "date": "2025-12-18",
-    "source": "Entrackr",
-    "history": []
-  },
   "tagbin": {
     "round": "IPO",
     "title": "Tagbin Raises 10 mn Eyes Ipo by 2027",
@@ -2809,6 +2818,14 @@
       }
     ]
   },
+  "safe-security": {
+    "round": "Series C",
+    "title": "Safe Security Raises 70 mn in Series c Led by Avataar Ventures",
+    "url": "https://entrackr.com/news/safe-security-raises-70-mn-in-series-c-led-by-avataar-ventures-9611500",
+    "date": "2025-07-31",
+    "source": "Entrackr",
+    "history": []
+  },
   "hudle": {
     "round": "Series A",
     "title": "Hudle Raises 25 mn in Series a Round Led by Sky Impact Capital",
@@ -2978,6 +2995,14 @@
     "url": "https://inc42.com/buzz/dronetech-startup-raphe-mphibr-secures-100-mn/",
     "date": "2025-06-26",
     "source": "Inc42",
+    "history": []
+  },
+  "armory": {
+    "amount": "₹13 Cr",
+    "title": "Defence Tech Startup Armory Raises rs 13 cr Led by Growx Ventures",
+    "url": "https://entrackr.com/snippets/defence-tech-startup-armory-raises-rs-13-cr-led-by-growx-ventures-9404571",
+    "date": "2025-06-25",
+    "source": "Entrackr",
     "history": []
   },
   "vecmocon": {
@@ -3693,6 +3718,14 @@
     "source": "Entrackr",
     "history": []
   },
+  "digitalpaani": {
+    "round": "Seed",
+    "title": "Digitalpaani Raises 1 2 mn in Seed Round Led by Elemental",
+    "url": "https://entrackr.com/2023/12/digitalpaani-raises-1-2-mn-in-seed-round-led-by-elemental/",
+    "date": "2023-12-07",
+    "source": "Entrackr",
+    "history": []
+  },
   "dressfolk": {
     "round": "Seed",
     "title": "All in Capital Leads rs 3 3 cr Seed Round in Dressfolk",
@@ -3773,6 +3806,14 @@
         "source": "Entrackr"
       }
     ]
+  },
+  "blitz": {
+    "round": "Seed",
+    "title": "Blitz Raises 3 mn in Seed Round Led by India Quotient",
+    "url": "https://entrackr.com/2023/07/blitz-raises-3-mn-in-seed-round-led-by-india-quotient/",
+    "date": "2023-07-19",
+    "source": "Entrackr",
+    "history": []
   },
   "rannkly": {
     "round": "Seed",
