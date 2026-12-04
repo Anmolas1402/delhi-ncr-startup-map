@@ -1,54 +1,34 @@
 {
-  "invest-india": {
-    "amount": "$1.5 Bn",
-    "title": "Azim Premji Commits $1.5 Bn To Premji Invest’s New AI Fund",
-    "url": "https://inc42.com/buzz/azim-premji-commits-1-5-bn-to-premji-invests-new-ai-fund/",
-    "date": "Wed, 02 Dec 2026 13:42:50 +0000",
+  "absolute": {
+    "amount": "$5.7 Mn",
+    "title": "Exclusive: Former Nazara, Absolute Sports Execs’ Gaming Startup MetaMob Raises $5.7 Mn",
+    "url": "https://inc42.com/buzz/exclusive-former-nazara-absolute-sports-execs-gaming-startup-metamob-raises-5-7-mn/",
+    "date": "Thu, 03 Dec 2026 10:26:45 +0000",
     "source": "Inc42",
     "history": [
       {
-        "amount": "$550 Mn",
-        "title": "Accel Closes Ninth India Fund With $550 Mn Corpus To Invest In AI, Deeptech",
-        "url": "https://inc42.com/buzz/accel-closes-ninth-india-fund-with-550-mn-corpus-to-invest-in-ai-deeptech/",
-        "date": "2026-08-12",
+        "amount": "₹73 Cr",
+        "title": "Nazara Raises Stake In Absolute Sports With INR 73 Cr Investment",
+        "url": "https://inc42.com/buzz/nazara-raises-stake-in-absolute-sports-with-inr-73-cr-investment/",
+        "date": "2024-12-27",
         "source": "Inc42"
       },
       {
-        "amount": "$250 Mn",
-        "title": "Semiconductor Major Marvell To Invest $250 Mn in India, Double Headcount",
-        "url": "https://inc42.com/buzz/semiconductor-major-marvell-to-invest-250-mn-in-india-double-headcount/",
-        "date": "2026-07-29",
-        "source": "Inc42"
-      },
-      {
-        "amount": "₹65 Cr",
-        "title": "IndiaMART To Invest ₹65 Cr More In Fleetx, Raise Stake To 25.8%",
-        "url": "https://inc42.com/buzz/indiamart-to-invest-%e2%82%b965-cr-more-in-fleetx-raise-stake-to-25-8/",
-        "date": "2026-07-27",
-        "source": "Inc42"
-      },
-      {
-        "amount": "₹100 Cr",
-        "title": "Paytm Drops Bonus Share Plan to Invest rs 100 cr in Paytm Money",
-        "url": "https://entrackr.com/news/paytm-drops-bonus-share-plan-to-invest-rs-100-cr-in-paytm-money-12183396",
-        "date": "2026-07-21",
-        "source": "Entrackr"
-      },
-      {
-        "amount": "₹15,000 Cr",
-        "title": "Delhi Government Plans To Invest ₹15,000 Cr To Fuel Electric Mobility",
-        "url": "https://inc42.com/buzz/delhi-government-plans-to-invest-%e2%82%b915000-cr-to-fuel-electric-mobility/",
-        "date": "2026-06-29",
-        "source": "Inc42"
-      },
-      {
-        "amount": "$30 Bn",
-        "title": "AirTrunk To Invest $30 Bn In India To Set Up 5 GW Data Centre",
-        "url": "https://inc42.com/buzz/airtrunk-to-invest-30-bn-in-india-to-set-up-5-gw-data-centre/",
-        "date": "2026-06-05",
+        "amount": "₹900 Cr",
+        "title": "Nazara To Raise Another INR 900 Cr From SBI Mutual Fund, Others; Hikes Stake In Absolute Sports To 91%",
+        "url": "https://inc42.com/buzz/nazara-to-raise-another-inr-900-cr-from-sbi-mutual-fund-mithun-sacheti-others/",
+        "date": "2024-09-18",
         "source": "Inc42"
       }
     ]
+  },
+  "fusion": {
+    "amount": "₹25 Cr",
+    "title": "Anubal Fusion Bags ₹25 Cr To Advance Nuclear Fusion R&#038;D",
+    "url": "https://inc42.com/buzz/anubal-fusion-bags-%e2%82%b925-cr-to-advance-nuclear-fusion-rd/",
+    "date": "Thu, 03 Dec 2026 08:06:02 +0000",
+    "source": "Inc42",
+    "history": []
   },
   "fabhotels": {
     "amount": "₹463 Cr",
@@ -107,36 +87,6 @@
     "date": "Fri, 27 Nov 2026 21:26:30 +0530",
     "source": "Entrackr",
     "history": []
-  },
-  "univest": {
-    "amount": "₹75 Cr",
-    "title": "Exclusive: Univest to raise Rs 75 Cr at Rs 1,500 Cr valuation",
-    "url": "https://entrackr.com/exclusive/exclusive-univest-to-raise-rs-75-cr-at-rs-1500-cr-valuation-12840305",
-    "date": "Wed, 25 Nov 2026 15:08:58 +0530",
-    "source": "Entrackr",
-    "history": [
-      {
-        "round": "Series A",
-        "title": "Retail Advisory Platform Univest Raises 10 mn in Series a",
-        "url": "https://entrackr.com/snippets/retail-advisory-platform-univest-raises-10-mn-in-series-a-8550272",
-        "date": "2024-12-23",
-        "source": "Entrackr"
-      },
-      {
-        "amount": "$10 Mn",
-        "title": "Wealthtech startup Univest Nets $10 Mn Led By BII",
-        "url": "https://inc42.com/buzz/wealthtech-startup-univest-nets-10-mn-led-by-bii/",
-        "date": "2024-12-23",
-        "source": "Inc42"
-      },
-      {
-        "round": "Pre Seed",
-        "title": "Univest Raises Pre Seed Round From a Clutch of Angels",
-        "url": "https://entrackr.com/2022/09/univest-raises-pre-seed-round-from-a-clutch-of-angels/",
-        "date": "2022-09-22",
-        "source": "Entrackr"
-      }
-    ]
   },
   "yuma-energy": {
     "amount": "$35 Mn",
@@ -336,6 +286,57 @@
       }
     ]
   },
+  "invest-india": {
+    "amount": "$550 Mn",
+    "title": "Accel Closes Ninth India Fund With $550 Mn Corpus To Invest In AI, Deeptech",
+    "url": "https://inc42.com/buzz/accel-closes-ninth-india-fund-with-550-mn-corpus-to-invest-in-ai-deeptech/",
+    "date": "2026-08-12",
+    "source": "Inc42",
+    "history": [
+      {
+        "amount": "$250 Mn",
+        "title": "Semiconductor Major Marvell To Invest $250 Mn in India, Double Headcount",
+        "url": "https://inc42.com/buzz/semiconductor-major-marvell-to-invest-250-mn-in-india-double-headcount/",
+        "date": "2026-07-29",
+        "source": "Inc42"
+      },
+      {
+        "amount": "₹65 Cr",
+        "title": "IndiaMART To Invest ₹65 Cr More In Fleetx, Raise Stake To 25.8%",
+        "url": "https://inc42.com/buzz/indiamart-to-invest-%e2%82%b965-cr-more-in-fleetx-raise-stake-to-25-8/",
+        "date": "2026-07-27",
+        "source": "Inc42"
+      },
+      {
+        "amount": "₹100 Cr",
+        "title": "Paytm Drops Bonus Share Plan to Invest rs 100 cr in Paytm Money",
+        "url": "https://entrackr.com/news/paytm-drops-bonus-share-plan-to-invest-rs-100-cr-in-paytm-money-12183396",
+        "date": "2026-07-21",
+        "source": "Entrackr"
+      },
+      {
+        "amount": "₹15,000 Cr",
+        "title": "Delhi Government Plans To Invest ₹15,000 Cr To Fuel Electric Mobility",
+        "url": "https://inc42.com/buzz/delhi-government-plans-to-invest-%e2%82%b915000-cr-to-fuel-electric-mobility/",
+        "date": "2026-06-29",
+        "source": "Inc42"
+      },
+      {
+        "amount": "$30 Bn",
+        "title": "AirTrunk To Invest $30 Bn In India To Set Up 5 GW Data Centre",
+        "url": "https://inc42.com/buzz/airtrunk-to-invest-30-bn-in-india-to-set-up-5-gw-data-centre/",
+        "date": "2026-06-05",
+        "source": "Inc42"
+      },
+      {
+        "amount": "$20 Mn",
+        "title": "Cars24 To Invest $20 Mn In Early Stage AI Startups",
+        "url": "https://inc42.com/buzz/cars24-to-invest-20-mn-in-early-stage-ai-startups/",
+        "date": "2026-06-01",
+        "source": "Inc42"
+      }
+    ]
+  },
   "lightspeed-india": {
     "round": "Seed",
     "title": "Lightspeed India Leads 9 mn Seed Round in Deep Tech Startup Discovered Materials",
@@ -375,21 +376,13 @@
       }
     ]
   },
-  "lighthouse": {
+  "lighthouse-canton": {
     "amount": "₹1050 Mn",
     "title": "Lighthouse Canton Closes rs 1050 mn Private Credit Investment in Emerald Leisures",
     "url": "https://entrackr.com/snippets/lighthouse-canton-closes-rs-1050-mn-private-credit-investment-in-emerald-leisures-12231787",
     "date": "2026-08-05",
     "source": "Entrackr",
-    "history": [
-      {
-        "round": "Debt",
-        "title": "Lighthouse Canton Leads Debt Round in Loantap",
-        "url": "https://entrackr.com/2023/02/lighthouse-canton-leads-debt-round-in-loantap/",
-        "date": "2023-02-07",
-        "source": "Entrackr"
-      }
-    ]
+    "history": []
   },
   "hulp": {
     "round": "Seed",
@@ -1515,6 +1508,14 @@
     "source": "Entrackr",
     "history": []
   },
+  "sportvot": {
+    "amount": "₹327 Cr",
+    "title": "Ian Alpha Fund Leads rs 327 cr Round in Sports Tech Startup Sportvot",
+    "url": "https://entrackr.com/snippets/ian-alpha-fund-leads-rs-327-cr-round-in-sports-tech-startup-sportvot-11776924",
+    "date": "2026-04-29",
+    "source": "Entrackr",
+    "history": []
+  },
   "battery-smart": {
     "round": "Debt",
     "title": "Battery Smart Secures 15 mn in Debt From Mirova",
@@ -2298,36 +2299,6 @@
     "source": "Entrackr",
     "history": []
   },
-  "snapmint": {
-    "round": "Series B",
-    "title": "Exclusive Snapmint to Raise 375 mn in Series b Led by General Atlantic",
-    "url": "https://entrackr.com/exclusive/exclusive-snapmint-to-raise-375-mn-in-series-b-led-by-general-atlantic-10600494",
-    "date": "2025-10-28",
-    "source": "Entrackr",
-    "history": [
-      {
-        "round": "Debt",
-        "title": "Fintech Startup Snapmint Raises 18 mn in Debt And Equity",
-        "url": "https://entrackr.com/snippets/fintech-startup-snapmint-raises-18-mn-in-debt-and-equity-8431637",
-        "date": "2024-12-12",
-        "source": "Entrackr"
-      },
-      {
-        "round": "Series A",
-        "title": "Bnpl Startup Snapmint Tops up Series a Round With 12 mn",
-        "url": "https://entrackr.com/2022/10/bnpl-startup-snapmint-tops-up-series-a-round-with-12-mn/",
-        "date": "2022-10-17",
-        "source": "Entrackr"
-      },
-      {
-        "round": "Series A",
-        "title": "Fintech Startup Snapmint Raises 9 mn in Series a Round",
-        "url": "https://entrackr.com/2022/03/fintech-startup-snapmint-raises-9-mn-in-series-a-round/",
-        "date": "2022-03-01",
-        "source": "Entrackr"
-      }
-    ]
-  },
   "houseeazy": {
     "amount": "₹150 Cr",
     "round": "Series B",
@@ -2414,6 +2385,14 @@
         "source": "Entrackr"
       }
     ]
+  },
+  "finbox": {
+    "round": "Series B",
+    "title": "Finbox Raises 40 mn in Series b Round Led by Westbridge",
+    "url": "https://entrackr.com/news/finbox-raises-40-mn-in-series-b-round-led-by-westbridge-10471935",
+    "date": "2025-09-17",
+    "source": "Entrackr",
+    "history": []
   },
   "snap-inc": {
     "round": "Bridge",
@@ -3013,14 +2992,6 @@
       }
     ]
   },
-  "syfe": {
-    "round": "Series C",
-    "title": "Wealth Management Platform Syfe Raises 80 mn in Series c",
-    "url": "https://entrackr.com/news/wealth-management-platform-syfe-raises-80-mn-in-series-c-9336626",
-    "date": "2025-06-05",
-    "source": "Entrackr",
-    "history": []
-  },
   "gyandhan": {
     "amount": "₹50 Cr",
     "round": "Series A",
@@ -3358,19 +3329,26 @@
       }
     ]
   },
-  "absolute": {
-    "amount": "₹73 Cr",
-    "title": "Nazara Raises Stake In Absolute Sports With INR 73 Cr Investment",
-    "url": "https://inc42.com/buzz/nazara-raises-stake-in-absolute-sports-with-inr-73-cr-investment/",
-    "date": "2024-12-27",
-    "source": "Inc42",
+  "univest": {
+    "round": "Series A",
+    "title": "Retail Advisory Platform Univest Raises 10 mn in Series a",
+    "url": "https://entrackr.com/snippets/retail-advisory-platform-univest-raises-10-mn-in-series-a-8550272",
+    "date": "2024-12-23",
+    "source": "Entrackr",
     "history": [
       {
-        "amount": "₹900 Cr",
-        "title": "Nazara To Raise Another INR 900 Cr From SBI Mutual Fund, Others; Hikes Stake In Absolute Sports To 91%",
-        "url": "https://inc42.com/buzz/nazara-to-raise-another-inr-900-cr-from-sbi-mutual-fund-mithun-sacheti-others/",
-        "date": "2024-09-18",
+        "amount": "$10 Mn",
+        "title": "Wealthtech startup Univest Nets $10 Mn Led By BII",
+        "url": "https://inc42.com/buzz/wealthtech-startup-univest-nets-10-mn-led-by-bii/",
+        "date": "2024-12-23",
         "source": "Inc42"
+      },
+      {
+        "round": "Pre Seed",
+        "title": "Univest Raises Pre Seed Round From a Clutch of Angels",
+        "url": "https://entrackr.com/2022/09/univest-raises-pre-seed-round-from-a-clutch-of-angels/",
+        "date": "2022-09-22",
+        "source": "Entrackr"
       }
     ]
   },
@@ -3807,6 +3785,15 @@
       }
     ]
   },
+  "louis-stitch": {
+    "amount": "₹5 Cr",
+    "round": "Pre Series A",
+    "title": "Louis Stitch Raises rs 5 cr in Pre Series a Round",
+    "url": "https://entrackr.com/2023/07/louis-stitch-raises-rs-5-cr-in-pre-series-a-round/",
+    "date": "2023-07-20",
+    "source": "Entrackr",
+    "history": []
+  },
   "blitz": {
     "round": "Seed",
     "title": "Blitz Raises 3 mn in Seed Round Led by India Quotient",
@@ -3877,6 +3864,14 @@
     "title": "Edtech Startup Admitkard Raises rs 50 cr in Series a Round",
     "url": "https://entrackr.com/2023/02/edtech-startup-admitkard-raises-rs-50-cr-in-series-a-round/",
     "date": "2023-02-22",
+    "source": "Entrackr",
+    "history": []
+  },
+  "lighthouse": {
+    "round": "Debt",
+    "title": "Lighthouse Canton Leads Debt Round in Loantap",
+    "url": "https://entrackr.com/2023/02/lighthouse-canton-leads-debt-round-in-loantap/",
+    "date": "2023-02-07",
     "source": "Entrackr",
     "history": []
   },
