@@ -37,6 +37,68 @@
       "source": "careers"
     }
   ],
+  "input-zero-technologies": [
+    {
+      "title": "BMC Remedy Developer- L3",
+      "url": "https://apply.workable.com/j/D9891B80BC",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Business Development Manager",
+      "url": "https://apply.workable.com/j/16CA7F50D8",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Financial Analyst - Accounting",
+      "url": "https://apply.workable.com/j/B0BF163310",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Financial Analyst - Accounting",
+      "url": "https://apply.workable.com/j/B0BF163310",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Moveworks Developer",
+      "url": "https://apply.workable.com/j/0BF0DD8895",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "ServiceNow Business Process Consultant",
+      "url": "https://apply.workable.com/j/BC73B39773",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "ServiceNow Developer - ITOM",
+      "url": "https://apply.workable.com/j/06A89FB026",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "ServiceNow HRSD Developer",
+      "url": "https://apply.workable.com/j/FFB06D9E72",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "ServiceNow Technical Architect - HRSD",
+      "url": "https://apply.workable.com/j/EC4D40BDC3",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Solution Architect - ServiceNow Presales (Strategic Consulting & Transformation)",
+      "url": "https://apply.workable.com/j/66768EB080",
+      "location": "Noida, India",
+      "source": "careers"
+    }
+  ],
   "aljomaih-energy-and-water-company": [
     {
       "title": "Techno commercial Senior Manager - Utility-Scale BESS & PV",
@@ -83,6 +145,14 @@
       "source": "careers"
     }
   ],
+  "xebia-india": [
+    {
+      "title": "Identity & Access Management Architect ",
+      "url": "https://job-boards.greenhouse.io/xebiaapac/jobs/6231828004",
+      "location": "Gurgaon",
+      "source": "careers"
+    }
+  ],
   "teleport": [
     {
       "title": "DevOps Engineer",
@@ -109,11 +179,11 @@
       "source": "careers"
     }
   ],
-  "xebia-india": [
+  "smart-working": [
     {
-      "title": "Identity & Access Management Architect ",
-      "url": "https://job-boards.greenhouse.io/xebiaapac/jobs/6231828004",
-      "location": "Gurgaon",
+      "title": "Senior DevSecOps Engineer (Remote, Full-Time) [AS355]",
+      "url": "https://jobs.lever.co/smart-working-solutions/ea7609d0-fbe7-443e-ae95-5e92f5d1939f",
+      "location": "Delhi",
       "source": "careers"
     }
   ],
@@ -122,6 +192,42 @@
       "title": "Technical Director- Writing",
       "url": "https://jobs.lever.co/athena-education/4b1432e7-7ed4-4502-9441-506861d6ebe9",
       "location": "Gurugram",
+      "source": "careers"
+    }
+  ],
+  "taylor-and-francis-group": [
+    {
+      "title": "Sr. Customer Success Executive",
+      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000164986868",
+      "location": "New Delhi, in",
+      "source": "careers"
+    },
+    {
+      "title": " Editor - Content Review",
+      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000164468949",
+      "location": "New Delhi, in",
+      "source": "careers"
+    },
+    {
+      "title": "Supplier Service Delivery Manager",
+      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000162703339",
+      "location": "New Delhi, in",
+      "source": "careers"
+    }
+  ],
+  "map": [
+    {
+      "title": "Lead QA Engineer",
+      "url": "https://job-boards.greenhouse.io/map/jobs/8441199002",
+      "location": "New Delhi, Delhi, India",
+      "source": "careers"
+    }
+  ],
+  "ontic": [
+    {
+      "title": "Senior Software Engineer (iOS Developer)",
+      "url": "https://jobs.ashbyhq.com/Ontic/cf5b7f81-d1d1-4ae6-9894-da3aa4775e86",
+      "location": "Noida, India",
       "source": "careers"
     }
   ],
@@ -187,23 +293,57 @@
       "source": "careers"
     }
   ],
-  "taylor-and-francis-group": [
+  "archipelago": [
     {
-      "title": "Sr. Customer Success Executive",
-      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000164986868",
-      "location": "New Delhi, in",
+      "title": "Senior Software Development Engineer in Test (Cypress)",
+      "url": "https://job-boards.greenhouse.io/onarchipelago/jobs/4709368006",
+      "location": "India; Noida, Uttar Pradesh, India",
+      "source": "careers"
+    }
+  ],
+  "wizikey": [
+    {
+      "title": "Strategic Lead – Public Relations (Global)",
+      "url": "https://careers.smartrecruiters.com/Wizikey/744000165245699",
+      "location": "Gurugram, in",
       "source": "careers"
     },
     {
-      "title": " Editor - Content Review",
-      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000164468949",
-      "location": "New Delhi, in",
+      "title": "Sales Executive - B2B SaaS ",
+      "url": "https://careers.smartrecruiters.com/Wizikey/744000160831752",
+      "location": "Gurugram, in",
       "source": "careers"
     },
     {
-      "title": "Supplier Service Delivery Manager",
-      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000162703339",
-      "location": "New Delhi, in",
+      "title": "Sales Manager – Media Sales & Advertising Sales( 4-8 yrs)",
+      "url": "https://careers.smartrecruiters.com/Wizikey/744000147203109",
+      "location": "Gurugram, in",
+      "source": "careers"
+    }
+  ],
+  "alphasense": [
+    {
+      "title": "Business Analyst II",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8857586002",
+      "location": "Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Compliance Analyst",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8630664002",
+      "location": "Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Content Analyst",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8025882002",
+      "location": "Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Join AlphaSense India Talent Community",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/7119398002",
+      "location": "Delhi",
       "source": "careers"
     }
   ],
@@ -266,84 +406,6 @@
       "title": "10.Employee Referral (PayPay India)  - For Internal Use Only",
       "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4055032006",
       "location": "Gurugram,India",
-      "source": "careers"
-    }
-  ],
-  "ontic": [
-    {
-      "title": "Senior Software Engineer (iOS Developer)",
-      "url": "https://jobs.ashbyhq.com/Ontic/cf5b7f81-d1d1-4ae6-9894-da3aa4775e86",
-      "location": "Noida, India",
-      "source": "careers"
-    }
-  ],
-  "map": [
-    {
-      "title": "Lead QA Engineer",
-      "url": "https://job-boards.greenhouse.io/map/jobs/8441199002",
-      "location": "New Delhi, Delhi, India",
-      "source": "careers"
-    }
-  ],
-  "wizikey": [
-    {
-      "title": "Strategic Lead – Public Relations (Global)",
-      "url": "https://careers.smartrecruiters.com/Wizikey/744000165245699",
-      "location": "Gurugram, in",
-      "source": "careers"
-    },
-    {
-      "title": "Sales Executive - B2B SaaS ",
-      "url": "https://careers.smartrecruiters.com/Wizikey/744000160831752",
-      "location": "Gurugram, in",
-      "source": "careers"
-    },
-    {
-      "title": "Sales Manager – Media Sales & Advertising Sales( 4-8 yrs)",
-      "url": "https://careers.smartrecruiters.com/Wizikey/744000147203109",
-      "location": "Gurugram, in",
-      "source": "careers"
-    }
-  ],
-  "alphasense": [
-    {
-      "title": "Business Analyst II",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8857586002",
-      "location": "Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Compliance Analyst",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8630664002",
-      "location": "Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Content Analyst",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8025882002",
-      "location": "Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Join AlphaSense India Talent Community",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/7119398002",
-      "location": "Delhi",
-      "source": "careers"
-    }
-  ],
-  "smart-working": [
-    {
-      "title": "Senior DevSecOps Engineer (Remote, Full-Time) [AS355]",
-      "url": "https://jobs.lever.co/smart-working-solutions/ea7609d0-fbe7-443e-ae95-5e92f5d1939f",
-      "location": "Delhi",
-      "source": "careers"
-    }
-  ],
-  "archipelago": [
-    {
-      "title": "Senior Software Development Engineer in Test (Cypress)",
-      "url": "https://job-boards.greenhouse.io/onarchipelago/jobs/4709368006",
-      "location": "India; Noida, Uttar Pradesh, India",
       "source": "careers"
     }
   ],
