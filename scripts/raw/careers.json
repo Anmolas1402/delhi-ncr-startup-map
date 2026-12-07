@@ -29743,5 +29743,227 @@
     "domain": "confidential.com",
     "ats": null,
     "careers": null
+  },
+  {
+    "slug": "defitex-innovative-solutions-pvt-ltd",
+    "domain": "defitex.in",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "gates-foundation",
+    "domain": "gatesfoundation.org",
+    "ats": null,
+    "careers": "https://gatesfoundation.org/about/careers"
+  },
+  {
+    "slug": "asg-eye-hospital",
+    "domain": "asgeyehospital.com",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "courtyard-farms-private-limted",
+    "domain": "courtyardfarms.com",
+    "ats": null,
+    "careers": "https://courtyardfarms.com/pages/career-at-courtyard-farms"
+  },
+  {
+    "slug": "infoneo-technologies-private-limited",
+    "domain": "infoneotech.com",
+    "ats": null,
+    "careers": "https://infoneotech.com/careers"
+  },
+  {
+    "slug": "darkins-chocolate",
+    "domain": "darkins.in",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "jagruti-rehabilitation-center",
+    "domain": "jagrutirehab.org",
+    "ats": null,
+    "careers": "https://jagrutirehab.org/career.html"
+  },
+  {
+    "slug": "good-earth-infra",
+    "domain": "goodearthinfra.in",
+    "ats": null,
+    "careers": "https://goodearthinfra.in/careers"
+  },
+  {
+    "slug": "shield",
+    "domain": "shield.ai",
+    "ats": {
+      "provider": "lever",
+      "slug": "shieldai"
+    },
+    "careers": "https://shield.ai/careers/"
+  },
+  {
+    "slug": "astro-invite",
+    "domain": "astroinvite.com",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "jay-switches-india-p-limited",
+    "domain": "jayautomotives.com",
+    "ats": null,
+    "careers": "https://jayautomotives.com/career"
+  },
+  {
+    "slug": "godrej-living",
+    "domain": "godrejliving.co.in",
+    "ats": null,
+    "careers": "https://godrejliving.co.in/career"
+  },
+  {
+    "slug": "advance-global-health-spine-joint-and-laser-centre",
+    "domain": "advanceglobalhealth.com",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "ska-group",
+    "domain": "skaindia.co.in",
+    "ats": null,
+    "careers": "https://skaindia.co.in/career.php"
+  },
+  {
+    "slug": "exeliq-tech-solutions",
+    "domain": "exeliqsolutions.com",
+    "ats": null,
+    "careers": "https://exeliqsolutions.com/career"
+  },
+  {
+    "slug": "secure-distribution-venture-pvt-ltd-loan-bazaar",
+    "domain": "loanbazaaronline.com",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "froxjob-executive-jobs-in-nepal",
+    "domain": "froxjob.com",
+    "ats": null,
+    "careers": "https://www.facebook.com/JobsinNepal"
+  },
+  {
+    "slug": "piramal-finance",
+    "domain": "piramalfinance.com",
+    "ats": {
+      "provider": "darwinbox",
+      "slug": "piramalgroup"
+    },
+    "careers": "https://piramalfinance.com/careers"
+  },
+  {
+    "slug": "space-design-group",
+    "domain": "spacedesigngroup.in",
+    "ats": null,
+    "careers": "https://www.spacedesigngroup.in/careers/"
+  },
+  {
+    "slug": "ca-monk",
+    "domain": "camonk.com",
+    "ats": null,
+    "careers": "https://camonk.com/jobs?utm_source=website&amp;utm_medium=footer"
+  },
+  {
+    "slug": "naad-wellness",
+    "domain": "naadwellness.com",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "selectyouruniversity",
+    "domain": "selectyouruniversity.com",
+    "ats": null,
+    "careers": "https://selectyouruniversity.com/careers"
+  },
+  {
+    "slug": "the-techlead-group",
+    "domain": "thetechleadgroup.com",
+    "ats": null,
+    "careers": "https://thetechleadgroup.com/careers"
+  },
+  {
+    "slug": "sk-minerals-and-additives-limited",
+    "domain": "skminerals.net",
+    "ats": null,
+    "careers": "https://skminerals.net/career/"
+  },
+  {
+    "slug": "dawn-and-dusk-advisors",
+    "domain": "dndadvisor.com",
+    "ats": null,
+    "careers": "https://dndadvisor.com/dnd/careers/"
+  },
+  {
+    "slug": "the-waffle-co-twc",
+    "domain": "thewaffleco.in",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "dewan-holidays",
+    "domain": "dewanholidays.com",
+    "ats": null,
+    "careers": "https://dewanholidays.com/career"
+  },
+  {
+    "slug": "mahagun-india-private-limited",
+    "domain": "mahagunindia.com",
+    "ats": null,
+    "careers": "https://www.mahagunindia.com/careers/"
+  },
+  {
+    "slug": "ndmit",
+    "domain": "ndmit.com",
+    "ats": null,
+    "careers": "https://ndmit.com/blog/data-analyst-jobs-in-varanasi-industries/"
+  },
+  {
+    "slug": "sthapati",
+    "domain": "sthapatiindia.org",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "talwar-gallery",
+    "domain": "talwargallery.com",
+    "ats": null,
+    "careers": "https://talwargallery.com/careers"
+  },
+  {
+    "slug": "magnate-architectural-auxiliary-services",
+    "domain": "magnate.co.in",
+    "ats": null,
+    "careers": "https://magnate.co.in/careers/"
+  },
+  {
+    "slug": "qantur-technologies",
+    "domain": "qantur.com",
+    "ats": null,
+    "careers": "https://qantur.com/career/"
+  },
+  {
+    "slug": "unitxtpro-pvt-ltd",
+    "domain": "unitxt.net",
+    "ats": null,
+    "careers": "https://unitxt.net/wp-content/plugins/easyjobs/public/assets/vendor/all.min.css?ver=2.8.7"
+  },
+  {
+    "slug": "kfc-india",
+    "domain": "online.kfc.co.in",
+    "ats": null,
+    "careers": null
+  },
+  {
+    "slug": "nail-rituals",
+    "domain": "nailrituals.com",
+    "ats": null,
+    "careers": null
   }
 ]
