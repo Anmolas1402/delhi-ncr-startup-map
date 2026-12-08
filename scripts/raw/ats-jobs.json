@@ -113,6 +113,14 @@
       "source": "careers"
     }
   ],
+  "athena-education": [
+    {
+      "title": "Technical Director- Writing",
+      "url": "https://jobs.lever.co/athena-education/4b1432e7-7ed4-4502-9441-506861d6ebe9",
+      "location": "Gurugram",
+      "source": "careers"
+    }
+  ],
   "the-knot-worldwide": [
     {
       "title": "Account Executive, Core",
@@ -139,9 +147,23 @@
       "source": "careers"
     },
     {
+      "title": "Trust & Safety Analyst",
+      "url": "https://job-boards.greenhouse.io/theknotworldwide/jobs/5225529008",
+      "location": "Gurugram, Haryana, India",
+      "source": "careers"
+    },
+    {
       "title": "US Couples Support (Customer)",
       "url": "https://job-boards.greenhouse.io/theknotworldwide/jobs/5395115008",
       "location": "Gurugram, Haryana, India",
+      "source": "careers"
+    }
+  ],
+  "xebia-india": [
+    {
+      "title": "Identity & Access Management Architect ",
+      "url": "https://job-boards.greenhouse.io/xebiaapac/jobs/6231828004",
+      "location": "Gurgaon",
       "source": "careers"
     }
   ],
@@ -171,19 +193,11 @@
       "source": "careers"
     }
   ],
-  "xebia-india": [
+  "ontic": [
     {
-      "title": "Identity & Access Management Architect ",
-      "url": "https://job-boards.greenhouse.io/xebiaapac/jobs/6231828004",
-      "location": "Gurgaon",
-      "source": "careers"
-    }
-  ],
-  "smart-working": [
-    {
-      "title": "Senior DevSecOps Engineer (Remote, Full-Time) [AS355]",
-      "url": "https://jobs.lever.co/smart-working-solutions/ea7609d0-fbe7-443e-ae95-5e92f5d1939f",
-      "location": "Delhi",
+      "title": "Senior Software Engineer (iOS Developer)",
+      "url": "https://jobs.ashbyhq.com/Ontic/cf5b7f81-d1d1-4ae6-9894-da3aa4775e86",
+      "location": "Noida, India",
       "source": "careers"
     }
   ],
@@ -204,68 +218,6 @@
       "title": "Supplier Service Delivery Manager",
       "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000162703339",
       "location": "New Delhi, in",
-      "source": "careers"
-    }
-  ],
-  "trackier": [
-    {
-      "title": "Business Development Representative - Apptrove",
-      "url": "https://apply.workable.com/j/72C52AF55B",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Business Development Representative - Trackier",
-      "url": "https://apply.workable.com/j/63CCB35972",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Customer Success - Apptrove (Onboarding & Account Management)",
-      "url": "https://apply.workable.com/j/A29BB8BE4C",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Customer Success- Trackier (Account Management)",
-      "url": "https://apply.workable.com/j/B56355EBA6",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Performance Marketing Lead (Growth & Operations) - B.Tech",
-      "url": "https://apply.workable.com/j/6D6218644C",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Product Designer",
-      "url": "https://apply.workable.com/j/44D7FF8297",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Business Development Represenatative - Trackier",
-      "url": "https://apply.workable.com/j/0B96C287AF",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Business Development Representative - Apptrove",
-      "url": "https://apply.workable.com/j/C23D61BB0A",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Product Manager",
-      "url": "https://apply.workable.com/j/14A8660015",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Web Developer (Marketing Technology & Integrations)",
-      "url": "https://apply.workable.com/j/E72B6CAB4A",
-      "location": "Noida, India",
       "source": "careers"
     }
   ],
@@ -331,11 +283,75 @@
       "source": "careers"
     }
   ],
-  "ontic": [
+  "trackier": [
     {
-      "title": "Senior Software Engineer (iOS Developer)",
-      "url": "https://jobs.ashbyhq.com/Ontic/cf5b7f81-d1d1-4ae6-9894-da3aa4775e86",
+      "title": "Business Development Representative - Apptrove",
+      "url": "https://apply.workable.com/j/72C52AF55B",
       "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Business Development Representative - Trackier",
+      "url": "https://apply.workable.com/j/63CCB35972",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Customer Success - Apptrove (Onboarding & Account Management)",
+      "url": "https://apply.workable.com/j/A29BB8BE4C",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Performance Marketing Lead (Growth & Operations) - B.Tech",
+      "url": "https://apply.workable.com/j/6D6218644C",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Product Designer",
+      "url": "https://apply.workable.com/j/44D7FF8297",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Business Development Represenatative - Trackier",
+      "url": "https://apply.workable.com/j/0B96C287AF",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Business Development Representative - Apptrove",
+      "url": "https://apply.workable.com/j/C23D61BB0A",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Product Manager",
+      "url": "https://apply.workable.com/j/14A8660015",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Web Developer (Marketing Technology & Integrations)",
+      "url": "https://apply.workable.com/j/E72B6CAB4A",
+      "location": "Noida, India",
+      "source": "careers"
+    }
+  ],
+  "map": [
+    {
+      "title": "Lead QA Engineer",
+      "url": "https://job-boards.greenhouse.io/map/jobs/8441199002",
+      "location": "New Delhi, Delhi, India",
+      "source": "careers"
+    }
+  ],
+  "archipelago": [
+    {
+      "title": "Senior Software Development Engineer in Test (Cypress)",
+      "url": "https://job-boards.greenhouse.io/onarchipelago/jobs/4709368006",
+      "location": "India; Noida, Uttar Pradesh, India",
       "source": "careers"
     }
   ],
@@ -356,22 +372,6 @@
       "title": "Sales Manager – Media Sales & Advertising Sales( 4-8 yrs)",
       "url": "https://careers.smartrecruiters.com/Wizikey/744000147203109",
       "location": "Gurugram, in",
-      "source": "careers"
-    }
-  ],
-  "map": [
-    {
-      "title": "Lead QA Engineer",
-      "url": "https://job-boards.greenhouse.io/map/jobs/8441199002",
-      "location": "New Delhi, Delhi, India",
-      "source": "careers"
-    }
-  ],
-  "archipelago": [
-    {
-      "title": "Senior Software Development Engineer in Test (Cypress)",
-      "url": "https://job-boards.greenhouse.io/onarchipelago/jobs/4709368006",
-      "location": "India; Noida, Uttar Pradesh, India",
       "source": "careers"
     }
   ],
@@ -540,6 +540,12 @@
       "title": "Associate Testing QA Engineer",
       "url": "https://jobs.lever.co/weloglobal/0628962f-fd19-4bf9-92f0-d067e8115a12",
       "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Customer Success Manager",
+      "url": "https://jobs.lever.co/weloglobal/c0792264-2e09-4e9a-8d1f-1e0305ce9acf",
+      "location": "Noida, India",
       "source": "careers"
     },
     {
