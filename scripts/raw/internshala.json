@@ -29385,7 +29385,7 @@
     "company": "Team Car Delight",
     "location": "Delhi",
     "url": "https://internshala.com/job/detail/cinematographer-job-in-delhi-at-team-car-delight1795886366",
-    "actively_hiring": true
+    "actively_hiring": false
   },
   {
     "kind": "job",
@@ -29594,7 +29594,7 @@
     "company": "Team Car Delight",
     "location": "Delhi",
     "url": "https://internshala.com/job/detail/automobile-journalist-correspondent-job-in-delhi-at-team-car-delight1795937880",
-    "actively_hiring": true
+    "actively_hiring": false
   },
   {
     "kind": "job",
@@ -31749,9 +31749,9 @@
   },
   {
     "kind": "internship",
-    "title": "Research & Content Writing (AI In Finance & Data Privacy)",
+    "title": "Research And Content ( AI In Finance, DPDP Act 2023 And Taxation Research)",
     "company": "FINOBAL SERVICES PRIVATE LIMITED",
-    "location": "Delhi",
+    "location": "Delhi, Faridabad, Gurgaon, Noida",
     "stipend": "₹ 15,000 - 22,000 /month",
     "duration": "3 Months",
     "url": "https://internshala.com/internship/detail/research-and-content--ai-in-finance-dpdp-act-2023-and-taxation-research-internship-in-multiple-locations-at-finobal-services-private-limited1796722420",
@@ -31799,7 +31799,7 @@
   },
   {
     "kind": "internship",
-    "title": "Female Marketing Intern",
+    "title": "Female Marketing",
     "company": "InstaAstro",
     "location": "Noida",
     "stipend": "₹ 10,000 - 30,000 /month",
@@ -31819,7 +31819,7 @@
   },
   {
     "kind": "internship",
-    "title": "Social Media Intern",
+    "title": "Social Media",
     "company": "Times Internet Limited",
     "location": "Noida",
     "stipend": "₹ 10,000 - 15,000 /month",
@@ -31851,7 +31851,7 @@
     "kind": "internship",
     "title": "Sales Development Representative",
     "company": "Project Studio",
-    "location": "Gurgaon, Bangalore",
+    "location": "Gurgaon",
     "stipend": "₹ 20,000 /month",
     "duration": "6 Months",
     "url": "https://internshala.com/internship/detail/sales-development-representative-internship-in-multiple-locations-at-project-studio1796710771",
@@ -32145,6 +32145,327 @@
     "company": "Bosscoder Academy",
     "location": "Noida",
     "url": "https://internshala.com/job/detail/fresher-business-development-associate-job-in-noida-at-bosscoder-academy1796716111",
+    "actively_hiring": true
+  },
+  {
+    "kind": "internship",
+    "title": "Tender Executive",
+    "company": "M/S RAZLERVISION LLP",
+    "location": "Delhi, Ghaziabad, Noida",
+    "stipend": "₹ 10,000 - 12,000 /month",
+    "duration": "2 Months",
+    "url": "https://internshala.com/internship/detail/tender-executive-internship-in-multiple-locations-at-m-s-razlervision-llp1796726006",
+    "actively_hiring": false
+  },
+  {
+    "kind": "internship",
+    "title": "Engineer Electrical",
+    "company": "Jay switches India Pvt limited",
+    "location": "Gurgaon",
+    "stipend": "₹ 15,000 /month",
+    "duration": "6 Months",
+    "url": "https://internshala.com/internship/detail/engineer-electrical-internship-in-gurgaon-at-jay-switches-india-pvt-limited1796798571",
+    "actively_hiring": false
+  },
+  {
+    "kind": "internship",
+    "title": "Marketing",
+    "company": "Upgrad Learnings Private Limited",
+    "location": "Delhi, Ghaziabad, Mumbai, Bangalore",
+    "stipend": "₹ 15,000 /month",
+    "duration": "3 Months",
+    "url": "https://internshala.com/internship/detail/marketing-internship-in-multiple-locations-at-upgrad-learnings-private-limited1796729430",
+    "actively_hiring": true
+  },
+  {
+    "kind": "internship",
+    "title": "Management Trainee (Business Analyst)",
+    "company": "TwinLine Business Solutions Private Limited",
+    "location": "Gurgaon",
+    "stipend": "₹ 20,000 - 30,000 /month",
+    "duration": "6 Months",
+    "url": "https://internshala.com/internship/detail/management-trainee-business-analyst-internship-in-gurgaon-at-twinline-business-solutions-private-limited1796815118",
+    "actively_hiring": true
+  },
+  {
+    "kind": "internship",
+    "title": "Tech",
+    "company": "SeedWill Consulting Private Limited",
+    "location": "Gurgaon",
+    "stipend": "₹ 7,000 - 10,000 /month",
+    "duration": "6 Months",
+    "url": "https://internshala.com/internship/detail/tech-internship-in-gurgaon-at-seedwill-consulting-private-limited1796813311",
+    "actively_hiring": true
+  },
+  {
+    "kind": "internship",
+    "title": "Data Entry",
+    "company": "TAB Group",
+    "stipend": "₹ 7,000 - 10,000 /month",
+    "duration": "6 Months",
+    "url": "https://internshala.com/internship/detail/data-entry-internship-in-multiple-locations-at-tab-group1796646909",
+    "actively_hiring": true
+  },
+  {
+    "kind": "internship",
+    "title": "Content and Social Media Marketing",
+    "company": "Brand Quarter",
+    "location": "Faridabad",
+    "stipend": "₹ 15,000 - 20,000 /month",
+    "duration": "5 Months",
+    "url": "https://internshala.com/internship/detail/content-and-social-media-marketing-internship-in-faridabad-at-brand-quarter1796798662",
+    "actively_hiring": true
+  },
+  {
+    "kind": "internship",
+    "title": "Content Writing",
+    "company": "SeedWill Consulting Private Limited",
+    "location": "Gurgaon",
+    "stipend": "₹ 7,000 - 10,000 /month",
+    "duration": "6 Months",
+    "url": "https://internshala.com/internship/detail/content-writing-internship-in-gurgaon-at-seedwill-consulting-private-limited1796790587",
+    "actively_hiring": true
+  },
+  {
+    "kind": "internship",
+    "title": "Sales and Marketing",
+    "company": "PracVerse Private Limited",
+    "stipend": "₹ 3,200 - 26,000 /month",
+    "duration": "1 Month",
+    "url": "https://internshala.com/internship/detail/sales-and-marketing-internship-in-multiple-locations-at-pracverse-private-limited1796801468",
+    "actively_hiring": true
+  },
+  {
+    "kind": "internship",
+    "title": "Human Resources (HR)",
+    "company": "Codeacious Technologies Private Limited",
+    "location": "Noida",
+    "stipend": "₹ 5,000 - 7,000 /month",
+    "duration": "3 Months",
+    "url": "https://internshala.com/internship/detail/human-resources-hr-internship-in-noida-at-codeacious-technologies-private-limited1796798434",
+    "actively_hiring": true
+  },
+  {
+    "kind": "internship",
+    "title": "Human Resources (HR)",
+    "company": "Benepik",
+    "location": "Gurgaon",
+    "stipend": "₹ 15,000 - 20,000 /month",
+    "duration": "6 Months",
+    "url": "https://internshala.com/internship/detail/human-resources-hr-internship-in-gurgaon-at-benepik1796798885",
+    "actively_hiring": true
+  },
+  {
+    "kind": "internship",
+    "title": "Interior Design & Architecture - Winter",
+    "company": "Blubloom Interiors & Contractor LLP",
+    "location": "Delhi, Noida",
+    "stipend": "₹ 8,000 - 13,000 /month",
+    "duration": "3 Months",
+    "url": "https://internshala.com/internship/detail/interior-design-architecture-winter-internship-in-multiple-locations-at-blubloom-interiors-contractor-llp1796790462",
+    "actively_hiring": true
+  },
+  {
+    "kind": "internship",
+    "title": "Search Engine Optimization (SEO)",
+    "company": "Webpulse Solution Private Limited",
+    "location": "Delhi",
+    "stipend": "₹ 5,000 - 5,001 /month",
+    "duration": "6 Months",
+    "url": "https://internshala.com/internship/detail/search-engine-optimization-seo-internship-in-delhi-at-webpulse-solution-private-limited1796729615",
+    "actively_hiring": true
+  },
+  {
+    "kind": "internship",
+    "title": "Inside Sales",
+    "company": "Velocitai Digital",
+    "location": "Gurgaon",
+    "stipend": "₹ 10,000 - 15,000 /month",
+    "duration": "3 Months",
+    "url": "https://internshala.com/internship/detail/inside-sales-internship-in-gurgaon-at-velocitai-digital1793859614",
+    "actively_hiring": true
+  },
+  {
+    "kind": "internship",
+    "title": "Human Resources (HR)",
+    "company": "UDYAMIT SEVA SAMITI FOUNDATION",
+    "location": "Delhi",
+    "stipend": "₹ 7,000 - 18,000 /month",
+    "duration": "3 Months",
+    "url": "https://internshala.com/internship/detail/human-resources-hr-internship-in-delhi-at-udyamit-seva-samiti-foundation1796727254",
+    "actively_hiring": true
+  },
+  {
+    "kind": "internship",
+    "title": "Business Development (Sales)",
+    "company": "Velocitai Digital Private Limited",
+    "location": "Gurgaon",
+    "stipend": "₹ 10,000 - 14,000 /month",
+    "duration": "3 Months",
+    "url": "https://internshala.com/internship/detail/business-development-sales-internship-in-gurgaon-at-velocitai-digital-private-limited1796728035",
+    "actively_hiring": true
+  },
+  {
+    "kind": "internship",
+    "title": "Business Development (Sales)",
+    "company": "Aaensa Tech Pvt Ltd",
+    "location": "Noida",
+    "stipend": "₹ 10,000 - 15,000 /month",
+    "duration": "4 Months",
+    "url": "https://internshala.com/internship/detail/business-development-sales-internship-in-noida-at-aaensa-tech-pvt-ltd1796728165",
+    "actively_hiring": true
+  },
+  {
+    "kind": "internship",
+    "title": "Sales",
+    "company": "SciAstra Education Private Limited",
+    "location": "Noida",
+    "stipend": "₹ 15,000 /month",
+    "duration": "3 Months",
+    "url": "https://internshala.com/internship/detail/sales-internship-in-noida-at-sciastra-education-private-limited1796732885",
+    "actively_hiring": true
+  },
+  {
+    "kind": "internship",
+    "title": "Influencer Marketing",
+    "company": "Gabit",
+    "location": "Gurgaon",
+    "stipend": "₹ 10,000 - 15,000 /month",
+    "duration": "3 Months",
+    "url": "https://internshala.com/internship/detail/influencer-marketing-internship-in-gurgaon-at-gabit1796727397",
+    "actively_hiring": true
+  },
+  {
+    "kind": "internship",
+    "title": "Electrical Engineering",
+    "company": "Sparklehood",
+    "location": "Delhi",
+    "stipend": "₹ 10,000 - 15,000 /month",
+    "duration": "3 Months",
+    "url": "https://internshala.com/internship/detail/electrical-engineering-internship-in-delhi-at-sparklehood1796729698",
+    "actively_hiring": true
+  },
+  {
+    "kind": "internship",
+    "title": "Content and Social Media Marketing",
+    "company": "Abhimanyu Singhal",
+    "location": "Faridabad",
+    "stipend": "₹ 7,000 - 16,000 /month",
+    "duration": "2 Months",
+    "url": "https://internshala.com/internship/detail/content-and-social-media-marketing-internship-in-faridabad-at-abhimanyu-singhal1796727001",
+    "actively_hiring": true
+  },
+  {
+    "kind": "internship",
+    "title": "Marketing & Exhibition",
+    "company": "Heterize Infotech Private Limited",
+    "stipend": "₹ 10,000 - 12,000 /month",
+    "duration": "3 Months",
+    "url": "https://internshala.com/internship/detail/marketing-exhibition-internship-in-multiple-locations-at-heterize-infotech-private-limited1796723713",
+    "actively_hiring": true
+  },
+  {
+    "kind": "job",
+    "title": "Telecaller",
+    "company": "Moneystar Fintech Private Limited",
+    "location": "Delhi, Gurgaon, Noida",
+    "url": "https://internshala.com/job/detail/fresher-telecaller-job-in-delhi-at-moneystar-fintech-private-limited1796292814",
+    "actively_hiring": true
+  },
+  {
+    "kind": "job",
+    "title": "Business Growth Management",
+    "company": "Echo Booom",
+    "location": "Delhi",
+    "url": "https://internshala.com/job/detail/fresher-business-growth-management-job-in-delhi-at-echo-booom1796805314",
+    "actively_hiring": true
+  },
+  {
+    "kind": "job",
+    "title": "Chemistry Teacher",
+    "company": "Budding Mariners",
+    "location": "Agra, Delhi, Indore, Jodhpur, Bhopal, Jaipur, Noida, Rajasthan, Gujarat, Uttar Pradesh, Madhya Pradesh",
+    "url": "https://internshala.com/job/detail/fresher-chemistry-teacher-job-in-multiple-locations-at-budding-mariners1796707410",
+    "actively_hiring": true
+  },
+  {
+    "kind": "job",
+    "title": "Human Resources (HR) Executive",
+    "company": "She Can Foundation",
+    "location": "Ghaziabad, Greater Noida, Noida",
+    "url": "https://internshala.com/job/detail/fresher-human-resources-hr-executive-job-in-multiple-locations-at-she-can-foundation1796806933",
+    "actively_hiring": true
+  },
+  {
+    "kind": "job",
+    "title": "Telesales Executive (Female)",
+    "company": "Kreeva",
+    "location": "Gurgaon",
+    "url": "https://internshala.com/job/detail/fresher-telesales-executive-job-in-gurgaon-at-kreeva1795598074",
+    "actively_hiring": true
+  },
+  {
+    "kind": "job",
+    "title": "Client Acquisition Manager",
+    "company": "ITM Skills Academy",
+    "location": "Delhi, Indore, Jaipur",
+    "url": "https://internshala.com/job/detail/fresher-client-acquisition-manager-job-in-multiple-locations-at-itm-skills-academy1796799105",
+    "actively_hiring": false
+  },
+  {
+    "kind": "job",
+    "title": "Corporate Sales Associate",
+    "company": "Internshala",
+    "location": "Gurgaon",
+    "url": "https://internshala.com/job/detail/fresher-corporate-sales-associate-job-in-gurgaon-at-internshala1796736183",
+    "actively_hiring": true
+  },
+  {
+    "kind": "job",
+    "title": "Business Development Associate",
+    "company": "PlanetSpark",
+    "location": "Faridabad, Lucknow, Greater Noida",
+    "url": "https://internshala.com/job/detail/fresher-business-development-associate-job-in-multiple-locations-at-planetspark1796811256",
+    "actively_hiring": true
+  },
+  {
+    "kind": "job",
+    "title": "Sales Executive",
+    "company": "Pragyavani Solutions LLP",
+    "location": "Delhi, Kolkata, Lucknow",
+    "url": "https://internshala.com/job/detail/sales-executive-job-in-multiple-locations-at-pragyavani-solutions-llp1796730154",
+    "actively_hiring": false
+  },
+  {
+    "kind": "job",
+    "title": "Payroll Executive",
+    "company": "Honhr",
+    "location": "Chennai, Delhi, Kolkata, Mumbai, Bangalore",
+    "url": "https://internshala.com/job/detail/fresher-payroll-executive-job-in-multiple-locations-at-honhr1796809757",
+    "actively_hiring": true
+  },
+  {
+    "kind": "job",
+    "title": "Technical Associate",
+    "company": "BCloud Global Services",
+    "location": "Gurgaon",
+    "url": "https://internshala.com/job/detail/fresher-technical-associate-job-in-gurgaon-at-bcloud-global-services1796812857",
+    "actively_hiring": true
+  },
+  {
+    "kind": "job",
+    "title": "Real Estate Sales Executive",
+    "company": "G-Vector Realtech Private Limited",
+    "location": "Delhi, Gurgaon, Greater Noida, Noida",
+    "url": "https://internshala.com/job/detail/fresher-real-estate-sales-executive-job-in-multiple-locations-at-g-vector-realtech-private-limited1796804682",
+    "actively_hiring": true
+  },
+  {
+    "kind": "job",
+    "title": "Junior Search Engine Optimization (SEO) Associate",
+    "company": "G-Vector Realtech Private Limited",
+    "location": "Delhi, Gurgaon, Greater Noida, Noida",
+    "url": "https://internshala.com/job/detail/junior-search-engine-optimization-seo-associate-job-in-multiple-locations-at-g-vector-realtech-private-limited1796800509",
     "actively_hiring": true
   }
 ]

@@ -1,4 +1,34 @@
 {
+  "basil": {
+    "amount": "₹60 Cr",
+    "title": "Kids’ lifestyle brand Basil raises Rs 60 Cr led by Vertex Ventures",
+    "url": "https://entrackr.com/news/kids-lifestyle-brand-basil-raises-rs-60-cr-led-by-vertex-ventures-12879174",
+    "date": "Wed, 09 Dec 2026 10:10:39 +0530",
+    "source": "Entrackr",
+    "history": [
+      {
+        "round": "Pre Series A",
+        "title": "Basil Health Raises 15 mn in Pre Series a Round",
+        "url": "https://entrackr.com/snippets/basil-health-raises-15-mn-in-pre-series-a-round-11191786",
+        "date": "2026-03-10",
+        "source": "Entrackr"
+      },
+      {
+        "round": "Pre Series A",
+        "title": "D2c Brand Basil Raises 2 mn in Pre Series a Led by Prime Venture Partners",
+        "url": "https://entrackr.com/snippets/d2c-brand-basil-raises-2-mn-in-pre-series-a-led-by-prime-venture-partners-11149862",
+        "date": "2026-02-24",
+        "source": "Entrackr"
+      },
+      {
+        "round": "Seed",
+        "title": "D2c Brand Basil Raises rs 3 6 cr in Seed Round",
+        "url": "https://entrackr.com/2024/02/d2c-brand-basil-raises-rs-3-6-cr-in-seed-round/",
+        "date": "2024-02-19",
+        "source": "Entrackr"
+      }
+    ]
+  },
   "curefoods": {
     "amount": "₹125 Cr",
     "title": "Curefoods raises Rs 125 Cr from BlackSoil",
@@ -47,10 +77,10 @@
   },
   "navi": {
     "amount": "$100 Mn",
-    "title": "Sachin Bansal’s Navi Bags $100 Mn From Elevation Capital, Prosus",
-    "url": "https://inc42.com/buzz/sachin-bansals-navi-bags-100-mn-from-elevation-capital-prosus/",
-    "date": "Tue, 08 Dec 2026 06:14:15 +0000",
-    "source": "Inc42",
+    "title": "Navi raises additional $100 Mn from Elevation Capital and Prosus",
+    "url": "https://entrackr.com/news/navi-raises-additional-100-mn-from-elevation-capital-and-prosus-12876014",
+    "date": "Tue, 08 Dec 2026 11:33:48 +0530",
+    "source": "Entrackr",
     "history": [
       {
         "round": "IPO",
@@ -97,71 +127,12 @@
       }
     ]
   },
-  "invest-india": {
-    "amount": "$100 Mn",
-    "title": "Exclusive: Firstclub Eyes $100 Mn Round At Over $500 Mn Valuation, Naver Set To Invest",
-    "url": "https://inc42.com/buzz/exclusive-firstclub-eyes-100-mn-round-doubles-valuation-to-500-mn-plus-naver-to-join/",
-    "date": "Tue, 08 Dec 2026 04:16:34 +0000",
-    "source": "Inc42",
-    "history": [
-      {
-        "amount": "₹60,000 Cr",
-        "title": "Cortex To Invest ₹60,000 Cr To Build AI Data Centres In Maharashtra",
-        "url": "https://inc42.com/buzz/cortex-to-invest-%e2%82%b960000-cr-to-build-ai-data-centres-in-maharashtra/",
-        "date": "Mon, 07 Dec 2026 22:55:43 +0000",
-        "source": "Inc42"
-      },
-      {
-        "amount": "$550 Mn",
-        "title": "Accel Closes Ninth India Fund With $550 Mn Corpus To Invest In AI, Deeptech",
-        "url": "https://inc42.com/buzz/accel-closes-ninth-india-fund-with-550-mn-corpus-to-invest-in-ai-deeptech/",
-        "date": "2026-08-12",
-        "source": "Inc42"
-      },
-      {
-        "amount": "$250 Mn",
-        "title": "Semiconductor Major Marvell To Invest $250 Mn in India, Double Headcount",
-        "url": "https://inc42.com/buzz/semiconductor-major-marvell-to-invest-250-mn-in-india-double-headcount/",
-        "date": "2026-07-29",
-        "source": "Inc42"
-      },
-      {
-        "amount": "₹65 Cr",
-        "title": "IndiaMART To Invest ₹65 Cr More In Fleetx, Raise Stake To 25.8%",
-        "url": "https://inc42.com/buzz/indiamart-to-invest-%e2%82%b965-cr-more-in-fleetx-raise-stake-to-25-8/",
-        "date": "2026-07-27",
-        "source": "Inc42"
-      },
-      {
-        "amount": "₹100 Cr",
-        "title": "Paytm Drops Bonus Share Plan to Invest rs 100 cr in Paytm Money",
-        "url": "https://entrackr.com/news/paytm-drops-bonus-share-plan-to-invest-rs-100-cr-in-paytm-money-12183396",
-        "date": "2026-07-21",
-        "source": "Entrackr"
-      },
-      {
-        "amount": "₹15,000 Cr",
-        "title": "Delhi Government Plans To Invest ₹15,000 Cr To Fuel Electric Mobility",
-        "url": "https://inc42.com/buzz/delhi-government-plans-to-invest-%e2%82%b915000-cr-to-fuel-electric-mobility/",
-        "date": "2026-06-29",
-        "source": "Inc42"
-      }
-    ]
-  },
   "chiratae-ventures": {
     "amount": "₹668 Cr",
     "round": "IPO",
     "title": "Chiratae Ventures set for 9.8X returns as Fibe investors to offload Rs 668 Cr via IPO",
     "url": "https://entrackr.com/news-analysis/chiratae-ventures-set-for-98x-returns-as-fibe-investors-to-offload-rs-668-cr-via-ipo-12873337",
     "date": "Mon, 07 Dec 2026 14:10:48 +0530",
-    "source": "Entrackr",
-    "history": []
-  },
-  "fusion": {
-    "amount": "₹25 Cr",
-    "title": "Deep-tech startup Anubal Fusion raises Rs 25 Cr led by Rainmatter, Speciale Invest",
-    "url": "https://entrackr.com/snippets/deep-tech-startup-anubal-fusion-raises-rs-25-cr-led-by-rainmatter-speciale-invest-12861899",
-    "date": "Thu, 03 Dec 2026 11:35:17 +0530",
     "source": "Entrackr",
     "history": []
   },
@@ -314,6 +285,57 @@
         "title": "Shiprocket To Raise INR 219 Cr From KDT Ventures, Others",
         "url": "https://inc42.com/buzz/shiprocket-to-raise-inr-219-cr-from-kdt-ventures-others/",
         "date": "2024-12-28",
+        "source": "Inc42"
+      }
+    ]
+  },
+  "invest-india": {
+    "amount": "$550 Mn",
+    "title": "Accel Closes Ninth India Fund With $550 Mn Corpus To Invest In AI, Deeptech",
+    "url": "https://inc42.com/buzz/accel-closes-ninth-india-fund-with-550-mn-corpus-to-invest-in-ai-deeptech/",
+    "date": "2026-08-12",
+    "source": "Inc42",
+    "history": [
+      {
+        "amount": "$250 Mn",
+        "title": "Semiconductor Major Marvell To Invest $250 Mn in India, Double Headcount",
+        "url": "https://inc42.com/buzz/semiconductor-major-marvell-to-invest-250-mn-in-india-double-headcount/",
+        "date": "2026-07-29",
+        "source": "Inc42"
+      },
+      {
+        "amount": "₹65 Cr",
+        "title": "IndiaMART To Invest ₹65 Cr More In Fleetx, Raise Stake To 25.8%",
+        "url": "https://inc42.com/buzz/indiamart-to-invest-%e2%82%b965-cr-more-in-fleetx-raise-stake-to-25-8/",
+        "date": "2026-07-27",
+        "source": "Inc42"
+      },
+      {
+        "amount": "₹100 Cr",
+        "title": "Paytm Drops Bonus Share Plan to Invest rs 100 cr in Paytm Money",
+        "url": "https://entrackr.com/news/paytm-drops-bonus-share-plan-to-invest-rs-100-cr-in-paytm-money-12183396",
+        "date": "2026-07-21",
+        "source": "Entrackr"
+      },
+      {
+        "amount": "₹15,000 Cr",
+        "title": "Delhi Government Plans To Invest ₹15,000 Cr To Fuel Electric Mobility",
+        "url": "https://inc42.com/buzz/delhi-government-plans-to-invest-%e2%82%b915000-cr-to-fuel-electric-mobility/",
+        "date": "2026-06-29",
+        "source": "Inc42"
+      },
+      {
+        "amount": "$30 Bn",
+        "title": "AirTrunk To Invest $30 Bn In India To Set Up 5 GW Data Centre",
+        "url": "https://inc42.com/buzz/airtrunk-to-invest-30-bn-in-india-to-set-up-5-gw-data-centre/",
+        "date": "2026-06-05",
+        "source": "Inc42"
+      },
+      {
+        "amount": "$20 Mn",
+        "title": "Cars24 To Invest $20 Mn In Early Stage AI Startups",
+        "url": "https://inc42.com/buzz/cars24-to-invest-20-mn-in-early-stage-ai-startups/",
+        "date": "2026-06-01",
         "source": "Inc42"
       }
     ]
@@ -1870,29 +1892,6 @@
         "title": "Organic Farming Startup Humpy Farms Raises rs 5 cr",
         "url": "https://entrackr.com/2022/05/organic-farming-startup-humpy-farms-raises-rs-5-cr/",
         "date": "2022-05-10",
-        "source": "Entrackr"
-      }
-    ]
-  },
-  "basil": {
-    "round": "Pre Series A",
-    "title": "Basil Health Raises 15 mn in Pre Series a Round",
-    "url": "https://entrackr.com/snippets/basil-health-raises-15-mn-in-pre-series-a-round-11191786",
-    "date": "2026-03-10",
-    "source": "Entrackr",
-    "history": [
-      {
-        "round": "Pre Series A",
-        "title": "D2c Brand Basil Raises 2 mn in Pre Series a Led by Prime Venture Partners",
-        "url": "https://entrackr.com/snippets/d2c-brand-basil-raises-2-mn-in-pre-series-a-led-by-prime-venture-partners-11149862",
-        "date": "2026-02-24",
-        "source": "Entrackr"
-      },
-      {
-        "round": "Seed",
-        "title": "D2c Brand Basil Raises rs 3 6 cr in Seed Round",
-        "url": "https://entrackr.com/2024/02/d2c-brand-basil-raises-rs-3-6-cr-in-seed-round/",
-        "date": "2024-02-19",
         "source": "Entrackr"
       }
     ]

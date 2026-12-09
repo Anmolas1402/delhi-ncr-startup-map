@@ -113,11 +113,29 @@
       "source": "careers"
     }
   ],
-  "athena-education": [
+  "teleport": [
     {
-      "title": "Technical Director- Writing",
-      "url": "https://jobs.lever.co/athena-education/4b1432e7-7ed4-4502-9441-506861d6ebe9",
-      "location": "Gurugram",
+      "title": "DevOps Engineer",
+      "url": "https://apply.workable.com/j/ABB725FF65",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Manager, Air Partners",
+      "url": "https://apply.workable.com/j/E6BEAC4A2A",
+      "location": "Delhi, India",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Software Engineer",
+      "url": "https://apply.workable.com/j/74C485D51E",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "System Reliability Engineer / T2 Support Engineer",
+      "url": "https://apply.workable.com/j/878A07AD45",
+      "location": "Gurugram, India",
       "source": "careers"
     }
   ],
@@ -167,40 +185,6 @@
       "source": "careers"
     }
   ],
-  "teleport": [
-    {
-      "title": "DevOps Engineer",
-      "url": "https://apply.workable.com/j/ABB725FF65",
-      "location": "Gurugram, India",
-      "source": "careers"
-    },
-    {
-      "title": "Manager, Air Partners",
-      "url": "https://apply.workable.com/j/E6BEAC4A2A",
-      "location": "Delhi, India",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Software Engineer",
-      "url": "https://apply.workable.com/j/74C485D51E",
-      "location": "Gurugram, India",
-      "source": "careers"
-    },
-    {
-      "title": "System Reliability Engineer / T2 Support Engineer",
-      "url": "https://apply.workable.com/j/878A07AD45",
-      "location": "Gurugram, India",
-      "source": "careers"
-    }
-  ],
-  "ontic": [
-    {
-      "title": "Senior Software Engineer (iOS Developer)",
-      "url": "https://jobs.ashbyhq.com/Ontic/cf5b7f81-d1d1-4ae6-9894-da3aa4775e86",
-      "location": "Noida, India",
-      "source": "careers"
-    }
-  ],
   "taylor-and-francis-group": [
     {
       "title": "Sr. Customer Success Executive",
@@ -218,6 +202,70 @@
       "title": "Supplier Service Delivery Manager",
       "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000162703339",
       "location": "New Delhi, in",
+      "source": "careers"
+    }
+  ],
+  "razorpay": [
+    {
+      "title": "Manager, Enterprise Partnership",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4756464005",
+      "location": "Gurugram",
+      "source": "careers"
+    }
+  ],
+  "trackier": [
+    {
+      "title": "Business Development Representative - Apptrove",
+      "url": "https://apply.workable.com/j/72C52AF55B",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Business Development Representative - Trackier",
+      "url": "https://apply.workable.com/j/63CCB35972",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Customer Success - Apptrove (Onboarding & Account Management)",
+      "url": "https://apply.workable.com/j/A29BB8BE4C",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Performance Marketing Lead (Growth & Operations) - B.Tech",
+      "url": "https://apply.workable.com/j/6D6218644C",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Product Designer",
+      "url": "https://apply.workable.com/j/44D7FF8297",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Business Development Represenatative - Trackier",
+      "url": "https://apply.workable.com/j/0B96C287AF",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Business Development Representative - Apptrove",
+      "url": "https://apply.workable.com/j/C23D61BB0A",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Product Manager",
+      "url": "https://apply.workable.com/j/14A8660015",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Web Developer (Marketing Technology & Integrations)",
+      "url": "https://apply.workable.com/j/E72B6CAB4A",
+      "location": "Noida, India",
       "source": "careers"
     }
   ],
@@ -283,58 +331,10 @@
       "source": "careers"
     }
   ],
-  "trackier": [
+  "ontic": [
     {
-      "title": "Business Development Representative - Apptrove",
-      "url": "https://apply.workable.com/j/72C52AF55B",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Business Development Representative - Trackier",
-      "url": "https://apply.workable.com/j/63CCB35972",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Customer Success - Apptrove (Onboarding & Account Management)",
-      "url": "https://apply.workable.com/j/A29BB8BE4C",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Performance Marketing Lead (Growth & Operations) - B.Tech",
-      "url": "https://apply.workable.com/j/6D6218644C",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Product Designer",
-      "url": "https://apply.workable.com/j/44D7FF8297",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Business Development Represenatative - Trackier",
-      "url": "https://apply.workable.com/j/0B96C287AF",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Business Development Representative - Apptrove",
-      "url": "https://apply.workable.com/j/C23D61BB0A",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Product Manager",
-      "url": "https://apply.workable.com/j/14A8660015",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Web Developer (Marketing Technology & Integrations)",
-      "url": "https://apply.workable.com/j/E72B6CAB4A",
+      "title": "Senior Software Engineer (iOS Developer)",
+      "url": "https://jobs.ashbyhq.com/Ontic/cf5b7f81-d1d1-4ae6-9894-da3aa4775e86",
       "location": "Noida, India",
       "source": "careers"
     }
@@ -344,14 +344,6 @@
       "title": "Lead QA Engineer",
       "url": "https://job-boards.greenhouse.io/map/jobs/8441199002",
       "location": "New Delhi, Delhi, India",
-      "source": "careers"
-    }
-  ],
-  "archipelago": [
-    {
-      "title": "Senior Software Development Engineer in Test (Cypress)",
-      "url": "https://job-boards.greenhouse.io/onarchipelago/jobs/4709368006",
-      "location": "India; Noida, Uttar Pradesh, India",
       "source": "careers"
     }
   ],
@@ -372,6 +364,208 @@
       "title": "Sales Manager – Media Sales & Advertising Sales( 4-8 yrs)",
       "url": "https://careers.smartrecruiters.com/Wizikey/744000147203109",
       "location": "Gurugram, in",
+      "source": "careers"
+    }
+  ],
+  "smart-working": [
+    {
+      "title": "Senior DevSecOps Engineer (Remote, Full-Time) [AS355]",
+      "url": "https://jobs.lever.co/smart-working-solutions/ea7609d0-fbe7-443e-ae95-5e92f5d1939f",
+      "location": "Delhi",
+      "source": "careers"
+    }
+  ],
+  "eram-talent": [
+    {
+      "title": "Asphalt Formulation Specialist - Production (Saudi Arabia)",
+      "url": "https://apply.workable.com/j/20D336A6D2",
+      "location": "Delhi, India",
+      "source": "careers"
+    },
+    {
+      "title": "Business Officer - (Shared Services & Core Lab Operations) Saudi Arabia",
+      "url": "https://apply.workable.com/j/C1E15A825B",
+      "location": "Delhi, India",
+      "source": "careers"
+    },
+    {
+      "title": "Contracts Advisor - Capital Projects (EPC) Experience",
+      "url": "https://apply.workable.com/j/F81F2CC25E",
+      "location": "Delhi, India",
+      "source": "careers"
+    },
+    {
+      "title": "Control System Engineer - Project & Control System Upgrade Experience",
+      "url": "https://apply.workable.com/j/297BD9CEB0",
+      "location": "Delhi, India",
+      "source": "careers"
+    },
+    {
+      "title": "Data Center Technician",
+      "url": "https://apply.workable.com/j/216B6D2678",
+      "location": "New Delhi, India",
+      "source": "careers"
+    },
+    {
+      "title": "Electrical Technician - STP",
+      "url": "https://apply.workable.com/j/5265D39529",
+      "location": "New Delhi, India",
+      "source": "careers"
+    },
+    {
+      "title": "Engineering Manager (Saudi Arabia)",
+      "url": "https://apply.workable.com/j/76EC197DE4",
+      "location": "Delhi, India",
+      "source": "careers"
+    },
+    {
+      "title": "Enterprise Architect - Business / Cybersecurity (Saudi Arabia)",
+      "url": "https://apply.workable.com/j/07E3FDBCB4",
+      "location": "New Delhi, India",
+      "source": "careers"
+    },
+    {
+      "title": "Estimation Engineer - Oil & Gas (Saudi Arabia)",
+      "url": "https://apply.workable.com/j/8085B9F0A6",
+      "location": "Delhi, India",
+      "source": "careers"
+    },
+    {
+      "title": "Field operator (Saudi Arabia)",
+      "url": "https://apply.workable.com/j/11D628C083",
+      "location": "Delhi, India",
+      "source": "careers"
+    },
+    {
+      "title": "Financial Analyst - Planning & Performance Management (Saudi Arabia)",
+      "url": "https://apply.workable.com/j/E6170350DF",
+      "location": "New Delhi, India",
+      "source": "careers"
+    },
+    {
+      "title": "Gas Distribution SCADA Specialist (Saudi Arabia)",
+      "url": "https://apply.workable.com/j/F8EB99707D",
+      "location": "New Delhi, India",
+      "source": "careers"
+    },
+    {
+      "title": "Greenhouse Field Technician",
+      "url": "https://apply.workable.com/j/5CC843BAFE",
+      "location": "Delhi, India",
+      "source": "careers"
+    },
+    {
+      "title": "Machinist - Manual (Saudi Arabia)",
+      "url": "https://apply.workable.com/j/782BA59D7C",
+      "location": "Delhi, India",
+      "source": "careers"
+    },
+    {
+      "title": "Maintenance Engineer-Biomedical (Saudi Arabia)",
+      "url": "https://apply.workable.com/j/06954AB530",
+      "location": "New Delhi, India",
+      "source": "careers"
+    },
+    {
+      "title": "Mechanical Engineer (Saudi Arabia)",
+      "url": "https://apply.workable.com/j/E136D183CD",
+      "location": "Delhi, India",
+      "source": "careers"
+    },
+    {
+      "title": "MEP Technician (Mechanical,Electrical,Plumbing)",
+      "url": "https://apply.workable.com/j/81B1945CB9",
+      "location": "Delhi, India",
+      "source": "careers"
+    },
+    {
+      "title": "Piping Engineer (Saudi Arabia)",
+      "url": "https://apply.workable.com/j/FF46F9E524",
+      "location": "New Delhi, India",
+      "source": "careers"
+    },
+    {
+      "title": "Project Director (Saudi Arabia)",
+      "url": "https://apply.workable.com/j/9E67943B84",
+      "location": "Delhi, India",
+      "source": "careers"
+    },
+    {
+      "title": "Project Engineer (EPC)",
+      "url": "https://apply.workable.com/j/03161ED70F",
+      "location": "Delhi, India",
+      "source": "careers"
+    },
+    {
+      "title": "Quality Manager (Saudi Arabia)",
+      "url": "https://apply.workable.com/j/C8D18EF1FC",
+      "location": "Delhi, India",
+      "source": "careers"
+    },
+    {
+      "title": "Safety Compliance Supervisor (Train/Metro)",
+      "url": "https://apply.workable.com/j/745C8077A5",
+      "location": "Delhi, India",
+      "source": "careers"
+    },
+    {
+      "title": "Safety/Training Supervisor - (Saudi Arabia)",
+      "url": "https://apply.workable.com/j/A8ABBBBF06",
+      "location": "Delhi, India",
+      "source": "careers"
+    },
+    {
+      "title": "Scheduling Engineer - Project Management Experience - (Saudi Arabia)",
+      "url": "https://apply.workable.com/j/3DE04BCF3B",
+      "location": "Delhi, India",
+      "source": "careers"
+    },
+    {
+      "title": "Secretary (Saudi Arabia)",
+      "url": "https://apply.workable.com/j/8ECED2A125",
+      "location": "Delhi, India",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Contracts Management Advisor (Saudi Arabia)",
+      "url": "https://apply.workable.com/j/E788F0D0D4",
+      "location": "Delhi, India",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Data & AI Governance Lead (Saudi Arabia)",
+      "url": "https://apply.workable.com/j/93531EC967",
+      "location": "New Delhi, India",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Project Engineer (PMC Offshore)",
+      "url": "https://apply.workable.com/j/3127F2B979",
+      "location": "New Delhi, India",
+      "source": "careers"
+    },
+    {
+      "title": "senior rotating equipment engineer (Saudi Arabia)",
+      "url": "https://apply.workable.com/j/AA65D94D94",
+      "location": "Delhi, India",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Static Equipment Engineer (Saudi Arabia)",
+      "url": "https://apply.workable.com/j/748A5BE0E0",
+      "location": "Delhi, India",
+      "source": "careers"
+    },
+    {
+      "title": "Technician, Pipe fitter",
+      "url": "https://apply.workable.com/j/F334AE9893",
+      "location": "New Delhi, India",
+      "source": "careers"
+    },
+    {
+      "title": "Welding & Mechanical Training Specialist (Saudi Arabia)",
+      "url": "https://apply.workable.com/j/85EEE3B7CE",
+      "location": "New Delhi, India",
       "source": "careers"
     }
   ],
@@ -398,6 +592,82 @@
       "title": "Join AlphaSense India Talent Community",
       "url": "https://job-boards.greenhouse.io/alphasense/jobs/7119398002",
       "location": "Delhi",
+      "source": "careers"
+    }
+  ],
+  "archipelago": [
+    {
+      "title": "Analyst",
+      "url": "https://job-boards.greenhouse.io/onarchipelago/jobs/4677510006",
+      "location": "India; Noida, Uttar Pradesh, India",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Software Development Engineer in Test (Cypress)",
+      "url": "https://job-boards.greenhouse.io/onarchipelago/jobs/4709368006",
+      "location": "India; Noida, Uttar Pradesh, India",
+      "source": "careers"
+    }
+  ],
+  "welocalize": [
+    {
+      "title": "Associate Project Manager- Gen AI Operations",
+      "url": "https://jobs.lever.co/weloglobal/b1e0450f-3f8e-4c0d-8db5-f2e40278f8fa",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Associate Software Localization Engineer",
+      "url": "https://jobs.lever.co/weloglobal/0316fd7c-6dcd-455a-8f6c-cc2fb986be95",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Associate Technical Publication Engineer",
+      "url": "https://jobs.lever.co/weloglobal/7903f79a-fe0f-46e3-ac8b-83b607574453",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Associate Testing QA Engineer",
+      "url": "https://jobs.lever.co/weloglobal/0628962f-fd19-4bf9-92f0-d067e8115a12",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Customer Success Manager",
+      "url": "https://jobs.lever.co/weloglobal/c0792264-2e09-4e9a-8d1f-1e0305ce9acf",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Hindi Linguist",
+      "url": "https://jobs.lever.co/weloglobal/b1209960-15d0-4bca-883f-0304548215c0",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Instructional Designer",
+      "url": "https://jobs.lever.co/weloglobal/767e262b-1bd2-4d83-9671-b1c1140f200f",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Project Coordinator - Generative AI Data Operations",
+      "url": "https://jobs.lever.co/weloglobal/ba3c06b6-2010-46ec-957f-ab6ac2f766b5",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Software Development Engineer",
+      "url": "https://jobs.lever.co/weloglobal/29eb882e-9a19-43b7-a935-a5b017ae2518",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Software Localization Engineer",
+      "url": "https://jobs.lever.co/weloglobal/8ca2e39c-ee06-48ef-9f41-e3ddb7e5bd1a",
+      "location": "Gurgaon, India",
       "source": "careers"
     }
   ],
@@ -435,6 +705,18 @@
     {
       "title": "Assistant Manager - Business Development & Pitch Support | Financial Services",
       "url": "https://apply.workable.com/j/928DA16D66",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Client & Engagement Compliance Reviews | Assistant Manager",
+      "url": "https://apply.workable.com/j/093CC7827E",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Confidential Conflicts Resolution | Manager",
+      "url": "https://apply.workable.com/j/7DCC38AD2E",
       "location": "Gurugram, India",
       "source": "careers"
     },
@@ -517,65 +799,11 @@
       "source": "careers"
     }
   ],
-  "welocalize": [
+  "athena-education": [
     {
-      "title": "Associate Project Manager- Gen AI Operations",
-      "url": "https://jobs.lever.co/weloglobal/b1e0450f-3f8e-4c0d-8db5-f2e40278f8fa",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Associate Software Localization Engineer",
-      "url": "https://jobs.lever.co/weloglobal/0316fd7c-6dcd-455a-8f6c-cc2fb986be95",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Associate Technical Publication Engineer",
-      "url": "https://jobs.lever.co/weloglobal/7903f79a-fe0f-46e3-ac8b-83b607574453",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Associate Testing QA Engineer",
-      "url": "https://jobs.lever.co/weloglobal/0628962f-fd19-4bf9-92f0-d067e8115a12",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Customer Success Manager",
-      "url": "https://jobs.lever.co/weloglobal/c0792264-2e09-4e9a-8d1f-1e0305ce9acf",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Hindi Linguist",
-      "url": "https://jobs.lever.co/weloglobal/b1209960-15d0-4bca-883f-0304548215c0",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Instructional Designer",
-      "url": "https://jobs.lever.co/weloglobal/767e262b-1bd2-4d83-9671-b1c1140f200f",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Project Coordinator - Generative AI Data Operations",
-      "url": "https://jobs.lever.co/weloglobal/ba3c06b6-2010-46ec-957f-ab6ac2f766b5",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Software Development Engineer",
-      "url": "https://jobs.lever.co/weloglobal/29eb882e-9a19-43b7-a935-a5b017ae2518",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Software Localization Engineer",
-      "url": "https://jobs.lever.co/weloglobal/8ca2e39c-ee06-48ef-9f41-e3ddb7e5bd1a",
-      "location": "Gurgaon, India",
+      "title": "Technical Director- Writing",
+      "url": "https://jobs.lever.co/athena-education/4b1432e7-7ed4-4502-9441-506861d6ebe9",
+      "location": "Gurugram",
       "source": "careers"
     }
   ]
