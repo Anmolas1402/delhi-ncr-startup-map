@@ -134,58 +134,6 @@
       }
     ]
   },
-  "navi": {
-    "amount": "$100 Mn",
-    "title": "Navi raises additional $100 Mn from Elevation Capital and Prosus",
-    "url": "https://entrackr.com/news/navi-raises-additional-100-mn-from-elevation-capital-and-prosus-12876014",
-    "date": "Tue, 08 Dec 2026 11:33:48 +0530",
-    "source": "Entrackr",
-    "history": [
-      {
-        "round": "IPO",
-        "title": "Navi Raises 100 mn From Prosus Ahead of Ipo",
-        "url": "https://entrackr.com/news/navi-raises-100-mn-from-prosus-ahead-of-ipo-12396548",
-        "date": "2026-08-19",
-        "source": "Entrackr"
-      },
-      {
-        "amount": "$100 Mn",
-        "round": "IPO",
-        "title": "IPO-Bound Navi Raises $100 Mn From Prosus In Maiden Institutional Round",
-        "url": "https://inc42.com/buzz/ipo-bound-navi-raises-100-mn-from-prosus-in-maiden-institutional-round/",
-        "date": "2026-08-19",
-        "source": "Inc42"
-      },
-      {
-        "round": "IPO",
-        "title": "Navi Plans To File For IPO By Fiscal-End, In Talks For Equity Funding",
-        "url": "https://inc42.com/buzz/navi-plans-to-file-for-ipo-by-fiscal-end-in-talks-for-equity-funding/",
-        "date": "2026-07-06",
-        "source": "Inc42"
-      },
-      {
-        "round": "Debt",
-        "title": "Exclusive Sachin Bansals Navi Raises 20 mn Debt",
-        "url": "https://entrackr.com/exclusive/exclusive-sachin-bansals-navi-raises-20-mn-debt-9585170",
-        "date": "2025-07-28",
-        "source": "Entrackr"
-      },
-      {
-        "amount": "₹150 Cr",
-        "title": "Exclusive Sachin Bansals Navi Raises rs 150 cr Via Ncds",
-        "url": "https://entrackr.com/2024/05/exclusive-sachin-bansals-navi-raises-rs-150-cr-via-ncds/",
-        "date": "2024-05-22",
-        "source": "Entrackr"
-      },
-      {
-        "amount": "₹600 Cr",
-        "title": "Sachin Bansal Led Navi Set to Raise rs 600 cr Via Ncds",
-        "url": "https://entrackr.com/2024/02/sachin-bansal-led-navi-set-to-raise-rs-600-cr-via-ncds/",
-        "date": "2024-02-12",
-        "source": "Entrackr"
-      }
-    ]
-  },
   "yuma-energy": {
     "amount": "$35 Mn",
     "title": "Yuma Energy Bags $35 Mn To Expand Its Battery Swapping Network",
@@ -267,6 +215,51 @@
     "date": "2026-08-25",
     "source": "Inc42",
     "history": []
+  },
+  "navi": {
+    "round": "IPO",
+    "title": "Navi Raises 100 mn From Prosus Ahead of Ipo",
+    "url": "https://entrackr.com/news/navi-raises-100-mn-from-prosus-ahead-of-ipo-12396548",
+    "date": "2026-08-19",
+    "source": "Entrackr",
+    "history": [
+      {
+        "amount": "$100 Mn",
+        "round": "IPO",
+        "title": "IPO-Bound Navi Raises $100 Mn From Prosus In Maiden Institutional Round",
+        "url": "https://inc42.com/buzz/ipo-bound-navi-raises-100-mn-from-prosus-in-maiden-institutional-round/",
+        "date": "2026-08-19",
+        "source": "Inc42"
+      },
+      {
+        "round": "IPO",
+        "title": "Navi Plans To File For IPO By Fiscal-End, In Talks For Equity Funding",
+        "url": "https://inc42.com/buzz/navi-plans-to-file-for-ipo-by-fiscal-end-in-talks-for-equity-funding/",
+        "date": "2026-07-06",
+        "source": "Inc42"
+      },
+      {
+        "round": "Debt",
+        "title": "Exclusive Sachin Bansals Navi Raises 20 mn Debt",
+        "url": "https://entrackr.com/exclusive/exclusive-sachin-bansals-navi-raises-20-mn-debt-9585170",
+        "date": "2025-07-28",
+        "source": "Entrackr"
+      },
+      {
+        "amount": "₹150 Cr",
+        "title": "Exclusive Sachin Bansals Navi Raises rs 150 cr Via Ncds",
+        "url": "https://entrackr.com/2024/05/exclusive-sachin-bansals-navi-raises-rs-150-cr-via-ncds/",
+        "date": "2024-05-22",
+        "source": "Entrackr"
+      },
+      {
+        "amount": "₹600 Cr",
+        "title": "Sachin Bansal Led Navi Set to Raise rs 600 cr Via Ncds",
+        "url": "https://entrackr.com/2024/02/sachin-bansal-led-navi-set-to-raise-rs-600-cr-via-ncds/",
+        "date": "2024-02-12",
+        "source": "Entrackr"
+      }
+    ]
   },
   "dehaat": {
     "amount": "₹35 Cr",
