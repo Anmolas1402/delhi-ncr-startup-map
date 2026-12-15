@@ -1,53 +1,5 @@
 [
   {
-    "companyName": "Jacobs",
-    "jobTitle": "Assistant Designer- BIM Structures",
-    "jobUrl": "https://in.linkedin.com/jobs/view/assistant-designer-bim-structures-at-jacobs-4469202332?trk=public_jobs_topcard-title",
-    "location": "Gurgaon, Haryana, India",
-    "postedTime": "11 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Not Applicable",
-    "postedAt": "2026-10-31",
-    "firstSeen": "2026-09-19",
-    "checkedAt": "2026-11-01T06:49:13.784Z"
-  },
-  {
-    "companyName": "MongoDB",
-    "jobTitle": "Senior Software Engineer, AI Framework Integrations",
-    "jobUrl": "https://in.linkedin.com/jobs/view/senior-software-engineer-ai-framework-integrations-at-mongodb-4450620059?trk=public_jobs_topcard-title",
-    "location": "Gurugram, Haryana, India",
-    "postedTime": "10 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Mid-Senior level",
-    "postedAt": "2026-10-31",
-    "firstSeen": "2026-09-19",
-    "checkedAt": "2026-11-01T06:49:13.784Z"
-  },
-  {
-    "companyName": "IDFC FIRST Bank",
-    "jobTitle": "Product Sales Manager-Cash Management Services",
-    "jobUrl": "https://in.linkedin.com/jobs/view/product-sales-manager-cash-management-services-at-idfc-first-bank-4403354305?trk=public_jobs_topcard-title",
-    "location": "Noida, Uttar Pradesh, India",
-    "postedTime": "16 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Not Applicable",
-    "postedAt": "2026-10-31",
-    "firstSeen": "2026-09-19",
-    "checkedAt": "2026-11-01T06:49:13.784Z"
-  },
-  {
-    "companyName": "Renesas Electronics",
-    "jobTitle": "Staff Application Engineer",
-    "jobUrl": "https://in.linkedin.com/jobs/view/staff-application-engineer-at-renesas-electronics-4440917227?trk=public_jobs_topcard-title",
-    "location": "Noida, Uttar Pradesh, India",
-    "postedTime": "12 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Mid-Senior level",
-    "postedAt": "2026-10-31",
-    "firstSeen": "2026-09-19",
-    "checkedAt": "2026-11-01T06:49:13.784Z"
-  },
-  {
     "companyName": "Clearwater Analytics",
     "jobTitle": "Client Servicing Associate",
     "jobUrl": "https://in.linkedin.com/jobs/view/client-servicing-associate-at-clearwater-analytics-4414735748?trk=public_jobs_topcard-title",
@@ -632,18 +584,6 @@
     "contractType": "Full-time",
     "experienceLevel": "Not Applicable",
     "postedAt": "2026-11-09",
-    "firstSeen": "2026-09-29",
-    "checkedAt": "2026-11-11T07:04:54.784Z"
-  },
-  {
-    "companyName": "Tide",
-    "jobTitle": "Product Sales Executive (Banking & Payments)",
-    "jobUrl": "https://in.linkedin.com/jobs/view/product-sales-executive-banking-payments-at-tide-4471323993?trk=public_jobs_topcard-title",
-    "location": "Greater Delhi Area",
-    "postedTime": "21 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Not Applicable",
-    "postedAt": "2026-10-31",
     "firstSeen": "2026-09-29",
     "checkedAt": "2026-11-11T07:04:54.784Z"
   },
@@ -6272,7 +6212,8 @@
     "contractType": "Full-time",
     "experienceLevel": "Not Applicable",
     "postedAt": "2026-12-01",
-    "firstSeen": "2026-12-02"
+    "firstSeen": "2026-12-02",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "EXL",
@@ -6331,7 +6272,8 @@
     "contractType": "Full-time",
     "experienceLevel": "Internship",
     "postedAt": "2026-12-01",
-    "firstSeen": "2026-12-02"
+    "firstSeen": "2026-12-02",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "Conduent",
@@ -6478,17 +6420,6 @@
     "checkedAt": "2026-12-11T15:44:20.139Z"
   },
   {
-    "companyName": "IBM",
-    "jobTitle": "Sr. Process Analyst Finance & Administration Delivery - Order to Cash",
-    "jobUrl": "https://in.linkedin.com/jobs/view/sr-process-analyst-finance-administration-delivery-order-to-cash-at-ibm-4494844154?trk=public_jobs_topcard-title",
-    "location": "Gurgaon, Haryana, India",
-    "postedTime": "17 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Mid-Senior level",
-    "postedAt": "2026-12-01",
-    "firstSeen": "2026-12-02"
-  },
-  {
     "companyName": "ETS",
     "jobTitle": "Subject Matter Expert - Science",
     "jobUrl": "https://in.linkedin.com/jobs/view/subject-matter-expert-science-at-ets-4496727181?trk=public_jobs_topcard-title",
@@ -6629,7 +6560,8 @@
     "contractType": "Full-time",
     "experienceLevel": "Mid-Senior level",
     "postedAt": "2026-12-01",
-    "firstSeen": "2026-12-02"
+    "firstSeen": "2026-12-02",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "Orange Business",
@@ -7240,7 +7172,8 @@
     "contractType": "Full-time",
     "experienceLevel": "Not Applicable",
     "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
+    "firstSeen": "2026-12-02",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "Deutsche Börse Group",
@@ -7301,17 +7234,6 @@
     "postedAt": "2026-12-02",
     "firstSeen": "2026-12-02",
     "checkedAt": "2026-12-07T08:55:46.295Z"
-  },
-  {
-    "companyName": "Xpand Bharat",
-    "jobTitle": "Sales Intern",
-    "jobUrl": "https://in.linkedin.com/jobs/view/sales-intern-at-xpand-bharat-4495143833?trk=public_jobs_topcard-title",
-    "location": "Gurgaon, Haryana, India",
-    "postedTime": "15 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Internship",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
   },
   {
     "companyName": "Media Mantra Global",
@@ -7442,7 +7364,8 @@
     "contractType": "Full-time",
     "experienceLevel": "Entry level",
     "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
+    "firstSeen": "2026-12-02",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "Sturmfrei Hospitality Pvt. Ltd",
@@ -7455,17 +7378,6 @@
     "postedAt": "2026-12-02",
     "firstSeen": "2026-12-02",
     "checkedAt": "2026-12-09T11:58:58.226Z"
-  },
-  {
-    "companyName": "McLine Studios",
-    "jobTitle": "Business Development Executive - International Client Handling",
-    "jobUrl": "https://in.linkedin.com/jobs/view/business-development-executive-international-client-handling-at-mcline-studios-4497299279?trk=public_jobs_topcard-title",
-    "location": "New Delhi, Delhi, India",
-    "postedTime": "14 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Mid-Senior level",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
   },
   {
     "companyName": "Novatr",
@@ -7492,17 +7404,6 @@
     "checkedAt": "2026-12-08T11:15:26.930Z"
   },
   {
-    "companyName": "Wizard Lifestyle Services Pvt. Ltd.",
-    "jobTitle": "Sales Executive",
-    "jobUrl": "https://in.linkedin.com/jobs/view/sales-executive-at-wizard-lifestyle-services-pvt-ltd-4495140855?trk=public_jobs_topcard-title",
-    "location": "Gurugram, Haryana, India",
-    "postedTime": "15 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Mid-Senior level",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
-  },
-  {
     "companyName": "Hi Tours Group",
     "jobTitle": "Business Development Manager – MICE & OFFSITE",
     "jobUrl": "https://in.linkedin.com/jobs/view/business-development-manager-%E2%80%93-mice-offsite-at-hi-tours-group-4497295289?trk=public_jobs_topcard-title",
@@ -7525,17 +7426,6 @@
     "postedAt": "2026-12-02",
     "firstSeen": "2026-12-02",
     "checkedAt": "2026-12-09T11:58:58.226Z"
-  },
-  {
-    "companyName": "Wooden Street",
-    "jobTitle": "Senior Sales Executive",
-    "jobUrl": "https://in.linkedin.com/jobs/view/senior-sales-executive-at-wooden-street-4495172064?trk=public_jobs_topcard-title",
-    "location": "Gurugram, Haryana, India",
-    "postedTime": "13 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Mid-Senior level",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
   },
   {
     "companyName": "GoodSpace AI",
@@ -7570,7 +7460,8 @@
     "contractType": "Full-time",
     "experienceLevel": "Mid-Senior level",
     "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
+    "firstSeen": "2026-12-02",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "Naukripay group",
@@ -7608,17 +7499,6 @@
     "checkedAt": "2026-12-08T11:15:26.930Z"
   },
   {
-    "companyName": "PursuitCX Pvt Ltd",
-    "jobTitle": "Collection Executive",
-    "jobUrl": "https://in.linkedin.com/jobs/view/collection-executive-at-pursuitcx-pvt-ltd-4496600178?trk=public_jobs_topcard-title",
-    "location": "Noida, Uttar Pradesh, India",
-    "postedTime": "10 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Mid-Senior level",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
-  },
-  {
     "companyName": "Revolut",
     "jobTitle": "Head of Operations (Lounges)",
     "jobUrl": "https://in.linkedin.com/jobs/view/head-of-operations-lounges-at-revolut-4488385176?trk=public_jobs_topcard-title",
@@ -7639,7 +7519,8 @@
     "contractType": "Full-time",
     "experienceLevel": "Associate",
     "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
+    "firstSeen": "2026-12-02",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "Amazon Business",
@@ -8081,17 +7962,6 @@
     "postedAt": "2026-12-02",
     "firstSeen": "2026-12-02",
     "checkedAt": "2026-12-14T14:52:55.739Z"
-  },
-  {
-    "companyName": "ION",
-    "jobTitle": "Senior Android Engineer, Noida",
-    "jobUrl": "https://in.linkedin.com/jobs/view/senior-android-engineer-noida-at-ion-4472149730?trk=public_jobs_topcard-title",
-    "location": "Noida, Uttar Pradesh, India",
-    "postedTime": "8 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Not Applicable",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
   },
   {
     "companyName": "Buro Happold",
@@ -8942,17 +8812,6 @@
     "firstSeen": "2026-12-02"
   },
   {
-    "companyName": "ogon software",
-    "jobTitle": "Data security engineer consultant",
-    "jobUrl": "https://in.linkedin.com/jobs/view/data-security-engineer-consultant-at-ogon-software-4497678840?trk=public_jobs_topcard-title",
-    "location": "New Delhi, Delhi, India",
-    "postedTime": "5 hours ago",
-    "contractType": "Contract",
-    "experienceLevel": "Entry level",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
-  },
-  {
     "companyName": "IndiGo (InterGlobe Aviation Ltd)",
     "jobTitle": "Assistant Technical Officer - Engineering Safety",
     "jobUrl": "https://in.linkedin.com/jobs/view/assistant-technical-officer-engineering-safety-at-indigo-interglobe-aviation-ltd-4495189486?trk=public_jobs_topcard-title",
@@ -8963,17 +8822,6 @@
     "postedAt": "2026-12-02",
     "firstSeen": "2026-12-02",
     "checkedAt": "2026-12-13T13:51:47.120Z"
-  },
-  {
-    "companyName": "Accenture services Pvt Ltd",
-    "jobTitle": "I&P - GN - SONG - AI & Data - Platforms - AI/ML Engineering - Consultant",
-    "jobUrl": "https://in.linkedin.com/jobs/view/i-p-gn-song-ai-data-platforms-ai-ml-engineering-consultant-at-accenture-services-pvt-ltd-4496970380?trk=public_jobs_topcard-title",
-    "location": "Gurugram, Haryana, India",
-    "postedTime": "26 minutes ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Not Applicable",
-    "postedAt": "2026-12-01",
-    "firstSeen": "2026-12-02"
   },
   {
     "companyName": "Oxane Partners",
@@ -9116,7 +8964,8 @@
     "contractType": "Full-time",
     "experienceLevel": "Mid-Senior level",
     "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
+    "firstSeen": "2026-12-02",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "EXL",
@@ -9139,7 +8988,8 @@
     "contractType": "Full-time",
     "experienceLevel": "Mid-Senior level",
     "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
+    "firstSeen": "2026-12-02",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "EXL",
@@ -9166,17 +9016,6 @@
     "checkedAt": "2026-12-12T15:05:51.837Z"
   },
   {
-    "companyName": "Pan Intellecom Ltd",
-    "jobTitle": "AV Technician",
-    "jobUrl": "https://in.linkedin.com/jobs/view/av-technician-at-pan-intellecom-ltd-4496696797?trk=public_jobs_topcard-title",
-    "location": "New Delhi, Delhi, India",
-    "postedTime": "10 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Entry level",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
-  },
-  {
     "companyName": "Ingka Centres",
     "jobTitle": "Project Development Manager- Noida (India)",
     "jobUrl": "https://in.linkedin.com/jobs/view/project-development-manager-noida-india-at-ingka-centres-4496929272?trk=public_jobs_topcard-title",
@@ -9187,17 +9026,6 @@
     "postedAt": "2026-12-02",
     "firstSeen": "2026-12-02",
     "checkedAt": "2026-12-12T15:05:51.837Z"
-  },
-  {
-    "companyName": "EY",
-    "jobTitle": "SAP Functional-Worksoft-Tosca- one Playwright-Senior",
-    "jobUrl": "https://in.linkedin.com/jobs/view/sap-functional-worksoft-tosca-one-playwright-senior-at-ey-4497630351?trk=public_jobs_topcard-title",
-    "location": "Noida, Uttar Pradesh, India",
-    "postedTime": "10 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Mid-Senior level",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
   },
   {
     "companyName": "The Chopras",
@@ -9244,7 +9072,8 @@
     "contractType": "Full-time",
     "experienceLevel": "Not Applicable",
     "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
+    "firstSeen": "2026-12-02",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "EY",
@@ -9484,17 +9313,6 @@
     "firstSeen": "2026-12-02"
   },
   {
-    "companyName": "EY",
-    "jobTitle": "TC-CS-CAOE-Infra-OT and Cloud Experience-Manager",
-    "jobUrl": "https://in.linkedin.com/jobs/view/tc-cs-caoe-infra-ot-and-cloud-experience-manager-at-ey-4497638014?trk=public_jobs_topcard-title",
-    "location": "Gurugram, Haryana, India",
-    "postedTime": "10 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Mid-Senior level",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
-  },
-  {
     "companyName": "Accenture services Pvt Ltd",
     "jobTitle": "Application Designer",
     "jobUrl": "https://in.linkedin.com/jobs/view/application-designer-at-accenture-services-pvt-ltd-4496972388?trk=public_jobs_topcard-title",
@@ -9517,17 +9335,6 @@
     "postedAt": "2026-12-02",
     "firstSeen": "2026-12-02",
     "checkedAt": "2026-12-10T14:51:56.014Z"
-  },
-  {
-    "companyName": "Accenture services Pvt Ltd",
-    "jobTitle": "DevOps Architect",
-    "jobUrl": "https://in.linkedin.com/jobs/view/devops-architect-at-accenture-services-pvt-ltd-4496973351?trk=public_jobs_topcard-title",
-    "location": "Gurugram, Haryana, India",
-    "postedTime": "28 minutes ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Not Applicable",
-    "postedAt": "2026-12-01",
-    "firstSeen": "2026-12-02"
   },
   {
     "companyName": "Axis Max Life Insurance Limited",
@@ -9864,17 +9671,6 @@
     "checkedAt": "2026-12-13T13:51:47.120Z"
   },
   {
-    "companyName": "Accenture services Pvt Ltd",
-    "jobTitle": "#ACN I&P- GN -Talent - T&W - Leadership & Change - Consultant",
-    "jobUrl": "https://in.linkedin.com/jobs/view/%23acn-i-p-gn-talent-t-w-leadership-change-consultant-at-accenture-services-pvt-ltd-4496962634?trk=public_jobs_topcard-title",
-    "location": "Gurugram, Haryana, India",
-    "postedTime": "24 minutes ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Not Applicable",
-    "postedAt": "2026-12-01",
-    "firstSeen": "2026-12-02"
-  },
-  {
     "companyName": "IBM",
     "jobTitle": "Package Consultant-Oracle Finance Cloud",
     "jobUrl": "https://in.linkedin.com/jobs/view/package-consultant-oracle-finance-cloud-at-ibm-4495191040?trk=public_jobs_topcard-title",
@@ -10133,18 +9929,8 @@
     "contractType": "Full-time",
     "experienceLevel": "Not Applicable",
     "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
-  },
-  {
-    "companyName": "Fiserv",
-    "jobTitle": "Tech Lead, Software Development Engineering",
-    "jobUrl": "https://in.linkedin.com/jobs/view/tech-lead-software-development-engineering-at-fiserv-4496935656?trk=public_jobs_topcard-title",
-    "location": "Ghaziabad, Uttar Pradesh, India",
-    "postedTime": "5 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Not Applicable",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
+    "firstSeen": "2026-12-02",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "WSP in India",
@@ -10283,8 +10069,9 @@
     "postedTime": "27 minutes ago",
     "contractType": "Full-time",
     "experienceLevel": "Not Applicable",
-    "postedAt": "2026-12-01",
-    "firstSeen": "2026-12-02"
+    "postedAt": "2026-12-02",
+    "firstSeen": "2026-12-02",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "Orange Business",
@@ -10657,7 +10444,8 @@
     "contractType": "Full-time",
     "experienceLevel": "Not Applicable",
     "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
+    "firstSeen": "2026-12-02",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "WSP in India",
@@ -10704,7 +10492,8 @@
     "contractType": "Full-time",
     "experienceLevel": "Not Applicable",
     "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
+    "firstSeen": "2026-12-02",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "EliteRecruitments",
@@ -10954,8 +10743,9 @@
     "postedTime": "33 minutes ago",
     "contractType": "Full-time",
     "experienceLevel": "Not Applicable",
-    "postedAt": "2026-12-01",
-    "firstSeen": "2026-12-02"
+    "postedAt": "2026-12-02",
+    "firstSeen": "2026-12-02",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "HireFlexperts",
@@ -10980,17 +10770,6 @@
     "postedAt": "2026-12-02",
     "firstSeen": "2026-12-02",
     "checkedAt": "2026-12-11T15:44:20.139Z"
-  },
-  {
-    "companyName": "Jacobs",
-    "jobTitle": "Senior Civil/Conveyance Design Engineer",
-    "jobUrl": "https://in.linkedin.com/jobs/view/senior-civil-conveyance-design-engineer-at-jacobs-4489921716?trk=public_jobs_topcard-title",
-    "location": "Gurgaon, Haryana, India",
-    "postedTime": "8 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Not Applicable",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
   },
   {
     "companyName": "Rightsline",
@@ -11051,17 +10830,6 @@
     "firstSeen": "2026-12-02"
   },
   {
-    "companyName": "Job24by7",
-    "jobTitle": "Electrical Design Engineer",
-    "jobUrl": "https://in.linkedin.com/jobs/view/electrical-design-engineer-at-job24by7-4496902777?trk=public_jobs_topcard-title",
-    "location": "Delhi, India",
-    "postedTime": "10 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Mid-Senior level",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
-  },
-  {
     "companyName": "Amplify Health",
     "jobTitle": "Senior Product Data Scientist ( Gurgaon OR Noida)",
     "jobUrl": "https://in.linkedin.com/jobs/view/senior-product-data-scientist-gurgaon-or-noida-at-amplify-health-4486708698?trk=public_jobs_topcard-title",
@@ -11096,17 +10864,6 @@
     "postedAt": "2026-12-02",
     "firstSeen": "2026-12-02",
     "checkedAt": "2026-12-11T15:44:20.139Z"
-  },
-  {
-    "companyName": "Accenture services Pvt Ltd",
-    "jobTitle": "Custom Software Engineer",
-    "jobUrl": "https://in.linkedin.com/jobs/view/custom-software-engineer-at-accenture-services-pvt-ltd-4496954996?trk=public_jobs_topcard-title",
-    "location": "Gurugram, Haryana, India",
-    "postedTime": "26 minutes ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Not Applicable",
-    "postedAt": "2026-12-01",
-    "firstSeen": "2026-12-02"
   },
   {
     "companyName": "Marriott International",
@@ -11152,7 +10909,8 @@
     "contractType": "Full-time",
     "experienceLevel": "Associate",
     "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
+    "firstSeen": "2026-12-02",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "GlobalLogic",
@@ -11163,7 +10921,8 @@
     "contractType": "Full-time",
     "experienceLevel": "Not Applicable",
     "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
+    "firstSeen": "2026-12-02",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "WSP in India",
@@ -11174,7 +10933,8 @@
     "contractType": "Full-time",
     "experienceLevel": "Not Applicable",
     "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
+    "firstSeen": "2026-12-02",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "Naukripay group",
@@ -11235,17 +10995,6 @@
     "postedAt": "2026-12-02",
     "firstSeen": "2026-12-02",
     "checkedAt": "2026-12-12T15:05:51.837Z"
-  },
-  {
-    "companyName": "IAssess Consultants LLP",
-    "jobTitle": "AWS Cloud Architect - Rz",
-    "jobUrl": "https://in.linkedin.com/jobs/view/aws-cloud-architect-rz-at-iassess-consultants-llp-4497601279?trk=public_jobs_topcard-title",
-    "location": "Defence Colony, Delhi, India",
-    "postedTime": "16 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Mid-Senior level",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
   },
   {
     "companyName": "Octobotics Tech",
@@ -11723,17 +11472,6 @@
     "firstSeen": "2026-12-02"
   },
   {
-    "companyName": "Digiaccel Learning",
-    "jobTitle": "Key Account Manager",
-    "jobUrl": "https://in.linkedin.com/jobs/view/key-account-manager-at-digiaccel-learning-4497662693?trk=public_jobs_topcard-title",
-    "location": "Gurugram, Haryana, India",
-    "postedTime": "6 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Mid-Senior level",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
-  },
-  {
     "companyName": "Amity University",
     "jobTitle": "Asst. Director /Sr.Manager/Manager (Corporate Resource Center) Amity Law School ,Noida campus",
     "jobUrl": "https://in.linkedin.com/jobs/view/asst-director-sr-manager-manager-corporate-resource-center-amity-law-school-noida-campus-at-amity-university-4495164969?trk=public_jobs_topcard-title",
@@ -11812,7 +11550,8 @@
     "contractType": "Full-time",
     "experienceLevel": "Not Applicable",
     "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
+    "firstSeen": "2026-12-02",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "Level AI",
@@ -11823,7 +11562,8 @@
     "contractType": "Full-time",
     "experienceLevel": "Not Applicable",
     "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
+    "firstSeen": "2026-12-02",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "EcoMedia Solutions",
@@ -11834,18 +11574,8 @@
     "contractType": "Full-time",
     "experienceLevel": "Mid-Senior level",
     "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
-  },
-  {
-    "companyName": "The Leela Palaces, Hotels and Resorts",
-    "jobTitle": "Associate Director of Sales (ADOS) / Senior Sales Manager (SSM) – MICE & Associations (Multi-Property)",
-    "jobUrl": "https://in.linkedin.com/jobs/view/associate-director-of-sales-ados-senior-sales-manager-ssm-%E2%80%93-mice-associations-multi-property-at-the-leela-palaces-hotels-and-resorts-4497610296?trk=public_jobs_topcard-title",
-    "location": "New Delhi, Delhi, India",
-    "postedTime": "14 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Mid-Senior level",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
+    "firstSeen": "2026-12-02",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "KPMG India",
@@ -11868,7 +11598,8 @@
     "contractType": "Full-time",
     "experienceLevel": "Mid-Senior level",
     "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
+    "firstSeen": "2026-12-02",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "PayU",
@@ -11891,7 +11622,8 @@
     "contractType": "Full-time",
     "experienceLevel": "Not Applicable",
     "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
+    "firstSeen": "2026-12-02",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "DMI Finance Private Limited",
@@ -12270,28 +12002,6 @@
     "checkedAt": "2026-12-14T14:52:55.739Z"
   },
   {
-    "companyName": "BoutiquesAsia Private Limited",
-    "jobTitle": "Sales Manager",
-    "jobUrl": "https://in.linkedin.com/jobs/view/sales-manager-at-boutiquesasia-private-limited-4495054976?trk=public_jobs_topcard-title",
-    "location": "Noida, Uttar Pradesh, India",
-    "postedTime": "16 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Entry level",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
-  },
-  {
-    "companyName": "Horizon Store",
-    "jobTitle": "Customer Success Manager",
-    "jobUrl": "https://in.linkedin.com/jobs/view/customer-success-manager-at-horizon-store-4496912071?trk=public_jobs_topcard-title",
-    "location": "Delhi, India",
-    "postedTime": "19 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Mid-Senior level",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
-  },
-  {
     "companyName": "BharatPe",
     "jobTitle": "General Manager – Speaker Growth",
     "jobUrl": "https://in.linkedin.com/jobs/view/general-manager-%E2%80%93-speaker-growth-at-bharatpe-4496905924?trk=public_jobs_topcard-title",
@@ -12327,28 +12037,6 @@
     "checkedAt": "2026-12-14T14:52:55.739Z"
   },
   {
-    "companyName": "Accenture services Pvt Ltd",
-    "jobTitle": "#ACN GN- T&O- LMS – Senior Manager",
-    "jobUrl": "https://in.linkedin.com/jobs/view/%23acn-gn-t-o-lms-%E2%80%93-senior-manager-at-accenture-services-pvt-ltd-4496961674?trk=public_jobs_topcard-title",
-    "location": "Gurugram, Haryana, India",
-    "postedTime": "25 minutes ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Not Applicable",
-    "postedAt": "2026-12-01",
-    "firstSeen": "2026-12-02"
-  },
-  {
-    "companyName": "Accenture services Pvt Ltd",
-    "jobTitle": "Financial Plan & Analysis Specialist",
-    "jobUrl": "https://in.linkedin.com/jobs/view/financial-plan-analysis-specialist-at-accenture-services-pvt-ltd-4496975127?trk=public_jobs_topcard-title",
-    "location": "Gurugram, Haryana, India",
-    "postedTime": "26 minutes ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Not Applicable",
-    "postedAt": "2026-12-01",
-    "firstSeen": "2026-12-02"
-  },
-  {
     "companyName": "Cleangrid Energy",
     "jobTitle": "Asst. Manager Business Development - Renewable Energy (Financial Modelling)",
     "jobUrl": "https://in.linkedin.com/jobs/view/asst-manager-business-development-renewable-energy-financial-modelling-at-cleangrid-energy-4495187279?trk=public_jobs_topcard-title",
@@ -12380,7 +12068,8 @@
     "contractType": "Full-time",
     "experienceLevel": "Director",
     "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
+    "firstSeen": "2026-12-02",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "Technip Energies",
@@ -12451,17 +12140,6 @@
     "checkedAt": "2026-12-12T15:05:51.837Z"
   },
   {
-    "companyName": "Anshuman Marketing Solution",
-    "jobTitle": "Team Lead",
-    "jobUrl": "https://in.linkedin.com/jobs/view/team-lead-at-anshuman-marketing-solution-4496925496?trk=public_jobs_topcard-title",
-    "location": "Noida, Uttar Pradesh, India",
-    "postedTime": "6 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Mid-Senior level",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
-  },
-  {
     "companyName": "Accenture services Pvt Ltd",
     "jobTitle": "Delivery Operations Associate Manager",
     "jobUrl": "https://in.linkedin.com/jobs/view/delivery-operations-associate-manager-at-accenture-services-pvt-ltd-4496950862?trk=public_jobs_topcard-title",
@@ -12481,17 +12159,6 @@
     "postedTime": "9 hours ago",
     "contractType": "Full-time",
     "experienceLevel": "Director",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
-  },
-  {
-    "companyName": "YesMadam",
-    "jobTitle": "Technology Strategy & Operations Lead",
-    "jobUrl": "https://in.linkedin.com/jobs/view/technology-strategy-operations-lead-at-yesmadam-4495179023?trk=public_jobs_topcard-title",
-    "location": "Noida, Uttar Pradesh, India",
-    "postedTime": "12 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Mid-Senior level",
     "postedAt": "2026-12-02",
     "firstSeen": "2026-12-02"
   },
@@ -12585,7 +12252,8 @@
     "contractType": "Full-time",
     "experienceLevel": "Mid-Senior level",
     "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
+    "firstSeen": "2026-12-02",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "EY",
@@ -12760,28 +12428,6 @@
     "checkedAt": "2026-12-13T13:51:47.120Z"
   },
   {
-    "companyName": "BRIX CONSULTANTS",
-    "jobTitle": "Senior Manager – Deposit Strategy, ALM, IRRBB & Analytics",
-    "jobUrl": "https://in.linkedin.com/jobs/view/senior-manager-%E2%80%93-deposit-strategy-alm-irrbb-analytics-at-brix-consultants-4497295605?trk=public_jobs_topcard-title",
-    "location": "Gurugram, Haryana, India",
-    "postedTime": "10 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Mid-Senior level",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
-  },
-  {
-    "companyName": "Socio Impulse",
-    "jobTitle": "Manager Brand Partnerships & Revenue",
-    "jobUrl": "https://in.linkedin.com/jobs/view/manager-brand-partnerships-revenue-at-socio-impulse-4497294951?trk=public_jobs_topcard-title",
-    "location": "Gurgaon, Haryana, India",
-    "postedTime": "13 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Mid-Senior level",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
-  },
-  {
     "companyName": "MakeMyTrip",
     "jobTitle": "Strategic Account Manager",
     "jobUrl": "https://in.linkedin.com/jobs/view/strategic-account-manager-at-makemytrip-4497634299?trk=public_jobs_topcard-title",
@@ -12814,18 +12460,8 @@
     "contractType": "Full-time",
     "experienceLevel": "Associate",
     "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
-  },
-  {
-    "companyName": "Alliance Recruitment Agency",
-    "jobTitle": "Sales Manager",
-    "jobUrl": "https://in.linkedin.com/jobs/view/sales-manager-at-alliance-recruitment-agency-4497625913?trk=public_jobs_topcard-title",
-    "location": "Gurugram, Haryana, India",
-    "postedTime": "10 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Associate",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
+    "firstSeen": "2026-12-02",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "Leadership Management International, Inc.",
@@ -12835,17 +12471,6 @@
     "postedTime": "15 hours ago",
     "contractType": "Full-time",
     "experienceLevel": "Mid-Senior level",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
-  },
-  {
-    "companyName": "Accenture in India",
-    "jobTitle": "S&C GN - Tech Strategy & Advisory – Integration Architecture – Manager",
-    "jobUrl": "https://in.linkedin.com/jobs/view/s-c-gn-tech-strategy-advisory-%E2%80%93-integration-architecture-%E2%80%93-manager-at-accenture-in-india-4497685372?trk=public_jobs_topcard-title",
-    "location": "Gurugram, Haryana, India",
-    "postedTime": "5 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Not Applicable",
     "postedAt": "2026-12-02",
     "firstSeen": "2026-12-02"
   },
@@ -13202,7 +12827,8 @@
     "contractType": "Full-time",
     "experienceLevel": "Not Applicable",
     "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
+    "firstSeen": "2026-12-02",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "Milliman India",
@@ -13451,17 +13077,6 @@
     "checkedAt": "2026-12-14T14:52:55.739Z"
   },
   {
-    "companyName": "Talent Leads HR Solutions Pvt Ltd",
-    "jobTitle": "Lead sales Satellite Communication",
-    "jobUrl": "https://in.linkedin.com/jobs/view/lead-sales-satellite-communication-at-talent-leads-hr-solutions-pvt-ltd-4495180249?trk=public_jobs_topcard-title",
-    "location": "Delhi, India",
-    "postedTime": "11 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Director",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
-  },
-  {
     "companyName": "Accenture services Pvt Ltd",
     "jobTitle": "Delivery Lead Manager",
     "jobUrl": "https://in.linkedin.com/jobs/view/delivery-lead-manager-at-accenture-services-pvt-ltd-4496971355?trk=public_jobs_topcard-title",
@@ -13526,7 +13141,8 @@
     "contractType": "Full-time",
     "experienceLevel": "Not Applicable",
     "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
+    "firstSeen": "2026-12-02",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "Accenture services Pvt Ltd",
@@ -13586,17 +13202,6 @@
     "checkedAt": "2026-12-14T14:52:55.739Z"
   },
   {
-    "companyName": "Meritto",
-    "jobTitle": "Examinations & Assessments Lead - Higher Education",
-    "jobUrl": "https://in.linkedin.com/jobs/view/examinations-assessments-lead-higher-education-at-meritto-4496918039?trk=public_jobs_topcard-title",
-    "location": "Greater Delhi Area",
-    "postedTime": "10 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Entry level",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
-  },
-  {
     "companyName": "Accenture services Pvt Ltd",
     "jobTitle": "Delivery Lead Manager",
     "jobUrl": "https://in.linkedin.com/jobs/view/delivery-lead-manager-at-accenture-services-pvt-ltd-4496965229?trk=public_jobs_topcard-title",
@@ -13604,17 +13209,6 @@
     "postedTime": "21 minutes ago",
     "contractType": "Full-time",
     "experienceLevel": "Not Applicable",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
-  },
-  {
-    "companyName": "Elixir Consultants LLP",
-    "jobTitle": "Assistant Restaurant Manager",
-    "jobUrl": "https://in.linkedin.com/jobs/view/assistant-restaurant-manager-at-elixir-consultants-llp-4495179939?trk=public_jobs_topcard-title",
-    "location": "Gurugram, Haryana, India",
-    "postedTime": "9 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Mid-Senior level",
     "postedAt": "2026-12-02",
     "firstSeen": "2026-12-02"
   },
@@ -13630,17 +13224,6 @@
     "firstSeen": "2026-12-02"
   },
   {
-    "companyName": "Sumal Digital",
-    "jobTitle": "Sales & Growth Manager",
-    "jobUrl": "https://in.linkedin.com/jobs/view/sales-growth-manager-at-sumal-digital-4496646627?trk=public_jobs_topcard-title",
-    "location": "New Delhi, Delhi, India",
-    "postedTime": "14 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Mid-Senior level",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
-  },
-  {
     "companyName": "Alvarez & Marsal",
     "jobTitle": "Associate Director/Manager, International Tax - Global Capability Center",
     "jobUrl": "https://in.linkedin.com/jobs/view/associate-director-manager-international-tax-global-capability-center-at-alvarez-marsal-4478395994?trk=public_jobs_topcard-title",
@@ -13649,7 +13232,8 @@
     "contractType": "Full-time",
     "experienceLevel": "Not Applicable",
     "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
+    "firstSeen": "2026-12-02",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "SpectraMedix",
@@ -13756,17 +13340,6 @@
     "checkedAt": "2026-12-14T14:52:55.739Z"
   },
   {
-    "companyName": "AIHP",
-    "jobTitle": "Manager – Corporate Office Leasing & Sales",
-    "jobUrl": "https://in.linkedin.com/jobs/view/manager-%E2%80%93-corporate-office-leasing-sales-at-aihp-4495156492?trk=public_jobs_topcard-title",
-    "location": "Gurugram, Haryana, India",
-    "postedTime": "14 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Mid-Senior level",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
-  },
-  {
     "companyName": "HCLTech",
     "jobTitle": "Manager- Employee Relations",
     "jobUrl": "https://in.linkedin.com/jobs/view/manager-employee-relations-at-hcltech-4497632923?trk=public_jobs_topcard-title",
@@ -13846,17 +13419,6 @@
     "checkedAt": "2026-12-14T14:52:55.739Z"
   },
   {
-    "companyName": "Whizz HR",
-    "jobTitle": "Client Servicing Manager",
-    "jobUrl": "https://in.linkedin.com/jobs/view/client-servicing-manager-at-whizz-hr-4497650640?trk=public_jobs_topcard-title",
-    "location": "Gurugram, Haryana, India",
-    "postedTime": "8 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Director",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
-  },
-  {
     "companyName": "Jaipuria Institute of Management",
     "jobTitle": "Senior Executive/ Deputy Manager/Manager - Human Resource",
     "jobUrl": "https://in.linkedin.com/jobs/view/senior-executive-deputy-manager-manager-human-resource-at-jaipuria-institute-of-management-4495164146?trk=public_jobs_topcard-title",
@@ -13897,17 +13459,6 @@
     "postedTime": "11 hours ago",
     "contractType": "Full-time",
     "experienceLevel": "Not Applicable",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
-  },
-  {
-    "companyName": "AdmitKard",
-    "jobTitle": "Business development manager - B2B vertical Education loan",
-    "jobUrl": "https://in.linkedin.com/jobs/view/business-development-manager-b2b-vertical-education-loan-at-admitkard-4496920345?trk=public_jobs_topcard-title",
-    "location": "Noida, Uttar Pradesh, India",
-    "postedTime": "8 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Mid-Senior level",
     "postedAt": "2026-12-02",
     "firstSeen": "2026-12-02"
   },
@@ -14011,8 +13562,9 @@
     "postedTime": "16 hours ago",
     "contractType": "Full-time",
     "experienceLevel": "Mid-Senior level",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
+    "postedAt": "2026-12-04",
+    "firstSeen": "2026-12-02",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "Royal Enfield",
@@ -14038,39 +13590,6 @@
     "firstSeen": "2026-12-02"
   },
   {
-    "companyName": "Carpe Diem Kitchens",
-    "jobTitle": "Senior Sales & Operations Manager – Founder's Office",
-    "jobUrl": "https://in.linkedin.com/jobs/view/senior-sales-operations-manager-%E2%80%93-founder-s-office-at-carpe-diem-kitchens-4496922189?trk=public_jobs_topcard-title",
-    "location": "New Delhi, Delhi, India",
-    "postedTime": "9 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Mid-Senior level",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
-  },
-  {
-    "companyName": "Dynata",
-    "jobTitle": "Senior Project Manager-7",
-    "jobUrl": "https://in.linkedin.com/jobs/view/senior-project-manager-7-at-dynata-4496925963?trk=public_jobs_topcard-title",
-    "location": "Noida, Uttar Pradesh, India",
-    "postedTime": "5 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Not Applicable",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
-  },
-  {
-    "companyName": "Sparecel",
-    "jobTitle": "Automotive Cataloging Executive",
-    "jobUrl": "https://in.linkedin.com/jobs/view/automotive-cataloging-executive-at-sparecel-4495163553?trk=public_jobs_topcard-title",
-    "location": "Gurugram, Haryana, India",
-    "postedTime": "13 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Entry level",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
-  },
-  {
     "companyName": "Purplle.com",
     "jobTitle": "Key Accounts Executive",
     "jobUrl": "https://in.linkedin.com/jobs/view/key-accounts-executive-at-purplle-com-4447740990?trk=public_jobs_topcard-title",
@@ -14078,8 +13597,9 @@
     "postedTime": "6 hours ago",
     "contractType": "Full-time",
     "experienceLevel": "Entry level",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
+    "postedAt": "2026-12-08",
+    "firstSeen": "2026-12-02",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "XCELERATE MEDIA",
@@ -14100,8 +13620,9 @@
     "postedTime": "13 hours ago",
     "contractType": "Full-time",
     "experienceLevel": "Mid-Senior level",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
+    "postedAt": "2026-12-06",
+    "firstSeen": "2026-12-02",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "Accenture services Pvt Ltd",
@@ -14151,28 +13672,6 @@
     "checkedAt": "2026-12-14T14:52:55.739Z"
   },
   {
-    "companyName": "RK Destinations",
-    "jobTitle": "Senior Sales Manager (Corporate, Event, Travel & Hotel)",
-    "jobUrl": "https://in.linkedin.com/jobs/view/senior-sales-manager-corporate-event-travel-hotel-at-rk-destinations-4497295023?trk=public_jobs_topcard-title",
-    "location": "New Delhi, Delhi, India",
-    "postedTime": "17 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Mid-Senior level",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
-  },
-  {
-    "companyName": "BazaarX.CO",
-    "jobTitle": "Business Consultant-Real Estate",
-    "jobUrl": "https://in.linkedin.com/jobs/view/business-consultant-real-estate-at-bazaarx-co-4495127967?trk=public_jobs_topcard-title",
-    "location": "Noida, Uttar Pradesh, India",
-    "postedTime": "17 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Mid-Senior level",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
-  },
-  {
     "companyName": "Accenture services Pvt Ltd",
     "jobTitle": "I&P-GN - SONG-MT-DSMS-Customer Lifecycle Campaign- Telco-Manager",
     "jobUrl": "https://in.linkedin.com/jobs/view/i-p-gn-song-mt-dsms-customer-lifecycle-campaign-telco-manager-at-accenture-services-pvt-ltd-4496964469?trk=public_jobs_topcard-title",
@@ -14190,28 +13689,6 @@
     "location": "New Delhi, Delhi, India",
     "postedTime": "7 hours ago",
     "contractType": "Full-time",
-    "experienceLevel": "Entry level",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
-  },
-  {
-    "companyName": "WeTechnologies",
-    "jobTitle": "HIRING CUSTOMER SUPPORT | GRADUATES – FRESHERS & EXPERIENCED, THIS IS YOUR CHANCE | CUSTOMER SUPPORT JOBS – GURUGRAM | 63995 95087",
-    "jobUrl": "https://in.linkedin.com/jobs/view/hiring-customer-support-graduates-%E2%80%93-freshers-experienced-this-is-your-chance-customer-support-jobs-%E2%80%93-gurugram-63995-95087-at-wetechnologies-4496913736?trk=public_jobs_topcard-title",
-    "location": "Gurugram, Haryana, India",
-    "postedTime": "7 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Entry level",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
-  },
-  {
-    "companyName": "RCLASH TALENT",
-    "jobTitle": "Influencer Marketing & Talent Management Intern",
-    "jobUrl": "https://in.linkedin.com/jobs/view/influencer-marketing-talent-management-intern-at-rclash-talent-4496691814?trk=public_jobs_topcard-title",
-    "location": "New Delhi, Delhi, India",
-    "postedTime": "11 hours ago",
-    "contractType": "Internship",
     "experienceLevel": "Entry level",
     "postedAt": "2026-12-02",
     "firstSeen": "2026-12-02"
@@ -14349,28 +13826,6 @@
     "firstSeen": "2026-12-02"
   },
   {
-    "companyName": "MUKUL GARG & ASSOCIATES | CHARTERED ACCOUNTANTS",
-    "jobTitle": "Article Trainee",
-    "jobUrl": "https://in.linkedin.com/jobs/view/article-trainee-at-mukul-garg-associates-chartered-accountants-4497677931?trk=public_jobs_topcard-title",
-    "location": "Delhi, India",
-    "postedTime": "5 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Internship",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
-  },
-  {
-    "companyName": "Finsmart Advisory",
-    "jobTitle": "CA Article - Investment Banking",
-    "jobUrl": "https://in.linkedin.com/jobs/view/ca-article-investment-banking-at-finsmart-advisory-4495150565?trk=public_jobs_topcard-title",
-    "location": "South Delhi, Delhi, India",
-    "postedTime": "15 hours ago",
-    "contractType": "Internship",
-    "experienceLevel": "Mid-Senior level",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
-  },
-  {
     "companyName": "NIIT",
     "jobTitle": "SENIOR EXECUTIVE-SUCCESSFACTORS",
     "jobUrl": "https://in.linkedin.com/jobs/view/senior-executive-successfactors-at-niit-4478779120?trk=public_jobs_topcard-title",
@@ -14379,7 +13834,8 @@
     "contractType": "Full-time",
     "experienceLevel": "Not Applicable",
     "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
+    "firstSeen": "2026-12-02",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "Cushman & Wakefield",
@@ -14390,7 +13846,8 @@
     "contractType": "Full-time",
     "experienceLevel": "Not Applicable",
     "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
+    "firstSeen": "2026-12-02",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "THRIVENEXT EDUVATION",
@@ -14459,17 +13916,6 @@
     "firstSeen": "2026-12-02"
   },
   {
-    "companyName": "EY",
-    "jobTitle": "Industrial Trainee - Business Consulting Risk - AMI - CNS - Risk - Process & Controls - Gurgaon",
-    "jobUrl": "https://in.linkedin.com/jobs/view/industrial-trainee-business-consulting-risk-ami-cns-risk-process-controls-gurgaon-at-ey-4496956411?trk=public_jobs_topcard-title",
-    "location": "Gurugram, Haryana, India",
-    "postedTime": "2 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Not Applicable",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
-  },
-  {
     "companyName": "JLL",
     "jobTitle": "Senior Finance Specialist - Accounts Payable",
     "jobUrl": "https://in.linkedin.com/jobs/view/senior-finance-specialist-accounts-payable-at-jll-4497635911?trk=public_jobs_topcard-title",
@@ -14511,28 +13957,6 @@
     "postedTime": "9 hours ago",
     "contractType": "Full-time",
     "experienceLevel": "Mid-Senior level",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
-  },
-  {
-    "companyName": "S&P Global",
-    "jobTitle": "Principal Agentic Systems Architect",
-    "jobUrl": "https://in.linkedin.com/jobs/view/principal-agentic-systems-architect-at-s-p-global-4488392367?trk=public_jobs_topcard-title",
-    "location": "Gurugram, Haryana, India",
-    "postedTime": "9 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Not Applicable",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
-  },
-  {
-    "companyName": "Accenture services Pvt Ltd",
-    "jobTitle": "Delivery Lead Manager",
-    "jobUrl": "https://in.linkedin.com/jobs/view/delivery-lead-manager-at-accenture-services-pvt-ltd-4496974135?trk=public_jobs_topcard-title",
-    "location": "Gurugram, Haryana, India",
-    "postedTime": "22 minutes ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Not Applicable",
     "postedAt": "2026-12-02",
     "firstSeen": "2026-12-02"
   },
@@ -14647,17 +14071,6 @@
     "firstSeen": "2026-12-02"
   },
   {
-    "companyName": "Flexiple",
-    "jobTitle": "Software Engineer (Full Stack)",
-    "jobUrl": "https://in.linkedin.com/jobs/view/software-engineer-full-stack-at-flexiple-4497817880?trk=public_jobs_topcard-title",
-    "location": "Noida, Uttar Pradesh, India",
-    "postedTime": "52 minutes ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Associate",
-    "postedAt": "2026-11-30",
-    "firstSeen": "2026-12-02"
-  },
-  {
     "companyName": "WSP in India",
     "jobTitle": "Intermediate Professional, Project Accounting",
     "jobUrl": "https://in.linkedin.com/jobs/view/intermediate-professional-project-accounting-at-wsp-in-india-4472193355?trk=public_jobs_topcard-title",
@@ -14677,18 +14090,8 @@
     "contractType": "Full-time",
     "experienceLevel": "Mid-Senior level",
     "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
-  },
-  {
-    "companyName": "Unstop",
-    "jobTitle": "People Scientist",
-    "jobUrl": "https://in.linkedin.com/jobs/view/people-scientist-at-unstop-4497602600?trk=public_jobs_topcard-title",
-    "location": "New Delhi, Delhi, India",
-    "postedTime": "14 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Mid-Senior level",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
+    "firstSeen": "2026-12-02",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "etelligens Technologies",
@@ -14702,17 +14105,6 @@
     "firstSeen": "2026-12-02"
   },
   {
-    "companyName": "The Economist",
-    "jobTitle": "Operations Executive",
-    "jobUrl": "https://in.linkedin.com/jobs/view/operations-executive-at-the-economist-4495192295?trk=public_jobs_topcard-title",
-    "location": "Gurugram, Haryana, India",
-    "postedTime": "9 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Not Applicable",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
-  },
-  {
     "companyName": "Tekgeminus",
     "jobTitle": "Oracle SOA Developer",
     "jobUrl": "https://in.linkedin.com/jobs/view/oracle-soa-developer-at-tekgeminus-4496919374?trk=public_jobs_topcard-title",
@@ -14721,7 +14113,8 @@
     "contractType": "Full-time",
     "experienceLevel": "Associate",
     "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
+    "firstSeen": "2026-12-02",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "GVI ITALY",
@@ -14754,7 +14147,8 @@
     "contractType": "Internship",
     "experienceLevel": "Internship",
     "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
+    "firstSeen": "2026-12-02",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "Niyukti Systems, Inc",
@@ -14764,17 +14158,6 @@
     "postedTime": "14 hours ago",
     "contractType": "Full-time",
     "experienceLevel": "Not Applicable",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
-  },
-  {
-    "companyName": "ReKalp-बेहतर कल का संकल्प",
-    "jobTitle": "Co-Founder",
-    "jobUrl": "https://in.linkedin.com/jobs/view/co-founder-at-rekalp-%E0%A4%AC%E0%A5%87%E0%A4%B9%E0%A4%A4%E0%A4%B0-%E0%A4%95%E0%A4%B2-%E0%A4%95%E0%A4%BE-%E0%A4%B8%E0%A4%82%E0%A4%95%E0%A4%B2%E0%A5%8D%E0%A4%AA-4496918591?trk=public_jobs_topcard-title",
-    "location": "Greater Delhi Area",
-    "postedTime": "7 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Executive",
     "postedAt": "2026-12-02",
     "firstSeen": "2026-12-02"
   },
@@ -14790,17 +14173,6 @@
     "firstSeen": "2026-12-02"
   },
   {
-    "companyName": "PrishaPolicy",
-    "jobTitle": "Commercial/ SME  Underwriter",
-    "jobUrl": "https://in.linkedin.com/jobs/view/commercial-sme-underwriter-at-prishapolicy-4495134802?trk=public_jobs_topcard-title",
-    "location": "Gurugram, Haryana, India",
-    "postedTime": "16 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Mid-Senior level",
-    "postedAt": "2026-12-02",
-    "firstSeen": "2026-12-02"
-  },
-  {
     "companyName": "Evarastaffing",
     "jobTitle": "Inventory Management Executive",
     "jobUrl": "https://in.linkedin.com/jobs/view/inventory-management-executive-at-evarastaffing-4497611214?trk=public_jobs_topcard-title",
@@ -14810,17 +14182,6 @@
     "experienceLevel": "Associate",
     "postedAt": "2026-12-02",
     "firstSeen": "2026-12-02"
-  },
-  {
-    "companyName": "AppVersal",
-    "jobTitle": "Video Editor Intern",
-    "jobUrl": "https://in.linkedin.com/jobs/view/video-editor-intern-at-appversal-4497133022?trk=public_jobs_topcard-title",
-    "location": "Noida, Uttar Pradesh, India",
-    "postedTime": "18 hours ago",
-    "contractType": "Internship",
-    "experienceLevel": "Internship",
-    "postedAt": "2026-12-03",
-    "firstSeen": "2026-12-04"
   },
   {
     "companyName": "ION",
@@ -14963,7 +14324,8 @@
     "contractType": "Full-time",
     "experienceLevel": "Not Applicable",
     "postedAt": "2026-12-03",
-    "firstSeen": "2026-12-04"
+    "firstSeen": "2026-12-04",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "Amdocs",
@@ -14995,8 +14357,9 @@
     "postedTime": "9 hours ago",
     "contractType": "Full-time",
     "experienceLevel": "Not Applicable",
-    "postedAt": "2026-12-03",
-    "firstSeen": "2026-12-04"
+    "postedAt": "2026-12-04",
+    "firstSeen": "2026-12-04",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "PFI Innovation Centre India",
@@ -15039,17 +14402,6 @@
     "postedTime": "6 hours ago",
     "contractType": "Full-time",
     "experienceLevel": "Mid-Senior level",
-    "postedAt": "2026-12-03",
-    "firstSeen": "2026-12-04"
-  },
-  {
-    "companyName": "Zeno HR",
-    "jobTitle": "Software Engineer",
-    "jobUrl": "https://in.linkedin.com/jobs/view/software-engineer-at-zeno-hr-4497302834?trk=public_jobs_topcard-title",
-    "location": "Noida, Uttar Pradesh, India",
-    "postedTime": "7 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Entry level",
     "postedAt": "2026-12-03",
     "firstSeen": "2026-12-04"
   },
@@ -15227,7 +14579,8 @@
     "contractType": "Full-time",
     "experienceLevel": "Mid-Senior level",
     "postedAt": "2026-12-03",
-    "firstSeen": "2026-12-04"
+    "firstSeen": "2026-12-04",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "PFI Innovation Centre India",
@@ -15259,30 +14612,9 @@
     "postedTime": "57 minutes ago",
     "contractType": "Full-time",
     "experienceLevel": "Not Applicable",
-    "postedAt": "2026-12-01",
-    "firstSeen": "2026-12-04"
-  },
-  {
-    "companyName": "Synchrony",
-    "jobTitle": "AVP, Security Automation Senior Developer (L10)",
-    "jobUrl": "https://in.linkedin.com/jobs/view/avp-security-automation-senior-developer-l10-at-synchrony-4498133776?trk=public_jobs_topcard-title",
-    "location": "Delhi, Delhi, India",
-    "postedTime": "14 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Not Applicable",
-    "postedAt": "2026-12-03",
-    "firstSeen": "2026-12-04"
-  },
-  {
-    "companyName": "SHARDA CONSULTANCY SERVICES",
-    "jobTitle": ".NET Software Developer - Travel Industry",
-    "jobUrl": "https://in.linkedin.com/jobs/view/net-software-developer-travel-industry-at-sharda-consultancy-services-4497134085?trk=public_jobs_topcard-title",
-    "location": "Gurugram, Haryana, India",
-    "postedTime": "17 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Not Applicable",
-    "postedAt": "2026-12-03",
-    "firstSeen": "2026-12-04"
+    "postedAt": "2026-12-04",
+    "firstSeen": "2026-12-04",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "ETS",
@@ -15293,7 +14625,8 @@
     "contractType": "Full-time",
     "experienceLevel": "Not Applicable",
     "postedAt": "2026-12-03",
-    "firstSeen": "2026-12-04"
+    "firstSeen": "2026-12-04",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "WSP in India",
@@ -15314,17 +14647,6 @@
     "postedTime": "17 hours ago",
     "contractType": "Full-time",
     "experienceLevel": "Not Applicable",
-    "postedAt": "2026-12-03",
-    "firstSeen": "2026-12-04"
-  },
-  {
-    "companyName": "PlusWealth Group",
-    "jobTitle": "Full Stack Engineer",
-    "jobUrl": "https://in.linkedin.com/jobs/view/full-stack-engineer-at-pluswealth-group-4497128336?trk=public_jobs_topcard-title",
-    "location": "Gurugram, Haryana, India",
-    "postedTime": "17 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Mid-Senior level",
     "postedAt": "2026-12-03",
     "firstSeen": "2026-12-04"
   },
@@ -15428,17 +14750,6 @@
     "firstSeen": "2026-12-04"
   },
   {
-    "companyName": "Cushman & Wakefield",
-    "jobTitle": "Associate Analyst",
-    "jobUrl": "https://in.linkedin.com/jobs/view/associate-analyst-at-cushman-wakefield-4498140039?trk=public_jobs_topcard-title",
-    "location": "Gurgaon, Haryana, India",
-    "postedTime": "15 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Not Applicable",
-    "postedAt": "2026-12-03",
-    "firstSeen": "2026-12-04"
-  },
-  {
     "companyName": "Insurity",
     "jobTitle": "Sr. Business Analyst II ( Policy Decision )",
     "jobUrl": "https://in.linkedin.com/jobs/view/sr-business-analyst-ii-policy-decision-at-insurity-4443226660?trk=public_jobs_topcard-title",
@@ -15469,7 +14780,8 @@
     "contractType": "Full-time",
     "experienceLevel": "Not Applicable",
     "postedAt": "2026-12-03",
-    "firstSeen": "2026-12-04"
+    "firstSeen": "2026-12-04",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "Boeing",
@@ -15502,7 +14814,8 @@
     "contractType": "Full-time",
     "experienceLevel": "Not Applicable",
     "postedAt": "2026-12-03",
-    "firstSeen": "2026-12-04"
+    "firstSeen": "2026-12-04",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "Haleon",
@@ -15516,17 +14829,6 @@
     "firstSeen": "2026-12-04"
   },
   {
-    "companyName": "Decipher Financials",
-    "jobTitle": "Financial Analyst",
-    "jobUrl": "https://in.linkedin.com/jobs/view/financial-analyst-at-decipher-financials-4497116453?trk=public_jobs_topcard-title",
-    "location": "Gurugram, Haryana, India",
-    "postedTime": "18 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Entry level",
-    "postedAt": "2026-12-03",
-    "firstSeen": "2026-12-04"
-  },
-  {
     "companyName": "Ameriprise Financial Services, LLC",
     "jobTitle": "Vendor Risk Analyst",
     "jobUrl": "https://in.linkedin.com/jobs/view/vendor-risk-analyst-at-ameriprise-financial-services-llc-4494111895?trk=public_jobs_topcard-title",
@@ -15535,7 +14837,8 @@
     "contractType": "Full-time",
     "experienceLevel": "Not Applicable",
     "postedAt": "2026-12-03",
-    "firstSeen": "2026-12-04"
+    "firstSeen": "2026-12-04",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "Nirvasa Ayurveda",
@@ -15546,18 +14849,8 @@
     "contractType": "Full-time",
     "experienceLevel": "Executive",
     "postedAt": "2026-12-03",
-    "firstSeen": "2026-12-04"
-  },
-  {
-    "companyName": "Paisabazaar",
-    "jobTitle": "Data Analyst",
-    "jobUrl": "https://in.linkedin.com/jobs/view/data-analyst-at-paisabazaar-4498127511?trk=public_jobs_topcard-title",
-    "location": "Gurugram, Haryana, India",
-    "postedTime": "16 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Entry level",
-    "postedAt": "2026-12-03",
-    "firstSeen": "2026-12-04"
+    "firstSeen": "2026-12-04",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "Gartner",
@@ -15590,7 +14883,8 @@
     "contractType": "Full-time",
     "experienceLevel": "Not Applicable",
     "postedAt": "2026-12-03",
-    "firstSeen": "2026-12-04"
+    "firstSeen": "2026-12-04",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "HOOC AI TECHNOLOGIES PRIVATE LIMITED",
@@ -15736,17 +15030,6 @@
     "firstSeen": "2026-12-04"
   },
   {
-    "companyName": "Infogentech",
-    "jobTitle": "Sales Intern",
-    "jobUrl": "https://in.linkedin.com/jobs/view/sales-intern-at-infogentech-4497111901?trk=public_jobs_topcard-title",
-    "location": "Delhi, India",
-    "postedTime": "18 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Internship",
-    "postedAt": "2026-12-03",
-    "firstSeen": "2026-12-04"
-  },
-  {
     "companyName": "Aspataal",
     "jobTitle": "Intern",
     "jobUrl": "https://in.linkedin.com/jobs/view/intern-at-aspataal-4497160411?trk=public_jobs_topcard-title",
@@ -15766,7 +15049,8 @@
     "contractType": "Full-time",
     "experienceLevel": "Internship",
     "postedAt": "2026-12-03",
-    "firstSeen": "2026-12-04"
+    "firstSeen": "2026-12-04",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "Lighthouse Canton",
@@ -15777,7 +15061,8 @@
     "contractType": "Internship",
     "experienceLevel": "Internship",
     "postedAt": "2026-12-03",
-    "firstSeen": "2026-12-04"
+    "firstSeen": "2026-12-04",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "Edunext Technologies Pvt. Ltd.",
@@ -15788,18 +15073,8 @@
     "contractType": "Internship",
     "experienceLevel": "Internship",
     "postedAt": "2026-12-04",
-    "firstSeen": "2026-12-04"
-  },
-  {
-    "companyName": "Biggbell.com",
-    "jobTitle": "International Brand & Agency Partnerships Interns",
-    "jobUrl": "https://in.linkedin.com/jobs/view/international-brand-agency-partnerships-interns-at-biggbell-com-4497326738?trk=public_jobs_topcard-title",
-    "location": "New Delhi, Delhi, India",
-    "postedTime": "6 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Mid-Senior level",
-    "postedAt": "2026-12-03",
-    "firstSeen": "2026-12-04"
+    "firstSeen": "2026-12-04",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "NikahForever",
@@ -15824,17 +15099,6 @@
     "firstSeen": "2026-12-04"
   },
   {
-    "companyName": "CogniForge Technologies",
-    "jobTitle": "IT Sales Intern",
-    "jobUrl": "https://in.linkedin.com/jobs/view/it-sales-intern-at-cogniforge-technologies-4497120045?trk=public_jobs_topcard-title",
-    "location": "Gurgaon, Haryana, India",
-    "postedTime": "20 hours ago",
-    "contractType": "Internship",
-    "experienceLevel": "Internship",
-    "postedAt": "2026-12-03",
-    "firstSeen": "2026-12-04"
-  },
-  {
     "companyName": "Shiprocket",
     "jobTitle": "Business Development (Sales) Internship in Delhi, Gurgaon, Delhi",
     "jobUrl": "https://in.linkedin.com/jobs/view/business-development-sales-internship-in-delhi-gurgaon-delhi-at-shiprocket-4495749529?trk=public_jobs_topcard-title",
@@ -15843,18 +15107,8 @@
     "contractType": "Internship",
     "experienceLevel": "Internship",
     "postedAt": "2026-12-04",
-    "firstSeen": "2026-12-04"
-  },
-  {
-    "companyName": "Accredian",
-    "jobTitle": "Digital Marketing Intern",
-    "jobUrl": "https://in.linkedin.com/jobs/view/digital-marketing-intern-at-accredian-4498153077?trk=public_jobs_topcard-title",
-    "location": "Gurugram, Haryana, India",
-    "postedTime": "14 hours ago",
-    "contractType": "Internship",
-    "experienceLevel": "Internship",
-    "postedAt": "2026-12-03",
-    "firstSeen": "2026-12-04"
+    "firstSeen": "2026-12-04",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "Shiprocket",
@@ -15876,7 +15130,8 @@
     "contractType": "Full-time",
     "experienceLevel": "Entry level",
     "postedAt": "2026-12-03",
-    "firstSeen": "2026-12-04"
+    "firstSeen": "2026-12-04",
+    "checkedAt": "2026-12-15T19:51:49.883Z"
   },
   {
     "companyName": "Maxtra Technologies Pvt Ltd",
@@ -16060,28 +15315,6 @@
     "jobUrl": "https://in.linkedin.com/jobs/view/jewelry-designer-at-divya-jewellers-private-limited-4497119762?trk=public_jobs_topcard-title",
     "location": "Noida, Uttar Pradesh, India",
     "postedTime": "16 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Entry level",
-    "postedAt": "2026-12-03",
-    "firstSeen": "2026-12-04"
-  },
-  {
-    "companyName": "Accenture services Pvt Ltd",
-    "jobTitle": "Instructional Designer - Digital Learning Content",
-    "jobUrl": "https://in.linkedin.com/jobs/view/instructional-designer-digital-learning-content-at-accenture-services-pvt-ltd-4497129707?trk=public_jobs_topcard-title",
-    "location": "Gurugram, Haryana, India",
-    "postedTime": "15 hours ago",
-    "contractType": "Full-time",
-    "experienceLevel": "Not Applicable",
-    "postedAt": "2026-12-03",
-    "firstSeen": "2026-12-04"
-  },
-  {
-    "companyName": "Techsarthy Consultancy Services",
-    "jobTitle": "Hardware & PCB Designer",
-    "jobUrl": "https://in.linkedin.com/jobs/view/hardware-pcb-designer-at-techsarthy-consultancy-services-4495702727?trk=public_jobs_topcard-title",
-    "location": "Faridabad, Haryana, India",
-    "postedTime": "8 hours ago",
     "contractType": "Full-time",
     "experienceLevel": "Entry level",
     "postedAt": "2026-12-03",
