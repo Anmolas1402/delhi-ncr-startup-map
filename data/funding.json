@@ -1,19 +1,29 @@
 {
-  "jewelbox": {
-    "amount": "$3.9 Mn",
-    "title": "D2C Jewellery Brand Jewelbox Raises $3.9 Mn To Scale Store Network",
-    "url": "https://inc42.com/buzz/d2c-jewellery-brand-jewelbox-raises-3-9-mn-to-scale-store-network/",
-    "date": "Thu, 17 Dec 2026 05:00:51 +0000",
-    "source": "Inc42",
+  "sugarfit": {
+    "amount": "$17 Mn",
+    "round": "Series B",
+    "title": "Sugar.fit raises $17 Mn in Series B round led by Bertelsmann India",
+    "url": "https://entrackr.com/news/sugarfit-raises-17-mn-in-series-b-round-led-by-bertelsmann-india-12920433",
+    "date": "Fri, 18 Dec 2026 10:38:41 +0530",
+    "source": "Entrackr",
     "history": [
       {
-        "amount": "$3.9 Mn",
-        "round": "Series A",
-        "title": "Physis Capital leads $3.9 Mn Series A round in jewellery brand Jewelbox",
-        "url": "https://entrackr.com/snippets/physis-capital-leads-39-mn-series-a-round-in-jewellery-brand-jewelbox-12916504",
-        "date": "Thu, 17 Dec 2026 09:00:37 +0530",
-        "source": "Entrackr"
-      },
+        "amount": "$17 Mn",
+        "title": "Sugar.fit Raises $17 Mn From Bertelsmann To Expand Diabetes, Obesity Care",
+        "url": "https://inc42.com/buzz/sugar-fit-raises-17-mn-from-bertelsmann-to-expand-diabetes-obesity-care/",
+        "date": "Fri, 18 Dec 2026 04:59:43 +0000",
+        "source": "Inc42"
+      }
+    ]
+  },
+  "jewelbox": {
+    "amount": "$3.9 Mn",
+    "round": "Series A",
+    "title": "Physis Capital leads $3.9 Mn Series A round in jewellery brand Jewelbox",
+    "url": "https://entrackr.com/snippets/physis-capital-leads-39-mn-series-a-round-in-jewellery-brand-jewelbox-12916504",
+    "date": "Thu, 17 Dec 2026 09:00:37 +0530",
+    "source": "Entrackr",
+    "history": [
       {
         "amount": "₹50 Cr",
         "title": "Exclusive: Lab-Grown Diamond Brand Jewelbox In Talks To Raise ₹50 Cr",
@@ -67,14 +77,6 @@
         "source": "Entrackr"
       }
     ]
-  },
-  "frido": {
-    "amount": "₹250 Cr",
-    "title": "Frido raises Rs 250 Cr from Claypond Capital and OrbiMed",
-    "url": "https://entrackr.com/snippets/frido-raises-rs-250-cr-from-claypond-capital-and-orbimed-12896818",
-    "date": "Thu, 10 Dec 2026 21:12:27 +0530",
-    "source": "Entrackr",
-    "history": []
   },
   "yuma-energy": {
     "amount": "$35 Mn",

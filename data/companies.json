@@ -401,7 +401,7 @@
     "lng": 77.06126969974429,
     "approx": true,
     "hiring": true,
-    "openJobs": 7,
+    "openJobs": 8,
     "domain": "3scsolution.com",
     "founded": 2012,
     "teamSize": "201-500",
@@ -1535,7 +1535,7 @@
     "lng": 77.0879407318849,
     "approx": true,
     "hiring": true,
-    "openJobs": 113,
+    "openJobs": 112,
     "domain": "accenture.com",
     "teamSize": "1001-5000",
     "careersUrl": "https://accenture.com/us-en/careers"
@@ -5048,7 +5048,7 @@
     "lng": 77.23419533912408,
     "approx": true,
     "hiring": true,
-    "openJobs": 11,
+    "openJobs": 12,
     "domain": "akmv.co.in",
     "founded": 2018,
     "teamSize": "11-50",
@@ -5418,7 +5418,7 @@
     "lng": 77.19571143581719,
     "approx": true,
     "hiring": true,
-    "openJobs": 14,
+    "openJobs": 12,
     "domain": "alignerr.com",
     "teamSize": "1001-5000",
     "careersUrl": "https://alignerr.com/en/jobs"
@@ -6659,7 +6659,7 @@
     "tier": "startup",
     "hiring": true,
     "careersUrl": "https://www.americanexpress.com/en-us/careers/?inav=en_in_footer_company_information_careers",
-    "openJobs": 49
+    "openJobs": 52
   },
   {
     "slug": "ameriprise-financial-services-llc",
@@ -10494,7 +10494,7 @@
     "lng": 77.34940486265553,
     "approx": true,
     "hiring": true,
-    "openJobs": 39,
+    "openJobs": 41,
     "domain": "astrotalk.com",
     "founded": 2017,
     "teamSize": "1001-5000",
@@ -12358,7 +12358,7 @@
     "lng": 77.0990734463312,
     "approx": true,
     "hiring": true,
-    "openJobs": 14,
+    "openJobs": 15,
     "domain": "bacardilimited.com",
     "teamSize": "5000+",
     "careersUrl": "https://www.bacardilimited.com/careers/"
@@ -18185,7 +18185,7 @@
     "lng": 77.35644669130976,
     "approx": true,
     "hiring": true,
-    "openJobs": 6,
+    "openJobs": 7,
     "domain": "bristlecone.com",
     "founded": 1998,
     "teamSize": "1001-5000",
@@ -18640,7 +18640,7 @@
     "lng": 77.34760031634315,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 1,
     "domain": "buybuycart.com",
     "founded": 2021,
     "teamSize": "11-50"
@@ -19100,7 +19100,7 @@
     "lng": 77.35126345399212,
     "approx": true,
     "hiring": true,
-    "openJobs": 9,
+    "openJobs": 8,
     "domain": "cadence.com",
     "teamSize": "5000+"
   },
@@ -24989,7 +24989,7 @@
     "lng": 77.33882466693292,
     "approx": true,
     "hiring": true,
-    "openJobs": 12,
+    "openJobs": 14,
     "domain": "CorroHealth.com",
     "teamSize": "5000+",
     "careersUrl": "https://corrohealth.com/careers/"
@@ -29379,7 +29379,7 @@
     "lng": 77.39212997916655,
     "approx": true,
     "hiring": true,
-    "openJobs": 6,
+    "openJobs": 7,
     "domain": "deutsche-boerse.com",
     "teamSize": "1001-5000",
     "careersUrl": "https://deutsche-boerse.com/dbg-de/group-careers"
@@ -32295,7 +32295,7 @@
     "lng": 77.34067501485532,
     "approx": true,
     "hiring": true,
-    "openJobs": 9,
+    "openJobs": 10,
     "domain": "dynata.com",
     "teamSize": "1001-5000",
     "careersUrl": "https://www.dynata.com/why-dynata/life-at-dynata/"
@@ -32540,7 +32540,7 @@
     "lng": 77.1869562557711,
     "approx": true,
     "hiring": true,
-    "openJobs": 4,
+    "openJobs": 3,
     "domain": "easetolearn.com",
     "founded": 2020,
     "teamSize": "11-50"
@@ -35950,7 +35950,7 @@
     "lng": 77.34565281836954,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 3,
     "domain": "esga.co",
     "teamSize": "51-200",
     "careersUrl": "https://www.linkedin.com/company/esga-essential-strategy-and-growth-advisors/jobs/"
@@ -36024,8 +36024,7 @@
     "lat": 28.44885432249686,
     "lng": 77.08850903604156,
     "approx": true,
-    "hiring": true,
-    "openJobs": 1,
+    "hiring": false,
     "domain": "espalier.ai",
     "founded": 2021,
     "teamSize": "11-50",
@@ -39272,7 +39271,7 @@
     "tier": "startup",
     "hiring": true,
     "careersUrl": "https://careers.fiserv.com/",
-    "openJobs": 19
+    "openJobs": 20
   },
   {
     "slug": "fitkin",
@@ -44797,7 +44796,7 @@
     "lng": 77.37063483248076,
     "approx": true,
     "hiring": true,
-    "openJobs": 10,
+    "openJobs": 11,
     "domain": "gyandhan.com",
     "founded": 2015,
     "teamSize": "201-500",
@@ -48700,7 +48699,7 @@
     "lng": 77.23319010758475,
     "approx": true,
     "hiring": true,
-    "openJobs": 23,
+    "openJobs": 24,
     "domain": "iassess.in",
     "founded": 2015,
     "teamSize": "11-50"
@@ -48774,7 +48773,7 @@
     "lng": 77.24303423838492,
     "approx": true,
     "hiring": true,
-    "openJobs": 16,
+    "openJobs": 17,
     "domain": "ibis.tv",
     "founded": 1991,
     "teamSize": "1001-5000"
@@ -51092,8 +51091,7 @@
     "lat": 28.486737130691594,
     "lng": 77.04297360085576,
     "approx": true,
-    "hiring": true,
-    "openJobs": 1,
+    "hiring": false,
     "domain": "indtechcapacitors.com",
     "founded": 1998,
     "teamSize": "51-200",
@@ -53027,7 +53025,8 @@
     "lat": 28.603453431213282,
     "lng": 77.22942504311705,
     "approx": true,
-    "hiring": false,
+    "hiring": true,
+    "openJobs": 1,
     "domain": "instantpay.in",
     "founded": 2013,
     "teamSize": "201-500",
@@ -53836,7 +53835,7 @@
     "lng": 77.04495413235738,
     "approx": true,
     "hiring": true,
-    "openJobs": 21,
+    "openJobs": 22,
     "domain": "interpath.com",
     "teamSize": "1001-5000",
     "careersUrl": "https://interpath.com/careers/"
@@ -55228,7 +55227,7 @@
     "founded": 2007,
     "teamSize": "501-1000",
     "tier": "startup",
-    "openJobs": 9,
+    "openJobs": 10,
     "hiring": true,
     "careersUrl": "https://ixigo.com/about/careers"
   },
@@ -56567,7 +56566,7 @@
     "lng": 77.2820712725759,
     "approx": true,
     "hiring": true,
-    "openJobs": 10,
+    "openJobs": 11,
     "domain": "jsmgroup.com",
     "founded": 1998,
     "teamSize": "201-500",
@@ -57424,8 +57423,7 @@
     "lat": 28.597643755392443,
     "lng": 77.21499819613683,
     "approx": true,
-    "hiring": true,
-    "openJobs": 1,
+    "hiring": false,
     "domain": "k4northwest.com",
     "teamSize": "11-50",
     "careersUrl": "https://k4northwest.com/cpages/careers"
@@ -58798,7 +58796,7 @@
     "lng": 77.24313679649546,
     "approx": true,
     "hiring": true,
-    "openJobs": 18,
+    "openJobs": 19,
     "domain": "kroll.com",
     "teamSize": "5000+",
     "careersUrl": "https://careers.kroll.com/en"
@@ -59080,7 +59078,7 @@
     "lng": 77.38604418505595,
     "approx": true,
     "hiring": true,
-    "openJobs": 98,
+    "openJobs": 99,
     "domain": "kyndryl.com",
     "founded": 2021,
     "teamSize": "5000+",
@@ -60417,7 +60415,7 @@
     "lng": 77.1661268691403,
     "approx": true,
     "hiring": true,
-    "openJobs": 8,
+    "openJobs": 9,
     "domain": "legrandgroup.com",
     "teamSize": "5000+",
     "careersUrl": "https://legrandgroup.com/en/working-at-legrand/all-brand-ambassadors/discover-our-jobs"
@@ -66507,7 +66505,7 @@
     "lng": 77.23461871065236,
     "approx": true,
     "hiring": true,
-    "openJobs": 5,
+    "openJobs": 6,
     "domain": "bit.ly",
     "founded": 2016,
     "teamSize": "51-200",
@@ -66846,7 +66844,7 @@
     "lng": 77.35399654974357,
     "approx": true,
     "hiring": true,
-    "openJobs": 1,
+    "openJobs": 2,
     "domain": "mirketa.com",
     "founded": 2003,
     "teamSize": "51-200"
@@ -67777,7 +67775,7 @@
     "lng": 77.21505903298552,
     "approx": true,
     "hiring": true,
-    "openJobs": 3,
+    "openJobs": 2,
     "domain": "morphodimensions.com",
     "teamSize": "51-200",
     "careersUrl": "https://morphodimensions.com/careers"
@@ -69820,7 +69818,7 @@
     "lng": 77.37350538494573,
     "approx": true,
     "hiring": true,
-    "openJobs": 7,
+    "openJobs": 8,
     "founded": 2016,
     "teamSize": "51-200"
   },
@@ -73441,7 +73439,7 @@
     "lng": 77.23990022095562,
     "approx": true,
     "hiring": true,
-    "openJobs": 2,
+    "openJobs": 1,
     "domain": "okas.co.in",
     "founded": 2017,
     "teamSize": "11-50"
@@ -74187,7 +74185,7 @@
     "lng": 77.33796105593456,
     "approx": true,
     "hiring": true,
-    "openJobs": 11,
+    "openJobs": 13,
     "domain": "onespan.com",
     "teamSize": "501-1000",
     "careersUrl": "https://onespan.com/about/careers"
@@ -76359,7 +76357,7 @@
     "lng": 77.09665412521927,
     "approx": true,
     "hiring": true,
-    "openJobs": 11,
+    "openJobs": 12,
     "domain": "paypay.co.in",
     "founded": 2018,
     "teamSize": "51-200",
@@ -80207,7 +80205,7 @@
     "lng": 77.32695086724202,
     "approx": true,
     "hiring": true,
-    "openJobs": 12,
+    "openJobs": 13,
     "domain": "propkarmaa.com",
     "founded": 2022,
     "teamSize": "11-50",
@@ -87355,7 +87353,7 @@
     "tier": "startup",
     "hiring": true,
     "careersUrl": "https://trailhead.salesforce.com/career-path/",
-    "openJobs": 21
+    "openJobs": 22
   },
   {
     "slug": "salesforce-ad",
@@ -97271,7 +97269,7 @@
     "lng": 77.2354088368821,
     "approx": true,
     "hiring": true,
-    "openJobs": 3,
+    "openJobs": 2,
     "domain": "sumvaik.com",
     "founded": 2021,
     "teamSize": "11-50"
@@ -98366,7 +98364,7 @@
     "lng": 77.37753599447136,
     "approx": true,
     "hiring": true,
-    "openJobs": 129,
+    "openJobs": 132,
     "domain": "systra.com",
     "teamSize": "5000+",
     "careersUrl": "https://systra.com/careers"
@@ -99325,7 +99323,7 @@
     "lng": 77.23935606679814,
     "approx": true,
     "hiring": true,
-    "openJobs": 3,
+    "openJobs": 2,
     "domain": "taylorandfrancis.com",
     "founded": 1798,
     "teamSize": "1001-5000",
@@ -103357,7 +103355,7 @@
     "founded": 1999,
     "teamSize": "1001-5000",
     "tier": "startup",
-    "openJobs": 41,
+    "openJobs": 40,
     "hiring": true,
     "careersUrl": "https://timesinternet.in/careers"
   },
@@ -103838,7 +103836,7 @@
     "lng": 77.06517120508424,
     "approx": true,
     "hiring": true,
-    "openJobs": 7,
+    "openJobs": 8,
     "domain": "tower-research.com",
     "founded": 1998,
     "teamSize": "1001-5000",
@@ -107658,7 +107656,7 @@
     "founded": 2014,
     "teamSize": "5000+",
     "tier": "startup",
-    "openJobs": 2,
+    "openJobs": 3,
     "hiring": true,
     "careersUrl": "https://careers.urbancompany.com/"
   },
@@ -114436,7 +114434,7 @@
     "lng": 77.3567964458591,
     "approx": true,
     "hiring": true,
-    "openJobs": 90,
+    "openJobs": 89,
     "domain": "wsp.com",
     "founded": 1959,
     "teamSize": "1001-5000"
@@ -116763,7 +116761,7 @@
     "lng": 77.34641238699784,
     "approx": true,
     "hiring": true,
-    "openJobs": 9,
+    "openJobs": 10,
     "domain": "in.zones.com",
     "founded": 2007,
     "teamSize": "51-200"
