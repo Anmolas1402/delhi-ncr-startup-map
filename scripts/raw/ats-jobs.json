@@ -1,54 +1,4 @@
 {
-  "commure": [
-    {
-      "title": "Security Engineer, Threat & Vulnerability Management (India)",
-      "url": "https://jobs.ashbyhq.com/Commure/e527db6b-fed8-4321-b500-8f783ddefa48",
-      "location": "Gurugram, India",
-      "source": "careers"
-    },
-    {
-      "title": "Software Engineer (India)",
-      "url": "https://jobs.ashbyhq.com/Commure/b7f99d0b-e511-41ba-a585-ce636f454e99",
-      "location": "Gurugram, India",
-      "source": "careers"
-    },
-    {
-      "title": "Manager, Revenue Accounting",
-      "url": "https://jobs.ashbyhq.com/Commure/8b894dfb-7786-4bfa-afb9-2c3d427aed62",
-      "location": "Gurugram, India",
-      "source": "careers"
-    },
-    {
-      "title": "Sales Development Representative (India)",
-      "url": "https://jobs.ashbyhq.com/Commure/d40bea38-7bae-45e0-ae95-68afb887076c",
-      "location": "Gurugram, India",
-      "source": "careers"
-    },
-    {
-      "title": "AR Specialist (India)",
-      "url": "https://jobs.ashbyhq.com/Commure/2eb7810d-b2ae-4365-9c1d-2fe94dcb7cfc",
-      "location": "Gurugram, India",
-      "source": "careers"
-    },
-    {
-      "title": "SUDs AR Specialist (India)",
-      "url": "https://jobs.ashbyhq.com/Commure/04219043-e214-415c-a4a7-eea5338e2289",
-      "location": "Gurugram, India",
-      "source": "careers"
-    },
-    {
-      "title": "Governance, Risk, and Compliance (India)",
-      "url": "https://jobs.ashbyhq.com/Commure/9a23e832-eaac-4425-8667-44e45fb23905",
-      "location": "Gurugram, India",
-      "source": "careers"
-    },
-    {
-      "title": "Ortho AR Specialist (India)",
-      "url": "https://jobs.ashbyhq.com/Commure/5f060e64-f46b-44b0-b86d-cd7c4ba56328",
-      "location": "Gurugram, India",
-      "source": "careers"
-    }
-  ],
   "input-zero-technologies": [
     {
       "title": "BMC Remedy Developer- L3",
@@ -125,6 +75,56 @@
       "source": "careers"
     }
   ],
+  "commure": [
+    {
+      "title": "Security Engineer, Threat & Vulnerability Management (India)",
+      "url": "https://jobs.ashbyhq.com/Commure/e527db6b-fed8-4321-b500-8f783ddefa48",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Software Engineer (India)",
+      "url": "https://jobs.ashbyhq.com/Commure/b7f99d0b-e511-41ba-a585-ce636f454e99",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Manager, Revenue Accounting",
+      "url": "https://jobs.ashbyhq.com/Commure/8b894dfb-7786-4bfa-afb9-2c3d427aed62",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Sales Development Representative (India)",
+      "url": "https://jobs.ashbyhq.com/Commure/d40bea38-7bae-45e0-ae95-68afb887076c",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "AR Specialist (India)",
+      "url": "https://jobs.ashbyhq.com/Commure/2eb7810d-b2ae-4365-9c1d-2fe94dcb7cfc",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "SUDs AR Specialist (India)",
+      "url": "https://jobs.ashbyhq.com/Commure/04219043-e214-415c-a4a7-eea5338e2289",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Governance, Risk, and Compliance (India)",
+      "url": "https://jobs.ashbyhq.com/Commure/9a23e832-eaac-4425-8667-44e45fb23905",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Ortho AR Specialist (India)",
+      "url": "https://jobs.ashbyhq.com/Commure/5f060e64-f46b-44b0-b86d-cd7c4ba56328",
+      "location": "Gurugram, India",
+      "source": "careers"
+    }
+  ],
   "teleport": [
     {
       "title": "DevOps Engineer",
@@ -197,20 +197,6 @@
       "source": "careers"
     }
   ],
-  "taylor-and-francis-group": [
-    {
-      "title": "Sr. Customer Success Executive",
-      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000164986868",
-      "location": "New Delhi, in",
-      "source": "careers"
-    },
-    {
-      "title": " Editor - Content Review",
-      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000164468949",
-      "location": "New Delhi, in",
-      "source": "careers"
-    }
-  ],
   "trackier": [
     {
       "title": "Business Development Representative - Apptrove",
@@ -255,85 +241,17 @@
       "source": "careers"
     }
   ],
-  "paypay-india": [
+  "taylor-and-francis-group": [
     {
-      "title": "01.Backend Engineer",
-      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4024283006",
-      "location": "Gurugram,India",
+      "title": "Sr. Customer Success Executive",
+      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000164986868",
+      "location": "New Delhi, in",
       "source": "careers"
     },
     {
-      "title": "02.Senior Backend Engineer",
-      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4044556006",
-      "location": "Gurugram,India",
-      "source": "careers"
-    },
-    {
-      "title": "03.QA (Automation) Engineer ",
-      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4047588006",
-      "location": "Gurugram.India",
-      "source": "careers"
-    },
-    {
-      "title": "04.Product Designer(UX/UI)",
-      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4309564006",
-      "location": "Gurugram,India",
-      "source": "careers"
-    },
-    {
-      "title": "05. Sr.Technical Program Manager",
-      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4702609006",
-      "location": "Gurugram,India",
-      "source": "careers"
-    },
-    {
-      "title": "06.Engineering Manager (Java Background)",
-      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4385870006",
-      "location": "Gurugram,India",
-      "source": "careers"
-    },
-    {
-      "title": "07.Data Engineer",
-      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4388067006",
-      "location": "Gurugram,India",
-      "source": "careers"
-    },
-    {
-      "title": "08.Corporate Legal Counsel",
-      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4682590006",
-      "location": "Gurugram,India",
-      "source": "careers"
-    },
-    {
-      "title": "09.Frontend Engineer",
-      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4671610006",
-      "location": "Gurugram.India",
-      "source": "careers"
-    },
-    {
-      "title": "10.Senior Product Manager",
-      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4722496006",
-      "location": "Gurugram,India",
-      "source": "careers"
-    },
-    {
-      "title": "11.Android Engineer",
-      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4737020006",
-      "location": "Gurugram,India",
-      "source": "careers"
-    },
-    {
-      "title": "12.Employee Referral (PayPay India)  - For Internal Use Only",
-      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4055032006",
-      "location": "Gurugram,India",
-      "source": "careers"
-    }
-  ],
-  "map": [
-    {
-      "title": "Lead QA Engineer",
-      "url": "https://job-boards.greenhouse.io/map/jobs/8441199002",
-      "location": "New Delhi, Delhi, India",
+      "title": " Editor - Content Review",
+      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000164468949",
+      "location": "New Delhi, in",
       "source": "careers"
     }
   ],
@@ -345,31 +263,11 @@
       "source": "careers"
     }
   ],
-  "smart-working": [
+  "primevigilance": [
     {
-      "title": "Senior DevSecOps Engineer (Remote, Full-Time) [AS355]",
-      "url": "https://jobs.lever.co/smart-working-solutions/ea7609d0-fbe7-443e-ae95-5e92f5d1939f",
-      "location": "Delhi",
-      "source": "careers"
-    }
-  ],
-  "wizikey": [
-    {
-      "title": "Strategic Lead – Public Relations (Global)",
-      "url": "https://careers.smartrecruiters.com/Wizikey/744000165245699",
-      "location": "Gurugram, in",
-      "source": "careers"
-    },
-    {
-      "title": "Sales Executive - B2B SaaS ",
-      "url": "https://careers.smartrecruiters.com/Wizikey/744000160831752",
-      "location": "Gurugram, in",
-      "source": "careers"
-    },
-    {
-      "title": "Sales Manager – Media Sales & Advertising Sales( 4-8 yrs)",
-      "url": "https://careers.smartrecruiters.com/Wizikey/744000147203109",
-      "location": "Gurugram, in",
+      "title": "Client Quality Manager",
+      "url": "https://careers.smartrecruiters.com/Ergomed/744000167821329",
+      "location": "Delhi, in",
       "source": "careers"
     }
   ],
@@ -567,6 +465,22 @@
       "source": "careers"
     }
   ],
+  "map": [
+    {
+      "title": "Lead QA Engineer",
+      "url": "https://job-boards.greenhouse.io/map/jobs/8441199002",
+      "location": "New Delhi, Delhi, India",
+      "source": "careers"
+    }
+  ],
+  "athena-education": [
+    {
+      "title": "Technical Director- Writing",
+      "url": "https://jobs.lever.co/athena-education/4b1432e7-7ed4-4502-9441-506861d6ebe9",
+      "location": "Gurugram",
+      "source": "careers"
+    }
+  ],
   "archipelago": [
     {
       "title": "Analyst",
@@ -578,6 +492,26 @@
       "title": "Senior Software Development Engineer in Test (Cypress)",
       "url": "https://job-boards.greenhouse.io/onarchipelago/jobs/4709368006",
       "location": "India; Noida, Uttar Pradesh, India",
+      "source": "careers"
+    }
+  ],
+  "wizikey": [
+    {
+      "title": "Strategic Lead – Public Relations (Global)",
+      "url": "https://careers.smartrecruiters.com/Wizikey/744000165245699",
+      "location": "Gurugram, in",
+      "source": "careers"
+    },
+    {
+      "title": "Sales Executive - B2B SaaS ",
+      "url": "https://careers.smartrecruiters.com/Wizikey/744000160831752",
+      "location": "Gurugram, in",
+      "source": "careers"
+    },
+    {
+      "title": "Sales Manager – Media Sales & Advertising Sales( 4-8 yrs)",
+      "url": "https://careers.smartrecruiters.com/Wizikey/744000147203109",
+      "location": "Gurugram, in",
       "source": "careers"
     }
   ],
@@ -607,11 +541,77 @@
       "source": "careers"
     }
   ],
-  "athena-education": [
+  "paypay-india": [
     {
-      "title": "Technical Director- Writing",
-      "url": "https://jobs.lever.co/athena-education/4b1432e7-7ed4-4502-9441-506861d6ebe9",
-      "location": "Gurugram",
+      "title": "01.Backend Engineer",
+      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4024283006",
+      "location": "Gurugram,India",
+      "source": "careers"
+    },
+    {
+      "title": "02.Senior Backend Engineer",
+      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4044556006",
+      "location": "Gurugram,India",
+      "source": "careers"
+    },
+    {
+      "title": "03.QA (Automation) Engineer ",
+      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4047588006",
+      "location": "Gurugram.India",
+      "source": "careers"
+    },
+    {
+      "title": "04.Product Designer(UX/UI)",
+      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4309564006",
+      "location": "Gurugram,India",
+      "source": "careers"
+    },
+    {
+      "title": "05. Sr.Technical Program Manager",
+      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4702609006",
+      "location": "Gurugram,India",
+      "source": "careers"
+    },
+    {
+      "title": "06.Engineering Manager (Java Background)",
+      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4385870006",
+      "location": "Gurugram,India",
+      "source": "careers"
+    },
+    {
+      "title": "07.Data Engineer",
+      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4388067006",
+      "location": "Gurugram,India",
+      "source": "careers"
+    },
+    {
+      "title": "08.Corporate Legal Counsel",
+      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4682590006",
+      "location": "Gurugram,India",
+      "source": "careers"
+    },
+    {
+      "title": "09.Frontend Engineer",
+      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4671610006",
+      "location": "Gurugram.India",
+      "source": "careers"
+    },
+    {
+      "title": "10.Senior Product Manager",
+      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4722496006",
+      "location": "Gurugram,India",
+      "source": "careers"
+    },
+    {
+      "title": "11.Android Engineer",
+      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4737020006",
+      "location": "Gurugram,India",
+      "source": "careers"
+    },
+    {
+      "title": "12.Employee Referral (PayPay India)  - For Internal Use Only",
+      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4055032006",
+      "location": "Gurugram,India",
       "source": "careers"
     }
   ],
@@ -643,12 +643,6 @@
     {
       "title": "AI Engineer | Assistant Manager / Manager",
       "url": "https://apply.workable.com/j/6F6D72E3B6",
-      "location": "Gurugram, India",
-      "source": "careers"
-    },
-    {
-      "title": "Artificial Intelligence Support - Senior Associate",
-      "url": "https://apply.workable.com/j/3762060F64",
       "location": "Gurugram, India",
       "source": "careers"
     },
@@ -719,8 +713,8 @@
       "source": "careers"
     },
     {
-      "title": "Procurement Consulting - Cost Engineering - Manager",
-      "url": "https://apply.workable.com/j/DD4CA43546",
+      "title": "Talent Acquisition | Assistant Manager",
+      "url": "https://apply.workable.com/j/18994A1688",
       "location": "Gurugram, India",
       "source": "careers"
     },
@@ -795,12 +789,6 @@
       "source": "careers"
     },
     {
-      "title": "Instructional Designer",
-      "url": "https://jobs.lever.co/weloglobal/767e262b-1bd2-4d83-9671-b1c1140f200f",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
       "title": "Project Coordinator - Generative AI Data Operations",
       "url": "https://jobs.lever.co/weloglobal/ba3c06b6-2010-46ec-957f-ab6ac2f766b5",
       "location": "Gurgaon, India",
@@ -810,12 +798,6 @@
       "title": "Software Development Engineer",
       "url": "https://jobs.lever.co/weloglobal/29eb882e-9a19-43b7-a935-a5b017ae2518",
       "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Software Localization Engineer",
-      "url": "https://jobs.lever.co/weloglobal/8ca2e39c-ee06-48ef-9f41-e3ddb7e5bd1a",
-      "location": "Gurgaon, India",
       "source": "careers"
     }
   ]
