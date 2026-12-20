@@ -1,52 +1,39 @@
 {
-  "invest-india": {
-    "amount": "₹100 Cr",
-    "title": "Playbook Partners To Invest Over ₹100 Cr In Royal Challengers Bengaluru",
-    "url": "https://inc42.com/buzz/playbook-partners-to-invest-over-%e2%82%b9100-cr-in-royal-challengers-bengaluru/",
-    "date": "Fri, 18 Dec 2026 08:08:49 +0000",
-    "source": "Inc42",
+  "battery-smart": {
+    "amount": "₹1,650 Cr",
+    "round": "IPO",
+    "title": "Battery Smart files DRHP to raise Rs 1,650 Cr through IPO",
+    "url": "https://entrackr.com/news/battery-smart-files-drhp-to-raise-rs-1650-cr-through-ipo-12927546",
+    "date": "Sat, 19 Dec 2026 12:37:11 +0530",
+    "source": "Entrackr",
     "history": [
       {
-        "amount": "$550 Mn",
-        "title": "Accel Closes Ninth India Fund With $550 Mn Corpus To Invest In AI, Deeptech",
-        "url": "https://inc42.com/buzz/accel-closes-ninth-india-fund-with-550-mn-corpus-to-invest-in-ai-deeptech/",
-        "date": "2026-08-12",
-        "source": "Inc42"
-      },
-      {
-        "amount": "$250 Mn",
-        "title": "Semiconductor Major Marvell To Invest $250 Mn in India, Double Headcount",
-        "url": "https://inc42.com/buzz/semiconductor-major-marvell-to-invest-250-mn-in-india-double-headcount/",
-        "date": "2026-07-29",
-        "source": "Inc42"
-      },
-      {
-        "amount": "₹65 Cr",
-        "title": "IndiaMART To Invest ₹65 Cr More In Fleetx, Raise Stake To 25.8%",
-        "url": "https://inc42.com/buzz/indiamart-to-invest-%e2%82%b965-cr-more-in-fleetx-raise-stake-to-25-8/",
-        "date": "2026-07-27",
-        "source": "Inc42"
-      },
-      {
-        "amount": "₹100 Cr",
-        "title": "Paytm Drops Bonus Share Plan to Invest rs 100 cr in Paytm Money",
-        "url": "https://entrackr.com/news/paytm-drops-bonus-share-plan-to-invest-rs-100-cr-in-paytm-money-12183396",
-        "date": "2026-07-21",
+        "round": "Debt",
+        "title": "Battery Smart Secures 15 mn in Debt From Mirova",
+        "url": "https://entrackr.com/snippets/battery-smart-secures-15-mn-in-debt-from-mirova-11774330",
+        "date": "2026-04-28",
         "source": "Entrackr"
       },
       {
-        "amount": "₹15,000 Cr",
-        "title": "Delhi Government Plans To Invest ₹15,000 Cr To Fuel Electric Mobility",
-        "url": "https://inc42.com/buzz/delhi-government-plans-to-invest-%e2%82%b915000-cr-to-fuel-electric-mobility/",
-        "date": "2026-06-29",
-        "source": "Inc42"
+        "round": "Pre Series C",
+        "title": "Exclusive Battery Smart Kicks Off Pre Series c Funding Round",
+        "url": "https://entrackr.com/exclusive/exclusive-battery-smart-kicks-off-pre-series-c-funding-round-11176828",
+        "date": "2026-03-05",
+        "source": "Entrackr"
       },
       {
-        "amount": "$30 Bn",
-        "title": "AirTrunk To Invest $30 Bn In India To Set Up 5 GW Data Centre",
-        "url": "https://inc42.com/buzz/airtrunk-to-invest-30-bn-in-india-to-set-up-5-gw-data-centre/",
-        "date": "2026-06-05",
-        "source": "Inc42"
+        "round": "Series B",
+        "title": "Battery Smart Raises 65 mn in Series b Round",
+        "url": "https://entrackr.com/2024/06/battery-smart-raises-65-mn-in-series-b-round/",
+        "date": "2024-06-11",
+        "source": "Entrackr"
+      },
+      {
+        "round": "Pre Series B",
+        "title": "Tiger Global Backed Battery Smart Raises 33 mn in Pre Series b",
+        "url": "https://entrackr.com/2023/07/tiger-global-backed-battery-smart-raises-33-mn-in-pre-series-b/",
+        "date": "2023-07-06",
+        "source": "Entrackr"
       }
     ]
   },
@@ -57,15 +44,7 @@
     "url": "https://entrackr.com/news/sugarfit-raises-17-mn-in-series-b-round-led-by-bertelsmann-india-12920433",
     "date": "Fri, 18 Dec 2026 10:38:41 +0530",
     "source": "Entrackr",
-    "history": [
-      {
-        "amount": "$17 Mn",
-        "title": "Sugar.fit Raises $17 Mn From Bertelsmann To Expand Diabetes, Obesity Care",
-        "url": "https://inc42.com/buzz/sugar-fit-raises-17-mn-from-bertelsmann-to-expand-diabetes-obesity-care/",
-        "date": "Fri, 18 Dec 2026 04:59:43 +0000",
-        "source": "Inc42"
-      }
-    ]
+    "history": []
   },
   "jewelbox": {
     "amount": "$3.9 Mn",
@@ -323,6 +302,57 @@
         "title": "Shiprocket To Raise INR 219 Cr From KDT Ventures, Others",
         "url": "https://inc42.com/buzz/shiprocket-to-raise-inr-219-cr-from-kdt-ventures-others/",
         "date": "2024-12-28",
+        "source": "Inc42"
+      }
+    ]
+  },
+  "invest-india": {
+    "amount": "$550 Mn",
+    "title": "Accel Closes Ninth India Fund With $550 Mn Corpus To Invest In AI, Deeptech",
+    "url": "https://inc42.com/buzz/accel-closes-ninth-india-fund-with-550-mn-corpus-to-invest-in-ai-deeptech/",
+    "date": "2026-08-12",
+    "source": "Inc42",
+    "history": [
+      {
+        "amount": "$250 Mn",
+        "title": "Semiconductor Major Marvell To Invest $250 Mn in India, Double Headcount",
+        "url": "https://inc42.com/buzz/semiconductor-major-marvell-to-invest-250-mn-in-india-double-headcount/",
+        "date": "2026-07-29",
+        "source": "Inc42"
+      },
+      {
+        "amount": "₹65 Cr",
+        "title": "IndiaMART To Invest ₹65 Cr More In Fleetx, Raise Stake To 25.8%",
+        "url": "https://inc42.com/buzz/indiamart-to-invest-%e2%82%b965-cr-more-in-fleetx-raise-stake-to-25-8/",
+        "date": "2026-07-27",
+        "source": "Inc42"
+      },
+      {
+        "amount": "₹100 Cr",
+        "title": "Paytm Drops Bonus Share Plan to Invest rs 100 cr in Paytm Money",
+        "url": "https://entrackr.com/news/paytm-drops-bonus-share-plan-to-invest-rs-100-cr-in-paytm-money-12183396",
+        "date": "2026-07-21",
+        "source": "Entrackr"
+      },
+      {
+        "amount": "₹15,000 Cr",
+        "title": "Delhi Government Plans To Invest ₹15,000 Cr To Fuel Electric Mobility",
+        "url": "https://inc42.com/buzz/delhi-government-plans-to-invest-%e2%82%b915000-cr-to-fuel-electric-mobility/",
+        "date": "2026-06-29",
+        "source": "Inc42"
+      },
+      {
+        "amount": "$30 Bn",
+        "title": "AirTrunk To Invest $30 Bn In India To Set Up 5 GW Data Centre",
+        "url": "https://inc42.com/buzz/airtrunk-to-invest-30-bn-in-india-to-set-up-5-gw-data-centre/",
+        "date": "2026-06-05",
+        "source": "Inc42"
+      },
+      {
+        "amount": "$20 Mn",
+        "title": "Cars24 To Invest $20 Mn In Early Stage AI Startups",
+        "url": "https://inc42.com/buzz/cars24-to-invest-20-mn-in-early-stage-ai-startups/",
+        "date": "2026-06-01",
         "source": "Inc42"
       }
     ]
@@ -1492,36 +1522,6 @@
     "date": "2026-04-29",
     "source": "Entrackr",
     "history": []
-  },
-  "battery-smart": {
-    "round": "Debt",
-    "title": "Battery Smart Secures 15 mn in Debt From Mirova",
-    "url": "https://entrackr.com/snippets/battery-smart-secures-15-mn-in-debt-from-mirova-11774330",
-    "date": "2026-04-28",
-    "source": "Entrackr",
-    "history": [
-      {
-        "round": "Pre Series C",
-        "title": "Exclusive Battery Smart Kicks Off Pre Series c Funding Round",
-        "url": "https://entrackr.com/exclusive/exclusive-battery-smart-kicks-off-pre-series-c-funding-round-11176828",
-        "date": "2026-03-05",
-        "source": "Entrackr"
-      },
-      {
-        "round": "Series B",
-        "title": "Battery Smart Raises 65 mn in Series b Round",
-        "url": "https://entrackr.com/2024/06/battery-smart-raises-65-mn-in-series-b-round/",
-        "date": "2024-06-11",
-        "source": "Entrackr"
-      },
-      {
-        "round": "Pre Series B",
-        "title": "Tiger Global Backed Battery Smart Raises 33 mn in Pre Series b",
-        "url": "https://entrackr.com/2023/07/tiger-global-backed-battery-smart-raises-33-mn-in-pre-series-b/",
-        "date": "2023-07-06",
-        "source": "Entrackr"
-      }
-    ]
   },
   "house-of-chikankari": {
     "amount": "₹25 Cr",
