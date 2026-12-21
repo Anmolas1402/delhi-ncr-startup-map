@@ -30019,7 +30019,7 @@
     "company": "Freaquer Corporation Private Limited",
     "location": "Noida",
     "url": "https://internshala.com/job/detail/fresher-technical-sales-executive-job-in-noida-at-freaquer-corporation-private-limited1796139847",
-    "actively_hiring": true
+    "actively_hiring": false
   },
   {
     "kind": "job",
@@ -30027,7 +30027,7 @@
     "company": "Freaquer Corporation Private Limited",
     "location": "Noida",
     "url": "https://internshala.com/job/detail/fresher-sales-executive-job-in-noida-at-freaquer-corporation-private-limited1796124109",
-    "actively_hiring": true
+    "actively_hiring": false
   },
   {
     "kind": "job",
@@ -35286,6 +35286,111 @@
     "company": "SecureRegent Private Limited",
     "location": "Noida",
     "url": "https://internshala.com/job/detail/sales-consultant-job-in-noida-at-secureregent-private-limited1797741893",
+    "actively_hiring": true
+  },
+  {
+    "kind": "internship",
+    "title": "Content and Social Media Marketing",
+    "company": "Vigo International",
+    "location": "Delhi, Ghaziabad, Greater Noida, Noida",
+    "stipend": "₹ 8,000 - 12,000 /month",
+    "duration": "4 Months",
+    "url": "https://internshala.com/internship/detail/content-and-social-media-marketing-internship-in-multiple-locations-at-vigo-international1797790653",
+    "actively_hiring": true
+  },
+  {
+    "kind": "internship",
+    "title": "Photography",
+    "company": "Star Media Network Private Limited",
+    "stipend": "₹ 12,000 - 20,000 /month",
+    "duration": "4 Months",
+    "url": "https://internshala.com/internship/detail/photography-internship-in-multiple-locations-at-star-media-network-private-limited1797825873",
+    "actively_hiring": true
+  },
+  {
+    "kind": "internship",
+    "title": "Content Strategist",
+    "company": "Kitschy Events",
+    "location": "Gurgaon, Delhi",
+    "stipend": "₹ 20,000 - 35,000 /month",
+    "duration": "6 Months",
+    "url": "https://internshala.com/internship/detail/content-strategist-internship-in-multiple-locations-at-kitschy-events1797751813",
+    "actively_hiring": true
+  },
+  {
+    "kind": "internship",
+    "title": "Fashion Stylist",
+    "company": "Star Media Network Private Limited",
+    "location": "Surat, Mumbai, Noida, Bangalore",
+    "stipend": "₹ 10,000 - 15,000 /month",
+    "duration": "6 Months",
+    "url": "https://internshala.com/internship/detail/fashion-stylist-internship-in-multiple-locations-at-star-media-network-private-limited1797775280",
+    "actively_hiring": true
+  },
+  {
+    "kind": "internship",
+    "title": "Sales",
+    "company": "AarogyalinQ Private Limited",
+    "location": "Delhi",
+    "stipend": "₹ 10,000 - 25,000 /month",
+    "duration": "1 Month",
+    "url": "https://internshala.com/internship/detail/part-time-sales-internship-in-delhi-at-aarogyalinq-private-limited1797770213",
+    "actively_hiring": true
+  },
+  {
+    "kind": "internship",
+    "title": "Campus Ambassador",
+    "company": "CollegeReviewz.com",
+    "duration": "1 Month",
+    "url": "https://internshala.com/internship/detail/campus-ambassador-programme-at-collegereviewzcom1797678069",
+    "actively_hiring": true
+  },
+  {
+    "kind": "job",
+    "title": "Brand Manager",
+    "company": "Echo Booom",
+    "location": "Delhi",
+    "url": "https://internshala.com/job/detail/fresher-brand-manager-job-in-delhi-at-echo-booom1797831532",
+    "actively_hiring": true
+  },
+  {
+    "kind": "job",
+    "title": "Corporate Sales Executive",
+    "company": "RegisterKaro",
+    "location": "Gurgaon",
+    "url": "https://internshala.com/job/detail/corporate-sales-executive-job-in-gurgaon-at-registerkaro1797829605",
+    "actively_hiring": true
+  },
+  {
+    "kind": "job",
+    "title": "Real Estate Sales Manager",
+    "company": "onetara realty",
+    "location": "Noida",
+    "url": "https://internshala.com/job/detail/real-estate-sales-manager-job-in-noida-at-onetara-realty1796645414",
+    "actively_hiring": false
+  },
+  {
+    "kind": "job",
+    "title": "Sales (BD) Executive",
+    "company": "Astrotalk",
+    "location": "Gurgaon",
+    "url": "https://internshala.com/job/detail/fresher-sales-bd-executive-job-in-gurgaon-at-astrotalk1797258974",
+    "actively_hiring": true
+  },
+  {
+    "kind": "job",
+    "title": "Junior Product Manager",
+    "company": "SpendOptix.ai",
+    "location": "Gurgaon",
+    "url": "https://internshala.com/job/detail/fresher-junior-product-manager-job-in-gurgaon-at-spendoptixai1796730877",
+    "actively_hiring": false
+  },
+  {
+    "kind": "job",
+    "title": "Client Relationship Executive",
+    "company": "Star Media Network Private Limited",
+    "location": "Delhi, Ghaziabad, Noida",
+    "url": "https://internshala.com/job/detail/fresher-client-relationship-executive-job-in-multiple-locations-at-star-media-network-private-limited1797747855",
     "actively_hiring": true
   }
 ]
