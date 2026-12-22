@@ -1,4 +1,49 @@
 {
+  "country-delight": {
+    "amount": "$788 Mn",
+    "title": "Decoding Country Delight's latest round: Founders' stake fall below 15%; valuation flat at $788 Mn",
+    "url": "https://entrackr.com/decoding/decoding-country-delights-latest-round-founders-stake-fall-below-15-valuation-flat-at-788-mn-12932180",
+    "date": "Mon, 21 Dec 2026 12:20:45 +0530",
+    "source": "Entrackr",
+    "history": [
+      {
+        "round": "Debt",
+        "title": "Exclusive Country Delight Raises Debt From Alteria Capital",
+        "url": "https://entrackr.com/exclusive/exclusive-country-delight-raises-debt-from-alteria-capital-11850132",
+        "date": "2026-05-19",
+        "source": "Entrackr"
+      },
+      {
+        "amount": "₹200 Cr",
+        "round": "Debt",
+        "title": "Country Delight Raises rs 200 cr in Debt From Alteria",
+        "url": "https://entrackr.com/news/country-delight-raises-rs-200-cr-in-debt-from-alteria-7375827",
+        "date": "2024-10-31",
+        "source": "Entrackr"
+      },
+      {
+        "round": "Debt",
+        "title": "Exclusive Country Delight Raises 9 mn Through Debt And Equity",
+        "url": "https://entrackr.com/2024/05/exclusive-country-delight-raises-9-mn-through-debt-and-equity/",
+        "date": "2024-05-31",
+        "source": "Entrackr"
+      },
+      {
+        "round": "Series E",
+        "title": "Country Delight Raises 20 mn in Series e Round",
+        "url": "https://entrackr.com/2024/01/country-delight-raises-20-mn-in-series-e-round/",
+        "date": "2024-01-05",
+        "source": "Entrackr"
+      },
+      {
+        "round": "Series D",
+        "title": "Exclusive Country Delight Raises 65 mn in Series d Round",
+        "url": "https://entrackr.com/2022/03/exclusive-country-delight-raises-65-mn-in-series-d-round/",
+        "date": "2022-03-26",
+        "source": "Entrackr"
+      }
+    ]
+  },
   "battery-smart": {
     "amount": "₹1,650 Cr",
     "round": "IPO",
@@ -60,51 +105,6 @@
         "url": "https://inc42.com/buzz/lab-grown-diamond-brand-jewelbox-in-talks-to-raise-%e2%82%b950-cr/",
         "date": "2026-07-10",
         "source": "Inc42"
-      }
-    ]
-  },
-  "country-delight": {
-    "amount": "$25 Mn",
-    "title": "Country Delight raises $25 Mn from Temasek",
-    "url": "https://entrackr.com/news/country-delight-raises-25-mn-from-temasek-12910649",
-    "date": "Tue, 15 Dec 2026 12:37:57 +0530",
-    "source": "Entrackr",
-    "history": [
-      {
-        "round": "Debt",
-        "title": "Exclusive Country Delight Raises Debt From Alteria Capital",
-        "url": "https://entrackr.com/exclusive/exclusive-country-delight-raises-debt-from-alteria-capital-11850132",
-        "date": "2026-05-19",
-        "source": "Entrackr"
-      },
-      {
-        "amount": "₹200 Cr",
-        "round": "Debt",
-        "title": "Country Delight Raises rs 200 cr in Debt From Alteria",
-        "url": "https://entrackr.com/news/country-delight-raises-rs-200-cr-in-debt-from-alteria-7375827",
-        "date": "2024-10-31",
-        "source": "Entrackr"
-      },
-      {
-        "round": "Debt",
-        "title": "Exclusive Country Delight Raises 9 mn Through Debt And Equity",
-        "url": "https://entrackr.com/2024/05/exclusive-country-delight-raises-9-mn-through-debt-and-equity/",
-        "date": "2024-05-31",
-        "source": "Entrackr"
-      },
-      {
-        "round": "Series E",
-        "title": "Country Delight Raises 20 mn in Series e Round",
-        "url": "https://entrackr.com/2024/01/country-delight-raises-20-mn-in-series-e-round/",
-        "date": "2024-01-05",
-        "source": "Entrackr"
-      },
-      {
-        "round": "Series D",
-        "title": "Exclusive Country Delight Raises 65 mn in Series d Round",
-        "url": "https://entrackr.com/2022/03/exclusive-country-delight-raises-65-mn-in-series-d-round/",
-        "date": "2022-03-26",
-        "source": "Entrackr"
       }
     ]
   },
