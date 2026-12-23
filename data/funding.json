@@ -1,4 +1,57 @@
 {
+  "battery-smart": {
+    "round": "IPO",
+    "title": "BlueGreen Ventures Makes Maiden Investment In IPO-Bound Battery Smart",
+    "url": "https://inc42.com/buzz/bluegreen-ventures-makes-first-fund-investment-in-battery-smart/",
+    "date": "Tue, 22 Dec 2026 10:54:15 +0000",
+    "source": "Inc42",
+    "history": [
+      {
+        "amount": "₹1,650 Cr",
+        "round": "IPO",
+        "title": "Battery Smart files DRHP to raise Rs 1,650 Cr through IPO",
+        "url": "https://entrackr.com/news/battery-smart-files-drhp-to-raise-rs-1650-cr-through-ipo-12927546",
+        "date": "Sat, 19 Dec 2026 12:37:11 +0530",
+        "source": "Entrackr"
+      },
+      {
+        "round": "Debt",
+        "title": "Battery Smart Secures 15 mn in Debt From Mirova",
+        "url": "https://entrackr.com/snippets/battery-smart-secures-15-mn-in-debt-from-mirova-11774330",
+        "date": "2026-04-28",
+        "source": "Entrackr"
+      },
+      {
+        "round": "Pre Series C",
+        "title": "Exclusive Battery Smart Kicks Off Pre Series c Funding Round",
+        "url": "https://entrackr.com/exclusive/exclusive-battery-smart-kicks-off-pre-series-c-funding-round-11176828",
+        "date": "2026-03-05",
+        "source": "Entrackr"
+      },
+      {
+        "round": "Series B",
+        "title": "Battery Smart Raises 65 mn in Series b Round",
+        "url": "https://entrackr.com/2024/06/battery-smart-raises-65-mn-in-series-b-round/",
+        "date": "2024-06-11",
+        "source": "Entrackr"
+      },
+      {
+        "round": "Pre Series B",
+        "title": "Tiger Global Backed Battery Smart Raises 33 mn in Pre Series b",
+        "url": "https://entrackr.com/2023/07/tiger-global-backed-battery-smart-raises-33-mn-in-pre-series-b/",
+        "date": "2023-07-06",
+        "source": "Entrackr"
+      }
+    ]
+  },
+  "acko": {
+    "amount": "₹550 Cr",
+    "title": "Acko Raised ₹550 Cr Ahead Of DRHP Filing, General Atlantic Invested ₹285 Cr",
+    "url": "https://inc42.com/buzz/acko-raised-%e2%82%b9550-cr-ahead-of-drhp-filing-general-atlantic-invested-%e2%82%b9285-cr/",
+    "date": "Tue, 22 Dec 2026 06:30:51 +0000",
+    "source": "Inc42",
+    "history": []
+  },
   "country-delight": {
     "amount": "$788 Mn",
     "title": "Decoding Country Delight's latest round: Founders' stake fall below 15%; valuation flat at $788 Mn",
@@ -40,44 +93,6 @@
         "title": "Exclusive Country Delight Raises 65 mn in Series d Round",
         "url": "https://entrackr.com/2022/03/exclusive-country-delight-raises-65-mn-in-series-d-round/",
         "date": "2022-03-26",
-        "source": "Entrackr"
-      }
-    ]
-  },
-  "battery-smart": {
-    "amount": "₹1,650 Cr",
-    "round": "IPO",
-    "title": "Battery Smart files DRHP to raise Rs 1,650 Cr through IPO",
-    "url": "https://entrackr.com/news/battery-smart-files-drhp-to-raise-rs-1650-cr-through-ipo-12927546",
-    "date": "Sat, 19 Dec 2026 12:37:11 +0530",
-    "source": "Entrackr",
-    "history": [
-      {
-        "round": "Debt",
-        "title": "Battery Smart Secures 15 mn in Debt From Mirova",
-        "url": "https://entrackr.com/snippets/battery-smart-secures-15-mn-in-debt-from-mirova-11774330",
-        "date": "2026-04-28",
-        "source": "Entrackr"
-      },
-      {
-        "round": "Pre Series C",
-        "title": "Exclusive Battery Smart Kicks Off Pre Series c Funding Round",
-        "url": "https://entrackr.com/exclusive/exclusive-battery-smart-kicks-off-pre-series-c-funding-round-11176828",
-        "date": "2026-03-05",
-        "source": "Entrackr"
-      },
-      {
-        "round": "Series B",
-        "title": "Battery Smart Raises 65 mn in Series b Round",
-        "url": "https://entrackr.com/2024/06/battery-smart-raises-65-mn-in-series-b-round/",
-        "date": "2024-06-11",
-        "source": "Entrackr"
-      },
-      {
-        "round": "Pre Series B",
-        "title": "Tiger Global Backed Battery Smart Raises 33 mn in Pre Series b",
-        "url": "https://entrackr.com/2023/07/tiger-global-backed-battery-smart-raises-33-mn-in-pre-series-b/",
-        "date": "2023-07-06",
         "source": "Entrackr"
       }
     ]
