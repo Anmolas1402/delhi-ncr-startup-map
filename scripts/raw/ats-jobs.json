@@ -63,6 +63,18 @@
       "source": "careers"
     },
     {
+      "title": "DevOps Engineer",
+      "url": "https://apply.workable.com/j/89E45FFAC7",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "DevOps Engineer",
+      "url": "https://apply.workable.com/j/89E45FFAC7",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
       "title": "Financial Analyst - Accounting",
       "url": "https://apply.workable.com/j/B0BF163310",
       "location": "Noida, India",
@@ -78,6 +90,30 @@
       "title": "Moveworks Developer",
       "url": "https://apply.workable.com/j/0BF0DD8895",
       "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Performance Tester - BMC",
+      "url": "https://apply.workable.com/j/68F757A32B",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Senior ServiceNow Hardware Asset Management Developer",
+      "url": "https://apply.workable.com/j/0F51D52A85",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Senior ServiceNow IRM Developer",
+      "url": "https://apply.workable.com/j/1A4447E06F",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Senior ServiceNow Software Asset Management Developer",
+      "url": "https://apply.workable.com/j/C75B246C4C",
+      "location": "Noida, India",
       "source": "careers"
     },
     {
@@ -159,6 +195,14 @@
       "source": "careers"
     }
   ],
+  "xebia-india": [
+    {
+      "title": "Identity & Access Management Architect ",
+      "url": "https://job-boards.greenhouse.io/xebiaapac/jobs/6231828004",
+      "location": "Gurgaon",
+      "source": "careers"
+    }
+  ],
   "teleport": [
     {
       "title": "Manager, Air Partners",
@@ -176,14 +220,6 @@
       "title": "System Reliability Engineer / T2 Support Engineer",
       "url": "https://apply.workable.com/j/878A07AD45",
       "location": "Gurugram, India",
-      "source": "careers"
-    }
-  ],
-  "xebia-india": [
-    {
-      "title": "Identity & Access Management Architect ",
-      "url": "https://job-boards.greenhouse.io/xebiaapac/jobs/6231828004",
-      "location": "Gurgaon",
       "source": "careers"
     }
   ],
@@ -280,6 +316,14 @@
       "title": "12.Employee Referral (PayPay India)  - For Internal Use Only",
       "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4055032006",
       "location": "Gurugram,India",
+      "source": "careers"
+    }
+  ],
+  "ontic": [
+    {
+      "title": "Senior Software Engineer (iOS Developer)",
+      "url": "https://jobs.ashbyhq.com/Ontic/cf5b7f81-d1d1-4ae6-9894-da3aa4775e86",
+      "location": "Noida, India",
       "source": "careers"
     }
   ],
@@ -383,19 +427,25 @@
       "source": "careers"
     }
   ],
-  "ontic": [
-    {
-      "title": "Senior Software Engineer (iOS Developer)",
-      "url": "https://jobs.ashbyhq.com/Ontic/cf5b7f81-d1d1-4ae6-9894-da3aa4775e86",
-      "location": "Noida, India",
-      "source": "careers"
-    }
-  ],
   "map": [
     {
       "title": "Lead QA Engineer",
       "url": "https://job-boards.greenhouse.io/map/jobs/8441199002",
       "location": "New Delhi, Delhi, India",
+      "source": "careers"
+    }
+  ],
+  "wizikey": [
+    {
+      "title": "Data Entry Operator ",
+      "url": "https://careers.smartrecruiters.com/Wizikey/744000168200841",
+      "location": "Gurugram, in",
+      "source": "careers"
+    },
+    {
+      "title": "Strategic Lead – Public Relations (Global)",
+      "url": "https://careers.smartrecruiters.com/Wizikey/744000165245699",
+      "location": "Gurugram, in",
       "source": "careers"
     }
   ],
@@ -436,20 +486,6 @@
       "title": "Join AlphaSense India Talent Community",
       "url": "https://job-boards.greenhouse.io/alphasense/jobs/7119398002",
       "location": "Delhi",
-      "source": "careers"
-    }
-  ],
-  "wizikey": [
-    {
-      "title": "Data Entry Operator ",
-      "url": "https://careers.smartrecruiters.com/Wizikey/744000168200841",
-      "location": "Gurugram, in",
-      "source": "careers"
-    },
-    {
-      "title": "Strategic Lead – Public Relations (Global)",
-      "url": "https://careers.smartrecruiters.com/Wizikey/744000165245699",
-      "location": "Gurugram, in",
       "source": "careers"
     }
   ],
