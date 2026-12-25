@@ -57,19 +57,19 @@
       "source": "careers"
     },
     {
-      "title": "Business Development Manager",
+      "title": "Business Development Manager (BDM)",
       "url": "https://apply.workable.com/j/16CA7F50D8",
       "location": "Noida, India",
       "source": "careers"
     },
     {
-      "title": "DevOps Engineer",
+      "title": "DevOps Engineer (Freelancer)",
       "url": "https://apply.workable.com/j/89E45FFAC7",
       "location": "Noida, India",
       "source": "careers"
     },
     {
-      "title": "DevOps Engineer",
+      "title": "DevOps Engineer (Freelancer)",
       "url": "https://apply.workable.com/j/89E45FFAC7",
       "location": "Gurugram, India",
       "source": "careers"
@@ -83,6 +83,12 @@
     {
       "title": "Financial Analyst - Accounting",
       "url": "https://apply.workable.com/j/B0BF163310",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "HDM Developer (BMC Helix Data Manager)",
+      "url": "https://apply.workable.com/j/64983C5BF1",
       "location": "Gurugram, India",
       "source": "careers"
     },
@@ -93,13 +99,13 @@
       "source": "careers"
     },
     {
-      "title": "Performance Tester - BMC",
+      "title": "Performance Tester - BMC (Freelancer)",
       "url": "https://apply.workable.com/j/68F757A32B",
       "location": "Gurgaon, India",
       "source": "careers"
     },
     {
-      "title": "Senior ServiceNow Hardware Asset Management Developer",
+      "title": "Senior ServiceNow Hardware Asset Management Developer ( HAM )",
       "url": "https://apply.workable.com/j/0F51D52A85",
       "location": "Noida, India",
       "source": "careers"
@@ -111,7 +117,7 @@
       "source": "careers"
     },
     {
-      "title": "Senior ServiceNow Software Asset Management Developer",
+      "title": "Senior ServiceNow Software Asset Management (SAM) Developer",
       "url": "https://apply.workable.com/j/C75B246C4C",
       "location": "Noida, India",
       "source": "careers"
@@ -147,14 +153,6 @@
       "source": "careers"
     }
   ],
-  "athena-education": [
-    {
-      "title": "Technical Director- Writing",
-      "url": "https://jobs.lever.co/athena-education/4b1432e7-7ed4-4502-9441-506861d6ebe9",
-      "location": "Gurugram",
-      "source": "careers"
-    }
-  ],
   "aljomaih-energy-and-water-company": [
     {
       "title": "Techno commercial Senior Manager - Utility-Scale BESS & PV",
@@ -165,6 +163,32 @@
     {
       "title": "Techno Commercial Senior Manager - Wind",
       "url": "https://apply.workable.com/j/B26D12E5F2",
+      "location": "Gurugram, India",
+      "source": "careers"
+    }
+  ],
+  "teleport": [
+    {
+      "title": "Manager, Air Partners",
+      "url": "https://apply.workable.com/j/E6BEAC4A2A",
+      "location": "Delhi, India",
+      "source": "careers"
+    },
+    {
+      "title": "Product Specialist I",
+      "url": "https://apply.workable.com/j/74501DD0E8",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Software Engineer",
+      "url": "https://apply.workable.com/j/74C485D51E",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "System Reliability Engineer / T2 Support Engineer",
+      "url": "https://apply.workable.com/j/878A07AD45",
       "location": "Gurugram, India",
       "source": "careers"
     }
@@ -203,34 +227,6 @@
       "source": "careers"
     }
   ],
-  "teleport": [
-    {
-      "title": "Manager, Air Partners",
-      "url": "https://apply.workable.com/j/E6BEAC4A2A",
-      "location": "Delhi, India",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Software Engineer",
-      "url": "https://apply.workable.com/j/74C485D51E",
-      "location": "Gurugram, India",
-      "source": "careers"
-    },
-    {
-      "title": "System Reliability Engineer / T2 Support Engineer",
-      "url": "https://apply.workable.com/j/878A07AD45",
-      "location": "Gurugram, India",
-      "source": "careers"
-    }
-  ],
-  "razorpay": [
-    {
-      "title": "Associate Manager, Banking Alliances",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4765710005",
-      "location": "Gurugram",
-      "source": "careers"
-    }
-  ],
   "taylor-and-francis-group": [
     {
       "title": "Sr. Customer Success Executive",
@@ -242,6 +238,66 @@
       "title": " Editor - Content Review",
       "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000164468949",
       "location": "New Delhi, in",
+      "source": "careers"
+    }
+  ],
+  "trackier": [
+    {
+      "title": "Business Development Representative - Apptrove",
+      "url": "https://apply.workable.com/j/72C52AF55B",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Business Development Representative - Trackier",
+      "url": "https://apply.workable.com/j/63CCB35972",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Customer Support Executive - Apptrove",
+      "url": "https://apply.workable.com/j/E59881E12D",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Business Development Representative - Apptrove",
+      "url": "https://apply.workable.com/j/C23D61BB0A",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Business Development Representative - Trackier",
+      "url": "https://apply.workable.com/j/0B96C287AF",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Product Manager",
+      "url": "https://apply.workable.com/j/14A8660015",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Web Developer (Marketing Technology & Integrations)",
+      "url": "https://apply.workable.com/j/E72B6CAB4A",
+      "location": "Noida, India",
+      "source": "careers"
+    }
+  ],
+  "razorpay": [
+    {
+      "title": "Associate Manager, Banking Alliances",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4765710005",
+      "location": "Gurugram",
+      "source": "careers"
+    }
+  ],
+  "ontic": [
+    {
+      "title": "Senior Software Engineer (iOS Developer)",
+      "url": "https://jobs.ashbyhq.com/Ontic/cf5b7f81-d1d1-4ae6-9894-da3aa4775e86",
+      "location": "Noida, India",
       "source": "careers"
     }
   ],
@@ -319,111 +375,11 @@
       "source": "careers"
     }
   ],
-  "ontic": [
+  "athena-education": [
     {
-      "title": "Senior Software Engineer (iOS Developer)",
-      "url": "https://jobs.ashbyhq.com/Ontic/cf5b7f81-d1d1-4ae6-9894-da3aa4775e86",
-      "location": "Noida, India",
-      "source": "careers"
-    }
-  ],
-  "trackier": [
-    {
-      "title": "Business Development Representative - Apptrove",
-      "url": "https://apply.workable.com/j/72C52AF55B",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Business Development Representative - Trackier",
-      "url": "https://apply.workable.com/j/63CCB35972",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Customer Support Executive - Apptrove",
-      "url": "https://apply.workable.com/j/E59881E12D",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Business Development Representative - Apptrove",
-      "url": "https://apply.workable.com/j/C23D61BB0A",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Business Development Representative - Trackier",
-      "url": "https://apply.workable.com/j/0B96C287AF",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Product Manager",
-      "url": "https://apply.workable.com/j/14A8660015",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Web Developer (Marketing Technology & Integrations)",
-      "url": "https://apply.workable.com/j/E72B6CAB4A",
-      "location": "Noida, India",
-      "source": "careers"
-    }
-  ],
-  "welocalize": [
-    {
-      "title": "Associate Project Manager- Gen AI Operations",
-      "url": "https://jobs.lever.co/weloglobal/b1e0450f-3f8e-4c0d-8db5-f2e40278f8fa",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Associate Software Localization Engineer",
-      "url": "https://jobs.lever.co/weloglobal/0316fd7c-6dcd-455a-8f6c-cc2fb986be95",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Associate Technical Publication Engineer",
-      "url": "https://jobs.lever.co/weloglobal/7903f79a-fe0f-46e3-ac8b-83b607574453",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Associate Testing QA Engineer",
-      "url": "https://jobs.lever.co/weloglobal/0628962f-fd19-4bf9-92f0-d067e8115a12",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Customer Success Manager",
-      "url": "https://jobs.lever.co/weloglobal/c0792264-2e09-4e9a-8d1f-1e0305ce9acf",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Desktop Publishing Engineer",
-      "url": "https://jobs.lever.co/weloglobal/1b7d7a47-d3ee-46d3-ae07-59578cb5ce84",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Hindi Linguist",
-      "url": "https://jobs.lever.co/weloglobal/b1209960-15d0-4bca-883f-0304548215c0",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Project Coordinator - Generative AI Data Operations",
-      "url": "https://jobs.lever.co/weloglobal/ba3c06b6-2010-46ec-957f-ab6ac2f766b5",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Talent Specialist",
-      "url": "https://jobs.lever.co/weloglobal/e1bb0819-3f05-4514-9530-b1d4b76b0c7c",
-      "location": "Gurgaon, India",
+      "title": "Technical Director- Writing",
+      "url": "https://jobs.lever.co/athena-education/4b1432e7-7ed4-4502-9441-506861d6ebe9",
+      "location": "Gurugram",
       "source": "careers"
     }
   ],
@@ -460,6 +416,134 @@
       "title": "Senior Software Development Engineer in Test (Cypress)",
       "url": "https://job-boards.greenhouse.io/onarchipelago/jobs/4709368006",
       "location": "India; Noida, Uttar Pradesh, India",
+      "source": "careers"
+    }
+  ],
+  "interpath": [
+    {
+      "title": "Accounting Manager",
+      "url": "https://apply.workable.com/j/0D27462315",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "AI - COE Lead (India) | Associate Director",
+      "url": "https://apply.workable.com/j/06DB6B028D",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "AI Business Partner (Co-Creation) | Senior Associate",
+      "url": "https://apply.workable.com/j/43F7F00D81",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "AI Data & Platform Engineer | Senior Associate",
+      "url": "https://apply.workable.com/j/33F0F1D5AC",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "AI Engineer | Assistant Manager / Manager",
+      "url": "https://apply.workable.com/j/6F6D72E3B6",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Assistant Manager - Business Development & Pitch Support | Financial Services",
+      "url": "https://apply.workable.com/j/928DA16D66",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Client & Engagement Compliance Reviews | Assistant Manager",
+      "url": "https://apply.workable.com/j/093CC7827E",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Confidential Conflicts Resolution | Manager",
+      "url": "https://apply.workable.com/j/7DCC38AD2E",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Financial Due Diligence | TS | Assistant Manager",
+      "url": "https://apply.workable.com/j/8EEF83FB04",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Financial Due Diligence | TS | Financial Services | Associate Director",
+      "url": "https://apply.workable.com/j/B89D9B56F7",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Financial Due Diligence | TS | Manager",
+      "url": "https://apply.workable.com/j/D5B1FF4C82",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Financial Due Diligence | TS | Senior Associate",
+      "url": "https://apply.workable.com/j/4D1ECD3796",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Integrations - Assistant Manager",
+      "url": "https://apply.workable.com/j/EC62C1AE39",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "L&D | Technical Training | Manager",
+      "url": "https://apply.workable.com/j/53AA7F31DB",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Learning & Development | Assistant Manager",
+      "url": "https://apply.workable.com/j/E68739E97E",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "PowerPoint Designer | BD | Associate",
+      "url": "https://apply.workable.com/j/6BC38C0C4E",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Talent Acquisition | Assistant Manager",
+      "url": "https://apply.workable.com/j/18994A1688",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "UK Tax Compliance | Assistant Manager",
+      "url": "https://apply.workable.com/j/42D59CC442",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "UK Tax Compliance | Associate Director",
+      "url": "https://apply.workable.com/j/E22480604B",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Value Creation - Strategy - Associate Director",
+      "url": "https://apply.workable.com/j/CFEF194C8F",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Value Creation | Data and Analytics | Assistant Manager",
+      "url": "https://apply.workable.com/j/3D19B5AC22",
+      "location": "Gurugram, India",
       "source": "careers"
     }
   ],
@@ -683,131 +767,91 @@
       "source": "careers"
     }
   ],
-  "interpath": [
+  "arket": [
     {
-      "title": "Accounting Manager",
-      "url": "https://apply.workable.com/j/0D27462315",
-      "location": "Gurugram, India",
+      "title": "Sales Advisor",
+      "url": "https://careers.smartrecruiters.com/HMGroup/744000168886661",
+      "location": "Faridabad, in",
       "source": "careers"
     },
     {
-      "title": "AI - COE Lead (India) | Associate Director",
-      "url": "https://apply.workable.com/j/06DB6B028D",
-      "location": "Gurugram, India",
+      "title": "Sales Advisor",
+      "url": "https://careers.smartrecruiters.com/HMGroup/744000168887379",
+      "location": "Gurgaon, in",
       "source": "careers"
     },
     {
-      "title": "AI Business Partner (Co-Creation) | Senior Associate",
-      "url": "https://apply.workable.com/j/43F7F00D81",
-      "location": "Gurugram, India",
+      "title": "Sales Advisor-Part Time",
+      "url": "https://careers.smartrecruiters.com/HMGroup/744000168887209",
+      "location": "Noida, in",
       "source": "careers"
     },
     {
-      "title": "AI Data & Platform Engineer | Senior Associate",
-      "url": "https://apply.workable.com/j/33F0F1D5AC",
-      "location": "Gurugram, India",
+      "title": "Sales Advisor-Part Time",
+      "url": "https://careers.smartrecruiters.com/HMGroup/744000168887169",
+      "location": "Gurgaon, in",
+      "source": "careers"
+    }
+  ],
+  "welocalize": [
+    {
+      "title": "Associate Project Manager- Gen AI Operations",
+      "url": "https://jobs.lever.co/weloglobal/b1e0450f-3f8e-4c0d-8db5-f2e40278f8fa",
+      "location": "Gurgaon, India",
       "source": "careers"
     },
     {
-      "title": "AI Engineer | Assistant Manager / Manager",
-      "url": "https://apply.workable.com/j/6F6D72E3B6",
-      "location": "Gurugram, India",
+      "title": "Associate Software Localization Engineer",
+      "url": "https://jobs.lever.co/weloglobal/0316fd7c-6dcd-455a-8f6c-cc2fb986be95",
+      "location": "Gurgaon, India",
       "source": "careers"
     },
     {
-      "title": "Assistant Manager - Business Development & Pitch Support | Financial Services",
-      "url": "https://apply.workable.com/j/928DA16D66",
-      "location": "Gurugram, India",
+      "title": "Associate Technical Publication Engineer",
+      "url": "https://jobs.lever.co/weloglobal/7903f79a-fe0f-46e3-ac8b-83b607574453",
+      "location": "Gurgaon, India",
       "source": "careers"
     },
     {
-      "title": "Client & Engagement Compliance Reviews | Assistant Manager",
-      "url": "https://apply.workable.com/j/093CC7827E",
-      "location": "Gurugram, India",
+      "title": "Associate Testing QA Engineer",
+      "url": "https://jobs.lever.co/weloglobal/0628962f-fd19-4bf9-92f0-d067e8115a12",
+      "location": "Gurgaon, India",
       "source": "careers"
     },
     {
-      "title": "Confidential Conflicts Resolution | Manager",
-      "url": "https://apply.workable.com/j/7DCC38AD2E",
-      "location": "Gurugram, India",
+      "title": "Customer Success Manager",
+      "url": "https://jobs.lever.co/weloglobal/c0792264-2e09-4e9a-8d1f-1e0305ce9acf",
+      "location": "Noida, India",
       "source": "careers"
     },
     {
-      "title": "Financial Due Diligence | TS | Assistant Manager",
-      "url": "https://apply.workable.com/j/8EEF83FB04",
-      "location": "Gurugram, India",
+      "title": "Desktop Publishing Engineer",
+      "url": "https://jobs.lever.co/weloglobal/1b7d7a47-d3ee-46d3-ae07-59578cb5ce84",
+      "location": "Gurgaon, India",
       "source": "careers"
     },
     {
-      "title": "Financial Due Diligence | TS | Financial Services | Associate Director",
-      "url": "https://apply.workable.com/j/B89D9B56F7",
-      "location": "Gurugram, India",
+      "title": "Hindi Linguist",
+      "url": "https://jobs.lever.co/weloglobal/b1209960-15d0-4bca-883f-0304548215c0",
+      "location": "Gurgaon, India",
       "source": "careers"
     },
     {
-      "title": "Financial Due Diligence | TS | Manager",
-      "url": "https://apply.workable.com/j/D5B1FF4C82",
-      "location": "Gurugram, India",
+      "title": "Project Coordinator - Generative AI Data Operations",
+      "url": "https://jobs.lever.co/weloglobal/ba3c06b6-2010-46ec-957f-ab6ac2f766b5",
+      "location": "Gurgaon, India",
       "source": "careers"
     },
     {
-      "title": "Financial Due Diligence | TS | Senior Associate",
-      "url": "https://apply.workable.com/j/4D1ECD3796",
-      "location": "Gurugram, India",
+      "title": "Software Localization Engineer",
+      "url": "https://jobs.lever.co/weloglobal/8ca2e39c-ee06-48ef-9f41-e3ddb7e5bd1a",
+      "location": "Gurgaon, India",
       "source": "careers"
     },
     {
-      "title": "Integrations - Assistant Manager",
-      "url": "https://apply.workable.com/j/EC62C1AE39",
-      "location": "Gurugram, India",
-      "source": "careers"
-    },
-    {
-      "title": "L&D | Technical Training | Manager",
-      "url": "https://apply.workable.com/j/53AA7F31DB",
-      "location": "Gurugram, India",
-      "source": "careers"
-    },
-    {
-      "title": "Learning & Development | Assistant Manager",
-      "url": "https://apply.workable.com/j/E68739E97E",
-      "location": "Gurugram, India",
-      "source": "careers"
-    },
-    {
-      "title": "PowerPoint Designer | BD | Associate",
-      "url": "https://apply.workable.com/j/6BC38C0C4E",
-      "location": "Gurugram, India",
-      "source": "careers"
-    },
-    {
-      "title": "Talent Acquisition | Assistant Manager",
-      "url": "https://apply.workable.com/j/18994A1688",
-      "location": "Gurugram, India",
-      "source": "careers"
-    },
-    {
-      "title": "UK Tax Compliance | Assistant Manager",
-      "url": "https://apply.workable.com/j/42D59CC442",
-      "location": "Gurugram, India",
-      "source": "careers"
-    },
-    {
-      "title": "UK Tax Compliance | Associate Director",
-      "url": "https://apply.workable.com/j/E22480604B",
-      "location": "Gurugram, India",
-      "source": "careers"
-    },
-    {
-      "title": "Value Creation - Strategy - Associate Director",
-      "url": "https://apply.workable.com/j/CFEF194C8F",
-      "location": "Gurugram, India",
-      "source": "careers"
-    },
-    {
-      "title": "Value Creation | Data and Analytics | Assistant Manager",
-      "url": "https://apply.workable.com/j/3D19B5AC22",
-      "location": "Gurugram, India",
+      "title": "Talent Specialist",
+      "url": "https://jobs.lever.co/weloglobal/e1bb0819-3f05-4514-9530-b1d4b76b0c7c",
+      "location": "Gurgaon, India",
       "source": "careers"
     }
   ]
