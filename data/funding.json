@@ -44,44 +44,6 @@
       }
     ]
   },
-  "battery-smart": {
-    "amount": "₹1,650 Cr",
-    "round": "IPO",
-    "title": "Battery Smart files DRHP to raise Rs 1,650 Cr through IPO",
-    "url": "https://entrackr.com/news/battery-smart-files-drhp-to-raise-rs-1650-cr-through-ipo-12927546",
-    "date": "Sat, 19 Dec 2026 12:37:11 +0530",
-    "source": "Entrackr",
-    "history": [
-      {
-        "round": "Debt",
-        "title": "Battery Smart Secures 15 mn in Debt From Mirova",
-        "url": "https://entrackr.com/snippets/battery-smart-secures-15-mn-in-debt-from-mirova-11774330",
-        "date": "2026-04-28",
-        "source": "Entrackr"
-      },
-      {
-        "round": "Pre Series C",
-        "title": "Exclusive Battery Smart Kicks Off Pre Series c Funding Round",
-        "url": "https://entrackr.com/exclusive/exclusive-battery-smart-kicks-off-pre-series-c-funding-round-11176828",
-        "date": "2026-03-05",
-        "source": "Entrackr"
-      },
-      {
-        "round": "Series B",
-        "title": "Battery Smart Raises 65 mn in Series b Round",
-        "url": "https://entrackr.com/2024/06/battery-smart-raises-65-mn-in-series-b-round/",
-        "date": "2024-06-11",
-        "source": "Entrackr"
-      },
-      {
-        "round": "Pre Series B",
-        "title": "Tiger Global Backed Battery Smart Raises 33 mn in Pre Series b",
-        "url": "https://entrackr.com/2023/07/tiger-global-backed-battery-smart-raises-33-mn-in-pre-series-b/",
-        "date": "2023-07-06",
-        "source": "Entrackr"
-      }
-    ]
-  },
   "yuma-energy": {
     "amount": "$35 Mn",
     "title": "Yuma Energy Bags $35 Mn To Expand Its Battery Swapping Network",
@@ -1504,6 +1466,36 @@
     "date": "2026-04-29",
     "source": "Entrackr",
     "history": []
+  },
+  "battery-smart": {
+    "round": "Debt",
+    "title": "Battery Smart Secures 15 mn in Debt From Mirova",
+    "url": "https://entrackr.com/snippets/battery-smart-secures-15-mn-in-debt-from-mirova-11774330",
+    "date": "2026-04-28",
+    "source": "Entrackr",
+    "history": [
+      {
+        "round": "Pre Series C",
+        "title": "Exclusive Battery Smart Kicks Off Pre Series c Funding Round",
+        "url": "https://entrackr.com/exclusive/exclusive-battery-smart-kicks-off-pre-series-c-funding-round-11176828",
+        "date": "2026-03-05",
+        "source": "Entrackr"
+      },
+      {
+        "round": "Series B",
+        "title": "Battery Smart Raises 65 mn in Series b Round",
+        "url": "https://entrackr.com/2024/06/battery-smart-raises-65-mn-in-series-b-round/",
+        "date": "2024-06-11",
+        "source": "Entrackr"
+      },
+      {
+        "round": "Pre Series B",
+        "title": "Tiger Global Backed Battery Smart Raises 33 mn in Pre Series b",
+        "url": "https://entrackr.com/2023/07/tiger-global-backed-battery-smart-raises-33-mn-in-pre-series-b/",
+        "date": "2023-07-06",
+        "source": "Entrackr"
+      }
+    ]
   },
   "house-of-chikankari": {
     "amount": "₹25 Cr",
