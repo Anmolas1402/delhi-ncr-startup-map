@@ -1,0 +1,2412 @@
+[
+  {
+    "companyName": "Barco",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "http://www.barco.com",
+    "companyIndustry": "Technology, Information and Media",
+    "companyEmployeeCount": 4672,
+    "companyFoundedDate": "1934",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "EY",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "http://www.ey.com",
+    "companyIndustry": "Professional Services",
+    "companyEmployeeCount": 423007,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 5
+  },
+  {
+    "companyName": "Coalition for Disaster Resilient Infrastructure",
+    "location": "New Delhi, Delhi, India",
+    "companyWebsite": "https://cdri.world/",
+    "companyIndustry": "Government Relations Services",
+    "companyEmployeeCount": 93,
+    "companyFoundedDate": "2019",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Otis Elevator Co.",
+    "location": "New Delhi, Delhi, India",
+    "companyWebsite": "http://www.otis.com",
+    "companyIndustry": "Consumer Services",
+    "companyEmployeeCount": 30036,
+    "companyFoundedDate": "1853",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Policybazaar.com",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "http://www.policybazaar.com",
+    "companyIndustry": "Insurance",
+    "companyEmployeeCount": 15619,
+    "companyFoundedDate": "2008",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Wellversed",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "http://wellversed.in",
+    "companyIndustry": "Retail Health and Personal Care Products",
+    "companyEmployeeCount": 270,
+    "companyFoundedDate": "2018",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "UST",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "http://www.ust.com",
+    "companyIndustry": "IT Services and IT Consulting",
+    "companyEmployeeCount": 41150,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 3
+  },
+  {
+    "companyName": "Gomaterial.in",
+    "location": "Delhi, India",
+    "companyWebsite": "https://gomaterial.in",
+    "companyIndustry": "Wholesale Building Materials",
+    "companyEmployeeCount": 6,
+    "companyFoundedDate": "2024",
+    "dynamicFilterMatch": true,
+    "jobs": 2
+  },
+  {
+    "companyName": "Onsitego",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "https://onsitego.com",
+    "companyIndustry": "Consumer Services",
+    "companyEmployeeCount": 835,
+    "companyFoundedDate": "2010",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "CAREERBLOC ~",
+    "location": "Delhi, Delhi, India",
+    "companyWebsite": "www.careerbloc.co.in",
+    "companyIndustry": "Professional Training and Coaching",
+    "companyEmployeeCount": 9,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 2
+  },
+  {
+    "companyName": "JITSY",
+    "location": "Delhi, Delhi, India",
+    "companyWebsite": "www.jitsy.in",
+    "companyIndustry": "Wholesale Chemical and Allied Products",
+    "companyEmployeeCount": 1,
+    "companyFoundedDate": "2024",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Medanta",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "http://www.medanta.org",
+    "companyIndustry": "Hospitals and Health Care",
+    "companyEmployeeCount": 8888,
+    "companyFoundedDate": "2009",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "CHANEL",
+    "location": "New Delhi, Delhi, India",
+    "companyWebsite": "http://www.chanel.com",
+    "companyIndustry": "Retail Luxury Goods and Jewelry",
+    "companyEmployeeCount": 31286,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Hike Education",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "http://www.hikeeducation.com",
+    "companyIndustry": "Education Administration Programs",
+    "companyEmployeeCount": 339,
+    "companyFoundedDate": "2014",
+    "dynamicFilterMatch": true,
+    "jobs": 3
+  },
+  {
+    "companyName": "Starbic Business Solutions Pvt Ltd",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "http://starbic.com/",
+    "companyIndustry": "Transportation, Logistics, Supply Chain and Storage",
+    "companyEmployeeCount": 41,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Iconic Fashion India",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "http://www.iconicindia.com/",
+    "companyIndustry": "Retail Apparel and Fashion",
+    "companyEmployeeCount": 548,
+    "companyFoundedDate": "2013",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "The Career Company | India",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "www.thecareercompany.in/",
+    "companyIndustry": "Professional Training and Coaching",
+    "companyEmployeeCount": 28,
+    "companyFoundedDate": "2023",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Aimlay Pvt Ltd ( Recruitment )",
+    "location": "Delhi, Delhi, India",
+    "companyWebsite": "https://www.aimlay.com/",
+    "companyIndustry": "Education Management",
+    "companyEmployeeCount": 39,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 2
+  },
+  {
+    "companyName": "HexaHealth",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "https://www.hexahealth.com",
+    "companyIndustry": "Hospitals and Health Care",
+    "companyEmployeeCount": 371,
+    "companyFoundedDate": "2021",
+    "dynamicFilterMatch": true,
+    "jobs": 2
+  },
+  {
+    "companyName": "UCFILMS INTERNATIONAL PVT. LTD.",
+    "location": "New Delhi, Delhi, India",
+    "companyWebsite": "https://ucppf.com/",
+    "companyIndustry": "Wholesale Import and Export",
+    "companyEmployeeCount": 4,
+    "companyFoundedDate": "2024",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "WhiteSlips Job Management Consultants",
+    "location": "Gurgaon Rural, Haryana, India",
+    "companyWebsite": "https://www.whiteslips.com/",
+    "companyIndustry": "Staffing and Recruiting",
+    "companyEmployeeCount": 72,
+    "companyFoundedDate": "2020",
+    "dynamicFilterMatch": false,
+    "jobs": 1
+  },
+  {
+    "companyName": "JAC Recruitment",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "https://www.jacgroup.com/",
+    "companyIndustry": "Staffing and Recruiting",
+    "companyEmployeeCount": 3475,
+    "companyFoundedDate": "1975",
+    "dynamicFilterMatch": false,
+    "jobs": 1
+  },
+  {
+    "companyName": "SUN PHARMA",
+    "location": "Gurgaon, Haryana, India",
+    "companyWebsite": "http://www.sunpharma.com",
+    "companyIndustry": "Pharmaceutical Manufacturing",
+    "companyEmployeeCount": 51360,
+    "companyFoundedDate": "1983",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Caper Travel - India & The Globe",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "http://www.capertravelindia.com",
+    "companyIndustry": "Hospitality",
+    "companyEmployeeCount": 121,
+    "companyFoundedDate": "1998",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Homafy",
+    "location": "New Delhi, Delhi, India",
+    "companyWebsite": "http://www.homafy.com",
+    "companyIndustry": "Manufacturing",
+    "companyEmployeeCount": 9,
+    "companyFoundedDate": "2020",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "IQI India",
+    "location": "New Delhi, Delhi, India",
+    "companyWebsite": "https://www.iqiglobal.com/in",
+    "companyIndustry": "Real Estate",
+    "companyEmployeeCount": 36,
+    "companyFoundedDate": "2020",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Rajkamal Barscan Systems Pvt. Ltd",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "https://rajkamalbarscan.com/",
+    "companyIndustry": "Information Technology & Services",
+    "companyEmployeeCount": 67,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 2
+  },
+  {
+    "companyName": "Sycorian Matrimonial Services Ltd.",
+    "location": "New Delhi, Delhi, India",
+    "companyWebsite": "http://www.sycoriaan.com",
+    "companyIndustry": "Facilities Services",
+    "companyEmployeeCount": 57,
+    "companyFoundedDate": "1996",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "LR TAXI SERVICES",
+    "location": "South Delhi, Delhi, India",
+    "companyWebsite": "https://www.lrtaxiservice.com/",
+    "companyIndustry": "Taxi and Limousine Services",
+    "companyEmployeeCount": 8,
+    "companyFoundedDate": "2008",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "IBM",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "http://www.ibm.com",
+    "companyIndustry": "IT Services and IT Consulting",
+    "companyEmployeeCount": 346357,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 14
+  },
+  {
+    "companyName": "NTT DATA, Inc.",
+    "location": "Delhi, Delhi, India",
+    "companyWebsite": "https://services.global.ntt/",
+    "companyIndustry": "IT Services and IT Consulting",
+    "companyEmployeeCount": 62500,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "LearningShala",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "https://learningshala.com",
+    "companyIndustry": "Higher Education",
+    "companyEmployeeCount": 145,
+    "companyFoundedDate": "2017",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Alvarez & Marsal",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "http://www.alvarezandmarsal.com",
+    "companyIndustry": "Business Consulting and Services",
+    "companyEmployeeCount": 14944,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "American Express",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "https://www.americanexpress.com/",
+    "companyIndustry": "Financial Services",
+    "companyEmployeeCount": 100191,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 2
+  },
+  {
+    "companyName": "PwC India",
+    "location": "Delhi, India",
+    "companyWebsite": "http://www.pwc.in",
+    "companyIndustry": "Business Consulting and Services",
+    "companyEmployeeCount": 30480,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 3
+  },
+  {
+    "companyName": "Saarthi",
+    "location": "Delhi, Delhi, India",
+    "companyWebsite": "https://joinsaarthi.com/",
+    "companyIndustry": "Technology, Information and Internet",
+    "companyEmployeeCount": 11,
+    "companyFoundedDate": "2026",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Barclays",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "http://www.home.barclays",
+    "companyIndustry": "Financial Services",
+    "companyEmployeeCount": 81252,
+    "companyFoundedDate": "1690",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Akums Drugs& Pharmaceuticals Ltd",
+    "location": "Delhi, India",
+    "companyWebsite": "http://www.akums.in",
+    "companyIndustry": "Pharmaceutical Manufacturing",
+    "companyEmployeeCount": 5592,
+    "companyFoundedDate": "2004",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Boston Consulting Group (BCG)",
+    "location": "Gurgaon, Haryana, India",
+    "companyWebsite": "http://www.bcg.com",
+    "companyIndustry": "Business Consulting and Services",
+    "companyEmployeeCount": 38475,
+    "companyFoundedDate": "1963",
+    "dynamicFilterMatch": true,
+    "jobs": 3
+  },
+  {
+    "companyName": "Bacardi",
+    "location": "Gurgaon, Haryana, India",
+    "companyWebsite": "http://www.bacardilimited.com",
+    "companyIndustry": "Beverage Manufacturing",
+    "companyEmployeeCount": 8540,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 2
+  },
+  {
+    "companyName": "Cog Culture",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "http://www.cogculture.agency",
+    "companyIndustry": "Advertising Services",
+    "companyEmployeeCount": 178,
+    "companyFoundedDate": "2012",
+    "dynamicFilterMatch": true,
+    "jobs": 2
+  },
+  {
+    "companyName": "Dream Home Store",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "https://www.dreamhomestore.co.uk/",
+    "companyIndustry": "Furniture and Home Furnishings Manufacturing",
+    "companyEmployeeCount": 41,
+    "companyFoundedDate": "2014",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Paisabazaar",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "https://www.paisabazaar.com/",
+    "companyIndustry": "Financial Services",
+    "companyEmployeeCount": 4123,
+    "companyFoundedDate": "2014",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "KKR",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "http://www.kkr.com",
+    "companyIndustry": "Financial Services",
+    "companyEmployeeCount": 8538,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 3
+  },
+  {
+    "companyName": "Turing",
+    "location": "Delhi, India",
+    "companyWebsite": "http://turing.com",
+    "companyIndustry": "Technology, Information and Internet",
+    "companyEmployeeCount": 7975,
+    "companyFoundedDate": "2018",
+    "dynamicFilterMatch": true,
+    "jobs": 5
+  },
+  {
+    "companyName": "Affle",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "https://www.affle.com",
+    "companyIndustry": "Software Development",
+    "companyEmployeeCount": 457,
+    "companyFoundedDate": "2005",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Bitwarden",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "https://bitwarden.com/",
+    "companyIndustry": "Software Development",
+    "companyEmployeeCount": 328,
+    "companyFoundedDate": "2015",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Crystal Crop Protection Limited",
+    "location": "Greater Delhi Area",
+    "companyWebsite": "http://crystalcropprotection.com",
+    "companyIndustry": "Chemical Manufacturing",
+    "companyEmployeeCount": 2411,
+    "companyFoundedDate": "1994",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Ericsson",
+    "location": "Gurgaon, Haryana, India",
+    "companyWebsite": "http://www.ericsson.com",
+    "companyIndustry": "Telecommunications",
+    "companyEmployeeCount": 106710,
+    "companyFoundedDate": "1876",
+    "dynamicFilterMatch": true,
+    "jobs": 3
+  },
+  {
+    "companyName": "Salexi HR Advisory Pvt. Ltd",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "https://salexi.com/",
+    "companyIndustry": "Human Resources",
+    "companyEmployeeCount": 9,
+    "companyFoundedDate": "2016",
+    "dynamicFilterMatch": true,
+    "jobs": 7
+  },
+  {
+    "companyName": "AFRY",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "https://www.afry.com",
+    "companyIndustry": "Engineering Services",
+    "companyEmployeeCount": 20126,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Pearson",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "https://plc.pearson.com/",
+    "companyIndustry": "Education",
+    "companyEmployeeCount": 16340,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 2
+  },
+  {
+    "companyName": "MongoDB",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "http://www.mongodb.com",
+    "companyIndustry": "Software Development",
+    "companyEmployeeCount": 7911,
+    "companyFoundedDate": "2007",
+    "dynamicFilterMatch": true,
+    "jobs": 4
+  },
+  {
+    "companyName": "Clearwater Analytics",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "http://www.cwan.com",
+    "companyIndustry": "Software Development",
+    "companyEmployeeCount": 3358,
+    "companyFoundedDate": "2004",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "McCain Foods",
+    "location": "Gurgaon, Haryana, India",
+    "companyWebsite": "https://www.mccain.com",
+    "companyIndustry": "Food and Beverage Manufacturing",
+    "companyEmployeeCount": 12022,
+    "companyFoundedDate": "1957",
+    "dynamicFilterMatch": true,
+    "jobs": 2
+  },
+  {
+    "companyName": "STMicroelectronics",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "https://www.st.com?src=linkedin",
+    "companyIndustry": "Semiconductor Manufacturing",
+    "companyEmployeeCount": 36468,
+    "companyFoundedDate": "1987",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Verona Matchmaking",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "https://verona.club/?utm_source=LinkedIn",
+    "companyIndustry": "Consumer Services",
+    "companyEmployeeCount": 187,
+    "companyFoundedDate": "2023",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Amazon",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "",
+    "companyIndustry": "Software Development",
+    "companyEmployeeCount": 769223,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 20
+  },
+  {
+    "companyName": "Oracle",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "http://www.oracle.com",
+    "companyIndustry": "IT Services and IT Consulting",
+    "companyEmployeeCount": 192312,
+    "companyFoundedDate": "1977",
+    "dynamicFilterMatch": true,
+    "jobs": 2
+  },
+  {
+    "companyName": "Sciens Logistics India",
+    "location": "New Delhi, Delhi, India",
+    "companyWebsite": "https://www.scienslogistics.com/",
+    "companyIndustry": "Transportation, Logistics, Supply Chain and Storage",
+    "companyEmployeeCount": 19,
+    "companyFoundedDate": "2021",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Navan",
+    "location": "Gurgaon, Haryana, India",
+    "companyWebsite": "https://www.navan.com",
+    "companyIndustry": "Artificial Intelligence",
+    "companyEmployeeCount": 4108,
+    "companyFoundedDate": "2015",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "J.S. Held LLC",
+    "location": "Delhi, Delhi, India",
+    "companyWebsite": "https://jsheld.com/",
+    "companyIndustry": "Business Consulting and Services",
+    "companyEmployeeCount": 2518,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "NXP Semiconductors",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "http://www.nxp.com",
+    "companyIndustry": "Semiconductor Manufacturing",
+    "companyEmployeeCount": 22516,
+    "companyFoundedDate": "2006",
+    "dynamicFilterMatch": true,
+    "jobs": 9
+  },
+  {
+    "companyName": "Teertham",
+    "location": "Delhi, India",
+    "companyWebsite": "https://teertham.co.in",
+    "companyIndustry": "Software Development",
+    "companyEmployeeCount": 3,
+    "companyFoundedDate": "2024",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "D. E. Shaw India Private Limited",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "http://www.deshawindia.com/",
+    "companyIndustry": "Financial Services",
+    "companyEmployeeCount": 1521,
+    "companyFoundedDate": "1996",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Allica Bank",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "https://www.allica.bank",
+    "companyIndustry": "Financial Services",
+    "companyEmployeeCount": 936,
+    "companyFoundedDate": "2019",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "VISALIV PRIVATE LIMITED",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "www.visaliv.com",
+    "companyIndustry": "Staffing and Recruiting",
+    "companyEmployeeCount": 9,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": false,
+    "jobs": 1
+  },
+  {
+    "companyName": "Birlasoft",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "https://www.birlasoft.com",
+    "companyIndustry": "IT Services and IT Consulting",
+    "companyEmployeeCount": 15615,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Commure",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "https://www.commure.com",
+    "companyIndustry": "Software Development",
+    "companyEmployeeCount": 1497,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 4
+  },
+  {
+    "companyName": "Insurity",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "http://www.insurity.com",
+    "companyIndustry": "Software Development",
+    "companyEmployeeCount": 1269,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Quadrafort Technologies",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "http://www.quadrafort.com",
+    "companyIndustry": "IT Services and IT Consulting",
+    "companyEmployeeCount": 311,
+    "companyFoundedDate": "2020",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "MKS Inc.",
+    "location": "Manesar, Haryana, India",
+    "companyWebsite": "http://www.mks.com/",
+    "companyIndustry": "Semiconductor Manufacturing",
+    "companyEmployeeCount": 4743,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 2
+  },
+  {
+    "companyName": "RBICAB WIRES AND CABLES",
+    "location": "Ghaziabad, Uttar Pradesh, India",
+    "companyWebsite": "www.rbicables.com",
+    "companyIndustry": "Appliances, Electrical, and Electronics Manufacturing",
+    "companyEmployeeCount": 4,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "AFFSCONNECT MEDIA",
+    "location": "Delhi, India",
+    "companyWebsite": "https://affsconnectmedia.in/",
+    "companyIndustry": "Advertising Services",
+    "companyEmployeeCount": 5,
+    "companyFoundedDate": "2022",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "ACURA SOLUTIONS LTD",
+    "location": "Delhi, Delhi, India",
+    "companyWebsite": "",
+    "companyIndustry": "Real Estate",
+    "companyEmployeeCount": 47,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 2
+  },
+  {
+    "companyName": "Personnel Search Services Group",
+    "location": "Delhi, Delhi, India",
+    "companyWebsite": "https://www.pssindia.com/",
+    "companyIndustry": "Executive Search Services",
+    "companyEmployeeCount": 207,
+    "companyFoundedDate": "1981",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Biggbell.com",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "https://www.biggbell.com",
+    "companyIndustry": "Technology, Information and Media",
+    "companyEmployeeCount": 12,
+    "companyFoundedDate": "2020",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "TeamViewer",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "http://www.teamviewer.com",
+    "companyIndustry": "Software Development",
+    "companyEmployeeCount": 2772,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Scale To Unicorn",
+    "location": "New Delhi, Delhi, India",
+    "companyWebsite": "https://scaletounicorn.com/",
+    "companyIndustry": "Embedded Software Products",
+    "companyEmployeeCount": 7,
+    "companyFoundedDate": "2021",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Toyo Kombucha",
+    "location": "Greater Delhi Area",
+    "companyWebsite": "https://toyokombucha.com/",
+    "companyIndustry": "Food and Beverage Services",
+    "companyEmployeeCount": 29,
+    "companyFoundedDate": "2019",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "SHL",
+    "location": "Gurgaon, Haryana, India",
+    "companyWebsite": "https://www.shl.com",
+    "companyIndustry": "Software Development",
+    "companyEmployeeCount": 2663,
+    "companyFoundedDate": "1977",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Fitspire - Health | Wellness",
+    "location": "New Delhi, Delhi, India",
+    "companyWebsite": "https://fitspire.online/",
+    "companyIndustry": "Wellness and Fitness Services",
+    "companyEmployeeCount": 55,
+    "companyFoundedDate": "2020",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Primebook",
+    "location": "Delhi, India",
+    "companyWebsite": "https://www.primebook.in/",
+    "companyIndustry": "Computer Hardware Manufacturing",
+    "companyEmployeeCount": 84,
+    "companyFoundedDate": "2018",
+    "dynamicFilterMatch": true,
+    "jobs": 2
+  },
+  {
+    "companyName": "Privonix Technologies",
+    "location": "Delhi, India",
+    "companyWebsite": "www.privonix.in",
+    "companyIndustry": "Software Development",
+    "companyEmployeeCount": 4,
+    "companyFoundedDate": "2024",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Orgavant",
+    "location": "Delhi, India",
+    "companyWebsite": "www.orgavant.com",
+    "companyIndustry": "Business Consulting and Services",
+    "companyEmployeeCount": null,
+    "companyFoundedDate": "2025",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "OfficialMittified",
+    "location": "New Delhi, Delhi, India",
+    "companyWebsite": "https://mittified.com/",
+    "companyIndustry": "Retail",
+    "companyEmployeeCount": 6,
+    "companyFoundedDate": "2025",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Konecranes",
+    "location": "New Delhi, Delhi, India",
+    "companyWebsite": "http://www.konecranes.com",
+    "companyIndustry": "Machinery Manufacturing",
+    "companyEmployeeCount": 11861,
+    "companyFoundedDate": "1994",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "IndiaMART InterMESH Limited",
+    "location": "Greater Delhi Area",
+    "companyWebsite": "https://www.indiamart.com/",
+    "companyIndustry": "Technology, Information and Internet",
+    "companyEmployeeCount": 19546,
+    "companyFoundedDate": "1999",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Marketing Makhni",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "",
+    "companyIndustry": "Marketing Services",
+    "companyEmployeeCount": 66,
+    "companyFoundedDate": "2024",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Clarivate",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "https://www.clarivate.com/",
+    "companyIndustry": "Information Services",
+    "companyEmployeeCount": 10204,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Career Ahead",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "https://www.careeraheadonline.com",
+    "companyIndustry": "Internet News",
+    "companyEmployeeCount": 9,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Eshopbox",
+    "location": "Gurgaon, Haryana, India",
+    "companyWebsite": "http://eshopbox.com",
+    "companyIndustry": "Transportation, Logistics, Supply Chain and Storage",
+    "companyEmployeeCount": 236,
+    "companyFoundedDate": "2012",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Comfort Engineers",
+    "location": "Saket, Delhi, India",
+    "companyWebsite": "https://www.comfortgroup.in",
+    "companyIndustry": "Construction",
+    "companyEmployeeCount": 143,
+    "companyFoundedDate": "1990",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Tekorix",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "https://tekorix.com/",
+    "companyIndustry": "IT Services and IT Consulting",
+    "companyEmployeeCount": 8,
+    "companyFoundedDate": "2024",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Blunt Arrow",
+    "location": "Delhi, India",
+    "companyWebsite": "",
+    "companyIndustry": "Human Resources Services",
+    "companyEmployeeCount": 5,
+    "companyFoundedDate": "2020",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Jacobs",
+    "location": "Gurgaon, Haryana, India",
+    "companyWebsite": "http://www.jacobs.com",
+    "companyIndustry": "Business Consulting and Services",
+    "companyEmployeeCount": 67381,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 3
+  },
+  {
+    "companyName": "Seoczar IT Services Pvt Ltd",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "http://www.seoczar.com",
+    "companyIndustry": "IT Services and IT Consulting",
+    "companyEmployeeCount": 354,
+    "companyFoundedDate": "2015",
+    "dynamicFilterMatch": true,
+    "jobs": 3
+  },
+  {
+    "companyName": "HearthAway",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "www.hearthaway.com",
+    "companyIndustry": "Housing and Community Development",
+    "companyEmployeeCount": 11,
+    "companyFoundedDate": "2026",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "WSP in India",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "http://www.wsp.com",
+    "companyIndustry": "Professional Services",
+    "companyEmployeeCount": 4120,
+    "companyFoundedDate": "1959",
+    "dynamicFilterMatch": true,
+    "jobs": 19
+  },
+  {
+    "companyName": "SOTI",
+    "location": "Gurgaon, Haryana, India",
+    "companyWebsite": "http://www.soti.net",
+    "companyIndustry": "Software Development",
+    "companyEmployeeCount": 2295,
+    "companyFoundedDate": "1995",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Archer",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "meetarcher.com",
+    "companyIndustry": "Artificial Intelligence",
+    "companyEmployeeCount": 35,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Synopsys Inc",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "http://www.synopsys.com",
+    "companyIndustry": "Software Development",
+    "companyEmployeeCount": 26674,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 2
+  },
+  {
+    "companyName": "ACUMEUS SOLUTIONS",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "https://acumeus-solutions.com/",
+    "companyIndustry": "Business Consulting and Services",
+    "companyEmployeeCount": 9,
+    "companyFoundedDate": "2019",
+    "dynamicFilterMatch": true,
+    "jobs": 2
+  },
+  {
+    "companyName": "IndiGo (InterGlobe Aviation Ltd)",
+    "location": "Gurgaon, Haryana, India",
+    "companyWebsite": "https://www.goindigo.in",
+    "companyIndustry": "Airlines and Aviation",
+    "companyEmployeeCount": 43578,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 4
+  },
+  {
+    "companyName": "PwC Acceleration Center India",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "https://jobs-ta.pwc.com/global/en/ACs-in-India-Career-Site",
+    "companyIndustry": "Professional Services",
+    "companyEmployeeCount": 18050,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 2
+  },
+  {
+    "companyName": "MG",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "https://mindtelglobal.com/",
+    "companyIndustry": "Education",
+    "companyEmployeeCount": 136,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "YES BANK",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "http://www.yes.bank.in",
+    "companyIndustry": "Banking",
+    "companyEmployeeCount": 41988,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 3
+  },
+  {
+    "companyName": "OrbiTouch HR (orbiTouch outsourcing pvt ltd)",
+    "location": "New Delhi, Delhi, India",
+    "companyWebsite": "https://www.orbitouch-hr.com/?utm_source=linkedin&utm_medium=company_page&utm_campaign=about_link",
+    "companyIndustry": "Staffing and Recruiting",
+    "companyEmployeeCount": 40,
+    "companyFoundedDate": "2011",
+    "dynamicFilterMatch": false,
+    "jobs": 1
+  },
+  {
+    "companyName": "CIP Fund Solutions",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "https://www.cip.com/",
+    "companyIndustry": "Financial Services",
+    "companyEmployeeCount": 235,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 2
+  },
+  {
+    "companyName": "Bhoomi Process Management Pvt Ltd ( sister concern of Bhoomi Analyzers)",
+    "location": "Delhi, India",
+    "companyWebsite": "http://bhoomiltd.com",
+    "companyIndustry": "Measuring and Control Instrument Manufacturing",
+    "companyEmployeeCount": 52,
+    "companyFoundedDate": "2006",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Infosys",
+    "location": "Gurgaon, Haryana, India",
+    "companyWebsite": "https://www.infosys.com",
+    "companyIndustry": "IT Services and IT Consulting",
+    "companyEmployeeCount": 376573,
+    "companyFoundedDate": "1981",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Curry Craft Consulting",
+    "location": "Delhi, India",
+    "companyWebsite": "https://currycraftconsulting.com/",
+    "companyIndustry": "Hospitality",
+    "companyEmployeeCount": 3,
+    "companyFoundedDate": "2024",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Trantor",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "https://www.trantorinc.com",
+    "companyIndustry": "IT Services and IT Consulting",
+    "companyEmployeeCount": 905,
+    "companyFoundedDate": "2012",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "The Hiring Company",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "www.thehiringcompany.co.in",
+    "companyIndustry": "Staffing and Recruiting",
+    "companyEmployeeCount": 749,
+    "companyFoundedDate": "2022",
+    "dynamicFilterMatch": false,
+    "jobs": 2
+  },
+  {
+    "companyName": "BIRKENSTOCK",
+    "location": "Delhi, India",
+    "companyWebsite": "https://www.birkenstock-group.com",
+    "companyIndustry": "Retail Apparel and Fashion",
+    "companyEmployeeCount": 2773,
+    "companyFoundedDate": "1774",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "BOLD",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "http://bold.com/",
+    "companyIndustry": "Software Development",
+    "companyEmployeeCount": 1621,
+    "companyFoundedDate": "2005",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Fidelity International",
+    "location": "Gurgaon, Haryana, India",
+    "companyWebsite": "http://www.fidelityinternational.com",
+    "companyIndustry": "Financial Services",
+    "companyEmployeeCount": 10049,
+    "companyFoundedDate": "1969",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "CoreWeave",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "http://www.coreweave.com",
+    "companyIndustry": "Technology, Information and Internet",
+    "companyEmployeeCount": 3436,
+    "companyFoundedDate": "2017",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Alight Solutions",
+    "location": "Gurgaon, Haryana, India",
+    "companyWebsite": "https://www.alight.com",
+    "companyIndustry": "Human Resources Services",
+    "companyEmployeeCount": 11598,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "DigitallyTop",
+    "location": "Delhi, India",
+    "companyWebsite": "https://digitallytop.com/",
+    "companyIndustry": "Marketing Services",
+    "companyEmployeeCount": 9,
+    "companyFoundedDate": "2015",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Elastic",
+    "location": "Delhi, India",
+    "companyWebsite": "http://www.elastic.co",
+    "companyIndustry": "Software Development",
+    "companyEmployeeCount": 5051,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Hitachi Digital",
+    "location": "New Delhi, Delhi, India",
+    "companyWebsite": "https://www.hitachidigital.com",
+    "companyIndustry": "IT Services and IT Consulting",
+    "companyEmployeeCount": 4094,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Deloitte",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "http://www.deloitte.com/",
+    "companyIndustry": "Business Consulting and Services",
+    "companyEmployeeCount": 547259,
+    "companyFoundedDate": "1845",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Kratikal",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "https://bit.ly/3X8Hubd",
+    "companyIndustry": "Computer and Network Security",
+    "companyEmployeeCount": 225,
+    "companyFoundedDate": "2012",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "BIG4",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "http://north-cedars-holiday-park.vic.big4.com.au",
+    "companyIndustry": "",
+    "companyEmployeeCount": 464,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Philips",
+    "location": "Gurgaon, Haryana, India",
+    "companyWebsite": "https://www.philips.com/a-w/about.html",
+    "companyIndustry": "Hospitals and Health Care",
+    "companyEmployeeCount": 73187,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "SARB Associates - India",
+    "location": "Preet Vihar, Delhi, India",
+    "companyWebsite": "http://sarb.co.in",
+    "companyIndustry": "Accounting",
+    "companyEmployeeCount": 23,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Enverus",
+    "location": "Delhi, India",
+    "companyWebsite": "https://www.enverus.com/",
+    "companyIndustry": "Software Development",
+    "companyEmployeeCount": 1935,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "NIIT",
+    "location": "Gurgaon, Haryana, India",
+    "companyWebsite": "https://www.niitmts.com",
+    "companyIndustry": "E-Learning Providers",
+    "companyEmployeeCount": 2204,
+    "companyFoundedDate": "1981",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Pentair",
+    "location": "Delhi, India",
+    "companyWebsite": "https://www.pentair.com",
+    "companyIndustry": "Industrial Machinery Manufacturing",
+    "companyEmployeeCount": 6974,
+    "companyFoundedDate": "1966",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "NTT DATA Business Solutions",
+    "location": "Delhi, India",
+    "companyWebsite": "https://www.nttdata-solutions.com",
+    "companyIndustry": "IT Services and IT Consulting",
+    "companyEmployeeCount": 13310,
+    "companyFoundedDate": "1989",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Renesas Electronics",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "http://www.renesas.com",
+    "companyIndustry": "Semiconductor Manufacturing",
+    "companyEmployeeCount": 12524,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "PhonePe",
+    "location": "Delhi, Delhi, India",
+    "companyWebsite": "https://www.phonepe.com",
+    "companyIndustry": "Financial Services",
+    "companyEmployeeCount": 20339,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Accenture in India",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "http://www.accenture.com/india",
+    "companyIndustry": "IT Services and IT Consulting",
+    "companyEmployeeCount": 84830,
+    "companyFoundedDate": "1989",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Qoruz",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "https://www.qoruz.com",
+    "companyIndustry": "Advertising Services",
+    "companyEmployeeCount": 131,
+    "companyFoundedDate": "2015",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Adani Realty",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "https://www.adanirealty.com",
+    "companyIndustry": "Real Estate",
+    "companyEmployeeCount": 1424,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 2
+  },
+  {
+    "companyName": "SHARDA CONSULTANCY SERVICES",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "",
+    "companyIndustry": "IT Services and IT Consulting",
+    "companyEmployeeCount": 50,
+    "companyFoundedDate": "2021",
+    "dynamicFilterMatch": true,
+    "jobs": 3
+  },
+  {
+    "companyName": "Aon",
+    "location": "Gurgaon, Haryana, India",
+    "companyWebsite": "http://www.aon.com",
+    "companyIndustry": "Financial Services",
+    "companyEmployeeCount": 78455,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "First Connect Worldwide LLC (INDIA)",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "https://www.firstconnectworldwide.com/",
+    "companyIndustry": "Transportation, Logistics, Supply Chain and Storage",
+    "companyEmployeeCount": 57,
+    "companyFoundedDate": "2022",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "CareersNest",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "https://www.careersnest.com",
+    "companyIndustry": "Human Resources Services",
+    "companyEmployeeCount": 1,
+    "companyFoundedDate": "2025",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "TheraYog",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "therayog.com",
+    "companyIndustry": "Wellness and Fitness Services",
+    "companyEmployeeCount": 26,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "UNIVO Education",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "https://univoeducation.com/",
+    "companyIndustry": "E-Learning Providers",
+    "companyEmployeeCount": 963,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 2
+  },
+  {
+    "companyName": "Medinfra India",
+    "location": "New Delhi, Delhi, India",
+    "companyWebsite": "https://medinfra.com",
+    "companyIndustry": "Hospitals and Health Care",
+    "companyEmployeeCount": 26,
+    "companyFoundedDate": "2013",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Voy",
+    "location": "Delhi, Delhi, India",
+    "companyWebsite": "https://www.joinvoy.com/",
+    "companyIndustry": "Hospitals and Health Care",
+    "companyEmployeeCount": 635,
+    "companyFoundedDate": "2022",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Talent Corner HR Services Pvt Ltd",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "http://www.talentcorner.in",
+    "companyIndustry": "Business Consulting and Services",
+    "companyEmployeeCount": 1116,
+    "companyFoundedDate": "2002",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Bharati Defence and Infrastructure Limited",
+    "location": "Delhi, India",
+    "companyWebsite": "https://bharatidefence.com/",
+    "companyIndustry": "Defense and Space Manufacturing",
+    "companyEmployeeCount": 25,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Group Bayport",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "https://www.groupbayport.com/",
+    "companyIndustry": "Printing Services",
+    "companyEmployeeCount": 1243,
+    "companyFoundedDate": "2007",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Mind Meadow",
+    "location": "Delhi, India",
+    "companyWebsite": "",
+    "companyIndustry": "",
+    "companyEmployeeCount": null,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Learning Routes",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "http://learningroutes.in/",
+    "companyIndustry": "E-Learning Providers",
+    "companyEmployeeCount": 288,
+    "companyFoundedDate": "2016",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "AGL - Hakuhodo",
+    "location": "Gurgaon, Haryana, India",
+    "companyWebsite": "http://www.adglobal360.com",
+    "companyIndustry": "Advertising Services",
+    "companyEmployeeCount": 1195,
+    "companyFoundedDate": "2009",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "CIRCOR International, Inc.",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "http://www.circor.com",
+    "companyIndustry": "Industrial Machinery Manufacturing",
+    "companyEmployeeCount": 1727,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Chillax Holiday Pvt Ltd",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "http://www.chillaxholiday.com",
+    "companyIndustry": "Events Services",
+    "companyEmployeeCount": 16,
+    "companyFoundedDate": "2022",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Gridverse",
+    "location": "Rohini, Delhi, India",
+    "companyWebsite": "https://gridverse.io/",
+    "companyIndustry": "Technology, Information and Internet",
+    "companyEmployeeCount": 6,
+    "companyFoundedDate": "2024",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Cargill",
+    "location": "Gurgaon, Haryana, India",
+    "companyWebsite": "https://www.cargill.com",
+    "companyIndustry": "Food and Beverage Manufacturing",
+    "companyEmployeeCount": 70685,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Kiomoi Travels",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "http://www.kiomoi.com",
+    "companyIndustry": "Travel Arrangements",
+    "companyEmployeeCount": 36,
+    "companyFoundedDate": "2017",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "SEAD Realty | Nirvaana Hills",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "nirvaanahills.com",
+    "companyIndustry": "Real Estate",
+    "companyEmployeeCount": 31,
+    "companyFoundedDate": "1999",
+    "dynamicFilterMatch": true,
+    "jobs": 3
+  },
+  {
+    "companyName": "Shapecrunch",
+    "location": "Greater Delhi Area",
+    "companyWebsite": "https://shapecrunch.com",
+    "companyIndustry": "Health, Wellness & Fitness",
+    "companyEmployeeCount": 14,
+    "companyFoundedDate": "2015",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "CertED Technologies - Are you looking for Corporate Professionals? \"Search | Connect | Engage\"",
+    "location": "Greater Delhi Area",
+    "companyWebsite": "http://www.certedtechnologies.com/",
+    "companyIndustry": "IT Services and IT Consulting",
+    "companyEmployeeCount": 41,
+    "companyFoundedDate": "2018",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "ASSOCHAM (The Associated Chambers of Commerce and Industry of India)",
+    "location": "Greater Delhi Area",
+    "companyWebsite": "https://www.assocham.org/",
+    "companyIndustry": "Non-profit Organizations",
+    "companyEmployeeCount": 315,
+    "companyFoundedDate": "1920",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Matchworkers International",
+    "location": "Delhi, India",
+    "companyWebsite": "http://www.matchworkers.com",
+    "companyIndustry": "Staffing and Recruiting",
+    "companyEmployeeCount": 33,
+    "companyFoundedDate": "1999",
+    "dynamicFilterMatch": false,
+    "jobs": 1
+  },
+  {
+    "companyName": "Marsh",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "http://www.corporate.marsh.com",
+    "companyIndustry": "Professional Services",
+    "companyEmployeeCount": 67032,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Fireboltt",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "http://www.fireboltt.com",
+    "companyIndustry": "Computers and Electronics Manufacturing",
+    "companyEmployeeCount": 98,
+    "companyFoundedDate": "2015",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "WNS",
+    "location": "Gurgaon, Haryana, India",
+    "companyWebsite": "http://www.wns.com",
+    "companyIndustry": "Business Consulting and Services",
+    "companyEmployeeCount": 62889,
+    "companyFoundedDate": "1996",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Zigsaw",
+    "location": "Delhi, India",
+    "companyWebsite": "https://forms.gle/fWsXYfgAfEorQZgaA",
+    "companyIndustry": "Community Services",
+    "companyEmployeeCount": 266,
+    "companyFoundedDate": "2016",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "GreyOrange",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "https://www.greyorange.com",
+    "companyIndustry": "Software Development",
+    "companyEmployeeCount": 1215,
+    "companyFoundedDate": "2012",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Orbit Verify",
+    "location": "Delhi, India",
+    "companyWebsite": "https://www.orbitverify.com/?utm_source=linkedin&utm_medium=company_page&utm_campaign=about_link",
+    "companyIndustry": "Technology, Information and Internet",
+    "companyEmployeeCount": 17,
+    "companyFoundedDate": "2019",
+    "dynamicFilterMatch": true,
+    "jobs": 2
+  },
+  {
+    "companyName": "Beyond Border Consultants",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "https://beyondborderconsultants.com",
+    "companyIndustry": "Business Consulting and Services",
+    "companyEmployeeCount": 2,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 2
+  },
+  {
+    "companyName": "Pocketful",
+    "location": "Delhi, Delhi, India",
+    "companyWebsite": "https://www.pocketful.in/",
+    "companyIndustry": "Financial Services",
+    "companyEmployeeCount": 99,
+    "companyFoundedDate": "2022",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Sheraton Hotels & Resorts",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "http://www.sheraton.com",
+    "companyIndustry": "Hospitality",
+    "companyEmployeeCount": 21968,
+    "companyFoundedDate": "1937",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "GLOBELANCE",
+    "location": "New Delhi, Delhi, India",
+    "companyWebsite": "www.globelance.com",
+    "companyIndustry": "IT Services and IT Consulting",
+    "companyEmployeeCount": 11,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 5
+  },
+  {
+    "companyName": "Concentrix",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "http://www.concentrix.com",
+    "companyIndustry": "IT Services and IT Consulting",
+    "companyEmployeeCount": 238795,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 2
+  },
+  {
+    "companyName": "IDP Education Ltd",
+    "location": "Gurgaon, Haryana, India",
+    "companyWebsite": "https://careers.idp.com/",
+    "companyIndustry": "Education Administration Programs",
+    "companyEmployeeCount": 7953,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "KNR Management Consultants",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "http://www.knrglobal.com",
+    "companyIndustry": "Executive Search Services",
+    "companyEmployeeCount": 75,
+    "companyFoundedDate": "2009",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "ArmorCode Inc.",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "http://www.armorcode.com",
+    "companyIndustry": "Software Development",
+    "companyEmployeeCount": 211,
+    "companyFoundedDate": "2020",
+    "dynamicFilterMatch": true,
+    "jobs": 2
+  },
+  {
+    "companyName": "Blue Dart",
+    "location": "Delhi, Delhi, India",
+    "companyWebsite": "http://www.bluedart.com",
+    "companyIndustry": "Transportation, Logistics, Supply Chain and Storage",
+    "companyEmployeeCount": 11082,
+    "companyFoundedDate": "1983",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Cast AI",
+    "location": "Delhi, India",
+    "companyWebsite": "https://cast.ai/?utm_source=linkedin&utm_medium=social&utm_campaign=social-always-on&utm_content=castai-li-website",
+    "companyIndustry": "Software Development",
+    "companyEmployeeCount": 390,
+    "companyFoundedDate": "2019",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Milliman India",
+    "location": "Gurgaon, Haryana, India",
+    "companyWebsite": "https://www.milliman.com/",
+    "companyIndustry": "Business Consulting and Services",
+    "companyEmployeeCount": 55,
+    "companyFoundedDate": "1947",
+    "dynamicFilterMatch": true,
+    "jobs": 3
+  },
+  {
+    "companyName": "AECOM",
+    "location": "Gurgaon, Haryana, India",
+    "companyWebsite": "http://www.aecom.com",
+    "companyIndustry": "Civil Engineering",
+    "companyEmployeeCount": 63950,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Undisclosed",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "",
+    "companyIndustry": "Financial Services",
+    "companyEmployeeCount": 9776,
+    "companyFoundedDate": "2016",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Tata Communications",
+    "location": "Delhi, Delhi, India",
+    "companyWebsite": "https://www.tatacommunications.com",
+    "companyIndustry": "Telecommunications",
+    "companyEmployeeCount": 16739,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Vecmocon Technologies",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "http://www.vecmocon.com",
+    "companyIndustry": "Embedded Software Products",
+    "companyEmployeeCount": 239,
+    "companyFoundedDate": "2016",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Elchemy",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "https://www.elchemy.com",
+    "companyIndustry": "Chemical Manufacturing",
+    "companyEmployeeCount": 64,
+    "companyFoundedDate": "2021",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Fujitsu",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "https://global.fujitsu/",
+    "companyIndustry": "IT Services and IT Consulting",
+    "companyEmployeeCount": 59023,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Emma – The Sleep Company",
+    "location": "Delhi, Delhi, India",
+    "companyWebsite": "https://team.emma-sleep.com/",
+    "companyIndustry": "Retail",
+    "companyEmployeeCount": 1355,
+    "companyFoundedDate": "2015",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "CredFlow",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "https://credflow.in/",
+    "companyIndustry": "Financial Services",
+    "companyEmployeeCount": 190,
+    "companyFoundedDate": "2019",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "CaratOS",
+    "location": "New Delhi, Delhi, India",
+    "companyWebsite": "https://caratos.co.in",
+    "companyIndustry": "Software Development",
+    "companyEmployeeCount": 1,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "The Chemours Company",
+    "location": "Gurgaon, Haryana, India",
+    "companyWebsite": "http://www.chemours.com",
+    "companyIndustry": "Chemical Manufacturing",
+    "companyEmployeeCount": 4688,
+    "companyFoundedDate": "2015",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "GH Camps",
+    "location": "Delhi, India",
+    "companyWebsite": "www.ghcamps.com",
+    "companyIndustry": "Education",
+    "companyEmployeeCount": 2,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Songdew",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "http://www.songdew.com",
+    "companyIndustry": "Musicians",
+    "companyEmployeeCount": 75,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Talentcraftindia.com",
+    "location": "Delhi, India",
+    "companyWebsite": "http://talentcraftindia.com/",
+    "companyIndustry": "Primary and Secondary Education",
+    "companyEmployeeCount": 5,
+    "companyFoundedDate": "2024",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Seven Seas Hotel",
+    "location": "Delhi, India",
+    "companyWebsite": "https://www.sevenseashotel.com/",
+    "companyIndustry": "Hospitality",
+    "companyEmployeeCount": 577,
+    "companyFoundedDate": "2015",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Eptura",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "http://www.eptura.com",
+    "companyIndustry": "Software Development",
+    "companyEmployeeCount": 757,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Eve Consultancy",
+    "location": "New Delhi, Delhi, India",
+    "companyWebsite": "https://eveconsultancy.in/",
+    "companyIndustry": "Financial Services",
+    "companyEmployeeCount": 5,
+    "companyFoundedDate": "2022",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Hyatt",
+    "location": "Gurgaon, Haryana, India",
+    "companyWebsite": "http://www.hyatt.com",
+    "companyIndustry": "Hospitality",
+    "companyEmployeeCount": 84948,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Anlage Digital",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "http://www.anlagedigital.com",
+    "companyIndustry": "IT Services and IT Consulting",
+    "companyEmployeeCount": 548,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Stryker",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "http://www.stryker.com",
+    "companyIndustry": "Medical Equipment Manufacturing",
+    "companyEmployeeCount": 52695,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "HCLTech",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "http://www.hcltech.com",
+    "companyIndustry": "IT Services and IT Consulting",
+    "companyEmployeeCount": 263765,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Radisson Hotel Group",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "http://www.radissonhotels.com",
+    "companyIndustry": "Hospitality",
+    "companyEmployeeCount": 18917,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Turner & Townsend",
+    "location": "Greater Delhi Area",
+    "companyWebsite": "https://www.turnerandtownsend.com",
+    "companyIndustry": "Construction",
+    "companyEmployeeCount": 20819,
+    "companyFoundedDate": "1946",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Building Services Design & Energy Institute - MEPa2z",
+    "location": "Ghaziabad, Uttar Pradesh, India",
+    "companyWebsite": "http://www.mepa2z.com",
+    "companyIndustry": "Professional Training and Coaching",
+    "companyEmployeeCount": 5,
+    "companyFoundedDate": "2015",
+    "dynamicFilterMatch": true,
+    "jobs": 2
+  },
+  {
+    "companyName": "Revolut",
+    "location": "Gurgaon, Haryana, India",
+    "companyWebsite": "https://www.revolut.com",
+    "companyIndustry": "Financial Services",
+    "companyEmployeeCount": 21465,
+    "companyFoundedDate": "2015",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "GUS Global Services India Pvt. Ltd.",
+    "location": "Delhi, India",
+    "companyWebsite": "https://www.gusindia.global/",
+    "companyIndustry": "Education Administration Programs",
+    "companyEmployeeCount": 416,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "ReNew",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "http://renew.com",
+    "companyIndustry": "Services for Renewable Energy",
+    "companyEmployeeCount": 6148,
+    "companyFoundedDate": "2011",
+    "dynamicFilterMatch": true,
+    "jobs": 2
+  },
+  {
+    "companyName": "Luxury Personified",
+    "location": "Delhi, India",
+    "companyWebsite": "http://www.luxurypersonified.co.in",
+    "companyIndustry": "Consumer Electronics",
+    "companyEmployeeCount": 121,
+    "companyFoundedDate": "2015",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Birdeye",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "https://birdeye.com/",
+    "companyIndustry": "Software Development",
+    "companyEmployeeCount": 1481,
+    "companyFoundedDate": "2012",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Assystem",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "http://www.assystem.com/",
+    "companyIndustry": "Business Consulting and Services",
+    "companyEmployeeCount": 7846,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "DataMetricks",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "https://www.datametricks.com/",
+    "companyIndustry": "Marketing Services",
+    "companyEmployeeCount": 16,
+    "companyFoundedDate": "2019",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Cadence",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "http://www.cadence.com",
+    "companyIndustry": "Software Development",
+    "companyEmployeeCount": 12002,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 2
+  },
+  {
+    "companyName": "Lummus Technology",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "",
+    "companyIndustry": "Business Consulting and Services",
+    "companyEmployeeCount": 1031,
+    "companyFoundedDate": "1907",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Devyani International Limited",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "https://dil-rjcorp.com/",
+    "companyIndustry": "Food and Beverage Services",
+    "companyEmployeeCount": 3670,
+    "companyFoundedDate": "1991",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Citi",
+    "location": "Gurgaon, Haryana, India",
+    "companyWebsite": "http://www.citigroup.com",
+    "companyIndustry": "Financial Services",
+    "companyEmployeeCount": 191744,
+    "companyFoundedDate": "1812",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Adani Total Gas",
+    "location": "Faridabad, Haryana, India",
+    "companyWebsite": "http://www.adanigas.com/",
+    "companyIndustry": "Utilities",
+    "companyEmployeeCount": 916,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Pearl Academy",
+    "location": "New Delhi, Delhi, India",
+    "companyWebsite": "",
+    "companyIndustry": "",
+    "companyEmployeeCount": null,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Technip Energies",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "http://www.ten.com",
+    "companyIndustry": "Engineering Services",
+    "companyEmployeeCount": 19123,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Amazon Web Services (AWS)",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "http://aws.amazon.com",
+    "companyIndustry": "IT Services and IT Consulting",
+    "companyEmployeeCount": 146544,
+    "companyFoundedDate": "2006",
+    "dynamicFilterMatch": true,
+    "jobs": 3
+  },
+  {
+    "companyName": "VML Enterprise Solutions",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "https://www.vml.com/expertise/enterprise-solutions",
+    "companyIndustry": "IT Services and IT Consulting",
+    "companyEmployeeCount": 555,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Coralogix",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "https://coralogix.com",
+    "companyIndustry": "Software Development",
+    "companyEmployeeCount": 640,
+    "companyFoundedDate": "2014",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "CG",
+    "location": "Delhi, Delhi, India",
+    "companyWebsite": "http://www.compliancegroup.com",
+    "companyIndustry": "Business Consulting and Services",
+    "companyEmployeeCount": 2553,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "HotLync",
+    "location": "Delhi, India",
+    "companyWebsite": "https://www.hotlync.ai",
+    "companyIndustry": "Hospitality",
+    "companyEmployeeCount": 32,
+    "companyFoundedDate": "2015",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "SimCorp",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "https://www.simcorp.com/home",
+    "companyIndustry": "Software Development",
+    "companyEmployeeCount": 4108,
+    "companyFoundedDate": "1971",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Filo",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "https://askfilo.com/",
+    "companyIndustry": "E-Learning Providers",
+    "companyEmployeeCount": 1590,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Golden Opportunities",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "http://www.GOjobs.biz",
+    "companyIndustry": "Staffing and Recruiting",
+    "companyEmployeeCount": 414,
+    "companyFoundedDate": "1999",
+    "dynamicFilterMatch": false,
+    "jobs": 1
+  },
+  {
+    "companyName": "Taggd",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "https://taggd.in/",
+    "companyIndustry": "Human Resources Services",
+    "companyEmployeeCount": 680,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Larsen & Toubro",
+    "location": "Delhi, Delhi, India",
+    "companyWebsite": "https://www.larsentoubro.com/",
+    "companyIndustry": "Executive Offices",
+    "companyEmployeeCount": 148496,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Bio-Rad Laboratories",
+    "location": "Gurgaon, Haryana, India",
+    "companyWebsite": "http://www.bio-rad.com",
+    "companyIndustry": "Biotechnology Research",
+    "companyEmployeeCount": 8909,
+    "companyFoundedDate": "1952",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Rackspace",
+    "location": "Gurgaon Rural, Haryana, India",
+    "companyWebsite": "https://www.rackspace.com",
+    "companyIndustry": "IT Services and IT Consulting",
+    "companyEmployeeCount": 6536,
+    "companyFoundedDate": "1998",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Optum India",
+    "location": "Gurgaon, Haryana, India",
+    "companyWebsite": "https://www.optum.in/",
+    "companyIndustry": "IT Services and IT Consulting",
+    "companyEmployeeCount": 2903,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 2
+  },
+  {
+    "companyName": "OakNorth in India",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "https://oaknorth.co.uk/",
+    "companyIndustry": "Financial Services",
+    "companyEmployeeCount": 66,
+    "companyFoundedDate": "2015",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "79 Brews Private Limited",
+    "location": "Delhi, India",
+    "companyWebsite": "https://www.79brews.com",
+    "companyIndustry": "Breweries",
+    "companyEmployeeCount": null,
+    "companyFoundedDate": "2026",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Body Core Science",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "https://bodycorescience.com/",
+    "companyIndustry": "Retail Health and Personal Care Products",
+    "companyEmployeeCount": null,
+    "companyFoundedDate": "2020",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "JK Tyre & Industries Ltd.",
+    "location": "Delhi, India",
+    "companyWebsite": "https://jktyre.com/",
+    "companyIndustry": "Motor Vehicle Parts Manufacturing",
+    "companyEmployeeCount": 7316,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Holyland Marketing Private Limited.",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "http://www.holylandgroup.com",
+    "companyIndustry": "Appliances, Electrical, and Electronics Manufacturing",
+    "companyEmployeeCount": 8,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "M. S. Services",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "www.msserviceslimited.com",
+    "companyIndustry": "Human Resources Services",
+    "companyEmployeeCount": 8,
+    "companyFoundedDate": "2008",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Digiaccel Learning",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "",
+    "companyIndustry": "",
+    "companyEmployeeCount": null,
+    "companyFoundedDate": "",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Career Craft Consultants",
+    "location": "Delhi, Delhi, India",
+    "companyWebsite": "http://www.careercraftconsultants.co.uk",
+    "companyIndustry": "Legal Services",
+    "companyEmployeeCount": 22,
+    "companyFoundedDate": "2009",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Anantvidya",
+    "location": "Greater Delhi Area",
+    "companyWebsite": "",
+    "companyIndustry": "Education",
+    "companyEmployeeCount": 1,
+    "companyFoundedDate": "2021",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "thecareersuit",
+    "location": "Noida, Uttar Pradesh, India",
+    "companyWebsite": "https://thecareersuit.com/",
+    "companyIndustry": "IT Services and IT Consulting",
+    "companyEmployeeCount": 3,
+    "companyFoundedDate": "2026",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Hydroflux Engineering Pvt Ltd",
+    "location": "Gurugram, Haryana, India",
+    "companyWebsite": "https://hydroflux.co.in/",
+    "companyIndustry": "Mechanical Or Industrial Engineering",
+    "companyEmployeeCount": 34,
+    "companyFoundedDate": "2015",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "FBD cleaning",
+    "location": "Faridabad, Haryana, India",
+    "companyWebsite": "https://fbd-cleaning",
+    "companyIndustry": "Chemical Manufacturing",
+    "companyEmployeeCount": 4,
+    "companyFoundedDate": "2026",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "Dalyune",
+    "location": "Delhi, India",
+    "companyWebsite": "",
+    "companyIndustry": "Personal Care Product Manufacturing",
+    "companyEmployeeCount": 1,
+    "companyFoundedDate": "2026",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  },
+  {
+    "companyName": "KAKOO SOFTWARE",
+    "location": "New Delhi, Delhi, India",
+    "companyWebsite": "https://kakoo-software.com/",
+    "companyIndustry": "Software Development",
+    "companyEmployeeCount": 18,
+    "companyFoundedDate": "2024",
+    "dynamicFilterMatch": true,
+    "jobs": 1
+  }
+]
