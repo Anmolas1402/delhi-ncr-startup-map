@@ -49,46 +49,6 @@
       "source": "careers"
     }
   ],
-  "aljomaih-energy-and-water-company": [
-    {
-      "title": "Techno commercial Senior Manager - Utility-Scale BESS & PV",
-      "url": "https://apply.workable.com/j/60B254C4C9",
-      "location": "Gurugram, India",
-      "source": "careers"
-    },
-    {
-      "title": "Techno Commercial Senior Manager - Wind",
-      "url": "https://apply.workable.com/j/B26D12E5F2",
-      "location": "Gurugram, India",
-      "source": "careers"
-    }
-  ],
-  "teleport": [
-    {
-      "title": "Manager, Air Partners",
-      "url": "https://apply.workable.com/j/E6BEAC4A2A",
-      "location": "Delhi, India",
-      "source": "careers"
-    },
-    {
-      "title": "Product Specialist I",
-      "url": "https://apply.workable.com/j/74501DD0E8",
-      "location": "Gurugram, India",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Software Engineer",
-      "url": "https://apply.workable.com/j/74C485D51E",
-      "location": "Gurugram, India",
-      "source": "careers"
-    },
-    {
-      "title": "System Reliability Engineer / T2 Support Engineer",
-      "url": "https://apply.workable.com/j/878A07AD45",
-      "location": "Gurugram, India",
-      "source": "careers"
-    }
-  ],
   "input-zero-technologies": [
     {
       "title": "BMC Helix Developer",
@@ -205,6 +165,46 @@
       "source": "careers"
     }
   ],
+  "aljomaih-energy-and-water-company": [
+    {
+      "title": "Techno commercial Senior Manager - Utility-Scale BESS & PV",
+      "url": "https://apply.workable.com/j/60B254C4C9",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Techno Commercial Senior Manager - Wind",
+      "url": "https://apply.workable.com/j/B26D12E5F2",
+      "location": "Gurugram, India",
+      "source": "careers"
+    }
+  ],
+  "teleport": [
+    {
+      "title": "Manager, Air Partners",
+      "url": "https://apply.workable.com/j/E6BEAC4A2A",
+      "location": "Delhi, India",
+      "source": "careers"
+    },
+    {
+      "title": "Product Specialist I",
+      "url": "https://apply.workable.com/j/74501DD0E8",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Software Engineer",
+      "url": "https://apply.workable.com/j/74C485D51E",
+      "location": "Gurugram, India",
+      "source": "careers"
+    },
+    {
+      "title": "System Reliability Engineer / T2 Support Engineer",
+      "url": "https://apply.workable.com/j/878A07AD45",
+      "location": "Gurugram, India",
+      "source": "careers"
+    }
+  ],
   "the-knot-worldwide": [
     {
       "title": "Account Executive, Core",
@@ -230,6 +230,160 @@
       "title": "Identity & Access Management Architect ",
       "url": "https://job-boards.greenhouse.io/xebiaapac/jobs/6231828004",
       "location": "Gurgaon",
+      "source": "careers"
+    }
+  ],
+  "taylor-and-francis-group": [
+    {
+      "title": "Sr. Customer Success Executive",
+      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000164986868",
+      "location": "New Delhi, in",
+      "source": "careers"
+    },
+    {
+      "title": " Editor - Content Review",
+      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000164468949",
+      "location": "New Delhi, in",
+      "source": "careers"
+    }
+  ],
+  "trackier": [
+    {
+      "title": "Associate Director- Customer Success (Apptrove)",
+      "url": "https://apply.workable.com/j/83D355F5BD",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Business Development Representative - Apptrove",
+      "url": "https://apply.workable.com/j/72C52AF55B",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Business Development Representative - Trackier",
+      "url": "https://apply.workable.com/j/63CCB35972",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Customer Support Executive - Apptrove",
+      "url": "https://apply.workable.com/j/E59881E12D",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Marketing Manager",
+      "url": "https://apply.workable.com/j/7458E42325",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Business Development Representative - Apptrove",
+      "url": "https://apply.workable.com/j/C23D61BB0A",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Business Development Representative - Trackier",
+      "url": "https://apply.workable.com/j/0B96C287AF",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Product Manager",
+      "url": "https://apply.workable.com/j/14A8660015",
+      "location": "Noida, India",
+      "source": "careers"
+    }
+  ],
+  "ontic": [
+    {
+      "title": "Senior Software Engineer (iOS Developer)",
+      "url": "https://jobs.ashbyhq.com/Ontic/cf5b7f81-d1d1-4ae6-9894-da3aa4775e86",
+      "location": "Noida, India",
+      "source": "careers"
+    }
+  ],
+  "paypay-india": [
+    {
+      "title": "01.Backend Engineer",
+      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4024283006",
+      "location": "Gurugram,India",
+      "source": "careers"
+    },
+    {
+      "title": "02.Senior Backend Engineer",
+      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4044556006",
+      "location": "Gurugram,India",
+      "source": "careers"
+    },
+    {
+      "title": "03.QA (Automation) Engineer ",
+      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4047588006",
+      "location": "Gurugram.India",
+      "source": "careers"
+    },
+    {
+      "title": "04.Product Designer(UX/UI)",
+      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4309564006",
+      "location": "Gurugram,India",
+      "source": "careers"
+    },
+    {
+      "title": "05. Sr.Technical Program Manager",
+      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4702609006",
+      "location": "Gurugram,India",
+      "source": "careers"
+    },
+    {
+      "title": "06.Engineering Manager (Java Background)",
+      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4385870006",
+      "location": "Gurugram,India",
+      "source": "careers"
+    },
+    {
+      "title": "07.Data Engineer",
+      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4388067006",
+      "location": "Gurugram,India",
+      "source": "careers"
+    },
+    {
+      "title": "08.Corporate Legal Counsel",
+      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4682590006",
+      "location": "Gurugram,India",
+      "source": "careers"
+    },
+    {
+      "title": "09.Frontend Engineer",
+      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4671610006",
+      "location": "Gurugram.India",
+      "source": "careers"
+    },
+    {
+      "title": "10.Senior Product Manager",
+      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4722496006",
+      "location": "Gurugram,India",
+      "source": "careers"
+    },
+    {
+      "title": "11.Android Engineer",
+      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4737020006",
+      "location": "Gurugram,India",
+      "source": "careers"
+    },
+    {
+      "title": "12.Employee Referral (PayPay India)  - For Internal Use Only",
+      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4055032006",
+      "location": "Gurugram,India",
+      "source": "careers"
+    }
+  ],
+  "razorpay": [
+    {
+      "title": "Manager, Enterprise Partnership",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4756464005",
+      "location": "Gurugram",
       "source": "careers"
     }
   ],
@@ -427,165 +581,11 @@
       "source": "careers"
     }
   ],
-  "razorpay": [
+  "athena-education": [
     {
-      "title": "Manager, Enterprise Partnership",
-      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4756464005",
+      "title": "Technical Director- Writing",
+      "url": "https://jobs.lever.co/athena-education/4b1432e7-7ed4-4502-9441-506861d6ebe9",
       "location": "Gurugram",
-      "source": "careers"
-    }
-  ],
-  "trackier": [
-    {
-      "title": "Associate Director- Customer Success (Apptrove)",
-      "url": "https://apply.workable.com/j/83D355F5BD",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Business Development Representative - Apptrove",
-      "url": "https://apply.workable.com/j/72C52AF55B",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Business Development Representative - Trackier",
-      "url": "https://apply.workable.com/j/63CCB35972",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Customer Support Executive - Apptrove",
-      "url": "https://apply.workable.com/j/E59881E12D",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Marketing Manager",
-      "url": "https://apply.workable.com/j/7458E42325",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Business Development Representative - Apptrove",
-      "url": "https://apply.workable.com/j/C23D61BB0A",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Business Development Representative - Trackier",
-      "url": "https://apply.workable.com/j/0B96C287AF",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Product Manager",
-      "url": "https://apply.workable.com/j/14A8660015",
-      "location": "Noida, India",
-      "source": "careers"
-    }
-  ],
-  "taylor-and-francis-group": [
-    {
-      "title": "Sr. Customer Success Executive",
-      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000164986868",
-      "location": "New Delhi, in",
-      "source": "careers"
-    },
-    {
-      "title": " Editor - Content Review",
-      "url": "https://careers.smartrecruiters.com/InformaGroupPlc/744000164468949",
-      "location": "New Delhi, in",
-      "source": "careers"
-    }
-  ],
-  "ontic": [
-    {
-      "title": "Senior Software Engineer (iOS Developer)",
-      "url": "https://jobs.ashbyhq.com/Ontic/cf5b7f81-d1d1-4ae6-9894-da3aa4775e86",
-      "location": "Noida, India",
-      "source": "careers"
-    }
-  ],
-  "paypay-india": [
-    {
-      "title": "01.Backend Engineer",
-      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4024283006",
-      "location": "Gurugram,India",
-      "source": "careers"
-    },
-    {
-      "title": "02.Senior Backend Engineer",
-      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4044556006",
-      "location": "Gurugram,India",
-      "source": "careers"
-    },
-    {
-      "title": "03.QA (Automation) Engineer ",
-      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4047588006",
-      "location": "Gurugram.India",
-      "source": "careers"
-    },
-    {
-      "title": "04.Product Designer(UX/UI)",
-      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4309564006",
-      "location": "Gurugram,India",
-      "source": "careers"
-    },
-    {
-      "title": "05. Sr.Technical Program Manager",
-      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4702609006",
-      "location": "Gurugram,India",
-      "source": "careers"
-    },
-    {
-      "title": "06.Engineering Manager (Java Background)",
-      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4385870006",
-      "location": "Gurugram,India",
-      "source": "careers"
-    },
-    {
-      "title": "07.Data Engineer",
-      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4388067006",
-      "location": "Gurugram,India",
-      "source": "careers"
-    },
-    {
-      "title": "08.Corporate Legal Counsel",
-      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4682590006",
-      "location": "Gurugram,India",
-      "source": "careers"
-    },
-    {
-      "title": "09.Frontend Engineer",
-      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4671610006",
-      "location": "Gurugram.India",
-      "source": "careers"
-    },
-    {
-      "title": "10.Senior Product Manager",
-      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4722496006",
-      "location": "Gurugram,India",
-      "source": "careers"
-    },
-    {
-      "title": "11.Android Engineer",
-      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4737020006",
-      "location": "Gurugram,India",
-      "source": "careers"
-    },
-    {
-      "title": "12.Employee Referral (PayPay India)  - For Internal Use Only",
-      "url": "https://job-boards.greenhouse.io/pay2dc/jobs/4055032006",
-      "location": "Gurugram,India",
-      "source": "careers"
-    }
-  ],
-  "map": [
-    {
-      "title": "Lead QA Engineer",
-      "url": "https://job-boards.greenhouse.io/map/jobs/8441199002",
-      "location": "New Delhi, Delhi, India",
       "source": "careers"
     }
   ],
@@ -600,6 +600,104 @@
       "title": "Strategic Lead – Public Relations (Global)",
       "url": "https://careers.smartrecruiters.com/Wizikey/744000165245699",
       "location": "Gurugram, in",
+      "source": "careers"
+    }
+  ],
+  "map": [
+    {
+      "title": "Lead QA Engineer",
+      "url": "https://job-boards.greenhouse.io/map/jobs/8441199002",
+      "location": "New Delhi, Delhi, India",
+      "source": "careers"
+    }
+  ],
+  "archipelago": [
+    {
+      "title": "Analyst",
+      "url": "https://job-boards.greenhouse.io/onarchipelago/jobs/4677510006",
+      "location": "India; Noida, Uttar Pradesh, India",
+      "source": "careers"
+    },
+    {
+      "title": "Senior Software Development Engineer in Test (Cypress)",
+      "url": "https://job-boards.greenhouse.io/onarchipelago/jobs/4709368006",
+      "location": "India; Noida, Uttar Pradesh, India",
+      "source": "careers"
+    }
+  ],
+  "alphasense": [
+    {
+      "title": "Business Analyst II",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8857586002",
+      "location": "Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Compliance Analyst",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8630664002",
+      "location": "Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Content Analyst",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8025882002",
+      "location": "Delhi",
+      "source": "careers"
+    },
+    {
+      "title": "Join AlphaSense India Talent Community",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/7119398002",
+      "location": "Delhi",
+      "source": "careers"
+    }
+  ],
+  "welocalize": [
+    {
+      "title": "Associate Software Localization Engineer",
+      "url": "https://jobs.lever.co/weloglobal/0316fd7c-6dcd-455a-8f6c-cc2fb986be95",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Associate Technical Publication Engineer",
+      "url": "https://jobs.lever.co/weloglobal/7903f79a-fe0f-46e3-ac8b-83b607574453",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Associate Testing QA Engineer",
+      "url": "https://jobs.lever.co/weloglobal/0628962f-fd19-4bf9-92f0-d067e8115a12",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Customer Success Manager",
+      "url": "https://jobs.lever.co/weloglobal/c0792264-2e09-4e9a-8d1f-1e0305ce9acf",
+      "location": "Noida, India",
+      "source": "careers"
+    },
+    {
+      "title": "Desktop Publishing Engineer",
+      "url": "https://jobs.lever.co/weloglobal/1b7d7a47-d3ee-46d3-ae07-59578cb5ce84",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Hindi Linguist",
+      "url": "https://jobs.lever.co/weloglobal/b1209960-15d0-4bca-883f-0304548215c0",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Software Localization Engineer",
+      "url": "https://jobs.lever.co/weloglobal/8ca2e39c-ee06-48ef-9f41-e3ddb7e5bd1a",
+      "location": "Gurgaon, India",
+      "source": "careers"
+    },
+    {
+      "title": "Talent Specialist",
+      "url": "https://jobs.lever.co/weloglobal/e1bb0819-3f05-4514-9530-b1d4b76b0c7c",
+      "location": "Gurgaon, India",
       "source": "careers"
     }
   ],
@@ -728,104 +826,6 @@
       "title": "Value Creation | Data and Analytics | Assistant Manager",
       "url": "https://apply.workable.com/j/3D19B5AC22",
       "location": "Gurugram, India",
-      "source": "careers"
-    }
-  ],
-  "alphasense": [
-    {
-      "title": "Business Analyst II",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8857586002",
-      "location": "Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Compliance Analyst",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8630664002",
-      "location": "Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Content Analyst",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8025882002",
-      "location": "Delhi",
-      "source": "careers"
-    },
-    {
-      "title": "Join AlphaSense India Talent Community",
-      "url": "https://job-boards.greenhouse.io/alphasense/jobs/7119398002",
-      "location": "Delhi",
-      "source": "careers"
-    }
-  ],
-  "athena-education": [
-    {
-      "title": "Technical Director- Writing",
-      "url": "https://jobs.lever.co/athena-education/4b1432e7-7ed4-4502-9441-506861d6ebe9",
-      "location": "Gurugram",
-      "source": "careers"
-    }
-  ],
-  "archipelago": [
-    {
-      "title": "Analyst",
-      "url": "https://job-boards.greenhouse.io/onarchipelago/jobs/4677510006",
-      "location": "India; Noida, Uttar Pradesh, India",
-      "source": "careers"
-    },
-    {
-      "title": "Senior Software Development Engineer in Test (Cypress)",
-      "url": "https://job-boards.greenhouse.io/onarchipelago/jobs/4709368006",
-      "location": "India; Noida, Uttar Pradesh, India",
-      "source": "careers"
-    }
-  ],
-  "welocalize": [
-    {
-      "title": "Associate Software Localization Engineer",
-      "url": "https://jobs.lever.co/weloglobal/0316fd7c-6dcd-455a-8f6c-cc2fb986be95",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Associate Technical Publication Engineer",
-      "url": "https://jobs.lever.co/weloglobal/7903f79a-fe0f-46e3-ac8b-83b607574453",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Associate Testing QA Engineer",
-      "url": "https://jobs.lever.co/weloglobal/0628962f-fd19-4bf9-92f0-d067e8115a12",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Customer Success Manager",
-      "url": "https://jobs.lever.co/weloglobal/c0792264-2e09-4e9a-8d1f-1e0305ce9acf",
-      "location": "Noida, India",
-      "source": "careers"
-    },
-    {
-      "title": "Desktop Publishing Engineer",
-      "url": "https://jobs.lever.co/weloglobal/1b7d7a47-d3ee-46d3-ae07-59578cb5ce84",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Hindi Linguist",
-      "url": "https://jobs.lever.co/weloglobal/b1209960-15d0-4bca-883f-0304548215c0",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Software Localization Engineer",
-      "url": "https://jobs.lever.co/weloglobal/8ca2e39c-ee06-48ef-9f41-e3ddb7e5bd1a",
-      "location": "Gurgaon, India",
-      "source": "careers"
-    },
-    {
-      "title": "Talent Specialist",
-      "url": "https://jobs.lever.co/weloglobal/e1bb0819-3f05-4514-9530-b1d4b76b0c7c",
-      "location": "Gurgaon, India",
       "source": "careers"
     }
   ]
